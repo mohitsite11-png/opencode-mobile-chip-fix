@@ -70,7 +70,7 @@ object SessionLiveActivity {
     /** Items read after the background wait: enough for the last turn. */
     const val SETTLED_READ_LIMIT = 20
     /** How long the background wait may hold the app. */
-    val backgroundWait: Duration = 25.seconds
+    val backgroundWait: Duration = 10.minutes
     /** The Done preview's longest, in characters, ellipsis included. */
     const val PREVIEW_LENGTH = 80
 
