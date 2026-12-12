@@ -1,6 +1,7 @@
 package ai.opencode.feature.system.liveactivity
 
 import ai.opencode.core.dependencies.Clock
+import ai.opencode.core.dependencies.DateClient
 import ai.opencode.core.dependencies.dependency
 import ai.opencode.core.log.AppLog
 import ai.opencode.core.sharing.shared
@@ -95,16 +96,17 @@ class SessionRunLiveService : Service() {
      */
     private suspend fun run(start: SessionActivityAttributes, first: ContentState) {
         val clock = dependency(Clock)
+        val date = dependency(DateClient)
         var attributes = start
         var content = first
         var sawRun = false
         var idlePolls = 0
         var misses = 0
-        val deadline = clock.now().toEpochMilli() + MAX_LIFETIME.inWholeMilliseconds
+        val deadline = clock.now() + MAX_LIFETIME
 
         while (currentCoroutineContext().isActive) {
             delay(POLL.inWholeMilliseconds)
-            if (System.currentTimeMillis() > deadline) break
+            if (clock.now() > deadline) break
             val server = resolve(attributes.serverKey)
             if (server == null) {
                 if (++misses > MISSES_ALLOWED) break else continue
@@ -133,7 +135,7 @@ class SessionRunLiveService : Service() {
             val elsewhere = busyElsewhere(server, attributes.sessionID)
             if (elsewhere != null) {
                 attributes = SessionActivityAttributes(serverKey = attributes.serverKey, sessionID = elsewhere.id)
-                content = ContentState(title = elsewhere.title, phase = Phase.working, startedAt = clock.now())
+                content = ContentState(title = elsewhere.title, phase = Phase.working, startedAt = date.now())
                 show(attributes, content)
                 continue
             }
@@ -228,10 +230,10 @@ class SessionRunLiveService : Service() {
         promote(attributes, content)
     }
 
+    @Suppress("DEPRECATION")
     private fun finish(attributes: SessionActivityAttributes, content: ContentState) {
         val notification = SessionRunLiveActivity.notification(this, ACTIVITY_ID, attributes, content, SETTLED_LINGER, ended = true)
         runCatching { NotificationManagerCompat.from(this).notify(SessionRunLiveActivity.NOTIFICATION_ID, notification) }
-        @Suppress("DEPRECATION")
         runCatching { stopForeground(STOP_FOREGROUND_DETACH) }
         AppLog.app.info { "session_activity_service_ended phase=${content.phase.rawValue}" }
     }
