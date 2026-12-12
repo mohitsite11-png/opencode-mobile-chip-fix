@@ -270,6 +270,15 @@ class LiveSessionActivity internal constructor(private val system: LiveUpdateTra
                 .filter { it.kind == LiveActivityActionReceiver.Kind.SessionRun }
                 .collect { enqueue(Request.Dismissed(it.activityID)) }
         }
+        // Away, the app's stream stops: the run's service keeps asking the server instead.
+        scope.launch {
+            SessionRunLiveService.observe(context) {
+                val content = content ?: return@observe null
+                val attributes = attributes ?: return@observe null
+                if (activityID == null) return@observe null
+                attributes to content
+            }
+        }
     }
 
     suspend fun enqueue(request: Request) = runner.enqueue { apply(request) }
@@ -310,7 +319,10 @@ class LiveSessionActivity internal constructor(private val system: LiveUpdateTra
                 post(id, content, Instant.now().plusMillis(SETTLED_LINGER.inWholeMilliseconds), ended = true)
                 record("session_activity_ended", "id=$id phase=${content.phase.rawValue}")
             }
-            is Request.Dismissed -> system.dismissed(request.activityID)
+            is Request.Dismissed -> {
+                system.dismissed(request.activityID)
+                SessionRunLiveService.stop(context)
+            }
         }
     }
 
@@ -371,6 +383,7 @@ class LiveSessionActivity internal constructor(private val system: LiveUpdateTra
     private fun endEverything() {
         runner.stopHeartbeat()
         cancelPendingEnd()
+        SessionRunLiveService.stop(context)
         activityID?.let { record("session_activity_ended", "id=$it") }
         activityID = null
         attributes = null
