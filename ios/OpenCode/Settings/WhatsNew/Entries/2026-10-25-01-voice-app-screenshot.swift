@@ -1,0 +1,3 @@
+nonisolated extension WhatsNewShipped {
+  static let voiceAppScreenshot: WhatsNewEntry = .feature(id: "voice-app-screenshot", day: "2026-10-25", audience: .developer, title: "Voice Screenshots", symbol: "camera.viewfinder", tint: .gray, summary: "On a voice call, say “look at this” and the app’s screen goes to a session with your feedback.", details: ["It sends only the app’s own screen, with its screen name and call and app state.", "Ask for the call log or recent app logs to go with it; addresses and credentials are masked.", "It won’t capture while a sign-in screen or password field is showing."], example: "In a voice call, say “take a screenshot, this row is misaligned”")
+}

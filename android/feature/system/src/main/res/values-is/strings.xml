@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_new_session">Ný seta</string>
+    <string name="system_start_call">Hefja símtal</string>
+    <string name="system_open_session">Opna setu</string>
+
+    <!-- Shared across screens -->
+    <string name="system_selected_description">Valið</string>
+    <string name="system_last_viewed_session">Síðast skoðuð seta</string>
+
+    <!-- Quick actions (launcher shortcuts) -->
+    <string name="system_quick_action_session_fallback">Seta</string>
+    <!-- Long label: the session's title, then its project. -->
+    <string name="system_quick_action_long_label">%1$s · %2$s</string>
+
+    <!-- Shortcuts and Ask OpenCode -->
+    <string name="system_session_type_name">Seta</string>
+    <string name="system_project_type_name">Verkefni</string>
+    <string name="system_intent_open_session_description">Opnar setu í OpenCode.</string>
+    <string name="system_intent_new_session_description">Hefur nýja setu í OpenCode.</string>
+    <string name="system_intent_start_voice_call_title">Hefja raddsímtal</string>
+    <string name="system_intent_start_voice_call_description">Hefur raddsímtal við OpenCode í setu. Ef engin seta er valin hefst símtalið í þeirri sem þú skoðaðir síðast.</string>
+    <string name="system_intent_background_call_title">Hefja raddsímtal í bakgrunni</string>
+    <string name="system_intent_background_call_description">Hefur raddsímtal við OpenCode án þess að opna forritið. Símtalið birtist á stöðustikunni og lásskjánum.</string>
+    <string name="system_delivery_type_name">Sending</string>
+    <string name="system_delivery_steer">Stýra</string>
+    <string name="system_delivery_queue">Setja í biðröð</string>
+    <string name="system_ask_title">Spyrja OpenCode</string>
+    <string name="system_ask_description">Sendir skilaboð í OpenCode-setu án þess að opna forritið.</string>
+    <string name="system_ask_message_title">Skilaboð</string>
+    <string name="system_ask_message_placeholder">Hvað á OpenCode að gera?</string>
+    <string name="system_ask_session_title">Seta</string>
+    <string name="system_ask_started_new_session">Ný seta hafin í %1$s</string>
+    <string name="system_ask_queued_for">Í biðröð fyrir „%1$s“</string>
+    <string name="system_ask_sent_to">Sent í „%1$s“</string>
+    <string name="system_ask_your_session">setuna þína</string>
+    <string name="system_ask_no_server">Opnaðu OpenCode og tengstu netþjóni fyrst.</string>
+    <string name="system_ask_no_project">Opnaðu OpenCode og byrjaðu setu fyrst.</string>
+    <string name="system_ask_empty_message">Það er ekkert að senda.</string>
+    <!-- The server's error message follows. -->
+    <string name="system_ask_send_failed">Ekki tókst að senda til OpenCode. %1$s</string>
+
+    <!-- Live Updates: voice call -->
+    <string name="system_call_muted">Þaggað</string>
+    <string name="system_call_unmute">Hætta að þagga</string>
+    <string name="system_call_mute">Þagga</string>
+    <string name="system_call_end">Ljúka símtali</string>
+    <string name="system_call_connecting">Tengist…</string>
+    <string name="system_call_reconnecting">Tengist aftur…</string>
+    <string name="system_call_ended">Símtali lokið</string>
+    <string name="system_call_end_title">Ljúka símtali</string>
+    <string name="system_call_toggle_mute_title">Þagga eða hætta að þagga símtal</string>
+
+    <!-- Live Updates: hands-free recording -->
+    <string name="system_recording_active">Upptaka</string>
+    <string name="system_recording_stopped">Upptaka stöðvuð</string>
+    <string name="system_recording_stop">Stöðva upptöku</string>
+    <string name="system_recording_stop_title">Stöðva upptöku</string>
+    <string name="system_recording_new_session">Ný seta</string>
+
+    <!-- Live Updates: session run -->
+    <string name="system_session_working">Að vinna</string>
+    <string name="system_session_last_seen_working">Síðast vitað: að vinna</string>
+    <!-- Where the run is (Working), then its current step (a tool name, Thinking or Replying). -->
+    <string name="system_session_status_with_step">%1$s · %2$s</string>
+    <string name="system_session_step_thinking">Að hugsa</string>
+    <string name="system_session_step_replying">Að svara</string>
+    <string name="system_session_needs_input">Þarf svar frá þér</string>
+    <string name="system_session_input">Inntak</string>
+    <string name="system_session_done">Lokið</string>
+    <string name="system_session_failed">Mistókst</string>
+
+    <!-- Session notifications -->
+    <string name="system_notification_placeholder_body">Ný virkni</string>
+
+    <!-- Notification channels -->
+    <string name="system_channel_voice_calls">Raddsímtöl</string>
+    <string name="system_channel_recording">Upptaka</string>
+    <string name="system_channel_session_runs">Keyrslur setna</string>
+    <string name="system_channel_session_updates">Uppfærslur setna</string>
+    <string name="system_channel_shared_items">Deilt efni</string>
+    <string name="system_channel_push_attention">Þarfnast þín</string>
+    <string name="system_channel_push_finished">Lokið</string>
+    <string name="system_channel_push_failed">Mistókst</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">Vill keyra %1$d skipun</item>
+        <item quantity="other">Vill keyra %1$d skipanir</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">Vill breyta %1$d skrá</item>
+        <item quantity="other">Vill breyta %1$d skrám</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">Vill lesa %1$d skrá</item>
+        <item quantity="other">Vill lesa %1$d skrár</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">Vill sækja síðu</string>
+    <string name="system_push_permission_websearch">Vill leita á vefnum</string>
+    <string name="system_push_permission_external_directory">Vill nota möppu utan verkefnisins</string>
+    <string name="system_push_permission_other">Vill nota %1$s</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">%1$d í viðbót</item>
+        <item quantity="other">%1$d í viðbót</item>
+    </plurals>
+    <string name="system_push_question_position">Spurning %1$d af %2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$d valkostur</item>
+        <item quantity="other">%1$d valkostir</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">%1$d valkostur í viðbót</item>
+        <item quantity="other">%1$d valkostir í viðbót</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">%1$d bakgrunnsverk enn í gangi</item>
+        <item quantity="other">%1$d bakgrunnsverk enn í gangi</item>
+    </plurals>
+    <string name="system_push_finished">Lokið</string>
+    <string name="system_push_failed">Mistókst</string>
+    <string name="system_push_failed_rate_limit">Beiðnamörkum náð</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">Beiðnamörkum náð. Reyndu aftur eftir %1$d sekúndu.</item>
+        <item quantity="other">Beiðnamörkum náð. Reyndu aftur eftir %1$d sekúndur.</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">Beiðnamörkum náð. Reyndu aftur eftir %1$d mínútu.</item>
+        <item quantity="other">Beiðnamörkum náð. Reyndu aftur eftir %1$d mínútur.</item>
+    </plurals>
+    <string name="system_push_failed_auth">Þjónustuveitan samþykkti ekki innskráninguna</string>
+    <string name="system_push_public_permission">Þarf heimild</string>
+    <string name="system_push_public_question">Er með spurningu</string>
+    <string name="system_push_action_allow">Leyfa</string>
+    <string name="system_push_action_always_allow">Leyfðu alltaf</string>
+    <string name="system_push_action_deny">Neita</string>
+    <string name="system_push_action_reply">Svara</string>
+    <string name="system_push_action_open">Opna</string>
+    <string name="system_push_hint_answer">Skrifaðu eigið svar</string>
+    <string name="system_push_hint_reply">Svara OpenCode</string>
+    <string name="system_push_send_failed">Ekki tókst að senda. Pikkaðu til að opna setuna.</string>
+
+    <!-- Share sheet: notifications -->
+    <string name="system_share_continue_notification_body">Pikkaðu til að halda áfram í OpenCode</string>
+
+    <!-- Share sheet -->
+    <string name="system_share_your_server">netþjónninn þinn</string>
+    <string name="system_share_new_session_in_project">Ný seta · %1$s</string>
+    <string name="system_share_save_failed_message">Reyndu aftur. Ef þetta heldur áfram skaltu losa geymslupláss á þessu tæki.</string>
+    <!-- The session's title, then its project. -->
+    <string name="system_share_session_chip_description">%1$s, %2$s</string>
+    <string name="system_share_problem_unreachable">Ekki náðist samband við %1$s</string>
+    <string name="system_share_problem_too_large">Ekki tókst að senda svona stórar skrár héðan</string>
+    <string name="system_share_problem_uploads_unsupported">Ekki tókst að hlaða skrám upp á %1$s</string>
+    <string name="system_share_problem_sign_in">Ekki tókst að skrá inn á %1$s</string>
+    <string name="system_share_problem_send">Ekki tókst að senda til %1$s</string>
+    <string name="system_share_problem_no_credentials">Opnaðu OpenCode einu sinni til að geta sent héðan</string>
+    <plurals name="system_share_image_count">
+        <item quantity="one">%d mynd</item>
+        <item quantity="other">%d myndir</item>
+    </plurals>
+    <plurals name="system_share_file_count">
+        <item quantity="one">%d skrá</item>
+        <item quantity="other">%d skrár</item>
+    </plurals>
+    <plurals name="system_share_images_skipped">
+        <item quantity="one">Ekki tókst að bæta við %d mynd</item>
+        <item quantity="other">Ekki tókst að bæta við %d myndum</item>
+    </plurals>
+    <plurals name="system_share_files_skipped">
+        <item quantity="one">Ekki tókst að bæta við %d skrá</item>
+        <item quantity="other">Ekki tókst að bæta við %d skrám</item>
+    </plurals>
+    <string name="system_share_save_failed_title">Ekki tókst að vista fyrir OpenCode</string>
+    <string name="system_share_continue_description">Halda áfram í OpenCode</string>
+    <string name="system_share_no_server_title">Tengstu fyrst netþjóni</string>
+    <string name="system_share_no_server_message">Opnaðu OpenCode og tengstu tölvunni þinni, deildu svo aftur.</string>
+    <string name="system_share_send_later">Senda síðar</string>
+    <string name="system_share_saved_continue">Vistað. Opnaðu OpenCode til að halda áfram</string>
+    <string name="system_share_loading_description">Hleður deildu efni</string>
+    <string name="system_share_image_description">Mynd</string>
+    <string name="system_share_image_position_description">Mynd %1$d af %2$d</string>
+    <string name="system_share_search_sessions_description">Leitarlotur</string>
+    <string name="system_share_new_session_in_project_description">Ný seta í %1$s</string>
+    <string name="system_share_choose_project_description">Veldu verkefni fyrir setuna</string>
+    <string name="system_share_message_placeholder">Skilaboð</string>
+    <string name="system_share_sent_to">Sent í %1$s</string>
+    <string name="system_share_sending_description">Sendir</string>
+    <string name="system_share_sent_description">Sent</string>
+    <string name="system_share_sessions_title">Fundir</string>
+    <string name="system_share_pinned_header">Festar</string>
+    <string name="system_share_recents_header">Nýlegt</string>
+
+    <!-- Widget configuration -->
+</resources>

@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Appearance -->
+    <string name="settings_appearance_title">Aparença</string>
+    <string name="settings_appearance_mode_header">Mode</string>
+    <string name="settings_appearance_theme">Tema</string>
+
+    <!-- Appearance › Themes -->
+    <string name="settings_themes_title">Temes</string>
+    <string name="settings_themes_search_placeholder">Cerca temes</string>
+    <string name="settings_themes_no_matches">No hi ha temes coincidents</string>
+    <string name="settings_themes_preview_description">Vista prèvia de la transcripció</string>
+    <string name="settings_themes_preview_user_message">Ajuda\'m a millorar la pantalla de la sessió. Mostra\'m què trobes i explica els canvis.</string>
+    <string name="settings_themes_preview_reply">He trobat el problema de disposició a %1$s. La transcripció i el redactor comparteixen l\'alçada disponible, així que el teclat va bé per posar-los a prova.</string>
+
+    <!-- Language -->
+    <string name="settings_language_title">Llengua</string>
+    <string name="settings_language_system_default">Per defecte del sistema</string>
+    <string name="settings_language_search_placeholder">Cerca llengües</string>
+    <string name="settings_language_suggested_header">Suggerit</string>
+    <string name="settings_language_all_header">Totes les llengües</string>
+    <string name="settings_language_no_matches">No hi ha llengües coincidents</string>
+
+    <!-- Experimental -->
+    <string name="settings_experimental_title">Experimental</string>
+    <string name="settings_experimental_all_footer">També activa els experiments nous, excepte els que veuen la pantalla o escolten en segon pla.</string>
+    <string name="settings_experimental_all">Tots els experiments</string>
+    <string name="settings_experimental_all_on">Tots activats</string>
+    <plurals name="settings_experimental_on_count">
+        <item quantity="one">%d activat</item>
+        <item quantity="many">%d activats</item>
+        <item quantity="other">%d activats</item>
+    </plurals>
+
+    <!-- Models -->
+    <string name="settings_models_title">Models</string>
+    <string name="settings_models_mode_hide">Amaga</string>
+    <string name="settings_models_mode_only_show">Mostra només</string>
+    <string name="settings_models_mode_hide_footer">Desactiva els models que no fas servir.</string>
+    <string name="settings_models_mode_only_show_footer">Activa només els models que fas servir.</string>
+    <string name="settings_models_providers_header">Proveïdors</string>
+    <string name="settings_models_stale_header">Ja no s\'ofereixen</string>
+    <string name="settings_models_forget_unavailable">Oblida els models no disponibles</string>
+    <string name="settings_models_show_every_model">Mostra tots els models</string>
+    <string name="settings_models_load_failed_title">No s\'han pogut carregar els models</string>
+    <string name="settings_models_summary_hidden">Ocults</string>
+    <string name="settings_models_summary_all">Tots</string>
+    <string name="settings_models_summary_count">%1$d de %2$d</string>
+
+    <!-- Models › Provider -->
+    <string name="settings_models_search_placeholder">Cerca models</string>
+    <string name="settings_models_show_provider">Mostra %1$s</string>
+
+    <!-- Notifications -->
+    <string name="settings_notifications_title">Notificacions</string>
+    <string name="settings_notifications_notify_about">Notifica sobre</string>
+    <string name="settings_notifications_level_all">Tot</string>
+    <string name="settings_notifications_level_attention">Només quan em necessiti</string>
+    <string name="settings_notifications_off_footer">Rep una notificació quan una sessió acabi, faci una pregunta o necessiti permís.</string>
+    <string name="settings_notifications_blocked_footer">Les notificacions d\'OpenCode estan desactivades a la configuració d\'Android.</string>
+    <string name="settings_notifications_unsupported_footer">Aquest servidor no admet notificacions. Actualitza OpenCode al teu ordinador.</string>
+    <string name="settings_notifications_open_android_settings">Obre la configuració d\'Android</string>
+
+    <!-- Sessions -->
+    <string name="settings_sessions_title">Sessions</string>
+    <string name="settings_sessions_composer_header">Redactor</string>
+    <string name="settings_sessions_return_key_sends">Envia amb la tecla de retorn</string>
+    <string name="settings_sessions_dictation">Dictat</string>
+    <string name="settings_sessions_transcript_header">Transcripció</string>
+    <string name="settings_sessions_verbosity">Nivell de detall</string>
+    <string name="settings_sessions_verbosity_low">Baix</string>
+    <string name="settings_sessions_verbosity_medium">Mitjà</string>
+    <string name="settings_sessions_verbosity_high">Alt</string>
+    <string name="settings_sessions_verbosity_low_summary">Les crides d\'eines s\'agrupen en una sola línia.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Cada crida d\'eina té la seva pròpia línia.</string>
+    <string name="settings_sessions_verbosity_high_summary">Les ordres de shell, les edicions i els pensaments també mostren els detalls.</string>
+    <string name="settings_sessions_show_thinking">Mostra el pensament</string>
+    <string name="settings_sessions_new_sessions_header">Noves sessions</string>
+    <string name="settings_sessions_server_default">Per defecte del servidor</string>
+    <string name="settings_sessions_default_agent">Agent per defecte</string>
+    <string name="settings_sessions_list_header">Llista de sessions</string>
+    <string name="settings_sessions_group_by">Agrupa per</string>
+    <string name="settings_sessions_open_sessions">Sessions obertes</string>
+    <string name="settings_sessions_open_sessions_footer">«Sessions obertes» manté les sessions que obres a dalt de la llista fins que les tanquis.</string>
+    <string name="settings_sessions_servers_header">Mostra les sessions de</string>
+    <string name="settings_sessions_servers_footer">La llista de sessions també mostra sessions dels teus altres servidors. Si n\'obres una, es canvia al seu servidor.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Mostra %1$d servidor</item>
+        <item quantity="many">Mostra tots els %1$d servidors</item>
+        <item quantity="other">Mostra tots els %1$d servidors</item>
+    </plurals>
+
+    <!-- Connections -->
+    <string name="settings_connections_title">Connexions</string>
+    <string name="settings_connections_connected_header">Connectats</string>
+    <string name="settings_connections_none">Encara no hi ha proveïdors connectats</string>
+    <string name="settings_connections_add_provider">Afegeix un proveïdor</string>
+    <string name="settings_connections_saved_footer">Les claus i els inicis de sessió es desen a %1$s.</string>
+    <string name="settings_connections_load_failed_title">No s\'han pogut carregar les connexions</string>
+    <string name="settings_connections_search_placeholder">Cerca proveïdors</string>
+    <string name="settings_connections_popular_header">Populars</string>
+    <string name="settings_connections_all_header">Tots els proveïdors</string>
+    <string name="settings_connections_no_providers">No hi ha proveïdors</string>
+    <string name="settings_connections_no_results">Sense resultats</string>
+    <plurals name="settings_connections_count">
+        <item quantity="one">%1$d compte</item>
+        <item quantity="many">%1$d comptes</item>
+        <item quantity="other">%1$d comptes</item>
+    </plurals>
+    <string name="settings_connections_method_sign_in">Inici de sessió</string>
+    <string name="settings_connections_api_key">Clau API</string>
+    <string name="settings_connections_method_external">Extern</string>
+    <string name="settings_connections_method_environment">Entorn</string>
+    <string name="settings_connections_key_from">Clau de %1$s</string>
+    <string name="settings_connections_status_connected">Connectat</string>
+    <string name="settings_connections_account_default">Per defecte</string>
+    <string name="settings_connections_key_footer">La clau s\'envia a %1$s i es desa allà, no en aquest %2$s.</string>
+    <string name="settings_connections_code_label">Codi d\'autorització</string>
+    <string name="settings_connections_sign_in_expired">L\'inici de sessió a %1$s ha caducat. Torna-ho a provar.</string>
+    <string name="settings_connections_connect_failed">No s\'ha pogut connectar %1$s</string>
+    <string name="settings_connections_code_failed">No s\'ha pogut completar l\'inici de sessió per a %1$s</string>
+    <string name="settings_connections_recommended">Recomanat</string>
+    <string name="settings_connections_connect_title">Connecta %1$s</string>
+    <string name="settings_connections_methods_description">Tria com connectar %1$s.</string>
+    <string name="settings_connections_environment_only">%1$s està configurat amb variables d\'entorn a %2$s. No cal connectar res des d\'aquest %3$s.</string>
+    <string name="settings_connections_key_description">Introdueix la teva clau API de %1$s per fer servir els models de %1$s a OpenCode.</string>
+    <string name="settings_connections_key_label">Clau API de %1$s</string>
+    <string name="settings_connections_continue">Continua</string>
+    <string name="settings_connections_skip">Omet</string>
+    <string name="settings_connections_cancel">Cancel·la</string>
+    <string name="settings_connections_copy">Copia</string>
+    <string name="settings_connections_form_yes">Sí</string>
+    <string name="settings_connections_form_no">No</string>
+    <string name="settings_connections_form_other">Altres</string>
+    <string name="settings_connections_form_open_link">Obre l\'enllaç</string>
+    <string name="settings_connections_form_finished">He acabat</string>
+    <string name="settings_connections_form_number">S\'esperava un número</string>
+    <string name="settings_connections_connecting">S\'està connectant…</string>
+    <string name="settings_connections_browser_description">S\'obrirà el navegador perquè puguis iniciar la sessió a %1$s. Torna aquí quan hagis acabat.</string>
+    <string name="settings_connections_code_description">S\'obrirà el navegador perquè puguis iniciar la sessió a %1$s. Enganxa aquí sota el codi d\'autorització que et doni.</string>
+    <string name="settings_connections_waiting">Esperant l\'autorització</string>
+    <string name="settings_connections_open_browser">Obre el navegador</string>
+    <string name="settings_connections_device_code">Codi de confirmació</string>
+    <string name="settings_connections_paste_header">No s\'ha carregat la pàgina després d\'iniciar la sessió? Enganxa l\'adreça on t\'ha portat.</string>
+    <string name="settings_connections_paste_label">Adreça de redirecció</string>
+    <string name="settings_connections_external_note">Això fa servir l\'inici de sessió que ja hi ha a %1$s.</string>
+    <string name="settings_connections_connect">Connecta</string>
+    <string name="settings_connections_run_on">Executa a %1$s</string>
+    <string name="settings_connections_command_note">%1$s executa aquesta ordre per iniciar la sessió.</string>
+    <string name="settings_connections_run_command">Executa l\'ordre</string>
+    <string name="settings_connections_command_waiting">Esperant que acabi l\'ordre</string>
+    <string name="settings_connections_claude_description">Fes servir el teu pla de Claude o un altre inici de sessió de Claude Code. Instal·la Claude Code a %1$s i inicia-hi la sessió primer.</string>
+    <string name="settings_connections_connected_title">%1$s connectat</string>
+    <string name="settings_connections_loading_models">Carregant models…</string>
+    <string name="settings_connections_choose_model">Tria un model</string>
+    <string name="settings_connections_available_models">Models disponibles</string>
+    <string name="settings_connections_models_note">Els seus models ja són al selector de models.</string>
+    <string name="settings_connections_show_all_models">Mostra tots els %1$d</string>
+    <string name="settings_connections_done">Fet</string>
+    <string name="settings_connections_accounts_header">Comptes</string>
+    <string name="settings_connections_add_account">Afegeix un compte</string>
+    <string name="settings_connections_account_options">Opcions de %1$s</string>
+    <string name="settings_connections_rename">Canvia el nom</string>
+    <string name="settings_connections_rename_label">Nom del compte</string>
+    <string name="settings_connections_save">Desa</string>
+    <string name="settings_connections_remove">Elimina</string>
+    <string name="settings_connections_remove_title">Vols eliminar %1$s?</string>
+    <string name="settings_connections_sign_out_title">Vols tancar la sessió de %1$s a tot arreu?</string>
+    <string name="settings_connections_remove_description">%1$s deixarà de fer servir aquest compte a %2$s.</string>
+    <string name="settings_connections_needs_sign_in">Cal iniciar la sessió</string>
+    <!-- Shared values -->
+    <string name="settings_value_on">Activat</string>
+    <string name="settings_value_off">Desactivat</string>
+
+    <!-- Sound Effects -->
+    <string name="settings_sound_effects_volume">Volum</string>
+    <string name="settings_sound_effects_volume_description">Volum dels efectes de so</string>
+    <string name="settings_sound_effects_send_sound">So d\'enviament</string>
+
+    <!-- Voice › Delegator -->
+    <string name="settings_delegator_title">Delegador</string>
+    <string name="settings_delegator_other_server_note">«%1$s» és en un altre servidor. Tria\'n un d\'aquest servidor o canvia de servidor.</string>
+    <string name="settings_delegator_mode_footer">L\'integrat funciona amb OpenAI, sense cap sessió. Sessió d\'OpenCode funciona en una sessió al teu servidor.</string>
+    <string name="settings_delegator_built_in">Integrat</string>
+    <string name="settings_delegator_opencode_session">Sessió d\'OpenCode</string>
+    <string name="settings_delegator_target_header">Sessió de destinació</string>
+    <string name="settings_delegator_target_footer">Automàtic fa servir una sessió «Veu» en aquest servidor. Sessió en pantalla fa servir la que tens a la pantalla.</string>
+    <string name="settings_delegator_automatic">Automàtic</string>
+    <string name="settings_delegator_viewed_session">Sessió en pantalla</string>
+    <string name="settings_delegator_search_placeholder">Sessions de cerca</string>
+    <string name="settings_delegator_sessions_header">Tria una sessió</string>
+    <string name="settings_delegator_sessions_footer">La sessió triada conserva el seu model.</string>
+    <string name="settings_delegator_no_sessions">No hi ha sessions en aquest servidor</string>
+    <string name="settings_delegator_no_matching_sessions">No hi ha sessions coincidents</string>
+    <string name="settings_delegator_new_session">Nova sessió</string>
+    <string name="settings_delegator_direct">Directe</string>
+    <string name="settings_delegator_direct_session_unavailable">Directe · Sessió no disponible</string>
+    <string name="settings_delegator_another_server">%1$s · Un altre servidor</string>
+
+    <!-- Voice › Key Editor -->
+    <string name="settings_voice_key_hide_description">Amaga la tecla</string>
+    <string name="settings_voice_key_show_description">Mostra la tecla</string>
+    <string name="settings_voice_key_verify">Verifica</string>
+
+    <!-- Voice › Voice Provider -->
+    <string name="settings_voice_provider_title">Proveïdor de veu</string>
+    <string name="settings_voice_provider_place">A %1$s</string>
+    <string name="settings_voice_api_key_title">Tecla API</string>
+    <string name="settings_voice_provider_automatic_footer">Quan %1$s no està a punt, les trucades fan servir un proveïdor que sí que ho està.</string>
+    <string name="settings_voice_provider_choose_automatically">Tria automàticament</string>
+    <string name="settings_voice_provider_others_header">Altres proveïdors</string>
+    <string name="settings_voice_provider_use_description">Fes servir %1$s</string>
+    <string name="settings_voice_provider_use">Fes servir</string>
+    <string name="settings_voice_provider_set_up">Configura</string>
+    <plurals name="settings_voice_provider_not_available_count">
+        <item quantity="one">%d no disponible</item>
+        <item quantity="many">%d no disponibles</item>
+        <item quantity="other">%d no disponibles</item>
+    </plurals>
+
+    <!-- Voice › API Key -->
+    <string name="settings_voice_account_title">El teu compte d\'OpenAI</string>
+    <string name="settings_voice_account_place">En aquest mòbil</string>
+    <string name="settings_voice_account_place_tablet">En aquesta tauleta</string>
+    <string name="settings_voice_account_key_footer">Les trucades fan servir el teu compte d\'OpenAI en lloc d\'un servidor.</string>
+    <string name="settings_voice_account_use_for_calls">Fes servir per a trucades</string>
+
+    <!-- Voice -->
+    <string name="settings_voice_title">Veu</string>
+    <string name="settings_voice_call_setup_header">Configuració de trucades</string>
+    <string name="settings_voice_calls_header">Trucades</string>
+    <string name="settings_voice_raise_to_talk_hint">Activa o desactiva l\'inici d\'una trucada per l\'auricular quan acostes el mòbil a l\'orella dins d\'una sessió</string>
+    <string name="settings_voice_enable">Habilita la veu</string>
+    <string name="settings_voice_model">Model</string>
+    <string name="settings_voice_model_description">Model de veu</string>
+    <string name="settings_voice_call_voice">Veu</string>
+    <string name="settings_voice_raise_to_talk">Apropa\'l per parlar</string>
+    <string name="settings_voice_call_sounds">Sons de trucada</string>
+    <string name="settings_voice_call_history">Historial de trucades</string>
+    <string name="settings_voice_edit_key_label">Edita la teva tecla API de %1$s</string>
+    <string name="settings_voice_key_verified">Verificada</string>
+    <string name="settings_voice_key_checking">S\'està comprovant…</string>
+    <string name="settings_voice_key_saved">Desada</string>
+    <string name="settings_voice_key_missing">Falta</string>
+    <string name="settings_voice_preview_disabled_hint">Afegeix la teva tecla de %1$s per escoltar les veus</string>
+
+    <!-- Voice › Voice Picker -->
+    <string name="settings_voice_picker_add_key_footer">Afegeix la teva tecla de %1$s per escoltar les veus.</string>
+    <string name="settings_voice_picker_unavailable_footer">%1$s no està disponible a %2$s, així que les trucades fan servir %3$s.</string>
+    <string name="settings_voice_stop_preview_description">Atura la mostra de %1$s</string>
+    <string name="settings_voice_preview_description">Escolta %1$s</string>
+    <string name="settings_voice_preview_playing">S\'està reproduint</string>
+    <string name="settings_voice_call_voice_unavailable">%1$s · %2$s no disponible</string>
+
+    <!-- Settings root -->
+    <string name="settings_whats_new_title">Novetats</string>
+    <string name="settings_developer_title">Desenvolupador</string>
+    <string name="settings_app_version">Versió %1$s (%2$s)</string>
+    <string name="settings_app_version_commit">Versió %1$s (%2$s) · %3$s</string>
+
+    <!-- Connection card -->
+    <string name="settings_connection_show_server_label">Mostra el servidor</string>
+    <string name="settings_connection_milliseconds">%1$d ms</string>
+    <string name="settings_connection_card_value_description">%1$s, %2$s, %3$s</string>
+    <string name="settings_connection_status_connected">Connectat</string>
+    <string name="settings_connection_status_slow">Lenta</string>
+    <string name="settings_connection_status_unstable">Inestable</string>
+    <string name="settings_connection_status_reconnecting">S\'està reconnectant</string>
+    <string name="settings_connection_status_offline">Sense connexió</string>
+    <string name="settings_connection_status_sign_in_failed">L\'inici de sessió ha fallat</string>
+    <string name="settings_connection_status_switching">S\'està canviant</string>
+    <string name="settings_connection_status_switching_to">S\'està canviant a %1$s</string>
+    <string name="settings_connection_status_code">%1$s · %2$d</string>
+    <string name="settings_connection_status_http_description">%1$s, HTTP %2$d</string>
+    <plurals name="settings_connection_status_milliseconds_description">
+        <item quantity="one">%1$s, %2$d mil·lisegon</item>
+        <item quantity="many">%1$s, %2$d mil·lisegons</item>
+        <item quantity="other">%1$s, %2$d mil·lisegons</item>
+    </plurals>
+
+    <!-- Server page -->
+    <string name="settings_server_title">Servidor</string>
+    <string name="settings_server_address">Adreça</string>
+    <string name="settings_server_connection">Connexió</string>
+    <string name="settings_server_version">Versió</string>
+    <string name="settings_server_edit_server">Edita el servidor…</string>
+    <string name="settings_server_rename_server_ellipsis">Canvia el nom del servidor…</string>
+    <string name="settings_server_rename_title">Canvia el nom del servidor</string>
+    <string name="settings_server_rename_message">Només aquest %1$s fa servir el nom. Deixa\'l en blanc per fer servir «%2$s».</string>
+    <string name="settings_server_status">Estat</string>
+    <string name="settings_server_status_milliseconds">%1$s · %2$d ms</string>
+
+    <!-- Servers section -->
+    <string name="settings_servers_header">Servidors</string>
+    <string name="settings_servers_edit_server">Edita %1$s…</string>
+    <string name="settings_servers_rename_message">Només aquest %1$s fa servir el nom. Deixa\'l en blanc per fer servir el de l\'ordinador.</string>
+    <string name="settings_servers_remove_title">Vols eliminar %1$s?</string>
+    <string name="settings_servers_remove_message">S\'esborraran l\'adreça i la contrasenya d\'aquest %1$s. Les sessions del servidor no es veuran afectades.</string>
+    <string name="settings_servers_remove_server">Elimina el servidor</string>
+    <string name="settings_servers_current_server_state">Servidor actual, %1$s</string>
+    <string name="settings_servers_switch_label">Canvia a aquest servidor</string>
+    <string name="settings_servers_options_description">Opcions de %1$s</string>
+    <string name="settings_servers_rename_menu">Canvia el nom…</string>
+    <string name="settings_servers_edit_menu">Edita…</string>
+    <string name="settings_servers_remove_menu">Elimina…</string>
+    <string name="settings_servers_add_server">Afegeix servidor</string>
+    <string name="settings_servers_scan_pairing_code">Escaneja el codi d\'aparellament</string>
+    <string name="settings_servers_enter_address">Introdueix l\'adreça</string>
+
+    <!-- Pairing scanner -->
+    <string name="settings_pairing_paste">Enganxa</string>
+    <string name="settings_pairing_no_camera_title">No hi ha cap càmera disponible</string>
+    <string name="settings_pairing_no_camera_message">Copia l\'enllaç que mostra `opencode pair` a l\'ordinador i enganxa\'l aquí.</string>
+    <string name="settings_pairing_camera_off_title">L\'accés a la càmera està desactivat</string>
+    <string name="settings_pairing_camera_off_message">Permet l\'accés a la càmera a Configuració per escanejar el codi QR, o enganxa l\'enllaç que mostra `opencode pair`.</string>
+    <string name="settings_pairing_nothing_to_paste_title">No hi ha res per enganxar</string>
+    <string name="settings_pairing_nothing_to_paste_message">El porta-retalls no conté cap enllaç d\'aparellament. Copia l\'enllaç que mostra opencode pair i torna-ho a provar.</string>
+    <string name="settings_pairing_point_camera">Apunta la càmera al codi QR</string>
+    <string name="settings_pairing_paste_link">Enganxa l\'enllaç d\'aparellament</string>
+    <string name="settings_pairing_computer_hint">A l\'ordinador, obre Configuració → Aparellament d\'OpenCode, o executa %1$s en un terminal.</string>
+</resources>

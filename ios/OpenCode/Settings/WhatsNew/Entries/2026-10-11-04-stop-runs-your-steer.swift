@@ -1,0 +1,3 @@
+nonisolated extension WhatsNewShipped {
+  static let stopRunsYourSteer: WhatsNewEntry = .feature(id: "stop-runs-your-steer", day: "2026-10-11", title: "Steer While It Works", symbol: "arrow.turn.up.right", tint: .indigo, summary: "Send while the agent works and it reads your message at its next step, moving long commands to the background first.", details: ["Touch and hold Send to choose Steer or Queue for one message.", "Hold a waiting message to move it to the queue or delete it.", "Stop reads Stopping… at once, and a steering message you sent runs next.",], example: "While a long command runs, send a message and watch the command move to the background")
+}

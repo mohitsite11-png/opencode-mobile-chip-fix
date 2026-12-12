@@ -1,0 +1,603 @@
+#!/bin/zsh
+# lane: leased build/run/test lanes for opencode-ios on the app devbox.
+# Installed on the devbox as /opt/homebrew/bin/lane by `scripts/devbox/install.sh`.
+# Agents normally drive it through `scripts/lane` from their checkout; see docs/devbox.md.
+#
+# Each lane N owns a fixed source path (~/lanes/N/src), its own DerivedData
+# (~/lanes/N/dd.noindex, kept between leases so builds stay incremental; the
+# .noindex suffix keeps Spotlight out of it) and its own
+# simulator (lane-N). Builds share BUILD_SLOTS slots; everything else runs in parallel.
+emulate -R zsh
+setopt pipe_fail extended_glob
+
+ROOT=${LANE_ROOT:-$HOME/lanes}
+LANES=12 BUILD_SLOTS=3 DEVICE_TYPE="iPhone 17 Pro" RUNTIME="" TTL_MINUTES=120
+IPAD_LANES=2 IPAD_DEVICE_TYPE="iPad Pro 13-inch (M5)"
+[[ -f $ROOT/config ]] && source $ROOT/config
+# Lanes 1..LANES are iPhones; the IPAD_LANES after them are iPads (acquire --ipad).
+TOTAL=$(( LANES + IPAD_LANES ))
+BUNDLE=ai.opencode.mobilecode
+INJECT=$ROOT/injection/InjectionDylib.framework/InjectionDylib
+FAILURES=$ROOT/injection-failures.log
+# Settings for every lane build and test; both must pass the same ones or the
+# next one rebuilds everything. Hot reload needs the first two. Lane builds skip
+# Xcode's index store (nothing here reads it) and dSYMs, and share one CAS.
+CAS_DIR=${LANE_CAS_DIR:-$ROOT/.cas.noindex}
+BUILD_SETTINGS=(EMIT_FRONTEND_COMMAND_LINES=YES 'OTHER_LDFLAGS=$(inherited) -Xlinker -interposable'
+  COMPILER_INDEX_STORE_ENABLE=NO DEBUG_INFORMATION_FORMAT=dwarf
+  COMPILATION_CACHE_ENABLE_CACHING=YES COMPILATION_CACHE_KEEP_CAS_DIRECTORY=YES
+  COMPILATION_CACHE_CAS_PATH=$CAS_DIR COMPILATION_CACHE_LIMIT_SIZE=10G
+  SWIFT_ENABLE_PREFIX_MAPPING=YES SWIFT_ENABLE_PROJECT_PREFIX_MAPPING=YES
+  CLANG_ENABLE_PREFIX_MAPPING=YES CLANG_ENABLE_PROJECT_PREFIX_MAPPING=YES)
+XCB_FLAGS=(-skipMacroValidation -skipPackagePluginValidation)
+
+die() { print -u2 "lane: $*"; exit 1 }
+say() { print -u2 "lane: $*" }
+now() { date +%s }
+
+CLEANUP=()
+cleanup() { local c; for c in $CLEANUP; do eval $c; done }
+trap cleanup EXIT
+trap 'exit 130' INT TERM
+
+lane_dir() { print $ROOT/$1 }
+is_ipad() { (( $1 > LANES )) }
+check_lane() {
+  [[ $1 == <-> && $1 -ge 1 && $1 -le $TOTAL ]] || die "no lane '$1' (1-$TOTAL)"
+}
+
+# --- leases -------------------------------------------------------------------
+
+global_lock() {
+  local tries=0
+  until mkdir $ROOT/.lock 2>/dev/null; do
+    (( ++tries > 100 )) && { rm -rf $ROOT/.lock; continue }  # stale after ~10 s
+    sleep 0.1
+  done
+  CLEANUP+=("rmdir $ROOT/.lock 2>/dev/null")
+}
+global_unlock() { rmdir $ROOT/.lock 2>/dev/null; CLEANUP=(${CLEANUP:#rmdir $ROOT/.lock*}) }
+
+# Prints "who expires" for a held, unexpired lease; nothing when free.
+lease_of() {
+  local f=$ROOT/$1/lease who="" expires=0 key value
+  [[ -f $f ]] || return 0
+  while IFS='=' read -r key value; do
+    case $key in who) who=$value;; expires) expires=$value;; esac
+  done < $f
+  (( expires > $(now) )) && print -r -- "$expires $who"
+  return 0
+}
+
+write_lease() { # lane who ttl_minutes
+  local d=$ROOT/$1
+  mkdir -p $d
+  print -r -- "who=$2
+expires=$(( $(now) + $3 * 60 ))
+since=$(now)" > $d/lease
+  print -r -- $2 > $d/last-who
+}
+
+cmd_acquire() {
+  local who=${LANE_WHO:-$USER} ttl=$TTL_MINUTES prefer="" wait=0 first=1 last=$LANES kind=iPhone
+  while (( $# )); do
+    case $1 in
+      --ipad) first=$(( LANES + 1 )); last=$TOTAL; kind=iPad; shift;;
+      --who) who=$2; shift 2;;
+      --ttl) ttl=$2; shift 2;;
+      --prefer) prefer=$2; shift 2;;
+      --wait) wait=$2; shift 2;;
+      *) die "acquire: unknown option $1";;
+    esac
+  done
+  local deadline=$(( $(now) + wait )) n pick
+  while true; do
+    global_lock
+    pick=""
+    # Your previous lane first (warm cache for your branch), then any lane
+    # last used by you, then the free lane with the oldest use.
+    if [[ -n $prefer ]] && (( prefer >= first && prefer <= last )) && [[ -z $(lease_of $prefer) ]]; then
+      pick=$prefer
+    fi
+    if [[ -z $pick ]]; then
+      for n in {$first..$last}; do
+        [[ -z $(lease_of $n) && -f $ROOT/$n/last-who && $(<$ROOT/$n/last-who) == $who ]] && { pick=$n; break }
+      done
+    fi
+    if [[ -z $pick ]]; then
+      local oldest=""
+      for n in {$first..$last}; do
+        [[ -n $(lease_of $n) ]] && continue
+        local t=0; [[ -f $ROOT/$n/lease ]] && t=$(stat -f %m $ROOT/$n/lease)
+        if [[ -z $oldest ]] || (( t < oldest )); then oldest=$t; pick=$n; fi
+      done
+    fi
+    if [[ -n $pick ]]; then
+      write_lease $pick $who $ttl
+      global_unlock
+      print $pick
+      return 0
+    fi
+    global_unlock
+    (( $(now) >= deadline )) && die "all $kind lanes are leased (lane status); retry with --wait SECONDS"
+    sleep 5
+  done
+}
+
+cmd_release() {
+  local n=$1; check_lane $n
+  stop_console $n; stop_record $n quiet; stop_stream $n
+  local u=$(udid_of $n)
+  [[ -n $u ]] && xcrun simctl terminate $u $BUNDLE >/dev/null 2>&1
+  rm -f $ROOT/$n/lease
+  say "released lane $n"
+}
+
+cmd_renew() {
+  local n=$1 ttl=${2:-$TTL_MINUTES}; check_lane $n
+  local held=$(lease_of $n)
+  [[ -n $held ]] || die "lane $n isn't leased"
+  write_lease $n "${held#* }" $ttl
+}
+
+# Every lane command needs a live lease, and extends it.
+require_lease() {
+  local n=$1; check_lane $n
+  local held=$(lease_of $n)
+  [[ -n $held ]] || die "lane $n isn't leased (or its lease expired); run: lane acquire"
+  local expires=${held%% *}
+  (( expires - $(now) < 30 * 60 )) && write_lease $n "${held#* }" $TTL_MINUTES
+  # DerivedData moved to dd.noindex. It holds absolute paths, so the old one
+  # can't be moved; the first build after this starts fresh.
+  rm -rf $ROOT/$n/dd
+  mkdir -p $ROOT/$n/{src,dd.noindex,logs,out}
+  if [[ ! -d $ROOT/$n/dd.noindex/SourcePackages ]]; then
+    local seed_spm=
+    for cand in $HOME/kit-remote.noindex/spm-seed/SourcePackages $ROOT/*/dd.noindex/SourcePackages(N[1]); do
+      [[ -d $cand/checkouts ]] && { seed_spm=$cand; break; }
+    done
+    if [[ -n $seed_spm ]] && cp -cpR "$seed_spm" "$ROOT/$n/dd.noindex/SourcePackages" 2>/dev/null; then
+      /usr/bin/python3 - "$ROOT/$n/dd.noindex/SourcePackages" <<'PY' 2>/dev/null || true
+import glob, os, re, sys
+spm = sys.argv[1]
+pat = re.compile(r"/Users/[^/\s\"]+/(?:(?:mac|kit)-remote\.noindex/(?:dd/[^/\s\"]+|slot-ws/[^/\s\"]+/dd|dd-seed/[^/\s\"]+/[^/\s\"]+|spm-seed)|lanes/\d+/dd\.noindex)/SourcePackages")
+for f in [os.path.join(spm, "workspace-state.json")] + glob.glob(os.path.join(spm, "checkouts/*/.git/objects/info/alternates")) + glob.glob(os.path.join(spm, "checkouts/*/.git/config")):
+    if not os.path.isfile(f): continue
+    try:
+        txt = open(f, "r", encoding="utf-8", errors="replace").read()
+        new_txt = pat.sub(spm, txt)
+        if new_txt != txt:
+            os.chmod(f, 0o644)
+            open(f, "w", encoding="utf-8").write(new_txt)
+    except OSError: pass
+PY
+    fi
+  fi
+}
+
+cmd_status() {
+  local n held u state slot
+  local -A booted
+  for u state in $(xcrun simctl list devices -j | jq -r '.devices[][] | select(.name|startswith("lane-")) | "\(.name) \(.state)"'); do
+    booted[$u]=$state
+  done
+  local kind
+  printf '%-5s %-7s %-10s %-9s %s\n' LANE DEVICE SIM EXPIRES HOLDER
+  for n in {1..$TOTAL}; do
+    held=$(lease_of $n)
+    is_ipad $n && kind=iPad || kind=iPhone
+    if [[ -n $held ]]; then
+      printf '%-5s %-7s %-10s %-9s %s\n' $n $kind "${booted[lane-$n]:-none}" "$(( (${held%% *} - $(now)) / 60 ))m" "${held#* }"
+    else
+      printf '%-5s %-7s %-10s %-9s %s\n' $n $kind "${booted[lane-$n]:-none}" - "free"
+    fi
+  done
+  print
+  for slot in $ROOT/.slots/*(N/); do
+    print "build slot ${slot:t}: $(<$slot/who 2>/dev/null)"
+  done
+  print -r -- "memory: $(memory_pressure -Q 2>/dev/null | tail -1)"
+}
+
+# --- simulators ------------------------------------------------------------------
+
+udid_of() {
+  xcrun simctl list devices -j | jq -r --arg n "lane-$1" '[.devices[][] | select(.name == $n and .isAvailable)][0].udid // empty'
+}
+
+ensure_sim() { # prints the udid, creating and booting lane-N as needed
+  local n=$1 u
+  u=$(udid_of $n)
+  if [[ -z $u ]]; then
+    local runtime=$RUNTIME
+    [[ -n $runtime ]] || runtime=$(xcrun simctl list runtimes -j | jq -r '[.runtimes[] | select(.platform == "iOS" and .isAvailable)] | last | .identifier')
+    [[ -n $runtime && $runtime != null ]] || die "no iOS simulator runtime installed"
+    local type=$DEVICE_TYPE
+    is_ipad $n && type=$IPAD_DEVICE_TYPE
+    u=$(xcrun simctl create lane-$n "$type" $runtime) || die "couldn't create simulator lane-$n"
+  fi
+  xcrun simctl bootstatus $u -b >/dev/null 2>&1 || die "simulator lane-$n didn't boot"
+  print $u
+}
+
+ensure_helper() { # serve-sim's per-simulator helper, which taps, typing and gestures go through
+  local n=$1 u=$2
+  serve-sim --list $u 2>/dev/null | grep -q '"running":true' && return 0
+  serve-sim --detach --no-preview -q -p $(( 3100 + n )) $u > $ROOT/$n/logs/serve-sim.log 2>&1 \
+    || die "serve-sim helper didn't start ($ROOT/$n/logs/serve-sim.log)"
+}
+
+cmd_sim() { # lane sim N <serve-sim args>: drive the lane's simulator
+  local n=$1; shift; require_lease $n
+  local u=$(ensure_sim $n)
+  ensure_helper $n $u
+  serve-sim "$@" -d $u
+}
+
+cmd_udid() { local n=$1; require_lease $n; ensure_sim $n }
+
+# --- builds ----------------------------------------------------------------------
+
+take_build_slot() { # waits for one of BUILD_SLOTS
+  local n=$1 s d p waited=0
+  mkdir -p $ROOT/.slots
+  while true; do
+    for s in {1..$BUILD_SLOTS}; do
+      d=$ROOT/.slots/$s
+      if mkdir $d 2>/dev/null; then
+        print $$ > $d/pid; print -r -- "lane $n ($(<$ROOT/$n/last-who 2>/dev/null)) since $(date +%H:%M:%S)" > $d/who
+        CLEANUP+=("rm -rf $d")
+        return 0
+      fi
+      p=$(<$d/pid 2>/dev/null)
+      [[ -n $p ]] && ! kill -0 $p 2>/dev/null && rm -rf $d
+    done
+    (( waited++ )) || say "waiting for a build slot (lane status)"
+    sleep 2
+  done
+}
+
+xcb_common() { # lane -> args shared by build and test
+  local n=$1 u=$2 dd=$ROOT/$n/dd.noindex src=$ROOT/$n/src
+  mkdir -p $CAS_DIR 2>/dev/null
+  print -rl -- -project OpenCode.xcodeproj -destination "id=$u" -derivedDataPath $dd $XCB_FLAGS $BUILD_SETTINGS \
+    "SWIFT_OTHER_PREFIX_MAPPINGS=${dd:A}=/^dd ${src:A}=/^wt" \
+    "CLANG_OTHER_PREFIX_MAPPINGS=${dd:A}=/^dd ${src:A}=/^wt"
+}
+
+summarize() { # log rc
+  # XCTest and Swift Testing (✘ / "Test run with") results, compile errors.
+  grep -E '(error|fatal error):|\*\* (BUILD|TEST)|Executed [0-9]+ test.*with [1-9]|Test Case .* failed|✘|Test run with' $1 | grep -v '^\s*$' | tail -40
+  (( $2 == 0 )) || say "full log: $1"
+}
+
+cmd_build() { # lane build N [-- extra xcodebuild args]
+  local n=$1; shift; require_lease $n
+  [[ ${1:-} == -- ]] && shift
+  local src=$ROOT/$n/src log=$ROOT/$n/logs/build.log u rc
+  [[ -x $src/scripts/ensure-project.sh ]] && (cd $src && ./scripts/ensure-project.sh >/dev/null)
+  [[ -d $src/OpenCode.xcodeproj ]] || die "lane $n has no checkout yet; run scripts/lane sync"
+  u=$(ensure_sim $n)
+  take_build_slot $n
+  say "building lane $n"
+  local start=$(now)
+  (cd $src && xcodebuild build -scheme OpenCode -configuration Debug ${(f)"$(xcb_common $n $u)"} "$@") > $log 2>&1
+  rc=$?
+  summarize $log $rc
+  say "build $( (( rc == 0 )) && print succeeded || print failed ) in $(( $(now) - start ))s"
+  return $rc
+}
+
+cmd_test() { # lane test N [-- xcodebuild test args, e.g. -scheme OpenCodeApprovals -only-testing:…]
+  local n=$1; shift; require_lease $n
+  [[ ${1:-} == -- ]] && shift
+  local src=$ROOT/$n/src log=$ROOT/$n/logs/test.log u rc
+  [[ -x $src/scripts/ensure-project.sh ]] && (cd $src && ./scripts/ensure-project.sh >/dev/null)
+  [[ -d $src/OpenCode.xcodeproj ]] || die "lane $n has no checkout yet; run scripts/lane sync"
+  local -a args=("$@") build_args
+  (( ${args[(I)-scheme]} )) || args=(-scheme OpenCode $args)
+  # Test selection only matters when running; everything else shapes the build.
+  local i
+  for (( i = 1; i <= $#args; i++ )); do
+    case $args[i] in
+      -only-testing|-skip-testing) (( i++ ));;
+      -only-testing:*|-skip-testing:*) ;;
+      *) build_args+=($args[i]);;
+    esac
+  done
+  # Build once, test many: a test build is reused while the checkout's files are
+  # unchanged. The fingerprint covers inodes (rsync writes each changed file
+  # anew, keeping its source modification time), so it sees every sync.
+  local stamp=$ROOT/$n/out/test-build-$(print -rn -- "${(j: :)${(q)build_args}}" | shasum | cut -c1-12)
+  local fingerprint=$(cd $src && find . -type f -print0 | xargs -0 stat -f '%i %m %z %N' | LC_ALL=C sort | shasum | cut -c1-40)
+  u=$(ensure_sim $n)
+  stop_console $n
+  take_build_slot $n
+  rm -rf $ROOT/$n/out/test.xcresult
+  local start=$(now)
+  : > $log
+  local -a xctestrun=($ROOT/$n/dd.noindex/Build/Products/*.xctestrun(N))
+  if [[ -f $stamp && $(<$stamp) == $fingerprint ]] && (( $#xctestrun )); then
+    say "testing on lane $n (checkout unchanged since the last test build; not rebuilding)"
+  else
+    say "building for testing on lane $n"
+    rm -f $stamp
+    (cd $src && xcodebuild build-for-testing ${(f)"$(xcb_common $n $u)"} $build_args) >> $log 2>&1
+    rc=$?
+    if (( rc )); then
+      summarize $log $rc
+      say "test build failed in $(( $(now) - start ))s"
+      return $rc
+    fi
+    # Taken before the build, so a sync during it counts as a change.
+    print -r -- $fingerprint > $stamp
+    say "testing on lane $n"
+  fi
+  (cd $src && xcodebuild test-without-building ${(f)"$(xcb_common $n $u)"} -parallel-testing-enabled NO \
+    -collect-test-diagnostics never -resultBundlePath $ROOT/$n/out/test.xcresult $args) >> $log 2>&1
+  rc=$?
+  summarize $log $rc
+  say "tests $( (( rc == 0 )) && print passed || print failed ) in $(( $(now) - start ))s; result bundle: $ROOT/$n/out/test.xcresult"
+  return $rc
+}
+
+# --- running the app ----------------------------------------------------------------
+
+stop_console() {
+  local p=$ROOT/$1/logs/app.pid
+  [[ -f $p ]] && kill $(<$p) 2>/dev/null
+  rm -f $p
+}
+
+cmd_launch() { # lane launch N [--no-hot-reload] [--env KEY=VALUE]... [-- app args]
+  local n=$1; shift; require_lease $n
+  local hot=1 kv
+  local -a envs app_args
+  while (( $# )); do
+    case $1 in
+      --no-hot-reload) hot=0; shift;;
+      --env) envs+=($2); shift 2;;
+      --) shift; app_args=("$@"); break;;
+      *) die "launch: unknown option $1";;
+    esac
+  done
+  local d=$ROOT/$n app=$ROOT/$n/dd.noindex/Build/Products/Debug-iphonesimulator/OpenCode.app
+  [[ -d $app ]] || die "lane $n has no build; run: scripts/lane up"
+  local u=$(ensure_sim $n)
+  stop_console $n
+  xcrun simctl install $u $app || die "install failed"
+  if (( hot )) && [[ -f $INJECT ]]; then
+    mkdir -p $HOME/Library/Caches/lanes/$n
+    # Watch only this lane's checkout and DerivedData (plus an empty folder
+    # under ~/Library, so InjectionLite doesn't add all of ~/Library).
+    export SIMCTL_CHILD_DYLD_INSERT_LIBRARIES=$INJECT
+    export SIMCTL_CHILD_INJECTION_DIRECTORIES="$d/src,$d/dd.noindex,$HOME/Library/Caches/lanes/$n"
+  elif (( hot )); then
+    print -r -- "$(date '+%F %T') lane $n: InjectionLite isn't built ($INJECT); hot reload off" >> $FAILURES
+  fi
+  for kv in $envs; do export "SIMCTL_CHILD_$kv"; done
+  : > $d/logs/app.log
+  nohup xcrun simctl launch --console-pty --terminate-running-process $u $BUNDLE $app_args >> $d/logs/app.log 2>&1 &
+  print $! > $d/logs/app.pid
+  disown
+  if (( hot )) && [[ -f $INJECT ]]; then
+    local i
+    for i in {1..100}; do
+      grep -q 'Watching for source changes' $d/logs/app.log && break
+      sleep 0.2
+    done
+    if grep -q 'Watching for source changes' $d/logs/app.log; then
+      # Point InjectionLite at this lane's newest build log: it learns the log
+      # from file events, and the build may be long past.
+      # Its watcher restarts on the first event it sees and drops that event,
+      # so warm it up with the build log (which also tells it where the log is)
+      # until it reports the log; only then can an edit hot-reload.
+      local latest=($d/dd.noindex/Logs/Build/*.xcactivitylog(Nom[1]))
+      for i in {1..60}; do
+        grep -q 'Setting derivedLog' $d/logs/app.log && break
+        # Same content and path; the rename is the event it reacts to (not a touch).
+        (( $#latest )) && cp -p $latest $latest.tmp && mv -f $latest.tmp $latest
+        sleep 0.5
+      done
+      if grep -q 'Setting derivedLog' $d/logs/app.log; then
+        sleep 0.3
+        say "launched on lane $n with hot reload"
+      else
+        print -r -- "$(date '+%F %T') lane $n: InjectionLite never found the build log; hot reload off" >> $FAILURES
+        say "launched on lane $n; hot reload didn't find the build log (logged), edits will rebuild"
+      fi
+    else
+      print -r -- "$(date '+%F %T') lane $n: InjectionLite didn't start; hot reload off" >> $FAILURES
+      say "launched on lane $n; hot reload didn't start (logged), use scripts/lane up after edits"
+    fi
+  else
+    say "launched on lane $n"
+  fi
+}
+
+cmd_up() { # build + launch
+  local n=$1; shift
+  cmd_build $n || return $?
+  cmd_launch $n "$@"
+}
+
+cmd_logsize() { local n=$1; require_lease $n; stat -f %z $ROOT/$n/logs/app.log 2>/dev/null || print 0 }
+
+# lane reload N --from OFFSET FILE...: wait for InjectionLite to hot-reload the
+# synced Swift files; on failure log why and fall back to build + launch.
+cmd_reload() {
+  local n=$1; shift; require_lease $n
+  local from=0
+  [[ ${1:-} == --from ]] && { from=$2; shift 2 }
+  local -a files=("$@")
+  local d=$ROOT/$n log=$ROOT/$n/logs/app.log reason="" who=$(<$ROOT/$n/last-who 2>/dev/null)
+  (( $#files )) || { say "nothing to reload"; return 0 }
+  if [[ ! -f $d/logs/app.pid ]] || ! kill -0 $(<$d/logs/app.pid) 2>/dev/null; then
+    reason="app isn't running"
+  elif ! grep -q 'Watching for source changes' $log; then
+    reason="hot reload isn't active in the running app"
+  else
+    local deadline=$(( $(now) + 90 )) result
+    while true; do
+      # Per file: ok once its Recompiling line is followed by a completed
+      # reload, failed on a compile/link/blocked error before that.
+      result=$(tail -c +$(( from + 1 )) $log | awk -v want="${(j:|:)${files:t}}" '
+        BEGIN { n = split(want, w, "|"); for (i = 1; i <= n; i++) need[w[i]] = 1 }
+        /\] Recompiling/ { f = $0; sub(/^[^[]*\[/, "", f); sub(/\].*$/, "", f); cur = f; next }
+        /✅ Hot reload complete/ { if (cur in need) ok[cur] = 1; cur = ""; next }
+        /❌|this injection is blocked|No symbols replaced/ { if (cur in need && !(cur in bad)) bad[cur] = $0; next }
+        END {
+          for (f in need) if (f in bad) { print "fail " f ": " bad[f]; exit }
+          for (f in need) if (!(f in ok)) { print "wait"; exit }
+          print "ok"
+        }')
+      if [[ $result == ok ]]; then
+        # Let any further recompiles of the same edit finish, then make sure
+        # the app survived them (a changed stored property can crash it).
+        local i size=-1
+        for i in {1..20}; do
+          sleep 0.5
+          [[ $(stat -f %z $log) == $size ]] && ! tail -c +$(( from + 1 )) $log | awk '/\] Recompiling/{p++} /Hot reload complete|❌/{p--} END{exit !(p>0)}' && break
+          size=$(stat -f %z $log)
+        done
+        if kill -0 $(<$d/logs/app.pid) 2>/dev/null; then
+          say "hot reloaded ${(j:, :)${files:t}} on lane $n"; return 0
+        fi
+        reason="the app crashed after the hot reload"
+        break
+      fi
+      [[ $result == fail* ]] && { reason=${result#fail }; break }
+      (( $(now) >= deadline )) && { reason="timed out waiting for the reload"; break }
+      sleep 0.3
+    done
+  fi
+  if [[ $reason == "app isn't running" ]]; then
+    say "the app isn't running on lane $n; building and launching"
+  else
+    print -r -- "$(date '+%F %T') lane $n ($who): ${(j:, :)${files:t}}: $reason" >> $FAILURES
+    say "hot reload failed ($reason); logged to $FAILURES, building instead"
+  fi
+  cmd_up $n
+}
+
+# --- capture --------------------------------------------------------------------
+
+cmd_shot() { # lane shot N [name]: prints the PNG's path on the devbox
+  local n=$1; require_lease $n
+  local f=$ROOT/$n/out/${2:-shot-$(date +%H%M%S)}.png
+  xcrun simctl io $(ensure_sim $n) screenshot $f >/dev/null 2>&1 || die "screenshot failed"
+  print $f
+}
+
+stop_record() {
+  local p=$ROOT/$1/logs/record.pid pid
+  [[ -f $p ]] || { [[ ${2:-} == quiet ]] || die "lane $1 isn't recording"; return 0 }
+  pid=$(<$p)
+  kill -INT $pid 2>/dev/null
+  local i; for i in {1..50}; do kill -0 $pid 2>/dev/null || break; sleep 0.2; done
+  rm -f $p
+  [[ ${2:-} == quiet ]] || cat $ROOT/$1/logs/record.path
+}
+
+cmd_record() { # lane record N start [name] | stop: stop prints the MP4's path
+  local n=$1 action=${2:-}; require_lease $n
+  case $action in
+    start)
+      [[ -f $ROOT/$n/logs/record.pid ]] && die "lane $n is already recording"
+      local f=$ROOT/$n/out/${3:-rec-$(date +%H%M%S)}.mp4
+      local u=$(ensure_sim $n)
+      nohup xcrun simctl io $u recordVideo --codec=h264 --force $f > $ROOT/$n/logs/record.log 2>&1 &
+      print $! > $ROOT/$n/logs/record.pid; disown
+      print $f > $ROOT/$n/logs/record.path
+      sleep 1
+      say "recording lane $n";;
+    stop) stop_record $n;;
+    *) die "record: start [name] | stop";;
+  esac
+}
+
+stop_stream() {
+  local u=$(udid_of $1)
+  [[ -n $u ]] && serve-sim --kill $u >/dev/null 2>&1
+  return 0
+}
+
+cmd_stream() { # lane stream N: live view + touch control in a browser (devbox localhost)
+  local n=$1; require_lease $n
+  local u=$(ensure_sim $n) port=$(( 3200 + n ))
+  stop_stream $n
+  nohup serve-sim -p $port $u > $ROOT/$n/logs/stream.log 2>&1 &
+  disown
+  sleep 3
+  print "http://localhost:$port"
+}
+
+cmd_logs() { local n=$1; shift; require_lease $n; tail ${@:--n 80} $ROOT/$n/logs/app.log }
+
+cmd_prune() { # stdin: NUL-separated paths that should exist; deletes the rest of src
+  local n=$1; require_lease $n
+  local src=$ROOT/$n/src
+  local -A keep
+  local f
+  while IFS= read -r -d '' f || [[ -n $f ]]; do keep[$f]=1; f=""; done
+  (( ${#keep} > 50 )) || die "prune: refusing, only ${#keep} files listed"
+  cd $src || return 0
+  for f in **/*(.ND); do
+    [[ -n ${keep[$f]:-} ]] || { rm -f -- $f; print -r -- "deleted $f" }
+  done
+  find . -type d -empty -delete 2>/dev/null
+  return 0
+}
+
+# --- maintenance (LaunchAgents from install.sh) -----------------------------------
+
+cmd_boot_all() { # at login: boot every lane's simulator, one at a time (booting is CPU-heavy)
+  local n
+  for n in {1..$TOTAL}; do
+    ensure_sim $n >/dev/null && print "$(date '+%F %T') lane-$n booted"
+    sleep 5
+  done
+}
+
+cmd_refresh() { # nightly: reboot the simulators of free lanes, one at a time; prune old output
+  local n u
+  for n in {1..$TOTAL}; do
+    [[ -n $(lease_of $n) ]] && { print "$(date '+%F %T') lane $n leased; skipped"; continue }
+    u=$(udid_of $n)
+    [[ -n $u ]] && xcrun simctl shutdown $u >/dev/null 2>&1
+    ensure_sim $n >/dev/null && print "$(date '+%F %T') lane-$n rebooted"
+    find $ROOT/$n/out -type f -mtime +3 -delete 2>/dev/null
+    sleep 5
+  done
+}
+
+cmd_path() { local n=$1; require_lease $n; print $ROOT/$n }
+
+cmd_help() {
+  cat <<'EOF'
+lane: opencode-ios build/run/test lanes on this devbox (docs/devbox.md).
+Agents use scripts/lane from their checkout; these are the devbox-side commands.
+
+  lane status                       lanes, holders, simulators, build slots, memory
+  lane acquire [--ipad] [--who W] [--ttl MIN] [--prefer N] [--wait SEC]   prints the lane number
+  lane release N | renew N [MIN]
+  lane build N [-- xcodebuild args] build Debug for lane-N (hot-reload ready)
+  lane launch N [--no-hot-reload] [--env K=V]... [-- app args]
+  lane up N [launch options]        build + launch
+  lane reload N --from OFFSET FILE...   wait for a hot reload; else log it, build + launch
+  lane test N [-- xcodebuild test args] (default -scheme OpenCode)
+  lane shot N [name] | record N start [name] | record N stop   paths of PNG/MP4
+  lane sim N <serve-sim command>    e.g. lane sim 3 tap 0.5 0.9; lane sim 3 type hello
+  lane stream N                     browser view + control on localhost:320N
+  lane logs N [tail args] | udid N | path N
+  lane boot-all | refresh           maintenance: boot all lanes at login; nightly reboot of free lanes
+EOF
+}
+
+cmd=${1:-help}; (( $# )) && shift
+case $cmd in
+  acquire|release|renew|status|build|test|launch|up|reload|logsize|shot|record|sim|stream|logs|prune|path|udid|help)
+    cmd_$cmd "$@";;
+  boot-all|refresh) cmd_${cmd//-/_} "$@";;
+  *) die "unknown command '$cmd' (lane help)";;
+esac

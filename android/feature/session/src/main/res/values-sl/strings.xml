@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Agent activity glyph -->
+    <string name="session_activity_running_description">V teku</string>
+    <!-- Background work panel -->
+    <string name="session_background_work_show_label">Pokaži subagente, skripte in lupine v teku</string>
+    <string name="session_background_work_collapsed_description">Strnjeno</string>
+    <string name="session_background_work_expanded_description">Razširjeno</string>
+    <string name="session_background_work_open_subagent_label">Odpri sejo subagenta</string>
+    <string name="session_background_work_show_shell_label">Pokaži izhod lupine</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Pokaži cilj</string>
+    <string name="session_goal_following">Sledenje cilju</string>
+    <string name="session_goal_paused">Cilj začasno ustavljen</string>
+    <string name="session_goal_reached">Cilj dosežen</string>
+    <string name="session_goal_pause">Premor</string>
+    <string name="session_goal_resume">Nadaljuj</string>
+    <string name="session_goal_clear">Počisti</string>
+    <string name="session_goal_command_failed">Cilja ni bilo mogoče posodobiti</string>
+    <string name="session_btw_show_label">Pokaži stranska vprašanja</string>
+    <string name="session_btw_summary">Stranska vprašanja</string>
+    <string name="session_btw_summary_answering">Odgovarjanje na stransko vprašanje</string>
+    <string name="session_btw_summary_unread">Nov odgovor na stransko vprašanje</string>
+    <string name="session_btw_summary_failed">Na stransko vprašanje ni bilo mogoče odgovoriti</string>
+    <string name="session_btw_show_answer">Pokaži odgovor</string>
+    <string name="session_btw_answering">Odgovarjanje</string>
+    <string name="session_btw_failed">Na to vprašanje ni bilo mogoče odgovoriti</string>
+    <string name="session_btw_empty">Model je odgovoril brez besedila.</string>
+    <string name="session_btw_copy">Kopiraj odgovor</string>
+    <string name="session_btw_forget">Pozabi to vprašanje</string>
+    <!-- The session's images and videos, paged in the full-screen viewer -->
+    <string name="session_visual_attached_image">Priložena slika</string>
+    <string name="session_visual_tool_image">Slika orodja</string>
+    <string name="session_visual_image">Slika</string>
+    <!-- One image of several: the image's label, then its place, as “Attached image 2 of 3” -->
+    <string name="session_visual_image_page_label">%1$s %2$d od %3$d</string>
+    <!-- A diagram's label, read by TalkBack. %1$s is its kind, as “Diagram, Flowchart” -->
+    <string name="session_visual_diagram_label">Diagram, %1$s</string>
+    <!-- Jump to latest -->
+    <string name="session_scroll_to_latest_description">Skoči na najnovejšo</string>
+    <!-- Dictation bar -->
+    <string name="session_dictation_finishing_description">Zaključevanje narekovanja</string>
+    <string name="session_dictation_stop_recording_description">Ustavi snemanje</string>
+    <string name="session_dictation_stop_recording_hint">Vstavi besedilo v sporočilo</string>
+    <string name="session_sending_message_description">Pošiljanje sporočila</string>
+    <string name="session_delivery_steer_label">Usmeri pri naslednjem koraku</string>
+    <string name="session_delivery_queue_label">Dodaj v čakalno vrsto po tem odzivu</string>
+    <string name="session_delivery_steer">Usmeri</string>
+    <string name="session_delivery_queue">Dodaj v čakalno vrsto</string>
+    <!-- Draft project picker -->
+    <string name="session_draft_project_choose_label">Izberite, kje se začne seja</string>
+    <string name="session_project_choose_folder">Izberite mapo…</string>
+    <string name="session_project_all_projects">Vsi projekti</string>
+    <string name="session_project_selected_description">Izbrana</string>
+    <string name="session_project_picker_title">Projekt</string>
+    <!-- Folder browser -->
+    <string name="session_folder_select_description">Izberite mapo</string>
+    <string name="session_folder_path_description">Pot</string>
+    <string name="session_folder_title">Mapa</string>
+    <string name="session_folder_select">Izberi</string>
+    <string name="session_folder_open_failed_title">Mape ni bilo mogoče odpreti</string>
+    <string name="session_folder_empty_title">Ni map</string>
+    <string name="session_folder_search_empty_title">Ni rezultatov za »%1$s«</string>
+    <string name="session_folder_search_empty_message">Preverite zapis ali poskusite z drugim iskanjem.</string>
+    <!-- Server connection pill -->
+    <string name="session_server_edit">Uredi strežnik…</string>
+    <!-- Starter prompts -->
+    <string name="session_starter_prompts_title">Poskusite vprašati</string>
+    <string name="session_starter_prompt_pick_label">Vstavi v sporočilo</string>
+    <!-- Session sheet -->
+    <string name="session_sheet_rename_failed">Preimenovanje ni uspelo</string>
+    <string name="session_sheet_status_description">Stanje</string>
+    <string name="session_rename_title">Preimenuj sejo</string>
+    <string name="session_untitled_title">Seja</string>
+    <string name="session_pin">Pripni</string>
+    <string name="session_pinned">Pripeto</string>
+    <string name="session_unread">Neprebrano</string>
+    <string name="session_mute">Utišaj</string>
+    <string name="session_muted">Utišano</string>
+    <string name="session_compact">Kompakten</string>
+    <string name="session_fork">Odcepi</string>
+    <string name="session_toggle_on_description">Vklopljeno</string>
+    <string name="session_toggle_off_description">Izklopljeno</string>
+    <string name="session_export">Izvozi</string>
+    <string name="session_export_markdown">Markdown</string>
+    <string name="session_export_json">JSON</string>
+    <string name="session_sheet_model">Model</string>
+    <string name="session_sheet_context">Kontekst</string>
+    <string name="session_sheet_unknown_description">Neznano</string>
+    <string name="session_sheet_context_tokens">%1$s žetonov</string>
+    <string name="session_sheet_cost">Strošek</string>
+    <string name="session_sheet_media">Predstavnost</string>
+    <string name="session_sheet_media_value">Datoteke in povezave</string>
+    <string name="session_delete_session">Izbriši sejo</string>
+    <string name="session_rename_placeholder">Naslov</string>
+    <string name="session_auto_rename">Samodejno preimenuj</string>
+    <string name="session_delete_confirm_title">Izbrišem »%1$s«?</string>
+    <string name="session_delete_confirm_message">S tem se seja odstrani s strežnika za vse odjemalce.</string>
+    <!-- Transcript -->
+    <string name="session_move_to_background">Premakni v ozadje</string>
+    <string name="session_move_to_background_hint">Naj se delo nadaljuje v ozadju, da agent prebere vaše naslednje sporočilo</string>
+    <!-- Attachments -->
+    <string name="session_attachment_add_image_failed_title">Slike ni bilo mogoče dodati</string>
+    <string name="session_attachment_upload">Naloži</string>
+    <string name="session_attachment_remove_image_description">Odstrani slikovno prilogo %1$d</string>
+    <string name="session_attachment_remove_description">Odstrani %1$s</string>
+    <string name="session_attachment_file_description">Datotečna priloga %1$s</string>
+    <string name="session_attachment_cancel_upload_description">Prekliči nalaganje %1$s</string>
+    <string name="session_attachment_open_photo_label">Odpri fotografijo čez cel zaslon</string>
+    <string name="session_attachment_image_description">Slikovna priloga %1$d</string>
+    <string name="session_attachment_video_description">Videopriloga %1$d</string>
+    <!-- Composer controls -->
+    <string name="session_answer_own_description">Vaš odgovor</string>
+    <string name="session_answer_own_type_label">Vnesite ali narekujte svoj odgovor</string>
+    <string name="session_answer_own_clear_label">Odloži svoj odgovor</string>
+    <string name="session_answer_own_choose_label">Odgovori s svojimi besedami</string>
+    <string name="session_answer_decline_with_words_label">Povejte agentu, kaj naj naredi namesto tega</string>
+    <string name="session_answer_required_description">Izberite odgovor ali vnesite svojega</string>
+    <string name="session_dictate_message_description">Narekuj sporočilo</string>
+    <string name="session_dictate_message_hint">Narekujte sporočilo ali pridržite za snemanje in pošiljanje</string>
+    <string name="session_send_waiting_for_uploads_description">Pošiljanje po končanem nalaganju</string>
+    <string name="session_steer_message_description">Usmeri sporočilo</string>
+    <string name="session_stopping_description">Ustavljanje</string>
+    <string name="session_start_voice_call">Začni glasovni klic</string>
+    <string name="session_dictation_stop_description">Ustavi narekovanje</string>
+    <!-- Composer -->
+    <string name="session_requests_load_failed_title">Zahtev ni bilo mogoče naložiti</string>
+    <plurals name="session_queued_count">
+        <item quantity="one">%1$d v čakalni vrsti</item>
+        <item quantity="two">%1$d v čakalni vrsti</item>
+        <item quantity="few">%1$d v čakalni vrsti</item>
+        <item quantity="other">%1$d v čakalni vrsti</item>
+    </plurals>
+    <string name="session_queued_show_label">Pokaži sporočila, ki čakajo na konec tega odziva</string>
+    <plurals name="session_queued_messages_description">
+        <item quantity="one">%1$d sporočilo v čakalni vrsti</item>
+        <item quantity="two">%1$d sporočili v čakalni vrsti</item>
+        <item quantity="few">%1$d sporočila v čakalni vrsti</item>
+        <item quantity="other">%1$d sporočil v čakalni vrsti</item>
+    </plurals>
+    <string name="session_dictation_preparing">Priprava narekovanja…</string>
+    <string name="session_message_placeholder">Sporočilo</string>
+    <!-- Session header -->
+    <string name="session_back_to_main_description">Nazaj na glavno sejo</string>
+    <string name="session_header_open_from_catch_up_label">Odpri sejo in zapusti pregled novosti</string>
+    <string name="session_header_show_details_label">Pokaži podrobnosti seje</string>
+    <string name="session_header_idle_description">Nedejavno</string>
+    <string name="session_header_syncing_description">Sinhroniziranje</string>
+    <string name="session_header_last_known_description">Zadnje znano stanje</string>
+    <string name="session_menu_more_description">Več</string>
+    <string name="session_unpin">Odpni</string>
+    <string name="session_copy_session_id">Kopiraj ID seje</string>
+    <string name="session_mark_as_read">Označi kot prebrano</string>
+    <string name="session_mark_as_unread">Označi kot neprebrano</string>
+    <string name="session_unmute">Vklopi obvestila</string>
+    <string name="session_menu_export_expanded_description">Razširjeno</string>
+    <string name="session_menu_export_collapsed_description">Strnjeno</string>
+    <string name="session_info">Podatki o seji</string>
+    <!-- Session screen -->
+    <string name="session_load_failed_title">Seje ni bilo mogoče naložiti</string>
+    <string name="session_location_share_failed_title">Lokacije ni bilo mogoče deliti</string>
+    <!-- Shell output -->
+    <string name="session_shell_stop_confirm_title">Ustavim to lupino?</string>
+    <string name="session_shell_stop_confirm_message">Ukaz se takoj konča. Prikazani izpis ostane, dokler ne zaprete lupine.</string>
+    <string name="session_shell_stop">Ustavi lupino</string>
+    <string name="session_shell_copy_output">Kopiraj izpis</string>
+    <string name="session_shell_share_output">Deli izpis</string>
+    <string name="session_shell_earlier_output_hidden">Prejšnji izpis je skrit</string>
+    <string name="session_shell_showing_last_output">Prikazani so zadnji 4 MB</string>
+    <string name="session_shell_load_earlier">Naloži prejšnji izpis</string>
+    <string name="session_shell_output_unavailable_title">Izpis ni na voljo</string>
+    <string name="session_shell_output_unavailable_message">Strežnik nima več izpisa te lupine.</string>
+    <string name="session_shell_no_output_yet_title">Še ni izpisa</string>
+    <string name="session_shell_no_output_title">Ni izpisa</string>
+    <string name="session_shell_no_output_yet_message">Izpis se prikaže tukaj, ko ga ukaz ustvari.</string>
+    <string name="session_shell_status_stopping">Ustavljanje…</string>
+    <string name="session_shell_status_unavailable">Ni na voljo</string>
+    <string name="session_shell_status_interrupted">Prekinjeno</string>
+    <string name="session_shell_status_timed_out">Časovna omejitev je potekla</string>
+    <string name="session_shell_status_exited_with_code">Končano s kodo %1$d</string>
+    <string name="session_shell_status_exited">Končano</string>
+    <plurals name="session_shell_elapsed_hours">
+        <item quantity="one">%1$d ura</item>
+        <item quantity="two">%1$d uri</item>
+        <item quantity="few">%1$d ure</item>
+        <item quantity="other">%1$d ur</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_minutes">
+        <item quantity="one">%1$d minuta</item>
+        <item quantity="two">%1$d minuti</item>
+        <item quantity="few">%1$d minute</item>
+        <item quantity="other">%1$d minut</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_seconds">
+        <item quantity="one">%1$d sekunda</item>
+        <item quantity="two">%1$d sekundi</item>
+        <item quantity="few">%1$d sekunde</item>
+        <item quantity="other">%1$d sekund</item>
+    </plurals>
+
+    <!-- Agent activity (glyph labels and titles) -->
+    <string name="session_activity_idle">Nedejavno</string>
+    <string name="session_activity_starting_up">Zaganjanje</string>
+    <string name="session_activity_thinking">Razmišljanje</string>
+    <string name="session_activity_long_work">Dolgotrajno delo</string>
+    <string name="session_activity_tool_burst">Zaporedni klici orodij</string>
+    <string name="session_activity_streaming_output">Sprotni izpis</string>
+    <string name="session_activity_waiting_for_input">Čakanje na vnos</string>
+    <string name="session_activity_handing_off">Predajanje</string>
+    <string name="session_activity_done">Končano</string>
+    <string name="session_activity_failed">Ni uspelo</string>
+    <string name="session_working_stopping">Ustavljanje…</string>
+    <string name="session_status_working">Deluje</string>
+    <string name="session_status_needs_input">Potreben je tvoj vnos</string>
+    <string name="session_status_done">Končano</string>
+
+    <!-- Lists: joins two or three phrases -->
+    <string name="session_list_two">%1$s, %2$s</string>
+    <string name="session_list_three">%1$s, %2$s, %3$s</string>
+
+    <!-- Background work panel -->
+    <plurals name="session_background_work_subagent_count">
+        <item quantity="one">%1$d subagent</item>
+        <item quantity="two">%1$d subagenta</item>
+        <item quantity="few">%1$d subagenti</item>
+        <item quantity="other">%1$d subagentov</item>
+    </plurals>
+    <plurals name="session_background_work_shell_count">
+        <item quantity="one">%1$d lupina</item>
+        <item quantity="two">%1$d lupini</item>
+        <item quantity="few">%1$d lupine</item>
+        <item quantity="other">%1$d lupin</item>
+    </plurals>
+    <plurals name="session_background_work_script_count">
+        <item quantity="one">%1$d skripta</item>
+        <item quantity="two">%1$d skripti</item>
+        <item quantity="few">%1$d skripte</item>
+        <item quantity="other">%1$d skript</item>
+    </plurals>
+    <string name="session_background_work_summary">%1$s · %2$s</string>
+    <string name="session_background_work_elapsed_seconds">%1$d s</string>
+    <string name="session_background_work_elapsed_minutes">%1$d min %2$s s</string>
+    <string name="session_background_work_elapsed_hours">%1$d h %2$s min</string>
+    <string name="session_background_work_stop_script_label">Ustavi skripto</string>
+    <string name="session_background_work_stop_subagent_label">Ustavi subagenta</string>
+    <string name="session_background_work_stop_shell_label">Ustavi lupino</string>
+    <string name="session_background_work_stop_script_failed">Skripte ni bilo mogoče ustaviti</string>
+    <string name="session_background_work_stop_subagent_failed">Subagenta ni bilo mogoče ustaviti</string>
+
+    <!-- Composer buttons -->
+    <string name="session_send_message_description">Pošlji sporočilo</string>
+    <string name="session_stop_description">Ustavi</string>
+    <string name="session_start_voice_call_description">Začni glasovni klic</string>
+    <string name="session_model_level_default">Privzeto</string>
+
+    <!-- Server connection pill -->
+    <string name="session_server_reconnecting">Ponovno povezovanje s strežnikom %1$s…</string>
+    <string name="session_server_connect_failed">Povezava s strežnikom %1$s ni uspela</string>
+    <string name="session_server_sign_in_failed">Prijava v strežnik %1$s ni uspela</string>
+    <string name="session_server_pair_again">Ponovno seznanjanje</string>
+    <string name="session_server_try_again_click_label">poskusi znova</string>
+    <string name="session_server_pair_again_click_label">ponovno seznanjanje</string>
+
+    <!-- Export -->
+    <string name="session_export_folder_failed">Mape za izvoz ni bilo mogoče ustvariti</string>
+    <string name="session_export_save_failed">Izvoza ni bilo mogoče shraniti</string>
+
+    <!-- Session errors -->
+    <string name="session_agent_fallback_name">Agent</string>
+    <string name="session_something_went_wrong">Nekaj je šlo narobe</string>
+    <string name="session_something_went_wrong_sentence">Nekaj je šlo narobe.</string>
+    <string name="session_load_earlier_failed">Prejšnjih sporočil ni bilo mogoče naložiti</string>
+    <string name="session_move_to_background_failed">Premik v ozadje ni uspel: %1$s</string>
+    <string name="session_move_failed_reason">Seje ni bilo mogoče premakniti</string>
+    <string name="session_delivery_waiting_to_send">Čakanje na pošiljanje</string>
+    <string name="session_create_failed">Seje ni bilo mogoče ustvariti.</string>
+    <string name="session_switch_agent_failed">Zamenjava agenta ni uspela: %1$s</string>
+    <string name="session_switch_model_failed">Zamenjava modela ni uspela: %1$s</string>
+    <string name="session_pending_send_now_failed_details">Čakajočega sporočila ni bilo mogoče poslati zdaj: %1$s</string>
+    <string name="session_pending_cancel_failed_details">Čakajočega sporočila ni bilo mogoče preklicati: %1$s</string>
+    <string name="session_pending_queue_failed_details">Čakajočega sporočila ni bilo mogoče dodati v čakalno vrsto: %1$s</string>
+    <string name="session_stopped_before_sent">Prekinjeno pred pošiljanjem</string>
+    <string name="session_stop_failed">Seje ni bilo mogoče ustaviti</string>
+    <string name="session_undo_message_failed">Sporočila ni bilo mogoče razveljaviti: %1$s</string>
+    <string name="session_revert_failed">Razveljavitev ni uspela</string>
+    <string name="session_revert_failed_details">Razveljavitev ni uspela: %1$s</string>
+
+    <!-- Session sheet errors -->
+    <string name="session_sheet_rename_failed_title">Preimenovanje seje ni uspelo</string>
+    <string name="session_sheet_compact_failed_title">Kompaktiranje seje ni uspelo</string>
+    <string name="session_sheet_fork_failed_title">Odcepitev seje ni uspela</string>
+    <string name="session_sheet_save_export_failed">Izvoza ni bilo mogoče shraniti</string>
+    <string name="session_sheet_export_failed_title">Izvoz seje ni uspel</string>
+
+    <!-- Attachments -->
+    <string name="session_attachment_files_unsupported">Strežnik ne podpira datotek</string>
+    <string name="session_attachment_upload_failed">Nalaganje ni uspelo</string>
+    <string name="session_attachment_file_fallback_name">Datoteka</string>
+    <string name="session_attachment_image_too_large">Izberite sliko, manjšo od 20 MB.</string>
+    <string name="session_attachment_image_load_failed">Te slike ni bilo mogoče naložiti. Poskusite z drugo fotografijo.</string>
+    <string name="session_attachment_file_add_failed">Te datoteke ni bilo mogoče dodati. Poskusite z drugo datoteko.</string>
+    <plurals name="session_attachment_files_add_failed">
+        <item quantity="one">Dodajanje %1$d datoteke ni uspelo.</item>
+        <item quantity="two">Dodajanje %1$d datotek ni uspelo.</item>
+        <item quantity="few">Dodajanje %1$d datotek ni uspelo.</item>
+        <item quantity="other">Dodajanje %1$d datotek ni uspelo.</item>
+    </plurals>
+    <string name="session_large_upload_title">Naložim %1$s?</string>
+    <string name="session_large_upload_message_one">»%1$s« je velika datoteka. Sporočilo bo poslano, ko se nalaganje na vaš strežnik konča.</string>
+    <plurals name="session_large_upload_message_many">
+        <item quantity="one">%1$d datoteka je velika. Sporočilo bo poslano, ko se nalaganje na vaš strežnik konča.</item>
+        <item quantity="two">%1$d datoteki sta veliki. Sporočilo bo poslano, ko se nalaganje na vaš strežnik konča.</item>
+        <item quantity="few">%1$d datoteke so velike. Sporočilo bo poslano, ko se nalaganje na vaš strežnik konča.</item>
+        <item quantity="other">%1$d datotek je velikih. Sporočilo bo poslano, ko se nalaganje na vaš strežnik konča.</item>
+    </plurals>
+
+    <!-- Header and screens -->
+    <string name="session_new_session_title">Nova seja</string>
+    <string name="session_pasted_text_screen_title">Prilepljeno besedilo</string>
+    <string name="session_pasted_text_viewer_screen_title">Pregledovalnik prilepljenega besedila</string>
+    <string name="session_context_summary">%1$d%% od %2$s</string>
+    <string name="session_context_accessibility_value">Porabljeno %1$d%% od %2$s žetonov</string>
+
+    <!-- Starter prompts (shown, then sent as the person’s message) -->
+    <string name="session_starter_project_purpose">Kaj počne ta projekt?</string>
+    <string name="session_starter_code_tour">Na kratko mi predstavi kodo</string>
+    <string name="session_starter_recent_changes">Kaj se je tu nedavno spremenilo?</string>
+
+    <!-- Shell output -->
+    <string name="session_shell_refresh_failed">Izpisa ni bilo mogoče osvežiti</string>
+    <string name="session_shell_load_earlier_failed">Prejšnjega izpisa ni bilo mogoče naložiti</string>
+    <string name="session_shell_stop_failed">Lupine ni bilo mogoče ustaviti</string>
+    <string name="session_quote_remove_description">Odstrani citat</string>
+    <string name="session_quote_comment_placeholder">Dodaj neobvezen komentar …</string>
+    <string name="session_media_title">Predstavnost seje</string>
+    <string name="session_media_filter_media">Predstavnost</string>
+    <string name="session_media_filter_files">Datoteke</string>
+    <string name="session_media_filter_links">Povezave</string>
+    <string name="session_media_layout_description">Postavitev predstavnosti</string>
+    <string name="session_media_layout_tiles">Ploščice</string>
+    <string name="session_media_layout_list">Seznam</string>
+    <string name="session_media_origin_user">Poslali ste vi</string>
+    <string name="session_media_origin_agent">Delil agent</string>
+    <string name="session_media_open_click_label">Odpri</string>
+    <string name="session_media_open_link_click_label">Odpri povezavo</string>
+    <string name="session_media_empty_media_title">Ni predstavnosti</string>
+    <string name="session_media_empty_media_message">Tukaj se prikažejo slike, videoposnetki in zvok, deljeni v tej seji.</string>
+    <string name="session_media_empty_files_title">Ni datotek</string>
+    <string name="session_media_empty_files_message">Tukaj se prikažejo dokumenti in prilepljeno besedilo iz te seje.</string>
+    <string name="session_media_empty_links_title">Ni povezav</string>
+    <string name="session_media_empty_links_message">Spletne povezave, deljene v tej seji, se prikažejo tukaj.</string>
+    <string name="session_media_earlier_note">Prejšnja sporočila še niso naložena.</string>
+    <string name="session_media_load_earlier">Naloži prejšnja sporočila</string>
+    <string name="session_media_loading_earlier">Nalaganje…</string>
+    <string name="session_media_earlier_failed">Prejšnjih sporočil ni bilo mogoče naložiti. Preverite povezavo in poskusite znova.</string>
+    <string name="session_media_earlier_nothing_new">V pravkar naloženih sporočilih ni nič novega. Morda je več v prejšnjih.</string>
+</resources>

@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- :feature:system's components (merged into the app): the system-action door, the share
+     target, Live Update actions, Quick Settings tiles, home-screen widgets and push. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS" />
+    <!-- Ask OpenCode hides other apps' overlays while its Send shows (setHideOverlayWindows). -->
+    <uses-permission android:name="android.permission.HIDE_OVERLAY_WINDOWS" />
+
+    <!-- The assistant AppActionActivity.isVerifiedAssistant checks the signature of. -->
+    <queries>
+        <package android:name="com.google.android.googlequicksearchbox" />
+    </queries>
+
+    <application>
+        <!-- Static shortcuts (New Session), App Actions capabilities and direct-share targets
+             attach to the launcher activity, which :app declares. -->
+        <activity
+            android:name="ai.opencode.app.MainActivity"
+            tools:ignore="MissingClass"
+            tools:node="merge">
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity>
+
+        <!-- Every system entry point: quick actions, shortcuts, tiles, widgets, notifications.
+             Private: launchers, System UI and notifications start it as this app. -->
+        <activity
+            android:name=".intents.SystemActionActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleInstance"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <!-- App Actions (OPEN_APP_FEATURE): Assistant starts it as itself; forwards the feature and
+             whether the caller is a verified assistant (only then may it start a call). -->
+        <activity
+            android:name=".intents.AppActionActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <!-- Start Voice Call in Background (experimental): the call's Live Update first, no app UI. -->
+        <activity
+            android:name=".intents.BackgroundCallActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <!-- Ask OpenCode: sends a message without opening the app. -->
+        <activity
+            android:name=".intents.AskOpenCodeActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.OpenCode.SystemDialog"
+            android:windowSoftInputMode="adjustResize|stateVisible" />
+
+        <!-- The share sheet (iOS OpenCodeShare). -->
+        <activity
+            android:name=".share.ShareActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:label="OpenCode"
+            android:taskAffinity=""
+            android:theme="@style/Theme.OpenCode.ShareSheet"
+            android:windowSoftInputMode="adjustResize|stateVisible">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/*" />
+                <data android:mimeType="image/*" />
+                <data android:mimeType="video/*" />
+                <data android:mimeType="audio/*" />
+                <data android:mimeType="application/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/*" />
+                <data android:mimeType="image/*" />
+                <data android:mimeType="video/*" />
+                <data android:mimeType="audio/*" />
+                <data android:mimeType="application/*" />
+            </intent-filter>
+        </activity>
+
+        <!-- Android's notification permission dialog, for NotificationPermissionClient.request. -->
+        <activity
+            android:name=".notifications.NotificationPermissionActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <!-- Push (FCM). -->
+        <service
+            android:name=".notifications.OpenCodeMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+        <!-- A push notification's buttons: Allow, Deny, an answer, a reply. -->
+        <receiver
+            android:name=".notifications.PushActionReceiver"
+            android:exported="false" />
+        <meta-data android:name="firebase_messaging_auto_init_enabled" android:value="false" />
+        <meta-data android:name="firebase_analytics_collection_enabled" android:value="false" />
+
+        <!-- Live Update buttons: End, Mute or Unmute, Stop Recording; and a swiped-away Live Update. -->
+        <receiver
+            android:name=".liveactivity.LiveActivityActionReceiver"
+            android:exported="false" />
+
+        <!-- Quick Settings tiles (iOS Control Center controls). -->
+        <service
+            android:name=".widgets.StartCallTileService"
+            android:exported="true"
+            android:icon="@drawable/ms_graphic_eq"
+            android:label="@string/system_start_call"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data android:name="android.service.quicksettings.TOGGLEABLE_TILE" android:value="false" />
+        </service>
+        <service
+            android:name=".widgets.OpenSessionTileService"
+            android:exported="true"
+            android:icon="@drawable/ms_chat_bubble"
+            android:label="@string/system_open_session"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data android:name="android.service.quicksettings.TOGGLEABLE_TILE" android:value="false" />
+        </service>
+        <service
+            android:name=".widgets.NewSessionTileService"
+            android:exported="true"
+            android:icon="@drawable/ms_edit_square"
+            android:label="@string/system_new_session"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data android:name="android.service.quicksettings.TOGGLEABLE_TILE" android:value="false" />
+        </service>
+
+        <!-- Home-screen widgets. -->
+        <receiver
+            android:name=".widgets.home.AskWidgetReceiver"
+            android:exported="true"
+            android:label="@string/system_ask_title">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_home_ask" />
+        </receiver>
+        <receiver
+            android:name=".widgets.home.NeedsYouWidgetReceiver"
+            android:exported="true"
+            android:label="@string/system_home_widget_needs_you_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_home_needs_you" />
+        </receiver>
+        <receiver
+            android:name=".widgets.home.SessionsWidgetReceiver"
+            android:exported="true"
+            android:label="@string/system_home_widget_sessions_title">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_home_sessions" />
+        </receiver>
+    </application>
+</manifest>

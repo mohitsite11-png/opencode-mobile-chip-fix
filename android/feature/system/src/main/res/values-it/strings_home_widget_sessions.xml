@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_home_widget_sessions_title">Sessioni</string>
+    <string name="system_home_widget_sessions_description">Le tue sessioni, prima quelle che hanno bisogno di te</string>
+    <plurals name="system_home_widget_sessions_needs_you">
+        <item quantity="one">%d ha bisogno di te</item>
+        <item quantity="many">%d hanno bisogno di te</item>
+        <item quantity="other">%d hanno bisogno di te</item>
+    </plurals>
+    <plurals name="system_home_widget_sessions_working">
+        <item quantity="one">%d in elaborazione</item>
+        <item quantity="many">%d in elaborazione</item>
+        <item quantity="other">%d in elaborazione</item>
+    </plurals>
+    <!-- Joins "1 needs you" and "2 working" in the widget's header. -->
+    <string name="system_home_widget_sessions_summary">%1$s · %2$s</string>
+    <!-- %1$s is the clock time the list was last read from the computer. -->
+    <string name="system_home_widget_sessions_offline">Offline · %1$s</string>
+    <string name="system_home_widget_sessions_offline_short">Offline</string>
+    <string name="system_home_widget_sessions_refresh">Aggiorna</string>
+    <string name="system_home_widget_sessions_empty">Ancora nessuna sessione</string>
+    <string name="system_home_widget_sessions_needs_input">Serve il tuo intervento</string>
+    <string name="system_home_widget_sessions_working_now">In elaborazione</string>
+    <string name="system_home_widget_sessions_last_seen_working">Ultimo stato noto: in elaborazione</string>
+    <string name="system_home_widget_sessions_done">Fatto</string>
+    <string name="system_home_widget_sessions_failed">Operazione non riuscita</string>
+    <plurals name="system_home_widget_sessions_more">
+        <item quantity="one">%d altra</item>
+        <item quantity="many">Altre %d</item>
+        <item quantity="other">Altre %d</item>
+    </plurals>
+    <!-- The number of other sessions, below the top one in the smallest widget. -->
+    <string name="system_home_widget_sessions_others">+%1$d</string>
+</resources>

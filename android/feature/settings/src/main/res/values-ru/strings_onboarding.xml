@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- What’s New -->
+    <string name="settings_whatsnew_developer_updates">Обновления для разработчиков</string>
+    <string name="settings_whatsnew_smaller_changes">Небольшие изменения</string>
+    <string name="settings_whatsnew_title">Что нового</string>
+    <string name="settings_whatsnew_options_description">Параметры раздела «Что нового»</string>
+    <string name="settings_whatsnew_show_in_drawer">Показать в боковой панели</string>
+    <string name="settings_whatsnew_new_state">Новое</string>
+
+    <!-- What’s New: WhatsNewActions -->
+    <string name="settings_whatsnew_action_new_session">Новая сессия</string>
+    <string name="settings_whatsnew_action_try_it">Попробовать</string>
+    <string name="settings_whatsnew_action_try_it_hint">Открыть новую сессию с готовым запросом</string>
+    <string name="settings_whatsnew_action_choose_model">Выбрать модель</string>
+    <string name="settings_whatsnew_action_start_call">Начать звонок</string>
+    <string name="settings_whatsnew_action_set_up_voice">Настроить голосовой режим</string>
+    <string name="settings_whatsnew_action_manage_servers">Управление серверами</string>
+    <string name="settings_whatsnew_action_open_page">Открыть %1$s</string>
+    <string name="settings_whatsnew_page_servers">Серверы</string>
+    <string name="settings_resonance_clipboard_empty">Буфер обмена пуст</string>
+    <string name="settings_resonance_link_problem">Введите полную ссылку сопряжения из «Настройки → Сопряжение» или opencode pair --remote.</string>
+    <string name="settings_resonance_title">Создать пару с компьютером</string>
+    <string name="settings_resonance_mode_label">Где запущен OpenCode</string>
+    <string name="settings_resonance_mode_desktop">Десктоп</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Откройте **OpenCode** на компьютере</string>
+    <string name="settings_resonance_desktop_step_settings">Перейдите в **Настройки → Сопряжение**</string>
+    <string name="settings_resonance_desktop_step_pair">Нажмите **Создать пару с устройством**</string>
+    <string name="settings_resonance_cli_step_run">Выполните в терминале</string>
+    <string name="settings_resonance_cli_step_scan">Отсканируйте появившийся QR-код</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">Копировать %1$s</string>
+    <string name="settings_resonance_scan_code">Сканировать код</string>
+    <string name="settings_resonance_add_manually">Добавить сервер вручную</string>
+    <string name="settings_resonance_scan_hint">Наведите на код на компьютере</string>
+    <string name="settings_resonance_paste_link">Вставить ссылку</string>
+    <string name="settings_resonance_no_camera_title">Камера недоступна</string>
+    <string name="settings_resonance_camera_off_title">Доступ к камере отключён</string>
+    <string name="settings_resonance_camera_off_message">Разрешите доступ к камере в Настройках, чтобы сканировать код сопряжения, или вставьте ссылку.</string>
+    <string name="settings_resonance_no_camera_message">Скопируйте ссылку, которую выводит `opencode pair --remote` на компьютере, и вставьте её сюда.</string>
+    <string name="settings_resonance_pairing">Сопряжение…</string>
+    <string name="settings_resonance_connected">Подключено к\n%1$s</string>
+    <string name="settings_resonance_failure_title">Не удалось создать пару</string>
+    <string name="settings_resonance_copy_error_report">Копировать отчёт об ошибке</string>
+    <string name="settings_resonance_add_server">Добавить сервер</string>
+    <string name="settings_resonance_link_header">Ссылка сопряжения</string>
+    <string name="settings_resonance_link_hint">Скопируйте из **Настройки → Сопряжение** в десктоп-приложении или выполните `opencode pair --remote`.</string>
+    <string name="settings_resonance_name_header">Имя сервера (необязательно)</string>
+    <string name="settings_resonance_name_label">Имя сервера</string>
+    <string name="settings_resonance_paste">Вставить</string>
+    <string name="settings_resonance_pasted">Вставлено</string>
+    <string name="settings_resonance_connect">Подключиться</string>
+    <string name="settings_resonance_address_header">URL сервера</string>
+    <string name="settings_resonance_password_header">Пароль (необязательно)</string>
+    <string name="settings_resonance_hide_password">Скрыть пароль</string>
+    <string name="settings_resonance_show_password">Показать пароль</string>
+    <string name="settings_resonance_password_hint">Чтобы увидеть его, выполните `opencode service get password` на компьютере сервера.</string>
+    <string name="settings_resonance_address_problem">Введите корректный HTTP- или HTTPS-адрес сервера.</string>
+    <string name="settings_resonance_no_link_prompt">Нет ссылки сопряжения?</string>
+    <string name="settings_resonance_enter_address">Ввести адрес сервера</string>
+    <string name="settings_resonance_have_link_prompt">Есть ссылка сопряжения?</string>
+    <string name="settings_resonance_use_link">Использовать ссылку сопряжения</string>
+    <string name="settings_resonance_username_header">Имя пользователя</string>
+    <string name="settings_resonance_headers_header">Заголовки</string>
+    <string name="settings_resonance_header_name">Имя</string>
+    <string name="settings_resonance_header_name_description">Имя заголовка %1$d</string>
+    <string name="settings_resonance_header_value">Значение</string>
+    <string name="settings_resonance_header_value_description">Значение заголовка %1$d</string>
+    <string name="settings_resonance_header_remove_description">Удалить заголовок %1$d</string>
+    <string name="settings_resonance_header_add">Добавить заголовок</string>
+    <string name="settings_resonance_headers_detail">Отправляются с каждым запросом для прокси перед сервером, например Cloudflare Access.</string>
+    <string name="settings_resonance_pair">Создать пару</string>
+</resources>

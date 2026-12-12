@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_new_session">নতুন সেশন</string>
+    <string name="system_start_call">কল শুরু করুন</string>
+    <string name="system_open_session">সেশন খুলুন</string>
+
+    <!-- Shared across screens -->
+    <string name="system_selected_description">নির্বাচিত</string>
+    <string name="system_last_viewed_session">শেষ দেখা সেশন</string>
+
+    <!-- Quick actions (launcher shortcuts) -->
+    <string name="system_quick_action_session_fallback">সেশন</string>
+    <!-- Long label: the session's title, then its project. -->
+    <string name="system_quick_action_long_label">%1$s · %2$s</string>
+
+    <!-- Shortcuts and Ask OpenCode -->
+    <string name="system_session_type_name">সেশন</string>
+    <string name="system_project_type_name">প্রকল্প</string>
+    <string name="system_intent_open_session_description">OpenCode-এ একটি সেশন খোলে।</string>
+    <string name="system_intent_new_session_description">OpenCode-এ নতুন সেশন শুরু করে।</string>
+    <string name="system_intent_start_voice_call_title">ভয়েস কল শুরু করুন</string>
+    <string name="system_intent_start_voice_call_description">একটি সেশনে OpenCode-এর সঙ্গে ভয়েস কল শুরু করে। সেশন বেছে না নিলে শেষ দেখা সেশনে কল শুরু হয়।</string>
+    <string name="system_intent_background_call_title">ব্যাকগ্রাউন্ডে ভয়েস কল শুরু করুন</string>
+    <string name="system_intent_background_call_description">অ্যাপ না খুলেই OpenCode-এর সঙ্গে ভয়েস কল শুরু করে। কলটি স্ট্যাটাস বারে ও লক স্ক্রিনে দেখা যায়।</string>
+    <string name="system_delivery_type_name">পাঠানোর ধরন</string>
+    <string name="system_delivery_steer">দিকনির্দেশ দিন</string>
+    <string name="system_delivery_queue">সারিতে রাখুন</string>
+    <string name="system_ask_title">OpenCode-কে জিজ্ঞেস করুন</string>
+    <string name="system_ask_description">অ্যাপ না খুলেই OpenCode সেশনে বার্তা পাঠায়।</string>
+    <string name="system_ask_message_title">বার্তা</string>
+    <string name="system_ask_message_placeholder">OpenCode কী করবে?</string>
+    <string name="system_ask_session_title">সেশন</string>
+    <string name="system_ask_started_new_session">%1$s-এ নতুন সেশন শুরু হয়েছে</string>
+    <string name="system_ask_queued_for">“%1$s”-এর জন্য সারিতে রাখা হয়েছে</string>
+    <string name="system_ask_sent_to">“%1$s”-এ পাঠানো হয়েছে</string>
+    <string name="system_ask_your_session">আপনার সেশন</string>
+    <string name="system_ask_no_server">আগে OpenCode খুলে একটি সার্ভারে সংযোগ করুন।</string>
+    <string name="system_ask_no_project">আগে OpenCode খুলে একটি সেশন শুরু করুন।</string>
+    <string name="system_ask_empty_message">পাঠানোর মতো কিছু নেই।</string>
+    <!-- The server's error message follows. -->
+    <string name="system_ask_send_failed">OpenCode-এ পাঠানো যায়নি। %1$s</string>
+
+    <!-- Live Updates: voice call -->
+    <string name="system_call_muted">মিউট করা</string>
+    <string name="system_call_unmute">আনমিউট করুন</string>
+    <string name="system_call_mute">মিউট করুন</string>
+    <string name="system_call_end">কল শেষ করুন</string>
+    <string name="system_call_connecting">সংযোগ করা হচ্ছে…</string>
+    <string name="system_call_reconnecting">আবার সংযোগ করা হচ্ছে…</string>
+    <string name="system_call_ended">কল শেষ হয়েছে</string>
+    <string name="system_call_end_title">কল শেষ করুন</string>
+    <string name="system_call_toggle_mute_title">কল মিউট বা আনমিউট করুন</string>
+
+    <!-- Live Updates: hands-free recording -->
+    <string name="system_recording_active">রেকর্ডিং</string>
+    <string name="system_recording_stopped">রেকর্ডিং বন্ধ হয়েছে</string>
+    <string name="system_recording_stop">রেকর্ডিং বন্ধ করুন</string>
+    <string name="system_recording_stop_title">রেকর্ডিং বন্ধ করুন</string>
+    <string name="system_recording_new_session">নতুন সেশন</string>
+
+    <!-- Live Updates: session run -->
+    <string name="system_session_working">কাজ চলছে</string>
+    <string name="system_session_last_seen_working">শেষ দেখার সময় কাজ চলছিল</string>
+    <!-- Where the run is (Working), then its current step (a tool name, Thinking or Replying). -->
+    <string name="system_session_status_with_step">%1$s · %2$s</string>
+    <string name="system_session_step_thinking">ভাবছেন</string>
+    <string name="system_session_step_replying">উত্তর দিচ্ছেন</string>
+    <string name="system_session_needs_input">আপনার ইনপুট দরকার</string>
+    <string name="system_session_input">ইনপুট</string>
+    <string name="system_session_done">হয়ে গেছে</string>
+    <string name="system_session_failed">ব্যর্থ হয়েছে</string>
+
+    <!-- Session notifications -->
+    <string name="system_notification_placeholder_body">নতুন কার্যকলাপ</string>
+
+    <!-- Notification channels -->
+    <string name="system_channel_voice_calls">ভয়েস কল</string>
+    <string name="system_channel_recording">রেকর্ডিং</string>
+    <string name="system_channel_session_runs">সেশন চালানো</string>
+    <string name="system_channel_session_updates">সেশন আপডেট</string>
+    <string name="system_channel_shared_items">শেয়ার করা আইটেম</string>
+    <string name="system_channel_push_attention">আপনাকে প্রয়োজন</string>
+    <string name="system_channel_push_finished">শেষ হয়েছে</string>
+    <string name="system_channel_push_failed">ব্যর্থ হয়েছে</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">%1$dটি কমান্ড চালাতে চায়</item>
+        <item quantity="other">%1$dটি কমান্ড চালাতে চায়</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">%1$dটি ফাইল সম্পাদনা করতে চায়</item>
+        <item quantity="other">%1$dটি ফাইল সম্পাদনা করতে চায়</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">%1$dটি ফাইল পড়তে চায়</item>
+        <item quantity="other">%1$dটি ফাইল পড়তে চায়</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">একটি পেজ ফেচ করতে চায়</string>
+    <string name="system_push_permission_websearch">ওয়েবে অনুসন্ধান করতে চায়</string>
+    <string name="system_push_permission_external_directory">প্রকল্পের বাইরের একটি ফোল্ডার ব্যবহার করতে চায়</string>
+    <string name="system_push_permission_other">%1$s ব্যবহার করতে চায়</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">আরও %1$dটি</item>
+        <item quantity="other">আরও %1$dটি</item>
+    </plurals>
+    <string name="system_push_question_position">%2$dটির মধ্যে প্রশ্ন %1$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$dটি বিকল্প</item>
+        <item quantity="other">%1$dটি বিকল্প</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">আরও %1$dটি বিকল্প</item>
+        <item quantity="other">আরও %1$dটি বিকল্প</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">ব্যাকগ্রাউন্ডে %1$dটি কাজ এখনও চলছে</item>
+        <item quantity="other">ব্যাকগ্রাউন্ডে %1$dটি কাজ এখনও চলছে</item>
+    </plurals>
+    <string name="system_push_finished">শেষ হয়েছে</string>
+    <string name="system_push_failed">ব্যর্থ হয়েছে</string>
+    <string name="system_push_failed_rate_limit">অনুরোধের সীমা পূর্ণ হয়েছে</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">অনুরোধের সীমা পূর্ণ হয়েছে। %1$d সেকেন্ড পর আবার চেষ্টা করুন।</item>
+        <item quantity="other">অনুরোধের সীমা পূর্ণ হয়েছে। %1$d সেকেন্ড পর আবার চেষ্টা করুন।</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">অনুরোধের সীমা পূর্ণ হয়েছে। %1$d মিনিট পর আবার চেষ্টা করুন।</item>
+        <item quantity="other">অনুরোধের সীমা পূর্ণ হয়েছে। %1$d মিনিট পর আবার চেষ্টা করুন।</item>
+    </plurals>
+    <string name="system_push_failed_auth">প্রদানকারী সাইন-ইন গ্রহণ করেনি</string>
+    <string name="system_push_public_permission">অনুমতি প্রয়োজন</string>
+    <string name="system_push_public_question">একটি প্রশ্ন আছে</string>
+    <string name="system_push_action_allow">অনুমতি দিন</string>
+    <string name="system_push_action_always_allow">সর্বদা অনুমতি দিন</string>
+    <string name="system_push_action_deny">অস্বীকার করুন</string>
+    <string name="system_push_action_reply">জবাব দিন</string>
+    <string name="system_push_action_open">খুলুন</string>
+    <string name="system_push_hint_answer">নিজের উত্তর লিখুন</string>
+    <string name="system_push_hint_reply">OpenCode-কে জবাব দিন</string>
+    <string name="system_push_send_failed">পাঠানো যায়নি। সেশন খুলতে ট্যাপ করুন।</string>
+
+    <!-- Share sheet: notifications -->
+    <string name="system_share_continue_notification_body">OpenCode-এ চালিয়ে যেতে ট্যাপ করুন</string>
+
+    <!-- Share sheet -->
+    <string name="system_share_your_server">আপনার সার্ভার</string>
+    <string name="system_share_new_session_in_project">নতুন সেশন · %1$s</string>
+    <string name="system_share_save_failed_message">আবার চেষ্টা করুন। বারবার এমন হলে এই ডিভাইসের কিছু স্টোরেজ খালি করুন।</string>
+    <!-- The session's title, then its project. -->
+    <string name="system_share_session_chip_description">%1$s, %2$s</string>
+    <string name="system_share_problem_unreachable">%1$s-এর সঙ্গে সংযোগ করা যায়নি</string>
+    <string name="system_share_problem_too_large">এখান থেকে এত বড় ফাইল পাঠানো যায়নি</string>
+    <string name="system_share_problem_uploads_unsupported">%1$s-এ ফাইল আপলোড করা যায়নি</string>
+    <string name="system_share_problem_sign_in">%1$s-এ সাইন-ইন করা যায়নি</string>
+    <string name="system_share_problem_send">%1$s-এ পাঠানো যায়নি</string>
+    <string name="system_share_problem_no_credentials">এখান থেকে পাঠাতে একবার OpenCode খুলুন</string>
+    <plurals name="system_share_image_count">
+        <item quantity="one">%dটি ছবি</item>
+        <item quantity="other">%dটি ছবি</item>
+    </plurals>
+    <plurals name="system_share_file_count">
+        <item quantity="one">%dটি ফাইল</item>
+        <item quantity="other">%dটি ফাইল</item>
+    </plurals>
+    <plurals name="system_share_images_skipped">
+        <item quantity="one">%dটি ছবি যোগ করা যায়নি</item>
+        <item quantity="other">%dটি ছবি যোগ করা যায়নি</item>
+    </plurals>
+    <plurals name="system_share_files_skipped">
+        <item quantity="one">%dটি ফাইল যোগ করা যায়নি</item>
+        <item quantity="other">%dটি ফাইল যোগ করা যায়নি</item>
+    </plurals>
+    <string name="system_share_save_failed_title">OpenCode-এর জন্য সংরক্ষণ করা যায়নি</string>
+    <string name="system_share_continue_description">OpenCode-এ চালিয়ে যান</string>
+    <string name="system_share_no_server_title">আগে একটি সার্ভারে সংযোগ করুন</string>
+    <string name="system_share_no_server_message">OpenCode খুলে আপনার কম্পিউটারে সংযোগ করুন, তারপর আবার শেয়ার করুন।</string>
+    <string name="system_share_send_later">পরে পাঠান</string>
+    <string name="system_share_saved_continue">সংরক্ষণ করা হয়েছে। চালিয়ে যেতে OpenCode খুলুন</string>
+    <string name="system_share_loading_description">শেয়ার করা আইটেম লোড হচ্ছে</string>
+    <string name="system_share_image_description">ছবি</string>
+    <string name="system_share_image_position_description">%2$dটি ছবির মধ্যে %1$d নম্বর ছবি</string>
+    <string name="system_share_search_sessions_description">অনুসন্ধান সেশন</string>
+    <string name="system_share_new_session_in_project_description">%1$s-এ নতুন সেশন</string>
+    <string name="system_share_choose_project_description">এর প্রকল্প বেছে নিন</string>
+    <string name="system_share_message_placeholder">বার্তা</string>
+    <string name="system_share_sent_to">%1$s-এ পাঠানো হয়েছে</string>
+    <string name="system_share_sending_description">পাঠানো হচ্ছে</string>
+    <string name="system_share_sent_description">পাঠানো হয়েছে</string>
+    <string name="system_share_sessions_title">সেশন</string>
+    <string name="system_share_pinned_header">পিন করা</string>
+    <string name="system_share_recents_header">সাম্প্রতিক</string>
+
+    <!-- Widget configuration -->
+</resources>

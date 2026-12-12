@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>OpenCode</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>APNSEnvironment</key>
+	<string>$(APNS_ENVIRONMENT)</string>
+	<key>NotifyRelayURL</key>
+	<string>$(NOTIFY_RELAY_URL)</string>
+	<key>BellhopReportKey</key>
+	<string>$(BELLHOP_REPORT_KEY)</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<!--
+	Plain-HTTP connections to private networks, where `opencode serve` usually runs.
+	NSAllowsLocalNetworking covers unqualified names, .local, private IPv4 (RFC 1918,
+	which ZeroTier, WireGuard and Nebula overlays usually assign) and IPv6 unique local
+	addresses (fc00::/7: Tailscale's fd7a:115c:a1e0::/48, ZeroTier and NetBird IPv6),
+	so those need no entry. NSExceptionDomains adds the overlay ranges and names it
+	misses. A curated list: never NSAllowsArbitraryLoads, so public hosts still need
+	HTTPS. ATS silently ignores malformed keys, so verify changes with
+	AppFeatureTests.transportSecurityAllowsPrivateOverlays (TEST_RUNNER_OPENCODE_ATS_PROBE=1).
+	OpenCodeShare/Info.plist keeps an identical copy for the share extension's sends.
+	-->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+		<key>NSExceptionDomains</key>
+		<dict>
+			<!-- CGNAT 100.64.0.0/10: Tailscale, Headscale, NetBird, Twingate, Cloudflare WARP (100.96.0.0/12). -->
+			<key>100.64.0.0/10</key>
+			<dict>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+			</dict>
+			<!-- Overlay DNS names that resolve only inside the network: Tailscale MagicDNS. -->
+			<key>ts.net</key>
+			<dict>
+				<key>NSIncludesSubdomains</key>
+				<true/>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+			</dict>
+			<!-- NetBird peer names, cloud and self-hosted. -->
+			<key>netbird.cloud</key>
+			<dict>
+				<key>NSIncludesSubdomains</key>
+				<true/>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+			</dict>
+			<key>netbird.selfhosted</key>
+			<dict>
+				<key>NSIncludesSubdomains</key>
+				<true/>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+			</dict>
+			<!-- Names reserved for private networks: home.arpa (RFC 8375) and .internal (ICANN, 2024). -->
+			<key>home.arpa</key>
+			<dict>
+				<key>NSIncludesSubdomains</key>
+				<true/>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+			</dict>
+			<key>internal</key>
+			<dict>
+				<key>NSIncludesSubdomains</key>
+				<true/>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+			</dict>
+		</dict>
+	</dict>
+	<key>NSCameraUsageDescription</key>
+	<string>Take photos to attach to messages and scan pairing codes to connect to your server.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Save photos and videos you open in a session to your library.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Show recent photos inside the message composer so you can attach one.</string>
+	<key>PHPhotoLibraryPreventAutomaticLimitedAccessAlert</key>
+	<true/>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Share where you are with a session when you choose Location from the + menu.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Dictate messages on device, and talk with OpenCode in voice calls. Call audio goes to the voice provider your calls use, such as OpenAI or Google.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Connect to the OpenCode server running on a computer on your network.</string>
+	<key>NSSupportsLiveActivities</key>
+	<true/>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Transcribe your dictation on device. Dictation audio never leaves your phone.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+	</array>
+	<key>UIAppFonts</key>
+	<array>
+		<string>BerkeleyMonoVariable.ttf</string>
+	</array>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBackground</string>
+	</dict>
+	<!-- iPad runs natively in every orientation, so it can join Split View and Stage Manager. -->
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<!-- Multiple Windows (experimental, OC-512). Read once at install, so it can't follow
+	the switch: with the switch off, SceneWindows closes any window beyond the first. -->
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<true/>
+	</dict>
+	<!-- opencode://session/<id>, opencode://new-session: open only, never start a call (SystemAction).
+	opencode://pair?code=<code>&url=<origin>: same-phone pairing without preview prefetch (OpenCodePairingLink).
+	opencode-ios://scrawl?…: ScrawlKit's setup links (.scrawl() in OpenCodeApp). -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>ai.opencode.mobilecode</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>opencode</string>
+				<string>opencode-ios</string>
+			</array>
+		</dict>
+	</array>
+	<!-- Static, so it shows before first launch; Start Call and recent sessions are dynamic (SystemQuickAction). -->
+	<key>UIApplicationShortcutItems</key>
+	<array>
+		<dict>
+			<key>UIApplicationShortcutItemType</key>
+			<string>ai.opencode.mobilecode.new-session</string>
+			<key>UIApplicationShortcutItemTitle</key>
+			<string>New Session</string>
+			<key>UIApplicationShortcutItemIconSymbolName</key>
+			<string>square.and.pencil</string>
+		</dict>
+	</array>
+	<key>NSUserActivityTypes</key>
+	<array>
+		<string>INSendMessageIntent</string>
+		<!-- A drawer row dragged out to make a window carries this activity (SessionWindowTarget). -->
+		<string>ai.opencode.mobilecode.session-window</string>
+	</array>
+</dict>
+</plist>

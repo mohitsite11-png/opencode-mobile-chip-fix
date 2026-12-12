@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Appearance -->
+    <string name="settings_appearance_title">Изглед</string>
+    <string name="settings_appearance_mode_header">Режим</string>
+    <string name="settings_appearance_theme">Тема</string>
+
+    <!-- Appearance › Themes -->
+    <string name="settings_themes_title">Теми</string>
+    <string name="settings_themes_search_placeholder">Пребарајте теми</string>
+    <string name="settings_themes_no_matches">Нема соодветни теми</string>
+    <string name="settings_themes_preview_description">Преглед на транскриптот</string>
+    <string name="settings_themes_preview_user_message">Помогни ми да го подобрам екранот на сесијата. Покажи ми што ќе најдеш и објасни ги промените.</string>
+    <string name="settings_themes_preview_reply">Го најдов проблемот со распоредот во %1$s. Транскриптот и полето за пораки ја делат достапната висина, па тастатурата е добар тест за ограничен простор.</string>
+
+    <!-- Language -->
+    <string name="settings_language_title">Јазик</string>
+    <string name="settings_language_system_default">Стандардно за системот</string>
+    <string name="settings_language_search_placeholder">Пребарајте јазици</string>
+    <string name="settings_language_suggested_header">Предложено</string>
+    <string name="settings_language_all_header">Сите јазици</string>
+    <string name="settings_language_no_matches">Нема соодветни јазици</string>
+
+    <!-- Experimental -->
+    <string name="settings_experimental_title">Експериментален</string>
+    <string name="settings_experimental_all_footer">Ги вклучува и новите, освен оние што го гледаат екранот или слушаат во позадина.</string>
+    <string name="settings_experimental_all">Сите експерименти</string>
+    <string name="settings_experimental_all_on">Сите се вклучени</string>
+    <plurals name="settings_experimental_on_count">
+        <item quantity="one">%d вклучен</item>
+        <item quantity="other">%d вклучени</item>
+    </plurals>
+
+    <!-- Models -->
+    <string name="settings_models_title">Модели</string>
+    <string name="settings_models_mode_hide">Сокриј</string>
+    <string name="settings_models_mode_only_show">Прикажи само</string>
+    <string name="settings_models_mode_hide_footer">Исклучи ги моделите што не ги користиш.</string>
+    <string name="settings_models_mode_only_show_footer">Вклучи ги само моделите што ги користиш.</string>
+    <string name="settings_models_providers_header">Даватели</string>
+    <string name="settings_models_stale_header">Веќе не се нудат</string>
+    <string name="settings_models_forget_unavailable">Заборави ги недостапните модели</string>
+    <string name="settings_models_show_every_model">Прикажи ги сите модели</string>
+    <string name="settings_models_load_failed_title">Моделите не се вчитаа</string>
+    <string name="settings_models_summary_hidden">Скриени</string>
+    <string name="settings_models_summary_all">Сите</string>
+    <string name="settings_models_summary_count">%1$d од %2$d</string>
+
+    <!-- Models › Provider -->
+    <string name="settings_models_search_placeholder">Пребарајте модели</string>
+    <string name="settings_models_show_provider">Прикажи %1$s</string>
+
+    <!-- Notifications -->
+    <string name="settings_notifications_title">Известувања</string>
+    <string name="settings_notifications_notify_about">Известувај за</string>
+    <string name="settings_notifications_level_all">Сè</string>
+    <string name="settings_notifications_level_attention">Само кога бара внимание</string>
+    <string name="settings_notifications_off_footer">Добивај известување кога сесија ќе заврши, ќе постави прашање или ќе побара дозвола.</string>
+    <string name="settings_notifications_blocked_footer">Известувањата за OpenCode се исклучени во поставките на Android.</string>
+    <string name="settings_notifications_unsupported_footer">Овој сервер не поддржува известувања. Ажурирај го OpenCode на твојот компјутер.</string>
+    <string name="settings_notifications_open_android_settings">Отвори ги поставките на Android</string>
+
+    <!-- Sessions -->
+    <string name="settings_sessions_title">Сесии</string>
+    <string name="settings_sessions_composer_header">Поле за пораки</string>
+    <string name="settings_sessions_return_key_sends">Испраќај со Enter</string>
+    <string name="settings_sessions_dictation">Диктирање</string>
+    <string name="settings_sessions_transcript_header">Транскрипт</string>
+    <string name="settings_sessions_verbosity">Деталност</string>
+    <string name="settings_sessions_verbosity_low">Ниска</string>
+    <string name="settings_sessions_verbosity_medium">Средна</string>
+    <string name="settings_sessions_verbosity_high">Висока</string>
+    <string name="settings_sessions_verbosity_low_summary">Повиците до алатки се собираат во еден ред.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Секој повик до алатка добива свој ред.</string>
+    <string name="settings_sessions_verbosity_high_summary">Се прикажуваат и деталите за наредбите во школка, уредувањата и мислите.</string>
+    <string name="settings_sessions_show_thinking">Прикажи размислување</string>
+    <string name="settings_sessions_new_sessions_header">Нови сесии</string>
+    <string name="settings_sessions_server_default">Стандардно за серверот</string>
+    <string name="settings_sessions_default_agent">Стандарден агент</string>
+    <string name="settings_sessions_list_header">Список со сесии</string>
+    <string name="settings_sessions_group_by">Групирај по</string>
+    <string name="settings_sessions_open_sessions">Отворени сесии</string>
+    <string name="settings_sessions_open_sessions_footer">Опцијата „Отворени сесии“ ги држи сесиите што ќе ги отвориш на врвот од списокот додека не ги затвориш.</string>
+    <string name="settings_sessions_servers_header">Прикажи сесии од</string>
+    <string name="settings_sessions_servers_footer">Списокот со сесии прикажува и сесии од твоите други сервери. Отворањето на некоја од нив префрла на нејзиниот сервер.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Прикажи ги сите %1$d сервер</item>
+        <item quantity="other">Прикажи ги сите %1$d сервери</item>
+    </plurals>
+
+    <!-- Connections -->
+    <string name="settings_connections_title">Врски</string>
+    <string name="settings_connections_connected_header">Поврзани</string>
+    <string name="settings_connections_none">Сѐ уште нема поврзани провајдери</string>
+    <string name="settings_connections_add_provider">Додај провајдер</string>
+    <string name="settings_connections_saved_footer">Клучевите и најавите се зачувани на %1$s.</string>
+    <string name="settings_connections_load_failed_title">Не успеа вчитувањето на врските</string>
+    <string name="settings_connections_search_placeholder">Пребарајте провајдери</string>
+    <string name="settings_connections_popular_header">Популарни</string>
+    <string name="settings_connections_all_header">Сите провајдери</string>
+    <string name="settings_connections_no_providers">Нема провајдери</string>
+    <string name="settings_connections_no_results">Нема резултати</string>
+    <plurals name="settings_connections_count">
+        <item quantity="one">%1$d сметка</item>
+        <item quantity="other">%1$d сметки</item>
+    </plurals>
+    <string name="settings_connections_method_sign_in">Најава</string>
+    <string name="settings_connections_api_key">Клуч API</string>
+    <string name="settings_connections_method_external">Надворешно</string>
+    <string name="settings_connections_method_environment">Околина</string>
+    <string name="settings_connections_key_from">Клуч од %1$s</string>
+    <string name="settings_connections_status_connected">Поврзано</string>
+    <string name="settings_connections_account_default">Стандардно</string>
+    <string name="settings_connections_key_footer">Клучот се испраќа до %1$s и се зачувува таму, а не на овој %2$s.</string>
+    <string name="settings_connections_code_label">Код за авторизација</string>
+    <string name="settings_connections_sign_in_expired">Најавата на %1$s истече. Обиди се повторно.</string>
+    <string name="settings_connections_connect_failed">Не успеа поврзувањето со %1$s</string>
+    <string name="settings_connections_code_failed">Не можеше да се заврши најавата за %1$s</string>
+    <string name="settings_connections_recommended">Препорачано</string>
+    <string name="settings_connections_connect_title">Поврзи %1$s</string>
+    <string name="settings_connections_methods_description">Избери како да поврзеш %1$s.</string>
+    <string name="settings_connections_environment_only">%1$s е поставен со променливи на околината на %2$s. Нема ништо за поврзување од овој %3$s.</string>
+    <string name="settings_connections_key_description">Внеси го твојот клуч API за %1$s за да ги користиш моделите на %1$s во OpenCode.</string>
+    <string name="settings_connections_key_label">Клуч API за %1$s</string>
+    <string name="settings_connections_continue">Продолжи</string>
+    <string name="settings_connections_skip">Прескокни</string>
+    <string name="settings_connections_cancel">Откажи</string>
+    <string name="settings_connections_copy">Копирај</string>
+    <string name="settings_connections_form_yes">Да</string>
+    <string name="settings_connections_form_no">Не</string>
+    <string name="settings_connections_form_other">Друго</string>
+    <string name="settings_connections_form_open_link">Отвори врска</string>
+    <string name="settings_connections_form_finished">Завршив</string>
+    <string name="settings_connections_form_number">Се очекува број</string>
+    <string name="settings_connections_connecting">Се поврзува…</string>
+    <string name="settings_connections_browser_description">Ќе се отвори прелистувачот за да се најавиш на %1$s. Врати се тука кога ќе завршиш.</string>
+    <string name="settings_connections_code_description">Ќе се отвори прелистувачот за да се најавиш на %1$s. Подолу залепи го кодот за авторизација што ќе го добиеш.</string>
+    <string name="settings_connections_waiting">Се чека авторизација</string>
+    <string name="settings_connections_open_browser">Отвори прелистувач</string>
+    <string name="settings_connections_device_code">Код за потврда</string>
+    <string name="settings_connections_paste_header">Страницата не се вчита по најавата? Залепи ја адресата на која пренасочи.</string>
+    <string name="settings_connections_paste_label">Адреса за пренасочување</string>
+    <string name="settings_connections_external_note">Ова ја користи најавата што е веќе на %1$s.</string>
+    <string name="settings_connections_connect">Поврзи се</string>
+    <string name="settings_connections_run_on">Изврши на %1$s</string>
+    <string name="settings_connections_command_note">%1$s ја извршува оваа наредба за најава.</string>
+    <string name="settings_connections_run_command">Изврши наредба</string>
+    <string name="settings_connections_command_waiting">Се чека наредбата да заврши</string>
+    <string name="settings_connections_claude_description">Користи го твојот план за Claude или друга најава за Claude Code. Прво инсталирај Claude Code на %1$s и најави се таму.</string>
+    <string name="settings_connections_connected_title">Поврзано со %1$s</string>
+    <string name="settings_connections_loading_models">Се вчитуваат модели…</string>
+    <string name="settings_connections_choose_model">Изберете модел</string>
+    <string name="settings_connections_available_models">Достапни модели</string>
+    <string name="settings_connections_models_note">Неговите модели сега се во избирачот на модели.</string>
+    <string name="settings_connections_show_all_models">Прикажи ги сите %1$d</string>
+    <string name="settings_connections_done">Готово</string>
+    <string name="settings_connections_accounts_header">Сметки</string>
+    <string name="settings_connections_add_account">Додај сметка</string>
+    <string name="settings_connections_account_options">Опции за %1$s</string>
+    <string name="settings_connections_rename">Преименувај</string>
+    <string name="settings_connections_rename_label">Име на сметката</string>
+    <string name="settings_connections_save">Зачувај</string>
+    <string name="settings_connections_remove">Отстрани</string>
+    <string name="settings_connections_remove_title">Да се отстрани %1$s?</string>
+    <string name="settings_connections_sign_out_title">Да се одјавиш од %1$s насекаде?</string>
+    <string name="settings_connections_remove_description">%1$s ќе престане да ја користи оваа сметка на %2$s.</string>
+    <string name="settings_connections_needs_sign_in">Потребна е најава</string>
+    <!-- Shared values -->
+    <string name="settings_value_on">Вклучено</string>
+    <string name="settings_value_off">Исклучено</string>
+
+    <!-- Sound Effects -->
+    <string name="settings_sound_effects_volume">Гласност</string>
+    <string name="settings_sound_effects_volume_description">Гласност на звучните ефекти</string>
+    <string name="settings_sound_effects_send_sound">Звук при испраќање</string>
+
+    <!-- Voice › Delegator -->
+    <string name="settings_delegator_title">Делегатор</string>
+    <string name="settings_delegator_other_server_note">„%1$s“ е на друг сервер. Избери некој на овој сервер или смени го серверот.</string>
+    <string name="settings_delegator_mode_footer">Вградениот режим користи OpenAI, без сесија. Режимот со сесија на OpenCode работи во сесија на твојот сервер.</string>
+    <string name="settings_delegator_built_in">Вграден</string>
+    <string name="settings_delegator_opencode_session">OpenCode сесија</string>
+    <string name="settings_delegator_target_header">Целна сесија</string>
+    <string name="settings_delegator_target_footer">Автоматски користи сесија „Voice“ на овој сервер. Прикажана сесија ја користи сесијата на екранот.</string>
+    <string name="settings_delegator_automatic">Автоматски</string>
+    <string name="settings_delegator_viewed_session">Прикажана сесија</string>
+    <string name="settings_delegator_search_placeholder">Пребарувајте сесии</string>
+    <string name="settings_delegator_sessions_header">Изберете сесија</string>
+    <string name="settings_delegator_sessions_footer">Избраната сесија го задржува својот модел.</string>
+    <string name="settings_delegator_no_sessions">Нема сесии на овој сервер</string>
+    <string name="settings_delegator_no_matching_sessions">Нема соодветни сесии</string>
+    <string name="settings_delegator_new_session">Нова сесија</string>
+    <string name="settings_delegator_direct">Директно</string>
+    <string name="settings_delegator_direct_session_unavailable">Директно · Сесијата е недостапна</string>
+    <string name="settings_delegator_another_server">%1$s · Друг сервер</string>
+
+    <!-- Voice › Key Editor -->
+    <string name="settings_voice_key_hide_description">Сокриј клуч</string>
+    <string name="settings_voice_key_show_description">Прикажи клуч</string>
+    <string name="settings_voice_key_verify">Провери</string>
+
+    <!-- Voice › Voice Provider -->
+    <string name="settings_voice_provider_title">Провајдер за глас</string>
+    <string name="settings_voice_provider_place">На %1$s</string>
+    <string name="settings_voice_api_key_title">Клуч API</string>
+    <string name="settings_voice_provider_automatic_footer">Кога %1$s не е подготвен, повиците користат друг што е подготвен.</string>
+    <string name="settings_voice_provider_choose_automatically">Избери автоматски</string>
+    <string name="settings_voice_provider_others_header">Други даватели</string>
+    <string name="settings_voice_provider_use_description">Користи %1$s</string>
+    <string name="settings_voice_provider_use">Користи</string>
+    <string name="settings_voice_provider_set_up">Постави</string>
+    <plurals name="settings_voice_provider_not_available_count">
+        <item quantity="one">%d недостапен</item>
+        <item quantity="other">%d недостапни</item>
+    </plurals>
+
+    <!-- Voice › API Key -->
+    <string name="settings_voice_account_title">Твојата OpenAI сметка</string>
+    <string name="settings_voice_account_place">На овој телефон</string>
+    <string name="settings_voice_account_place_tablet">На овој таблет</string>
+    <string name="settings_voice_account_key_footer">Повиците ја користат твојата OpenAI сметка наместо сервер.</string>
+    <string name="settings_voice_account_use_for_calls">Користи за повици</string>
+
+    <!-- Voice -->
+    <string name="settings_voice_title">Глас</string>
+    <string name="settings_voice_call_setup_header">Поставување повици</string>
+    <string name="settings_voice_calls_header">Повици</string>
+    <string name="settings_voice_raise_to_talk_hint">Вклучи или исклучи започнување повик преку слушалката кога ќе го подигнеш телефонот до увото во сесија</string>
+    <string name="settings_voice_enable">Овозможи глас</string>
+    <string name="settings_voice_model">Модел</string>
+    <string name="settings_voice_model_description">Гласовен модел</string>
+    <string name="settings_voice_call_voice">Глас</string>
+    <string name="settings_voice_raise_to_talk">Подигни за разговор</string>
+    <string name="settings_voice_call_sounds">Звуци за повици</string>
+    <string name="settings_voice_call_history">Историја на повици</string>
+    <string name="settings_voice_edit_key_label">Уреди го твојот клуч API за %1$s</string>
+    <string name="settings_voice_key_verified">Проверен</string>
+    <string name="settings_voice_key_checking">Се проверува…</string>
+    <string name="settings_voice_key_saved">Зачуван</string>
+    <string name="settings_voice_key_missing">Недостасува</string>
+    <string name="settings_voice_preview_disabled_hint">Додадете го вашиот клуч за %1$s за да ги преслушате гласовите</string>
+
+    <!-- Voice › Voice Picker -->
+    <string name="settings_voice_picker_add_key_footer">Додадете го вашиот клуч за %1$s за да ги преслушате гласовите.</string>
+    <string name="settings_voice_picker_unavailable_footer">%1$s не е достапен на %2$s, па повиците користат %3$s.</string>
+    <string name="settings_voice_stop_preview_description">Запри го преслушувањето на %1$s</string>
+    <string name="settings_voice_preview_description">Преслушај %1$s</string>
+    <string name="settings_voice_preview_playing">Се репродуцира</string>
+    <string name="settings_voice_call_voice_unavailable">%1$s · %2$s е недостапен</string>
+
+    <!-- Settings root -->
+    <string name="settings_whats_new_title">Што е ново</string>
+    <string name="settings_developer_title">За програмери</string>
+    <string name="settings_app_version">Верзија %1$s (%2$s)</string>
+    <string name="settings_app_version_commit">Верзија %1$s (%2$s) · %3$s</string>
+
+    <!-- Connection card -->
+    <string name="settings_connection_show_server_label">Прикажи го серверот</string>
+    <string name="settings_connection_milliseconds">%1$d мс</string>
+    <string name="settings_connection_card_value_description">%1$s, %2$s, %3$s</string>
+    <string name="settings_connection_status_connected">Поврзано</string>
+    <string name="settings_connection_status_slow">Бавно</string>
+    <string name="settings_connection_status_unstable">Нестабилно</string>
+    <string name="settings_connection_status_reconnecting">Повторно се поврзува</string>
+    <string name="settings_connection_status_offline">Нема врска</string>
+    <string name="settings_connection_status_sign_in_failed">Најавувањето не успеа</string>
+    <string name="settings_connection_status_switching">Се префрла</string>
+    <string name="settings_connection_status_switching_to">Се префрла на %1$s</string>
+    <string name="settings_connection_status_code">%1$s · %2$d</string>
+    <string name="settings_connection_status_http_description">%1$s, HTTP %2$d</string>
+    <plurals name="settings_connection_status_milliseconds_description">
+        <item quantity="one">%1$s, %2$d милисекунда</item>
+        <item quantity="other">%1$s, %2$d милисекунди</item>
+    </plurals>
+
+    <!-- Server page -->
+    <string name="settings_server_title">Сервер</string>
+    <string name="settings_server_address">Адреса</string>
+    <string name="settings_server_connection">Врска</string>
+    <string name="settings_server_version">Верзија</string>
+    <string name="settings_server_edit_server">Уреди сервер…</string>
+    <string name="settings_server_rename_server_ellipsis">Преименувај сервер…</string>
+    <string name="settings_server_rename_title">Преименувај сервер</string>
+    <string name="settings_server_rename_message">Името се користи само на овој %1$s. Остави празно за „%2$s“.</string>
+    <string name="settings_server_status">Статус</string>
+    <string name="settings_server_status_milliseconds">%1$s · %2$d ms</string>
+
+    <!-- Servers section -->
+    <string name="settings_servers_header">Сервери</string>
+    <string name="settings_servers_edit_server">Уреди %1$s…</string>
+    <string name="settings_servers_rename_message">Името се користи само на овој %1$s. Остави празно за името на компјутерот.</string>
+    <string name="settings_servers_remove_title">Да се отстрани %1$s?</string>
+    <string name="settings_servers_remove_message">Адресата и лозинката ќе се избришат од овој %1$s. Сесиите на серверот нема да се променат.</string>
+    <string name="settings_servers_remove_server">Отстрани сервер</string>
+    <string name="settings_servers_current_server_state">Тековен сервер, %1$s</string>
+    <string name="settings_servers_switch_label">Префрли се на овој сервер</string>
+    <string name="settings_servers_options_description">Опции за %1$s</string>
+    <string name="settings_servers_rename_menu">Преименувај…</string>
+    <string name="settings_servers_edit_menu">Уреди…</string>
+    <string name="settings_servers_remove_menu">Отстрани…</string>
+    <string name="settings_servers_add_server">Додај сервер</string>
+    <string name="settings_servers_scan_pairing_code">Скенирај код за спарување</string>
+    <string name="settings_servers_enter_address">Внеси адреса</string>
+
+    <!-- Pairing scanner -->
+    <string name="settings_pairing_paste">Залепи</string>
+    <string name="settings_pairing_no_camera_title">Нема достапна камера</string>
+    <string name="settings_pairing_no_camera_message">Копирај ја врската што `opencode pair` ја прикажува на компјутерот, па залепи ја тука.</string>
+    <string name="settings_pairing_camera_off_title">Пристапот до камерата е исклучен</string>
+    <string name="settings_pairing_camera_off_message">Дозволи пристап до камерата во Поставки за да го скенираш QR кодот или залепи ја врската што ја прикажува `opencode pair`.</string>
+    <string name="settings_pairing_nothing_to_paste_title">Нема што да се залепи</string>
+    <string name="settings_pairing_nothing_to_paste_message">Во таблата со исечоци нема врска за спарување. Копирај ја врската што ја прикажува opencode pair, па обиди се повторно.</string>
+    <string name="settings_pairing_point_camera">Насочи ја камерата кон QR кодот</string>
+    <string name="settings_pairing_paste_link">Залепи врска за спарување</string>
+    <string name="settings_pairing_computer_hint">На компјутерот, отвори Поставки → Спарување во OpenCode или изврши %1$s во терминал.</string>
+</resources>

@@ -1,0 +1,139 @@
+name: Relay deploy
+
+# Deploys the notify relay Worker (relay/). The stage follows the branch: dev deploys the dev relay, and
+# production, which moves only by a fast-forward from dev, deploys the live one. A push deploys only when
+# relay/ or these release files changed.
+#
+# - build runs repository code (typecheck, tests, `wrangler deploy --dry-run`) with no environment and no
+#   secrets, and uploads only the bundled index.js, whose SHA-256 it reports.
+# - deploy runs in the stage's environment. It checks out only .github/release/relay/, installs the wrangler
+#   CLI locked in .github/release/relay/wrangler, assumes github/opencode-mobile-<stage>, mints a short-lived
+#   Cloudflare token and runs only .github/release/relay/deploy.sh. The Worker's name, host, vars and bindings
+#   are the pinned wrangler.json in .github/release/relay/targets/<stage>/; nothing in the artifact can name
+#   another destination.
+# - verify checks the live relay without secrets.
+on:
+  push:
+    branches: [dev, production]
+    paths:
+      - relay/**
+      - .github/release/relay/**
+      - .github/workflows/relay-deploy.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: relay-deploy-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref_name == 'dev' || github.ref_name == 'production'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: relay
+    outputs:
+      digest: ${{ steps.bundle.outputs.digest }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version: 1.4.4
+      - run: bun install --frozen-lockfile --ignore-scripts
+      - run: bun run typecheck
+      - run: bun test
+      - name: Bundle
+        id: bundle
+        run: |
+          ./node_modules/.bin/wrangler deploy --dry-run --outdir "$RUNNER_TEMP/build"
+          mkdir "$RUNNER_TEMP/relay"
+          cp "$RUNNER_TEMP/build/index.js" "$RUNNER_TEMP/relay/index.js"
+          echo "digest=$(sha256sum "$RUNNER_TEMP/relay/index.js" | cut -c1-64)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: relay
+          path: ${{ runner.temp }}/relay
+          retention-days: 7
+          if-no-files-found: error
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment: ${{ github.ref_name }}
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - name: Check out the release scripts
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout: /.github/release/relay/
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          # Nothing from the Actions cache, which jobs running repository code share.
+          package-manager-cache: false
+      - name: Install the pinned wrangler CLI
+        working-directory: .github/release/relay/wrangler
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: relay
+          path: ${{ runner.temp }}/relay
+      # Step outputs only: the AWS session reaches the token and Deploy steps, and nothing else.
+      - id: aws
+        name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        with:
+          role-to-assume: arn:aws:iam::604439173067:role/github/opencode-mobile-${{ github.ref_name }}
+          role-session-name: opencode-mobile-relay-${{ github.run_id }}
+          role-duration-seconds: 900
+          aws-region: us-east-1
+          output-env-credentials: false
+          output-credentials: true
+      - name: Cloudflare token
+        id: cloudflare-token
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ github.ref_name == 'production' && '15d29c8639fd3733b1b5486a2acfd968' || 'd8e944f537ceef3f06a5bd3aec1d7a53' }}
+          AWS_ACCESS_KEY_ID: ${{ steps.aws.outputs.aws-access-key-id }}
+          AWS_SECRET_ACCESS_KEY: ${{ steps.aws.outputs.aws-secret-access-key }}
+          AWS_SESSION_TOKEN: ${{ steps.aws.outputs.aws-session-token }}
+        run: bash .github/release/relay/cloudflare-token.sh
+      - name: Deploy
+        env:
+          DIGEST: ${{ needs.build.outputs.digest }}
+          CLOUDFLARE_API_TOKEN: ${{ steps.cloudflare-token.outputs.token }}
+          AWS_ACCESS_KEY_ID: ${{ steps.aws.outputs.aws-access-key-id }}
+          AWS_SECRET_ACCESS_KEY: ${{ steps.aws.outputs.aws-secret-access-key }}
+          AWS_SESSION_TOKEN: ${{ steps.aws.outputs.aws-session-token }}
+        run: bash .github/release/relay/deploy.sh "$GITHUB_REF_NAME" "$RUNNER_TEMP/relay" "$DIGEST"
+
+  verify:
+    needs: deploy
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check that registration answers
+        env:
+          HOST: ${{ github.ref_name == 'production' && 'opencode-notify-relay.anomalyco.workers.dev' || 'notify.dev.opencode.ai' }}
+        run: |
+          # Empty input must be rejected by the v2 validator; this doesn't register a phone or send a push.
+          for attempt in 1 2 3 4 5; do
+            code=$(curl --silent --show-error --max-time 10 --output "$RUNNER_TEMP/check.json" --write-out '%{http_code}' \
+              -H 'Content-Type: application/json' --data '{}' "https://$HOST/v2/register") || code=000
+            if test "$code" = 400 && jq -e '.error == "invalid_request"' "$RUNNER_TEMP/check.json" >/dev/null; then exit 0; fi
+            test "$attempt" = 5 || sleep 5
+          done
+          echo "Could not verify v2 registration on $HOST." >&2
+          exit 1

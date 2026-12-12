@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_new_session">ახალი სესია</string>
+    <string name="system_start_call">ზარის დაწყება</string>
+    <string name="system_open_session">სესიის გახსნა</string>
+
+    <!-- Shared across screens -->
+    <string name="system_selected_description">არჩეულია</string>
+    <string name="system_last_viewed_session">ბოლოს ნანახი სესია</string>
+
+    <!-- Quick actions (launcher shortcuts) -->
+    <string name="system_quick_action_session_fallback">სესია</string>
+    <!-- Long label: the session's title, then its project. -->
+    <string name="system_quick_action_long_label">%1$s · %2$s</string>
+
+    <!-- Shortcuts and Ask OpenCode -->
+    <string name="system_session_type_name">სესია</string>
+    <string name="system_project_type_name">პროექტი</string>
+    <string name="system_intent_open_session_description">ხსნის სესიას OpenCode-ში.</string>
+    <string name="system_intent_new_session_description">იწყებს ახალ სესიას OpenCode-ში.</string>
+    <string name="system_intent_start_voice_call_title">ხმოვანი ზარის დაწყება</string>
+    <string name="system_intent_start_voice_call_description">იწყებს ხმოვან ზარს OpenCode-თან სესიაში. თუ სესია არ არის არჩეული, ზარი იწყება ბოლოს ნანახ სესიაში.</string>
+    <string name="system_intent_background_call_title">ხმოვანი ზარის ფონურად დაწყება</string>
+    <string name="system_intent_background_call_description">იწყებს ხმოვან ზარს OpenCode-თან აპის გახსნის გარეშე. ზარი ჩანს სტატუსის ზოლსა და ჩაკეტილ ეკრანზე.</string>
+    <string name="system_delivery_type_name">გაგზავნის რეჟიმი</string>
+    <string name="system_delivery_steer">მიმართვა</string>
+    <string name="system_delivery_queue">რიგში ჩადგომა</string>
+    <string name="system_ask_title">ჰკითხეთ OpenCode-ს</string>
+    <string name="system_ask_description">აგზავნის შეტყობინებას OpenCode-ის სესიაში აპის გახსნის გარეშე.</string>
+    <string name="system_ask_message_title">შეტყობინება</string>
+    <string name="system_ask_message_placeholder">რა უნდა გააკეთოს OpenCode-მა?</string>
+    <string name="system_ask_session_title">სესია</string>
+    <string name="system_ask_started_new_session">ახალი სესია დაიწყო %1$s-ში</string>
+    <string name="system_ask_queued_for">რიგშია სესიისთვის „%1$s“</string>
+    <string name="system_ask_sent_to">გაიგზავნა სესიაში „%1$s“</string>
+    <string name="system_ask_your_session">თქვენი სესია</string>
+    <string name="system_ask_no_server">ჯერ გახსენით OpenCode და დაუკავშირდით სერვერს.</string>
+    <string name="system_ask_no_project">ჯერ გახსენით OpenCode და დაიწყეთ სესია.</string>
+    <string name="system_ask_empty_message">გასაგზავნი არაფერია.</string>
+    <!-- The server's error message follows. -->
+    <string name="system_ask_send_failed">OpenCode-ში გაგზავნა ვერ მოხერხდა. %1$s</string>
+
+    <!-- Live Updates: voice call -->
+    <string name="system_call_muted">დადუმებული</string>
+    <string name="system_call_unmute">დადუმების გაუქმება</string>
+    <string name="system_call_mute">დადუმება</string>
+    <string name="system_call_end">ზარის დასრულება</string>
+    <string name="system_call_connecting">მიმდინარეობს დაკავშირება…</string>
+    <string name="system_call_reconnecting">ხელახლა უკავშირდება…</string>
+    <string name="system_call_ended">ზარი დასრულდა</string>
+    <string name="system_call_end_title">ზარის დასრულება</string>
+    <string name="system_call_toggle_mute_title">ზარის დადუმება ან დადუმების გაუქმება</string>
+
+    <!-- Live Updates: hands-free recording -->
+    <string name="system_recording_active">ჩაწერა</string>
+    <string name="system_recording_stopped">ჩაწერა შეჩერდა</string>
+    <string name="system_recording_stop">ჩაწერის შეჩერება</string>
+    <string name="system_recording_stop_title">ჩაწერის შეჩერება</string>
+    <string name="system_recording_new_session">ახალი სესია</string>
+
+    <!-- Live Updates: session run -->
+    <string name="system_session_working">მუშაობს</string>
+    <string name="system_session_last_seen_working">ბოლო მონაცემებით მუშაობს</string>
+    <!-- Where the run is (Working), then its current step (a tool name, Thinking or Replying). -->
+    <string name="system_session_status_with_step">%1$s · %2$s</string>
+    <string name="system_session_step_thinking">ფიქრი</string>
+    <string name="system_session_step_replying">პასუხობს</string>
+    <string name="system_session_needs_input">თქვენს პასუხს ელოდება</string>
+    <string name="system_session_input">შეყვანა</string>
+    <string name="system_session_done">დასრულდა</string>
+    <string name="system_session_failed">ვერ შედგა</string>
+
+    <!-- Session notifications -->
+    <string name="system_notification_placeholder_body">ახალი აქტივობა</string>
+
+    <!-- Notification channels -->
+    <string name="system_channel_voice_calls">ხმოვანი ზარები</string>
+    <string name="system_channel_recording">ჩაწერა</string>
+    <string name="system_channel_session_runs">სესიების გაშვება</string>
+    <string name="system_channel_session_updates">სესიების განახლებები</string>
+    <string name="system_channel_shared_items">გაზიარებული ელემენტები</string>
+    <string name="system_channel_push_attention">საჭიროებს ყურადღებას</string>
+    <string name="system_channel_push_finished">დასრულდა</string>
+    <string name="system_channel_push_failed">ვერ შედგა</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">სურს %1$d ბრძანების გაშვება</item>
+        <item quantity="other">სურს %1$d ბრძანების გაშვება</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">სურს %1$d ფაილის რედაქტირება</item>
+        <item quantity="other">სურს %1$d ფაილის რედაქტირება</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">სურს %1$d ფაილის წაკითხვა</item>
+        <item quantity="other">სურს %1$d ფაილის წაკითხვა</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">სურს გვერდის ჩამოტვირთვა</string>
+    <string name="system_push_permission_websearch">სურს ვებში ძიება</string>
+    <string name="system_push_permission_external_directory">სურს პროექტის გარეთ არსებული საქაღალდის გამოყენება</string>
+    <string name="system_push_permission_other">სურს %1$s-ის გამოყენება</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">კიდევ %1$d</item>
+        <item quantity="other">კიდევ %1$d</item>
+    </plurals>
+    <string name="system_push_question_position">კითხვა %1$d / %2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$d ვარიანტი</item>
+        <item quantity="other">%1$d ვარიანტი</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">კიდევ %1$d ვარიანტი</item>
+        <item quantity="other">კიდევ %1$d ვარიანტი</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">%1$d ფონური დავალება ჯერ კიდევ მიმდინარეობს</item>
+        <item quantity="other">%1$d ფონური დავალება ჯერ კიდევ მიმდინარეობს</item>
+    </plurals>
+    <string name="system_push_finished">დასრულდა</string>
+    <string name="system_push_failed">ვერ შედგა</string>
+    <string name="system_push_failed_rate_limit">მოთხოვნების ლიმიტი ამოიწურა</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">მოთხოვნების ლიმიტი ამოიწურა. ხელახლა სცადეთ %1$d წამში.</item>
+        <item quantity="other">მოთხოვნების ლიმიტი ამოიწურა. ხელახლა სცადეთ %1$d წამში.</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">მოთხოვნების ლიმიტი ამოიწურა. ხელახლა სცადეთ %1$d წუთში.</item>
+        <item quantity="other">მოთხოვნების ლიმიტი ამოიწურა. ხელახლა სცადეთ %1$d წუთში.</item>
+    </plurals>
+    <string name="system_push_failed_auth">პროვაიდერმა შესვლა არ მიიღო</string>
+    <string name="system_push_public_permission">საჭიროებს ნებართვას</string>
+    <string name="system_push_public_question">კითხვა აქვს</string>
+    <string name="system_push_action_allow">დაშვება</string>
+    <string name="system_push_action_always_allow">ყოველთვის ნებადართული</string>
+    <string name="system_push_action_deny">უარი</string>
+    <string name="system_push_action_reply">პასუხი</string>
+    <string name="system_push_action_open">გახსნა</string>
+    <string name="system_push_hint_answer">აკრიფეთ თქვენი პასუხი</string>
+    <string name="system_push_hint_reply">უპასუხეთ OpenCode-ს</string>
+    <string name="system_push_send_failed">გაგზავნა ვერ მოხერხდა. შეეხეთ სესიის გასახსნელად.</string>
+
+    <!-- Share sheet: notifications -->
+    <string name="system_share_continue_notification_body">შეეხეთ OpenCode-ში გასაგრძელებლად</string>
+
+    <!-- Share sheet -->
+    <string name="system_share_your_server">თქვენი სერვერი</string>
+    <string name="system_share_new_session_in_project">ახალი სესია · %1$s</string>
+    <string name="system_share_save_failed_message">ხელახლა სცადეთ. თუ პრობლემა გაგრძელდა, გაათავისუფლეთ ადგილი ამ მოწყობილობაზე.</string>
+    <!-- The session's title, then its project. -->
+    <string name="system_share_session_chip_description">%1$s, %2$s</string>
+    <string name="system_share_problem_unreachable">%1$s-თან დაკავშირება ვერ მოხერხდა</string>
+    <string name="system_share_problem_too_large">აქედან ამხელა ფაილების გაგზავნა ვერ მოხერხდა</string>
+    <string name="system_share_problem_uploads_unsupported">%1$s-ზე ფაილების ატვირთვა ვერ მოხერხდა</string>
+    <string name="system_share_problem_sign_in">%1$s-ზე შესვლა ვერ მოხერხდა</string>
+    <string name="system_share_problem_send">%1$s-ზე გაგზავნა ვერ მოხერხდა</string>
+    <string name="system_share_problem_no_credentials">აქედან გასაგზავნად ერთხელ გახსენით OpenCode</string>
+    <plurals name="system_share_image_count">
+        <item quantity="one">%d სურათი</item>
+        <item quantity="other">%d სურათი</item>
+    </plurals>
+    <plurals name="system_share_file_count">
+        <item quantity="one">%d ფაილი</item>
+        <item quantity="other">%d ფაილი</item>
+    </plurals>
+    <plurals name="system_share_images_skipped">
+        <item quantity="one">%d სურათის დამატება ვერ მოხერხდა</item>
+        <item quantity="other">%d სურათის დამატება ვერ მოხერხდა</item>
+    </plurals>
+    <plurals name="system_share_files_skipped">
+        <item quantity="one">%d ფაილის დამატება ვერ მოხერხდა</item>
+        <item quantity="other">%d ფაილის დამატება ვერ მოხერხდა</item>
+    </plurals>
+    <string name="system_share_save_failed_title">OpenCode-სთვის შენახვა ვერ მოხერხდა</string>
+    <string name="system_share_continue_description">OpenCode-ში გაგრძელება</string>
+    <string name="system_share_no_server_title">ჯერ სერვერს დაუკავშირდით</string>
+    <string name="system_share_no_server_message">გახსენით OpenCode და დაუკავშირდით თქვენს კომპიუტერს, შემდეგ ხელახლა გააზიარეთ.</string>
+    <string name="system_share_send_later">მოგვიანებით გაგზავნა</string>
+    <string name="system_share_saved_continue">შენახულია. გასაგრძელებლად გახსენით OpenCode</string>
+    <string name="system_share_loading_description">იტვირთება გაზიარებული ელემენტები</string>
+    <string name="system_share_image_description">სურათი</string>
+    <string name="system_share_image_position_description">სურათი %1$d / %2$d</string>
+    <string name="system_share_search_sessions_description">ძიების სესიები</string>
+    <string name="system_share_new_session_in_project_description">ახალი სესია პროექტში %1$s</string>
+    <string name="system_share_choose_project_description">აირჩიეთ მისი პროექტი</string>
+    <string name="system_share_message_placeholder">შეტყობინება</string>
+    <string name="system_share_sent_to">გაიგზავნა სესიაში %1$s</string>
+    <string name="system_share_sending_description">იგზავნება</string>
+    <string name="system_share_sent_description">გაგზავნილია</string>
+    <string name="system_share_sessions_title">სესიები</string>
+    <string name="system_share_pinned_header">ჩამაგრებული</string>
+    <string name="system_share_recents_header">ბოლო</string>
+
+    <!-- Widget configuration -->
+</resources>

@@ -1,0 +1,924 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- What’s New entries, oldest first: one group per file in whatsnew/entries/. -->
+
+    <!-- 2026-10-06-01-voice-messages -->
+    <string name="settings_whatsnew_entry_voice_messages_title">የድምፅ መልእክቶች</string>
+    <string name="settings_whatsnew_entry_voice_messages_summary">ድምፅ ለእርስዎ ክፍለ ጊዜን የሚጠይቀው በሞገድ ምልክት የተለየ የድምፅ መልእክት ሆኖ ይታያል።</string>
+
+    <!-- 2026-10-07-01-attachment-menu-hold -->
+    <string name="settings_whatsnew_entry_attachment_menu_hold_title">በ+ አያይዝ</string>
+    <string name="settings_whatsnew_entry_attachment_menu_hold_summary">የ+ ምናሌ ከመልእክት ሳጥኑ ተዘርግቶ ካሜራ፣ ፎቶዎች እና ፋይሎችን ያሳያል። በአንድ እንቅስቃሴ ለመምረጥ + ተጭነው ይያዙና ጣትዎን ያንሸራትቱ።</string>
+    <string name="settings_whatsnew_entry_attachment_menu_hold_detail_1">ፎቶዎች ከመልእክት ሳጥኑ በላይ ይከፈታል፤ ፎቶዎችን ለማያያዝ መታ ያድርጓቸው።</string>
+    <string name="settings_whatsnew_entry_attachment_menu_hold_detail_2">ካሜራው የሌንስ አዝራሮችና ፍላሽ አሉት፤ በጣቶች ቆንጥጠው ማጉላትና መታ አድርገው ትኩረት ማስተካከል ይችላሉ።</string>
+    <string name="settings_whatsnew_entry_attachment_menu_hold_example">+ ተጭነው ይያዙ፣ ወደ ፎቶዎች ወደ ላይ ያንሸራትቱና ይልቀቁ</string>
+
+    <!-- 2026-10-08-01-voice-webrtc-weak-connection -->
+    <string name="settings_whatsnew_entry_voice_webrtc_weak_connection_title">የተረጋጉ ጥሪዎች</string>
+    <string name="settings_whatsnew_entry_voice_webrtc_weak_connection_summary">ያልተረጋጋ ግንኙነት አሁን ጥሪን ለሰከንዶች ዝም ከማሰኘት ይልቅ አጭር መቆራረጥ ብቻ ያስከትላል።</string>
+
+    <!-- 2026-10-08-02-mute-sessions -->
+    <string name="settings_whatsnew_entry_mute_sessions_title">የክፍለ ጊዜዎችን ድምፅ አጥፋ</string>
+    <string name="settings_whatsnew_entry_mute_sessions_summary">ድምፃቸው የጠፋ ክፍለ ጊዜዎች በዝርዝርዎ ይቆያሉ፣ ግን በ«ያመለጠዎትን ይዩ» ውስጥ አይካተቱም፣ ያልተነበበ ምልክትም አያሳዩም።</string>
+    <string name="settings_whatsnew_entry_mute_sessions_detail_1">ሁሉንም እንደተነበቡ ለማድረግ «ያመለጠዎትን ይዩ» ተጭነው ይያዙ። እርስዎን የሚጠብቁ ክፍለ ጊዜዎች ይቆያሉ።</string>
+    <string name="settings_whatsnew_entry_mute_sessions_example">በጎን ምናሌው ክፍለ ጊዜን ተጭነው ይያዙና «ድምፅ አጥፋ» መታ ያድርጉ</string>
+
+    <!-- 2026-10-08-03-pair-from-anywhere -->
+    <string name="settings_whatsnew_entry_pair_from_anywhere_title">ከየትም አጣምር</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_summary">የጋራ Wi-Fi ወይም Tailscale ሳያስፈልግ ከማንኛውም አውታረ መረብ ለመገናኘት በኮምፒውተርዎ opencode pair --remote ያሂዱ።</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">የሚያሳየውን ኮድ ይቃኙ፣ ወይም የሚያወጣውን አገናኝ ይለጥፉ።</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote ያሂዱ፣ ከዚያ አገልጋዩን በእርስዎ %1$s ላይ ያክሉ</string>
+
+    <!-- 2026-10-08-04-drawer-peek -->
+    <string name="settings_whatsnew_entry_drawer_peek_title">ክፍለ ጊዜዎች መቼ እንደሠሩ</string>
+    <string name="settings_whatsnew_entry_drawer_peek_summary">እያንዳንዱ ለመጨረሻ ጊዜ መቼ እንደሠራ ለማየት የክፍለ ጊዜ ዝርዝሩን ወደ ክፍለ ጊዜው ይጎትቱ።</string>
+    <string name="settings_whatsnew_entry_drawer_peek_detail_1">በዝርዝሩ ላይ ወደ ግራ ማንሸራተት ይዘጋዋል።</string>
+    <string name="settings_whatsnew_entry_drawer_peek_example">የክፍለ ጊዜ ዝርዝሩን ይክፈቱና ወደ ቀኝ ይጎትቱት</string>
+
+    <!-- 2026-10-08-05-dictation-keeps-going -->
+    <string name="settings_whatsnew_entry_dictation_keeps_going_title">ተናገርና ላክ</string>
+    <string name="settings_whatsnew_entry_dictation_keeps_going_summary">ተናግረው ለማስጻፍ ማይክሮፎኑን መታ ያድርጉ፣ ከዚያ በቀጥታ ከመቅጃው አሞሌ ይላኩ፤ ወይም መጀመሪያ ለመከለስ «አቁም» መታ ያድርጉ።</string>
+    <string name="settings_whatsnew_entry_dictation_keeps_going_detail_1">ለመናገር ማይክሮፎኑን ተጭነው ይያዙ፣ ለመቆለፍ ወደ ላይ፣ ለመሰረዝ ደግሞ ወደ ግራ ያንሸራትቱ።</string>
+    <string name="settings_whatsnew_entry_dictation_keeps_going_detail_2">ከመተግበሪያው ሲወጡም ቀረጻው ይቀጥላል፤ ለማቆም የቀጥታ እንቅስቃሴ መቆጣጠሪያ ይታያል።</string>
+    <string name="settings_whatsnew_entry_dictation_keeps_going_detail_3">በቀረጻ መካከል ክፍለ ጊዜ ከቀየሩ፣ «ላክ» በማያ ገጹ ላይ ወዳለው ይልካል።</string>
+    <string name="settings_whatsnew_entry_dictation_keeps_going_example">ማይክሮፎኑን መታ ያድርጉ፣ አንድ ዓረፍተ ነገር ይናገሩና «ላክ» መታ ያድርጉ</string>
+
+    <!-- 2026-10-08-06-siri-shortcuts-spotlight -->
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">የመተግበሪያ እርምጃዎችና አቋራጮች</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">ከGoogle Assistant የመተግበሪያ እርምጃዎች፣ ከመተግበሪያ አቋራጮች ወይም ከፈጣን ቅንብሮች ጥሪ ወይም ክፍለ ጊዜ ይጀምሩ፣ ወይም መልእክት ይላኩ።</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">የቅርብ ጊዜ ክፍለ ጊዜዎችዎን ለማየት የመተግበሪያውን አዶ ተጭነው ይያዙ።</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">«Hey Google፣ በOpenCode የድምፅ ጥሪ ጀምር» ይበሉ</string>
+
+    <!-- 2026-10-09-01-working-orb -->
+    <string name="settings_whatsnew_entry_working_orb_title">የሁኔታ ክብ ምልክት</string>
+    <string name="settings_whatsnew_entry_working_orb_summary">ከ«በመስራት ላይ» አጠገብና በንዑስ ወኪል ካርዶች ላይ ያለ ክብ ምልክት ወኪሉ ምን እየሠራ እንደሆነ ያሳያል፤ ሲጨርስም ወደ ኮፒ አዝራር ይቀየራል።</string>
+
+    <!-- 2026-10-09-02-shell-glyph -->
+    <string name="settings_whatsnew_entry_shell_glyph_title">የሼል እንቅስቃሴ</string>
+    <string name="settings_whatsnew_entry_shell_glyph_summary">እየሠራ ያለ ሼል የ&gt;_ ፕሮምፕት ውጤቱ ሲመጣ ይሽከረከራል።</string>
+
+    <!-- 2026-10-09-03-math-and-diagrams -->
+    <string name="settings_whatsnew_entry_math_and_diagrams_title">ሒሳብና ንድፎች</string>
+    <string name="settings_whatsnew_entry_math_and_diagrams_summary">ምላሾች የሒሳብ ቀመሮችን በተገቢው ቅርጽ ያሳያሉ፣ የMermaid ንድፎችንም ይስላሉ።</string>
+    <string name="settings_whatsnew_entry_math_and_diagrams_detail_1">ንድፍን ለማጉላት መታ ያድርጉት፣ ወይም ምንጩን ለማየት ተጭነው ይያዙት።</string>
+    <string name="settings_whatsnew_entry_math_and_diagrams_detail_2">የሒሳብ ቀመሮች ከጽሑፍዎ መጠን ጋር ይስተካከላሉ።</string>
+    <string name="settings_whatsnew_entry_math_and_diagrams_example">መልእክት እንዴት እንደሚላክ የሂደት ንድፍ ይጠይቁ</string>
+    <string name="settings_whatsnew_entry_math_and_diagrams_prompt">መልእክት እንዴት እንደሚላክ የሂደት ንድፍ ሳል</string>
+
+    <!-- 2026-10-09-05-server-switcher -->
+    <string name="settings_whatsnew_entry_server_switcher_title">አገልጋይ ቀይር</string>
+    <string name="settings_whatsnew_entry_server_switcher_summary">የተገናኙበት አገልጋይ የጎን ምናሌው ርዕስ ነው። ወደ ሌላ አገልጋይ ለመቀየር ወይም አዲስ ለማከል መታ ያድርጉት።</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_1">ቅንብሮች ግንኙነቱን እንደ ቀጥታ የልብ ምት ያሳያል፤ ከአገልጋዩ ስም አጠገብም የመሄጃና መመለሻ ጊዜው ይታያል።</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">የአገልጋይ ስም ይቀይሩ፤ ስሙን የሚጠቀመው ይህ %1$s ብቻ ነው።</string>
+    <string name="settings_whatsnew_entry_server_switcher_example">የጎን ምናሌውን ይክፈቱ፣ የአገልጋዩን ስም መታ ያድርጉና ሌላውን ኮምፒውተርዎን ያክሉ</string>
+
+    <!-- 2026-10-10-01-share-opened-files -->
+    <string name="settings_whatsnew_entry_share_opened_files_title">ምስሎች እንደ ፎቶዎች</string>
+    <string name="settings_whatsnew_entry_share_opened_files_summary">ምስሎች በክፍለ ጊዜው ሙሉ ሆነው ይታያሉ፣ እንደ ፎቶዎችም ይከፈታሉ፤ ቆንጥጠው ያጉሉ፣ በመካከላቸው ለመቀየር ያንሸራትቱ፣ ለመዝጋትም ወደ ታች ይጎትቱ።</string>
+    <string name="settings_whatsnew_entry_share_opened_files_detail_1">ወኪሉ የሚጠቅሰው እያንዳንዱ ፋይል በመተግበሪያው ይከፈታል።</string>
+    <string name="settings_whatsnew_entry_share_opened_files_detail_2">«አጋራ» የሚከፍቱትን ሁሉ፣ ቪዲዮና ድምፅንም ጨምሮ፣ በፎቶዎች ወይም በፋይሎች ያስቀምጣል።</string>
+    <string name="settings_whatsnew_entry_share_opened_files_example">ወኪሉን ጥቂት የማያ ገጽ ፎቶዎችን እንዲያነብ ይጠይቁ፣ ከዚያ አንዱን መታ አድርገው ወደ ታች ይጎትቱት</string>
+
+    <!-- 2026-10-10-02-call-voice -->
+    <string name="settings_whatsnew_entry_call_voice_title">የድምፅ ጥሪዎች</string>
+    <string name="settings_whatsnew_entry_call_voice_summary">በባዶ መልእክት ሳጥን ያለውን የሞገድ ምልክት መታ ያድርጉና ይናገሩ። ድምፅ እየተነጋገሩ በክፍለ ጊዜዎችዎ ይሠራል፣ ሥራው ሲጠናቀቅም ይነግርዎታል።</string>
+    <string name="settings_whatsnew_entry_call_voice_detail_1">ማንኛውንም ክፍለ ጊዜ በስም ይጠይቁ፤ ድምፅ ከፍቶት እዚያ ሥራ ይጀምራል ወይም እየተሠራ ላለው ሥራ አቅጣጫ ይሰጣል።</string>
+    <string name="settings_whatsnew_entry_call_voice_detail_2">ለማቋረጥ እየተናገረ ሳለ ይናገሩ፣ ወይም ሥራው እንዴት እየሄደ እንደሆነ ይጠይቁ።</string>
+    <string name="settings_whatsnew_entry_call_voice_detail_3">ንግግሩን በቀጥታ በጽሑፍ ለማየት የጥሪውን አሞሌ ንካ።</string>
+    <string name="settings_whatsnew_entry_call_voice_detail_4">ከጥሪው ማሳወቂያ ድምፅ አጥፋ ወይም ጥሪውን ጨርስ፤ በተቆለፈው ማያ ገጽም ይሰራል።</string>
+    <string name="settings_whatsnew_entry_call_voice_detail_5">ወኪሉ እየሰራ ለመደወል «አቁም»ን ተጭነህ ያዝ።</string>
+    <string name="settings_whatsnew_entry_call_voice_detail_6">በቅንብሮች → ድምፅ ውስጥ ድምፅ ምረጥ።</string>
+    <string name="settings_whatsnew_entry_call_voice_example">ጥሪ ጀምርና «የስቀላ ማስተካከያዎች ክፍለ ጊዜዬን ክፈትና ሙከራዎቹን ፈትሽ» በል</string>
+
+    <!-- 2026-10-10-03-drawer-one-edge -->
+    <string name="settings_whatsnew_entry_drawer_one_edge_title">ይበልጥ የተስተካከለ የጎን ምናሌ</string>
+    <string name="settings_whatsnew_entry_drawer_one_edge_summary">ረድፎች ከአንድ ጠርዝ ይጀምራሉ፣ የሁኔታ ነጥቦች በየረድፉ መጨረሻ ይታያሉ፣ ፍለጋም ከላይ ባለ አዝራር ይከፈታል።</string>
+
+    <!-- 2026-10-11-01-paste-as-a-card -->
+    <string name="settings_whatsnew_entry_paste_as_a_card_title">ረጅም ጽሑፍ በካርድ</string>
+    <string name="settings_whatsnew_entry_paste_as_a_card_summary">ረጅም ጽሑፍ ስትለጥፍ፣ ከምስሎችህ አጠገብ «የተለጠፈ ጽሑፍ» ካርድ ይሆናል። ወኪሉም አሁንም ሙሉውን ያነባል።</string>
+    <string name="settings_whatsnew_entry_paste_as_a_card_detail_1">የተለጠፈውን ሙሉ ጽሑፍ ለማንበብ ካርዱን ንካ፤ «ኮፒ» እና «አጋራ»ም አሉበት።</string>
+    <string name="settings_whatsnew_entry_paste_as_a_card_detail_2">ረጅም መልእክቶች ወደ ጥቂት መስመሮች ይሰበሰባሉ፤ ለማስፋት «ተጨማሪ አሳይ»ን ንካ።</string>
+    <string name="settings_whatsnew_entry_paste_as_a_card_example">ረጅም መዝገበ ማስታወሻ ኮፒ አድርግ፣ በመልእክት ሳጥኑ ውስጥ ለጥፍና ካርዱን ንካ</string>
+
+    <!-- 2026-10-11-02-ride-out-drops -->
+    <string name="settings_whatsnew_entry_ride_out_drops_title">በደካማ ሲግናልም ይሰራል</string>
+    <string name="settings_whatsnew_entry_ride_out_drops_summary">ለጥቂት ሰከንዶች ሲግናል መጥፋቱ ከእንግዲህ ሥራ አያስተጓጉልም። መላክ፣ ክፍለ-ጊዜዎችና ጥሪዎች ግንኙነቱን ይጠብቁና ይቀጥላሉ።</string>
+    <string name="settings_whatsnew_entry_ride_out_drops_detail_1">«ላክ» ሁልጊዜ ዝግጁ ነው፤ መልእክቶችም በላክሃቸው ቅደም ተከተል ይላካሉ።</string>
+    <string name="settings_whatsnew_entry_ride_out_drops_detail_2">መላክ ያልተቻለ መልእክት «እንደገና ሞክር» ከሚል አማራጭ ጋር በቦታው ይቆያል። እንደገና መሞከርም ሁለት ጊዜ አይልከውም።</string>
+    <string name="settings_whatsnew_entry_ride_out_drops_detail_3">አገልጋይህ ከመስመር ውጭ ሲሆን፣ በጎን ምናሌው ያለው ስሙ ይደበዝዛል። «እንደገና ሞክር»ን ለማግኘት ንካው።</string>
+    <string name="settings_whatsnew_entry_ride_out_drops_example">ባቡርህ ወደ ዋሻ ሲገባ ክፍለ ጊዜ ክፈት</string>
+
+    <!-- 2026-10-11-03-new-session-recent-projects -->
+    <string name="settings_whatsnew_entry_new_session_recent_projects_title">በማንኛውም ፕሮጀክት ጀምር</string>
+    <string name="settings_whatsnew_entry_new_session_recent_projects_summary">«አዲስ ክፍለ ጊዜ» የቅርብ ጊዜ ፕሮጀክቶችህን ከመልእክት ሳጥኑ በላይ ያሳያል። በ«ሁሉም ፕሮጀክቶች» ደግሞ በኮምፒውተርህ ያለ ማንኛውንም አቃፊ መክፈት ትችላለህ።</string>
+    <string name="settings_whatsnew_entry_new_session_recent_projects_detail_1">የመረጥከው ፕሮጀክት ስትጽፍም ከመልእክት ሳጥኑ በላይ ይቆያል።</string>
+    <string name="settings_whatsnew_entry_new_session_recent_projects_detail_2">ከአዲስ ክፍለ ጊዜ የጀመርከው ጥሪ በመረጥከው ፕሮጀክት ውስጥ ይሰራል።</string>
+    <string name="settings_whatsnew_entry_new_session_recent_projects_example">«አዲስ ክፍለ ጊዜ»፣ ከዚያ «ሁሉም ፕሮጀክቶች»፣ ከዚያም «አቃፊን ምረጥ…» ንካ</string>
+
+    <!-- 2026-10-11-04-stop-runs-your-steer -->
+    <string name="settings_whatsnew_entry_stop_runs_your_steer_title">እየሰራ አቅጣጫ ስጥ</string>
+    <string name="settings_whatsnew_entry_stop_runs_your_steer_summary">ወኪሉ እየሰራ መልእክት ላክ። ረጅም ጊዜ የሚወስዱ ትዕዛዞችን መጀመሪያ ወደ ጀርባ አዛውሮ፣ በሚቀጥለው እርምጃው መልእክትህን ያነባል።</string>
+    <string name="settings_whatsnew_entry_stop_runs_your_steer_detail_1">ለአንድ መልእክት «አቅጣጫ ስጥ» ወይም «ወረፋ» ለመምረጥ «ላክ»ን ተጭነህ ያዝ።</string>
+    <string name="settings_whatsnew_entry_stop_runs_your_steer_detail_2">በመጠባበቅ ላይ ያለ መልእክት ወደ ወረፋ ለማዛወር ወይም ለመሰረዝ ተጭነህ ያዘው።</string>
+    <string name="settings_whatsnew_entry_stop_runs_your_steer_detail_3">«አቁም» ወዲያውኑ «በማቆም ላይ…» ይላል፣ የላክከው የአቅጣጫ መልእክትም ቀጥሎ ይሰራበታል።</string>
+    <string name="settings_whatsnew_entry_stop_runs_your_steer_example">ረጅም ጊዜ የሚወስድ ትዕዛዝ እየሰራ መልእክት ላክና ትዕዛዙ ወደ ጀርባ ሲዛወር ተመልከት</string>
+
+    <!-- 2026-10-12-01-browser-push-in -->
+    <string name="settings_whatsnew_entry_browser_push_in_title">በመተግበሪያው ውስጥ የአሳሽ ገጾች</string>
+    <string name="settings_whatsnew_entry_browser_push_in_summary">ሙከራዊው የመተግበሪያ ውስጥ አሳሽ ሲበራ፣ አገናኝ ገጹን ከክፍለ ጊዜው በላይ ይከፍታል። ለመመለስ ከጠርዙ ወደ ውስጥ አንሸራትት።</string>
+
+    <!-- 2026-10-12-02-answer-from-the-bar -->
+    <string name="settings_whatsnew_entry_answer_from_the_bar_title">ከመልእክት ሳጥኑ መልስ</string>
+    <string name="settings_whatsnew_entry_answer_from_the_bar_summary">ጥያቄዎችና የፍቃድ ጥያቄዎች ከመልእክት ሳጥኑ ተዘርግተው ይታያሉ። እዚያው አማራጭ ንካ፣ ወይም የራስህን መልስ ጻፍ ወይም በድምፅ ተናገር።</string>
+    <string name="settings_whatsnew_entry_answer_from_the_bar_detail_1">የፍቃድ ጥያቄዎች ከመፍቀድህ በፊት ትዕዛዙን ወይም አርትዖቱን ያሳያሉ።</string>
+    <string name="settings_whatsnew_entry_answer_from_the_bar_detail_2">«ክድ» የጻፍከውን በምትኩ እንዲደረግ እንደ መመሪያ ይወስደዋል፤ ወኪሉም ይቀጥላል።</string>
+    <string name="settings_whatsnew_entry_answer_from_the_bar_detail_3">ከመለስክ በኋላ ረቂቅህ ይመለሳል።</string>
+    <string name="settings_whatsnew_entry_answer_from_the_bar_example">ወኪሉ ጥያቄ ሲጠይቅ፣ የማይክሮፎኑን አዝራር ተጭነህ ይዘህ መልስህን ተናገር</string>
+
+    <!-- 2026-10-12-03-new-messages-divider -->
+    <string name="settings_whatsnew_entry_new_messages_divider_title">ካቆምክበት ቀጥል</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_summary">ወደ ክፍለ ጊዜ ስትመለስ፣ በሌለህበት የደረሱትን መልእክቶች ይዞ ከታች ይከፈታል። ብዙ ያላነበብከው ሲኖር ከ«አዲስ» መስመር እንዲከፈት፣ በቅንብሮች › ክፍለ-ጊዜዎች ውስጥ «የአዲስ መልእክቶች መለያ»ን አብራ።</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_detail_1">ልትከፍታቸው የምትችላቸው ክፍለ-ጊዜዎች የጎን ምናሌው ሲከፈት ይታደሳሉ፣ ስትነካቸውም ዝግጁ ይሆናሉ።</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_detail_2">ወደ ክፍለ ጊዜ ስትመለስ፣ እየታደሰም በጀርባ ያለውን ሥራና የአውድ መለኪያውን ያቆያል።</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_example">ረጅም ተግባር ጀምር፣ ወደ ሌላ ክፍለ ጊዜ ቀይርና ምላሽ ሲመጣ ተመለስ</string>
+
+    <!-- 2026-10-12-04-model-list-and-level-meter -->
+    <string name="settings_whatsnew_entry_model_list_and_level_meter_title">አዲስ የሞዴል መምረጫ</string>
+    <string name="settings_whatsnew_entry_model_list_and_level_meter_summary">ተወዳጆችህ ከላይ ከሚታዩበት የሞዴል ፓነል ሞዴልና የማሰብ ደረጃውን ምረጥ። ከመልእክት ሳጥኑ የሚዘረጋውን ዝርዝር ለመሞከር፣ በቅንብሮች → ሙከራዊ ውስጥ «አዲስ የሞዴል መምረጫ»ን አብራ።</string>
+    <string name="settings_whatsnew_entry_model_list_and_level_meter_detail_1">ሞዴሉ የማሰብ ደረጃዎች ሲኖሩት፣ በሞዴል ፓነሉ ያለውን «ማሰብ» ምናሌ ተጠቀም።</string>
+    <string name="settings_whatsnew_entry_model_list_and_level_meter_detail_2">ሞዴልን ወደ ተወዳጆች ለመጨመር አንሸራትተው።</string>
+    <string name="settings_whatsnew_entry_model_list_and_level_meter_detail_3">በክፍለ ጊዜው ያለ ስውር መስመር ሞዴል ወይም ደረጃ የቀየርክበትን ቦታ ያመለክታል።</string>
+    <string name="settings_whatsnew_entry_model_list_and_level_meter_example">በመልእክት ሳጥኑ ያለውን ሞዴል ንካና የማሰብ ደረጃ ምረጥ</string>
+
+    <!-- 2026-10-12-05-run-error-line -->
+    <string name="settings_whatsnew_entry_run_error_line_title">አፈጻጸም ሳይሳካ ሲቀር</string>
+    <string name="settings_whatsnew_entry_run_error_line_summary">አፈጻጸም ሳይጠናቀቅ ሲቆም፣ ምክንያቱን በቀላል ቃላት ይገልጻል። ለመቀጠልም አንድ መንገድ ያሳያል፦ «አርትዕ»፣ «የታመቀ»፣ «ሞዴል ቀይር» ወይም «እንደገና ሞክር»።</string>
+    <string name="settings_whatsnew_entry_run_error_line_detail_1">«አርትዕ» መልእክትህን ቀልብሶ፣ እንደገና እንድትጽፈው ወደ መልእክት ሳጥኑ ይመልሰዋል።</string>
+    <string name="settings_whatsnew_entry_run_error_line_detail_2">ሙሉውን ስህተት ለማየትና ኮፒ ለማድረግ መስመሩን ተጭነህ ያዝ።</string>
+    <string name="settings_whatsnew_entry_run_error_line_detail_3">ወኪሉ በራሱ እንደገና ሲሞክር፣ «በመስራት ላይ» እስከ ቀጣዩ ሙከራ የቀረውን ጊዜ ይቆጥራል።</string>
+    <string name="settings_whatsnew_entry_run_error_line_example">ምላሽ ሲታገድ፣ «አርትዕ»ን ንካ፣ የመልእክቱን አገላለጽ ቀይርና እንደገና ላክ</string>
+
+    <!-- 2026-10-12-06-transcript-keyboard-space -->
+    <string name="settings_whatsnew_entry_transcript_keyboard_space_title">የቁልፍ ሰሌዳው በአግባቡ ይዘጋል</string>
+    <string name="settings_whatsnew_entry_transcript_keyboard_space_summary">የቁልፍ ሰሌዳውን ጎትቶ መዝጋት ከእንግዲህ ከመጨረሻው መልእክት በታች ክፍተት አይተውም።</string>
+
+    <!-- 2026-10-12-07-share-sheet-sends -->
+    <string name="settings_whatsnew_entry_share_sheet_sends_title">ከማጋሪያ ፓነሉ ላክ</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">ማንኛውንም ነገር ወደ OpenCode አጋራ፣ ክፍለ ጊዜ ምረጥ፣ መልእክት ጨምርና መተግበሪያውን ሳትከፍት ላክ።</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">የቅርብ ጊዜ ክፍለ-ጊዜዎችህ በማጋሪያ ፓነሉ የላይኛው ረድፍ ላይ ይታያሉ።</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">የJSON ፋይሎችና ወደ ውጭ የተላኩ ይዘቶች ስማቸው ሳይቀየር እንደ ፋይል ይያያዛሉ።</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">«በOpenCode ቀጥል» ያጋሩትን በመልእክት ሳጥኑ ውስጥ አስቀምጦ ክፍለ ጊዜውን ይከፍታል።</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">መላክ ካልተቻለ፣ «በኋላ ላክ» በሚቀጥለው ጊዜ መተግበሪያውን ሲከፍቱ ይልከዋል።</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">የማያ ገጽ ፎቶ ለOpenCode ያጋሩ፣ ጥያቄ ይጻፉና «ላክ» የሚለውን ይንኩ</string>
+
+    <!-- 2026-10-12-09-drawer-keeps-keyboard -->
+    <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">የቁልፍ ሰሌዳው ከጎን ምናሌው ጋር ይንሸራተታል</string>
+    <string name="settings_whatsnew_entry_drawer_keeps_keyboard_summary">እየጻፉ የክፍለ ጊዜ ዝርዝሩን ሲከፍቱ፣ የመልእክት መጻፊያው ንቁ ሆኖ ይቆያል፤ የቁልፍ ሰሌዳውም ከክፍለ ጊዜው ጋር ወደ ጎን ይንሸራተታል።</string>
+
+    <!-- 2026-10-12-10-whats-new-page -->
+    <string name="settings_whatsnew_entry_whats_new_page_title">ቀለል ያለ «ምን አዲስ ነገር አለ»</string>
+    <string name="settings_whatsnew_entry_whats_new_page_summary">«ምን አዲስ ነገር አለ» እንደ ቅንብሮች በገጽ ይከፈታል። ለእያንዳንዱ ባህሪ የራሱ ገጽ አለው፣ ማስተካከያዎችም እዚህ ተሰብስበዋል።</string>
+
+    <!-- 2026-10-12-11-catch-up-returns-to-drawer -->
+    <string name="settings_whatsnew_entry_catch_up_returns_to_drawer_title">«ያመለጠዎትን ይዩ» ወደ ጎን ምናሌው ይመልሳል</string>
+    <string name="settings_whatsnew_entry_catch_up_returns_to_drawer_summary">ከ«ያመለጠዎትን ይዩ» ሲወጡ፣ ወደ ክፍለ ጊዜ ዝርዝሩ እንደተዉት ይመለሳሉ።</string>
+
+    <!-- 2026-10-12-12-transcript-day-stamps -->
+    <string name="settings_whatsnew_entry_transcript_day_stamps_title">በውይይት ጽሑፉ ውስጥ ቀናት</string>
+    <string name="settings_whatsnew_entry_transcript_day_stamps_summary">ከአንድ ቀን በላይ በሚቆይ ክፍለ ጊዜ፣ በእያንዳንዱ ቀን የመጀመሪያ መልእክት ላይ እንደ «ረቡዕ 8:24 AM» ያለ ቀን ይታያል። ከአንድ ሰዓት እረፍት በኋላ በተላከ መልእክት ላይም ሰዓቱ ይታያል።</string>
+    <string name="settings_whatsnew_entry_transcript_day_stamps_detail_1">ቀናት «ዛሬ»፣ «ትላንት» ወይም በዚህ ሳምንት ከሆነ በቀኑ ስም፣ ካልሆነ በቀን ቁጥር ይታያሉ።</string>
+    <string name="settings_whatsnew_entry_transcript_day_stamps_detail_2">አቅጣጫ የሚሰጡና ወረፋ ላይ ያሉ መልእክቶች በመጠባበቅ ላይ እያሉ የጊዜ ምልክት አይኖራቸውም።</string>
+    <string name="settings_whatsnew_entry_transcript_day_stamps_example">በዚህ ሳምንት ቀደም ብለው የጀመሩትን ክፍለ ጊዜ ይክፈቱና ወደ ላይ ያንሸራትቱ</string>
+
+    <!-- 2026-10-12-13-rich-link-previews -->
+    <string name="settings_whatsnew_entry_rich_link_previews_title">የአገናኝ ቅድመ እይታዎች</string>
+    <string name="settings_whatsnew_entry_rich_link_previews_summary">ከምላሽ በታች ያሉ አገናኞች እያንዳንዳቸው በአንድ መስመር ምን እንደሆኑ ያሳያሉ፤ ርዕስና ሁኔታ ያለው የማዋሃድ ጥያቄ ወይም ጉዳይ፣ ኮሚት፣ ቪዲዮ ወይም ገጽ።</string>
+    <string name="settings_whatsnew_entry_rich_link_previews_detail_1">የGitHub የማዋሃድ ጥያቄዎች፣ ጉዳዮች፣ ኮሚቶችና ማከማቻዎች ርዕሳቸውን ያሳያሉ፤ «ክፍት»፣ «ተዋህዷል» ወይም «ተዘግቷል» ደግሞ በቀለም ይታያል።</string>
+    <string name="settings_whatsnew_entry_rich_link_previews_detail_2">የX ልጥፎች ማን እንደለጠፈና ምን እንዳለ ያሳያሉ፤ የYouTube አገናኞች ርዕሳቸውን፣ ሌሎች ገጾች ደግሞ ከአገናኙ የተወሰደ ስም ያሳያሉ።</string>
+    <string name="settings_whatsnew_entry_rich_link_previews_detail_3">ሶስት አገናኞች ይታያሉ፤ የቀሩትን ለማየት ከ«ኮፒ» አጠገብ «ተጨማሪ» የሚለውን ይንኩ፣ ለመሰብሰብም እንደገና ይንኩት።</string>
+    <string name="settings_whatsnew_entry_rich_link_previews_detail_4">ትልቅ ቅድመ እይታ፣ «መገልበጥ አገናኝ» እና «አጋራ» ለማየት አገናኙን ተጭነው ይቆዩ።</string>
+    <string name="settings_whatsnew_entry_rich_link_previews_example">በዚህ ሳምንት በአንድ ማከማቻ ውስጥ ምን እንደተቀየረ ወኪሉን ይጠይቁ</string>
+    <string name="settings_whatsnew_entry_rich_link_previews_prompt">በምጠቀምበት የGitHub ማከማቻ ውስጥ በዚህ ሳምንት ምን ተቀየረ? አገናኞችን አካትት።</string>
+
+    <!-- 2026-10-13-01-rolling-numbers -->
+    <string name="settings_whatsnew_entry_rolling_numbers_title">የሚንከባለሉ ቁጥሮች</string>
+    <string name="settings_whatsnew_entry_rolling_numbers_summary">በጀርባ ሥራ ማሳያው፣ በክፍለ ጊዜ ፓነሉ፣ በ«N ተጠቅሟል» ረድፎችና በ«ያመለጠዎትን ይዩ» ያሉ ቀጥታ ቆጣሪዎች በእያንዳንዱ አሃዝ እየተንከባለሉ ይቀየራሉ።</string>
+
+    <!-- 2026-10-13-02-grouped-steering -->
+    <string name="settings_whatsnew_entry_grouped_steering_title">የተሰባሰቡ መልእክቶች</string>
+    <string name="settings_whatsnew_entry_grouped_steering_summary">በተከታታይ የሚልኳቸው መልእክቶች በአንድ ስብስብ ይታያሉ፤ ወኪሉን የሚጠብቁ የአቅጣጫ መስጫ መልእክቶችም አንድ «አቅጣጫ መስጠት» መለያ ይጋራሉ።</string>
+    <string name="settings_whatsnew_entry_grouped_steering_detail_1">ተከታታይ የመልእክት ሳጥኖች ተቀራርበው ይታያሉ፣ በሚገናኙበትም ጠርዞቻቸው ይጣመራሉ።</string>
+    <string name="settings_whatsnew_entry_grouped_steering_detail_2">ፎቶዎችና ፋይሎች በስብስቡ ውስጥ የራሳቸውን ክብ ቅርጽ ይይዛሉ።</string>
+    <string name="settings_whatsnew_entry_grouped_steering_detail_3">ወኪሉ እያንዳንዱን መልእክት ሲወስድ፣ መልእክቱ በአንድ እንቅስቃሴ ወደ ላይ ወደ ቦታው ይሄዳል።</string>
+    <string name="settings_whatsnew_entry_grouped_steering_example">ወኪሉ እየሠራ ሳለ፣ አንዱ ፎቶ ያለው ሶስት መልእክቶችን በፍጥነት ይላኩ</string>
+
+    <!-- 2026-10-13-03-inline-tool-rows -->
+    <string name="settings_whatsnew_entry_inline_tool_rows_title">ቀለል ያሉ የመሳሪያና የጥያቄ ረድፎች</string>
+    <string name="settings_whatsnew_entry_inline_tool_rows_summary">የመሳሪያ ቡድኖችና የተመለሱ ጥያቄዎች እንደ ኮድ ሙሉ ስፋት ባለው ማሳያ ይከፈታሉ፤ ተከታታይ ንባቦችም በአንድ ረድፍ ይጣመራሉ።</string>
+    <string name="settings_whatsnew_entry_inline_tool_rows_detail_1">የተሰበሰቡ ቡድኖች «N መሳሪያዎችን ተጠቅሟል» ይላሉ፣ ያልተሳኩ የመሳሪያ ጥሪዎችንም በቀይ ያመለክታሉ።</string>
+    <string name="settings_whatsnew_entry_inline_tool_rows_detail_2">የ«አስፈጽም» ረድፎች ስክሪፕታቸው የጠራቸውን መሳሪያዎች፣ የ«ክህሎት» ረድፎች ደግሞ ክህሎቱን ይሰይማሉ።</string>
+    <string name="settings_whatsnew_entry_inline_tool_rows_detail_3">የተመለሱ ጥያቄዎች ፕሮምፕቱንና ሁሉንም የቀረቡ አማራጮች ያሳያሉ፣ ምርጫዎም ምልክት ይደረግበታል።</string>
+    <string name="settings_whatsnew_entry_inline_tool_rows_example">በክፍለ ጊዜ ውስጥ «N መሳሪያዎችን ተጠቅሟል» የሚለውን ረድፍ ነክተው ማሳያውን ይክፈቱ</string>
+
+    <!-- 2026-10-13-04-mac-motion-playgrounds -->
+    <string name="settings_whatsnew_entry_mac_motion_playgrounds_title">በMac ላይ የሙከራ ቦታ መቆጣጠሪያዎች</string>
+    <string name="settings_whatsnew_entry_mac_motion_playgrounds_summary">የገንቢ ሁነታ ሲበራ፣ የማስተካከያ መሳሪያውን ከMacዎ ጋር በማጣመር የሙከራ ቦታ እንቅስቃሴዎችን በዝግታ ደግመው ያጫውቱና የተቀረጹ ፍሬሞችን ይመርምሩ።</string>
+    <string name="settings_whatsnew_entry_mac_motion_playgrounds_detail_1">የMac መቆጣጠሪያ ገጽ የሙከራ ቦታ ምርጫ፣ ቅድመ ቅንብሮችና የድጋሚ ማጫወቻ መቆጣጠሪያዎች አሉት፤ ስልኩ የሙከራ ቦታውን ብቻ ያሳያል።</string>
+    <string name="settings_whatsnew_entry_mac_motion_playgrounds_detail_2">ትናንሽ ካርዶች በማያ ገጹ ላይ ያሉትን መቆጣጠሪያዎች ያሳያሉ። ለእንቅስቃሴና ክፍተት ስም ያላቸው ቅድመ ቅንብሮች፣ የመጀመሪያውን ገጽታ ለመመለስም «መነሻ» አለ፤ እያንዳንዱ ቅድመ ቅንብር እሴቶቹን በአንድ ጊዜ ይተገብራል።</string>
+    <string name="settings_whatsnew_entry_mac_motion_playgrounds_detail_3">Mac ሲገናኝ ተንሳፋፊው የማስተካከያ ፓነል ይደበቃል፤ በማስተካከያ የእጅ እንቅስቃሴ መልሰው ያሳዩት፣ ለመውጣትም «ከሙከራ ቦታ ውጣ» ይምረጡ።</string>
+    <string name="settings_whatsnew_entry_mac_motion_playgrounds_detail_4">አስቀድመው የተዘጋጁ ሁኔታዎች በተለያዩ የመተግበሪያ ግንባታዎች መካከል እንቅስቃሴን ለማነጻጸር ተመሳሳዩን የናሙና ክፍለ ጊዜ ደግመው ያጫውታሉ።</string>
+    <string name="settings_whatsnew_entry_mac_motion_playgrounds_detail_5">ድጋሚ ማጫወቶች ከአዲስ ይጀምራሉ፣ የአቅጣጫ መስጫና ወረፋ ላይ ያሉ መልእክቶቻቸውንም እንዲጠብቁ ከመተው ይልቅ ያደርሳሉ።</string>
+    <string name="settings_whatsnew_entry_mac_motion_playgrounds_detail_6">የMac ግምገማ ማጫወቻ የተቀረጹ ቅርጾችንና አቀማመጦችን ደረጃ በደረጃ ለማየት፣ ፍሬም ምልክት ለማድረግና ስለ እንቅስቃሴው አስተያየት ለመላክ ያስችላል።</string>
+    <string name="settings_whatsnew_entry_mac_motion_playgrounds_example">ቅንብሮች → ገንቢ ይክፈቱ፣ ከMac ማስተካከያ ገጽ ጋር ያጣምሩ፣ ከዚያ የውይይት ጽሑፍ → ምላሽ ማፍሰስ በ0.25× ይሞክሩ</string>
+
+    <!-- 2026-10-13-05-catch-up-flicks -->
+    <string name="settings_whatsnew_entry_catch_up_flicks_title">በ«ያመለጠዎትን ይዩ» ቀላል ማንሸራተት</string>
+    <string name="settings_whatsnew_entry_catch_up_flicks_summary">በ«ያመለጠዎትን ይዩ» ውስጥ ፈጣን ወይም አጭር ማንሸራተት ካርዱን ወደ ኋላ ከመመለስ ይልቅ ያሳልፈዋል።</string>
+
+    <!-- 2026-10-14-01-settings-grouped-by-purpose -->
+    <string name="settings_whatsnew_entry_settings_grouped_by_purpose_title">ግልጽ የሆኑ ቅንብሮች</string>
+    <string name="settings_whatsnew_entry_settings_grouped_by_purpose_summary">ሙከራዊ ባህሪያትንና የገንቢ መሳሪያዎችን በቅንብሮች → ሙከራዊ፣ የመተግበሪያ ማሳወቂያዎችን በማሳወቂያዎች፣ የጥሪ ታሪክንም በድምፅ ውስጥ ያግኙ።</string>
+
+    <!-- 2026-10-14-02-send-ats-recovery -->
+    <string name="settings_whatsnew_entry_send_ats_recovery_title">አስተማማኝ መላክ</string>
+    <string name="settings_whatsnew_entry_send_ats_recovery_summary">iOS ቀድሞ እየሠራ ያለን የአገልጋይ ግንኙነት ለአጭር ጊዜ ካልተቀበለ፣ መልእክቶች በራስ ሰር እንደገና ይላካሉ።</string>
+
+    <!-- 2026-10-14-03-keyboard-menus-and-header -->
+    <string name="settings_whatsnew_entry_keyboard_menus_and_header_title">የተረጋጉ የቁልፍ ሰሌዳና ምናሌዎች</string>
+    <string name="settings_whatsnew_entry_keyboard_menus_and_header_summary">እየጻፉ + ይንኩ፤ የቁልፍ ሰሌዳው ሳይወርድ ወይም መቆጣጠሪያዎቹ ሳይንቀሳቀሱ አባሪዎች ይከፈታሉ። የቁልፍ ሰሌዳው ሲንቀሳቀስም የራስጌው ማደብዘዣ በቦታው ይቆያል።</string>
+
+    <!-- 2026-10-14-04-open-links-in-apps -->
+    <string name="settings_whatsnew_entry_open_links_in_apps_title">አገናኞች በመተግበሪያቸው ይከፈታሉ</string>
+    <string name="settings_whatsnew_entry_open_links_in_apps_summary">አገናኝ እንደ GitHub ወይም YouTube ባለው ተዛማጅ መተግበሪያ ይከፈታል፤ ሙከራዊው የመተግበሪያ ውስጥ አሳሽ ሲበራ፣ አገናኙን ተጭነው ይቆዩና «በመተግበሪያ አሳሽ ክፈት» ይምረጡ።</string>
+
+    <!-- 2026-10-14-05-session-list-quiet-hierarchy -->
+    <string name="settings_whatsnew_entry_session_list_quiet_hierarchy_title">ለማየት ቀላል የክፍለ ጊዜ ዝርዝር</string>
+    <string name="settings_whatsnew_entry_session_list_quiet_hierarchy_summary">የተሰኩ እና የቅርብ ጊዜ ርዕሶች በትንሽ ግራጫ ጽሑፍ ይታያሉ፤ ያልተነበቡና በመጠባበቅ ላይ ያሉ ክፍለ-ጊዜዎች በመጠኑ ጎልተው፣ የተነበቡት ደግሞ ትንሽ ደብዝዘው ይታያሉ።</string>
+
+    <!-- 2026-10-14-06-queued-messages-fitted-sheet -->
+    <string name="settings_whatsnew_entry_queued_messages_fitted_sheet_title">የተስተካከሉ የወረፋ መልእክቶች</string>
+    <string name="settings_whatsnew_entry_queued_messages_fitted_sheet_summary">የወረፋ መልእክቶች መስኮት ቁመት ከወረፋው ጋር ይመጣጠናል። ረድፎቹ ቁጥር አላቸው፤ መልእክትን አሁን ለመላክ ወይም ለመሰረዝም ቀላል አዝራሮች አሉ።</string>
+
+    <!-- 2026-10-14-07-control-center-sessions -->
+    <string name="settings_whatsnew_entry_control_center_sessions_title">የክፍለ ጊዜ አቋራጮች</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_summary">በአንድ ንክኪ ክፍለ ጊዜ ለመክፈት ወይም በውስጡ ጥሪ ለመጀመር በፈጣን ቅንብሮች ውስጥ አቋራጭ ያክሉ።</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_detail_1">አዲሱ «ክፍለ ጊዜ ክፈት» አቋራጭ የመረጡትን ክፍለ ጊዜ ይከፍታል።</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_detail_2">«ጥሪ ጀምር» በመረጡት ወይም በአዲስ ክፍለ ጊዜ ጥሪ ሊጀምር ይችላል። ካልቀየሩት፣ ለመጨረሻ ጊዜ ባዩት ክፍለ ጊዜ ይደውላል።</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_detail_3">ከተሰኩና ከቅርብ ጊዜ ክፍለ-ጊዜዎችዎ ይምረጡ፤ አቋራጩ የክፍለ ጊዜውን ወቅታዊ ርዕስ ያሳያል።</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_detail_4">አቋራጮቹ መተግበሪያውን ብቻ ይከፍታሉ፤ እስኪናገሩ ወይም እስኪጽፉ ድረስ ምንም አይላክም።</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">ፈጣን ቅንብሮችን ይክፈቱ፣ «አርትዕ» ይንኩና የOpenCode «ክፍለ ጊዜ ክፈት» አቋራጭን ወደሚፈልጉት ቦታ ይጎትቱ</string>
+
+    <!-- 2026-10-15-01-settings-keyboard-down -->
+    <string name="settings_whatsnew_entry_settings_keyboard_down_title">ቅንብሮችን የማይሸፍን ቁልፍ ሰሌዳ</string>
+    <string name="settings_whatsnew_entry_settings_keyboard_down_summary">እየጻፉ ሳሉ ከጎን ምናሌው ቅንብሮችን ሲከፍቱ፣ ቁልፍ ሰሌዳው ቅንብሮችን ከመሸፈን ይልቅ ይዘጋል።</string>
+
+    <!-- 2026-10-15-02-session-list-sidebar-grey -->
+    <string name="settings_whatsnew_entry_session_list_sidebar_grey_title">ሰፋ ያለ የክፍለ ጊዜ ዝርዝር</string>
+    <string name="settings_whatsnew_entry_session_list_sidebar_grey_summary">የክፍለ ጊዜ ዝርዝሩ ርዕስ ተልቋል። የተሰኩ እና የቅርብ ጊዜ ግራጫ ርዕሶችም ተልቀው ከላያቸው ተጨማሪ ክፍተት አላቸው፤ ለማየት የጎን ምናሌውን ይክፈቱ።</string>
+
+    <!-- 2026-10-15-03-voice-varied-acknowledgements -->
+    <string name="settings_whatsnew_entry_voice_varied_acknowledgements_title">በጥሪዎች ያነሰ «እያየሁ ነው»</string>
+    <string name="settings_whatsnew_entry_voice_varied_acknowledgements_summary">በጥሪ ወቅት ድምፁ ለሁሉም ጥያቄ «እያየሁ ነው» ከማለት ይልቅ ከተናገሩት ጋር የሚስማማ ምላሽ ይሰጣል። መናገርዎን ሲቀጥሉም ጥያቄው ሁለት ጊዜ አይላክም።</string>
+
+    <!-- 2026-10-15-04-smoother-streaming -->
+    <string name="settings_whatsnew_entry_smoother_streaming_title">በሂደት የሚታዩ ለስላሳ ምላሾች</string>
+    <string name="settings_whatsnew_entry_smoother_streaming_summary">በሂደት የሚመጣ ምላሽ አዲሱ መስመር ሳይደበዝዝ ወይም ሳይብለጨለጭ ቀስ ብሎ ይታያል። ረድፎች ከጽሑፋቸው በላይ ተዘርግተው አይመለሱም፤ ዝርዝሮችና ርዕሶችም በብቸኛ ሰረዝ ወይም # ከመጀመር ይልቅ በትክክለኛ ቅርጻቸው ይታያሉ።</string>
+
+    <!-- 2026-10-15-05-model-list-sheet -->
+    <string name="settings_whatsnew_entry_model_list_sheet_title">የሞዴሎች ዝርዝር በተንሸራታች መስኮት</string>
+    <string name="settings_whatsnew_entry_model_list_sheet_summary">የአዲሱ ሞዴል መምረጫ ሙከራ ሲበራ፣ ቁልፍ ሰሌዳው ይዘጋና የመልእክት መጻፊያው በቦታው ወደ ሞዴሎች መስኮት ይዘረጋል። ምንም ያህል ፈጥነው ቢከፍቱትና ቢዘጉት በቀስታ ይመለሳል።</string>
+
+    <!-- 2026-10-15-06-queued-pill-whole-title -->
+    <string name="settings_whatsnew_entry_queued_pill_whole_title_title">ሙሉ የወረፋ ቆጠራ</string>
+    <string name="settings_whatsnew_entry_queued_pill_whole_title_summary">ከመልእክት መጻፊያው በላይ ያለው የወረፋ መለያ «2 ወረፋ…» ብሎ ከመቆረጥ ይልቅ «2 ወረፋ ላይ» ብሎ ሙሉ ያሳያል። በሌሎች ቦታዎች የሚንቀሳቀሱ ቆጠራዎችም ሁሉንም ቁምፊዎች ያሳያሉ።</string>
+
+    <!-- 2026-10-16-01-plus-menu-photo-sheet -->
+    <string name="settings_whatsnew_entry_plus_menu_photo_sheet_title">በቁልፍ ሰሌዳው ቦታ ፎቶዎች</string>
+    <string name="settings_whatsnew_entry_plus_menu_photo_sheet_summary">የአዲሱ የ+ ምናሌ ሙከራ ሲበራ፣ «ፎቶዎች» የ+ ምናሌውን በቁልፍ ሰሌዳው ቦታ ወደ ፎቶዎችዎ መስኮት ይዘረጋዋል። +ን ተጭነው ሲቆዩ አዲሶቹ ፎቶዎችዎ ይታያሉ፤ ለማከል ወደ አንዱ ያንሸራትቱና ይልቀቁ።</string>
+
+    <!-- 2026-10-16-02-composer-large-text-targets -->
+    <string name="settings_whatsnew_entry_composer_large_text_targets_title">ቀላል የመጻፊያ ንክኪዎች</string>
+    <string name="settings_whatsnew_entry_composer_large_text_targets_summary">ጽሑፉን ሲያተልቁ የመልእክት መጻፊያውን አዝራሮች መንካት ቀላል ሆኗል።</string>
+
+    <!-- 2026-10-16-03-project-pick-haptic -->
+    <string name="settings_whatsnew_entry_project_pick_haptic_title">ለአዲስ ፕሮጀክት ቀላል ንዝረት</string>
+    <string name="settings_whatsnew_entry_project_pick_haptic_summary">ለአዲስ ክፍለ ጊዜ ከመልእክት መጻፊያው በላይ ወይም በሁሉም ፕሮጀክቶች ውስጥ ሌላ ፕሮጀክት ሲመርጡ ቀላል ንዝረት ይሰማዎታል።</string>
+
+    <!-- 2026-10-16-04-fork-opens-copy -->
+    <string name="settings_whatsnew_entry_fork_opens_copy_title">ቅርንጫፍ መፍጠር ቅጂውን ይከፍታል</string>
+    <string name="settings_whatsnew_entry_fork_opens_copy_summary">በክፍለ ጊዜ ዝርዝሮች ውስጥ «ቅርንጫፍ ፍጠር» እንደገና ቅጂውን ይከፍታል።</string>
+
+    <!-- 2026-10-16-05-transcript-row-targets -->
+    <string name="settings_whatsnew_entry_transcript_row_targets_title">ቀላል ንክኪዎች</string>
+    <string name="settings_whatsnew_entry_transcript_row_targets_summary">የክፍለ ጊዜ መስኮቱን ርዕስ መንካት ቀላል ሆኗል። በድምፅ ሲያስጽፉ የተደበቁ የመጻፊያ አዝራሮችን VoiceOver እና Voice Control ከእንግዲህ አያገኙም።</string>
+
+    <!-- 2026-10-16-06-image-previews -->
+    <string name="settings_whatsnew_entry_image_previews_title">የምስል ቅድመ እይታዎች</string>
+    <string name="settings_whatsnew_entry_image_previews_summary">ወኪሉ የሚጠቅሳቸው ምስሎች በተደራጁ ሳጥኖች ውስጥ እንደ ቅድመ እይታ ይታያሉ፤ የጎደሉ ፋይሎችም እንደሌሉ ይገለጻል።</string>
+    <string name="settings_whatsnew_entry_image_previews_detail_1">ቅድመ እይታዎች ከሚጠቅሳቸው አንቀጽ በታች ይታያሉ።</string>
+    <string name="settings_whatsnew_entry_image_previews_detail_2">ምስልን በሙሉ ማያ ገጽ ለመክፈት ይንኩት፤ በምላሹ ያሉትን ምስሎች ለማየት ያንሸራትቱ።</string>
+    <string name="settings_whatsnew_entry_image_previews_detail_3">ከክፍለ ጊዜው አቃፊ ውጭ ያሉ ምስሎች እስኪነኳቸው ድረስ አይጫኑም።</string>
+    <string name="settings_whatsnew_entry_image_previews_example">ወኪሉን ከፕሮጀክትዎ የማያ ገጽ ፎቶዎችን እንዲያሳይ ይጠይቁት።</string>
+    <string name="settings_whatsnew_entry_image_previews_prompt">በዚህ ፕሮጀክት ያሉትን የማያ ገጽ ፎቶዎች አሳየኝ።</string>
+
+    <!-- 2026-10-16-07-connection-error-details -->
+    <string name="settings_whatsnew_entry_connection_error_details_title">የግንኙነት ስህተቶች መንስኤውን ያሳያሉ</string>
+    <string name="settings_whatsnew_entry_connection_error_details_summary">የግንኙነት ስህተቶች የስህተት ኮዱን፣ የተሞከረውን አድራሻና የDNS ውጤትን ያሳያሉ። የtailnet ስም ከTailscale ውጭ ወዳለ አድራሻ ሲያመራም እገዛ ይሰጣሉ።</string>
+
+    <!-- 2026-10-16-08-outage-reconnect-delay -->
+    <string name="settings_whatsnew_entry_outage_reconnect_delay_title">ፈጣን ዳግም ግንኙነት</string>
+    <string name="settings_whatsnew_entry_outage_reconnect_delay_summary">አገልጋዩ ከተቋረጠ በኋላ ሲመለስ፣ ክፍለ-ጊዜዎች ያመለጣቸውን በፍጥነት ያዘምናሉ።</string>
+
+    <!-- 2026-10-17-01-every-running-subagent -->
+    <string name="settings_whatsnew_entry_every_running_subagent_title">ሁሉም እየሠሩ ያሉ ንዑስ ወኪሎች</string>
+    <string name="settings_whatsnew_entry_every_running_subagent_summary">ከመልእክት መጻፊያው በላይ ያለው የንዑስ ወኪሎች ቆጠራ፣ እንደ TUI፣ በሌሎች ንዑስ ወኪሎች ሥር ያሉትንና ከ100 በላይ ንዑስ ወኪሎች ባሏቸው ክፍለ-ጊዜዎች ያሉትንም ያካትታል።</string>
+
+    <!-- 2026-10-17-02-session-view-refined-standard -->
+    <string name="settings_whatsnew_entry_session_view_refined_standard_title">ግልጽ የምላሽ ጽሑፍ ቅርጽ</string>
+    <string name="settings_whatsnew_entry_session_view_refined_standard_summary">የደረጃ 3 ርዕሶች ከደማቅ ጽሑፍ ይልቅ ጎልተው ይታያሉ። ደማቁ እንዲለይ መደበኛው ጽሑፍ ትንሽ ይደበዝዛል፤ አንቀጾችና የኮድ ክፍሎችም ተጨማሪ ክፍተት አላቸው።</string>
+
+    <!-- 2026-10-17-03-bottom-follow-on-load -->
+    <string name="settings_whatsnew_entry_bottom_follow_on_load_title">ከታች መቆየት</string>
+    <string name="settings_whatsnew_entry_bottom_follow_on_load_summary">የዘገየ ይዘት ሲጫን የክፍለ-ጊዜዎች እይታ ከታች ይቆያል።</string>
+
+    <!-- 2026-10-17-04-drafts-stay-put -->
+    <string name="settings_whatsnew_entry_drafts_stay_put_title">ረቂቆች ይቀመጣሉ</string>
+    <string name="settings_whatsnew_entry_drafts_stay_put_summary">መተግበሪያው ከበስተጀርባ ቢዘጋም፣ ረቂቆች፣ የተያያዙ ፎቶዎችና አካባቢዎች፣ እንዲሁም ለመላክ የሚጠብቁ መልእክቶች ተቀምጠው ይቆያሉ።</string>
+
+    <!-- 2026-10-18-01-themes -->
+    <string name="settings_whatsnew_entry_themes_title">ገጽታዎች</string>
+    <string name="settings_whatsnew_entry_themes_summary">እያሰሱ ቅድመ እይታውን በቀጥታ በማየት፣ ለክፍለ-ጊዜዎችዎ እንደ Tokyo Night፣ Catppuccin፣ Dracula፣ Rosé Pine ወይም GitHub ያለ ገጽታ ይምረጡ።</string>
+    <string name="settings_whatsnew_entry_themes_detail_1">ገጽታዎች ለውይይቱ ጽሑፍ፣ ለመልእክቶችዎ፣ ለኮድ፣ ለአገባብ፣ ለልዩነቶችና ለአገናኞች ቀለም ይሰጣሉ።</string>
+    <string name="settings_whatsnew_entry_themes_detail_2">በመልክ ውስጥ ያለው ሁነታ ብርሃን፣ ጨለማ ወይም ስርዓት እንዲሆን ያዘጋጃል።</string>
+    <string name="settings_whatsnew_entry_themes_detail_3">መቆጣጠሪያዎች በሁሉም ገጽታዎች የመጀመሪያውን የLiquid Glass መልክ ይጠብቃሉ።</string>
+    <string name="settings_whatsnew_entry_themes_example">ቅንብሮች → መልክ → ገጽታ ይክፈቱና Tokyo Night ይሞክሩ።</string>
+
+    <!-- 2026-10-18-02-return-key-sends -->
+    <string name="settings_whatsnew_entry_return_key_sends_title">የReturn ቁልፍ ቅንብር</string>
+    <string name="settings_whatsnew_entry_return_key_sends_summary">Return አዲስ መስመር እንዲጨምር ሲፈልጉ፣ በቅንብሮች ውስጥ «የReturn ቁልፍ ይልካል»ን ያጥፉ። ወይም በውጫዊ ቁልፍ ሰሌዳ Command-Return እና Shift-Return ይጠቀሙ።</string>
+
+    <!-- 2026-10-18-03-quote-replies -->
+    <string name="settings_whatsnew_entry_quote_replies_title">ምላሾችን ጥቀስ</string>
+    <string name="settings_whatsnew_entry_quote_replies_summary">በረዳቱ ምላሽ ውስጥ ጽሑፍ ይምረጡና በጥቅስ ካርድ ወደ መልእክትዎ ለማከል «ጥቀስ» የሚለውን ይንኩ።</string>
+
+    <!-- 2026-10-18-04-launch-bloom -->
+    <string name="settings_whatsnew_entry_launch_bloom_title">ሲከፈት የሚዘረጋ እይታ</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">መተግበሪያው ከተዘጋ በኋላ ሲከፈት፣ የOpenCode ምልክት ወደ ውስጥ ተሰብስቦ ወደ ክፍለ ጊዜህ ይዘረጋል።</string>
+
+    <!-- 2026-10-18-05-drag-to-pin -->
+    <string name="settings_whatsnew_entry_drag_to_pin_title">ክፍለ ጊዜን ጎትተህ ሰካ</string>
+    <string name="settings_whatsnew_entry_drag_to_pin_summary">ማንኛውንም ክፍለ ጊዜ ተጭነህ ወደ ላይ፣ ወደ «የተሰኩ» ጎትተህ በዚያ ቦታ ሰካ። ከተሰኩት ለማስወገድ ወደ ታች፣ ወደ «የቅርብ ጊዜ» ጎትት።</string>
+
+    <!-- 2026-10-19-01-call-tray-colour-blend -->
+    <string name="settings_whatsnew_entry_call_tray_colour_blend_title">ለስላሳ የጥሪ አዝራር ሽግግር</string>
+    <string name="settings_whatsnew_entry_call_tray_colour_blend_summary">የጥሪ መደርደሪያ ሙከራው ሲበራ፣ ጥሪ ሲጀምር የጥሪ አዝራሩ በቀጥታ ወደ ቀይ «ጨርስ» አዝራር ይለወጣል። ጥሪውን ስትዘጋም በጀርባው ቀለም ሳይብለጨለጭ ወደ ቀድሞው ይመለሳል።</string>
+
+    <!-- 2026-10-19-02-optical-insets -->
+    <string name="settings_whatsnew_entry_optical_insets_title">እኩል የተሰለፉ መቆጣጠሪያዎች</string>
+    <string name="settings_whatsnew_entry_optical_insets_summary">የመልዕክት መጻፊያው + እና ማይክ፣ የጀርባ ሥራና የወረፋ ምልክቶች፣ እንዲሁም በጎን ምናሌው ያለው የ«አዲስ ክፍለ ጊዜ» ምልክት አሁን በብርጭቆ ቅርጻቸው ክብ ጫፎች መሃል ይታያሉ። የሼል ምልክትም እንደ ንዑስ ወኪሉ ክብ ሆኗል፤ ብልጭ ድርግም የሚል ጠቋሚ የለውም። ሁለቱም ሲሠሩ ጎን ለጎን ይታያሉ።</string>
+
+    <!-- 2026-10-19-03-smart-dictation-audio -->
+    <string name="settings_whatsnew_entry_smart_dictation_audio_title">ከሙዚቃ ጋር በቀላሉ ተናግረህ ጻፍ</string>
+    <string name="settings_whatsnew_entry_smart_dictation_audio_summary">ሙዚቃ እየተጫወተ ተናግረህ ስትጽፍ፣ በAirPods ላይ ሙዚቃው በስቴሪዮ ይቀጥላል፤ ከአንድ ደቂቃ በኋላም አይቋረጥም። ስልክህን ብቻ ስትጠቀም ደግሞ ወደ ጆሮ ማዳመጫው ሳይቀየር በድምፅ ማጉያው ይቀጥላል።</string>
+
+    <!-- 2026-10-19-04-interrupted-hand -->
+    <string name="settings_whatsnew_entry_interrupted_hand_title">ለተቋረጠ ሥራ የእጅ ምልክት</string>
+    <string name="settings_whatsnew_entry_interrupted_hand_summary">የተቋረጠ ሥራና ሼል አሁን የተነሳ እጅ ምልክት ያሳያሉ። ያቆምከው ሼልም «የቆመ» ከማለት ይልቅ «የተቋረጠ» ይላል።</string>
+
+    <!-- 2026-10-19-05-autocomplete-fast-scroll -->
+    <string name="settings_whatsnew_entry_autocomplete_fast_scroll_title">ፈጣን ራስ-ሰር ማሟያ</string>
+    <string name="settings_whatsnew_entry_autocomplete_fast_scroll_summary">የመልዕክት መጻፊያ ራስ-ሰር ማሟያ ሙከራው ሲበራ፣ ሃሳቦች ከአጻጻፍህ ጋር እኩል ይዘምናሉ። ዝርዝሩን መጎተትም ረድፍ ሳይመርጥ ያሸብልለዋል።</string>
+
+    <!-- 2026-10-19-06-experimental-groups -->
+    <string name="settings_whatsnew_entry_experimental_groups_title">በቡድን የተደራጁ ሙከራዎች</string>
+    <string name="settings_whatsnew_entry_experimental_groups_summary">በቅንብሮች → ሙከራዊ ያሉ ሙከራዎች በቡድን ተደራጅተዋል። ጥሪዎችም አንድ የጥሪ ቅጥ ምርጫ አላቸው።</string>
+
+    <!-- 2026-10-19-07-model-picker-standard-sheet -->
+    <string name="settings_whatsnew_entry_model_picker_standard_sheet_title">የሞዴል መምረጫ በመደበኛ ፓነል</string>
+    <string name="settings_whatsnew_entry_model_picker_standard_sheet_summary">አዲሱ የሞዴል መምረጫ ሙከራ ሲበራ፣ በመልእክት ሳጥኑ ያለው ሞዴል መደበኛ ፓነል ይከፍታል። እያንዳንዱ ሞዴል የራሱ የማሰብ ደረጃ ምናሌ አለው። የቀድሞው መምረጫ አሁን በቅንብሮች › ሙከራዊ ውስጥ «ብጁ የሞዴል መምረጫ» ይባላል።</string>
+
+    <!-- 2026-10-19-08-problem-reports-reach-session -->
+    <string name="settings_whatsnew_entry_problem_reports_reach_session_title">ሪፖርቶች ወደ ክፍለ ጊዜው ይደርሳሉ</string>
+    <string name="settings_whatsnew_entry_problem_reports_reach_session_summary">«ችግር ሪፖርት አድርግ» አሁን ማስታወሻህን ሪፖርት ወዳደረግክበት ክፍለ ጊዜም ይልካል። ወኪሉ እንዲያነበው ሙሉ ሪፖርቱ አብሮ ይያያዛል።</string>
+    <string name="settings_whatsnew_entry_problem_reports_reach_session_detail_1">መልእክቱ በችግር ሪፖርት መግለጫ፣ በማስታወሻህ፣ በሪፖርቱ ID እና በተሰቀለው የክትትል መረጃ አገናኝ ይጀምራል።</string>
+    <string name="settings_whatsnew_entry_problem_reports_reach_session_detail_2">የመሣሪያው፣ የስሪቱ፣ የማያ ገጹ፣ የጊዜ መስመሩ እና የመተግበሪያው ምዝግብ መረጃ ራስህ እንደምታያይዘው ፋይል ተያይዞ ይደርሳል።</string>
+    <string name="settings_whatsnew_entry_problem_reports_reach_session_detail_3">ከቤት ሲላክ፣ ወደ ቅርብ ጊዜው ክፍለ ጊዜህ ይሄዳል።</string>
+    <string name="settings_whatsnew_entry_problem_reports_reach_session_detail_4">ስቀላው ባይሳካም፣ ማስታወሻውና ማጠቃለያው ይደርሳሉ፤ ስቀላው እንዳልተሳካም ይገልጻሉ። ከዚያ «እንደገና ሞክር» የክትትል መረጃውን አገናኝ ብቻ ይልካል።</string>
+    <string name="settings_whatsnew_entry_problem_reports_reach_session_detail_5">ሲደርስ «ወደ ክፍለ ጊዜው ተልኳል» የሚል ማረጋገጫ ይታያል።</string>
+    <string name="settings_whatsnew_entry_problem_reports_reach_session_example">የክፍለ ጊዜውን ምናሌ ክፈት፣ «ችግር ሪፖርት አድርግ» ምረጥ፣ ማስታወሻ አክልና «ላክ» ንካ</string>
+
+    <!-- 2026-10-19-09-team-scrawl-feedback -->
+    <string name="settings_whatsnew_entry_team_scrawl_feedback_title">የቡድን Scrawl ግብረመልስ</string>
+    <string name="settings_whatsnew_entry_team_scrawl_feedback_summary">በግል አገናኝህ የቡድን ግብረመልስን ተቀላቀል። በሦስት ጣቶች የምትጀምራቸውን የScrawl ቅጂዎችና የግል መረጃ የተወገደላቸውን የምርመራ መረጃዎች በችግሮች ሰሌዳው ላይ ወዳለው የጋራ ወረፋ ላክ።</string>
+    <string name="settings_whatsnew_entry_team_scrawl_feedback_detail_1">ምን መረጃ እንደሚሰበሰብ ለማየትና ለመስማማት የopencode://team/join አገናኝህን ክፈት።</string>
+    <string name="settings_whatsnew_entry_team_scrawl_feedback_detail_2">ባለሦስት ደረጃ ተግባራዊ መማሪያው በሦስት ጣቶች ተጭኖ መቆየትን፣ መናገርና መሳልን፣ እንዲሁም የልምምድ ቅጂ ወደ ሙከራ ክፍሉ መላክን ያሳያል።</string>
+    <string name="settings_whatsnew_entry_team_scrawl_feedback_detail_3">እያንዳንዱ ቅጂ፣ ልክ እንደ «ችግር ሪፖርት አድርግ»፣ የግል መረጃ የተወገደላቸውን የጊዜ መስመር፣ የመተግበሪያ ምዝግብ እና የMotion Watch ምርመራ መረጃዎች አያይዞ ይልካል።</string>
+    <string name="settings_whatsnew_entry_team_scrawl_feedback_detail_4">በማንኛውም ጊዜ በቅንብሮች › ገንቢ ውስጥ መማሪያውን እንደገና አጫውት ወይም ከቡድን ግብረመልስ ውጣ።</string>
+    <string name="settings_whatsnew_entry_team_scrawl_feedback_example">የቡድን ግብረመልስ ሁኔታህን ለማየት ወይም መማሪያውን እንደገና ለማጫወት ቅንብሮች › ገንቢ ክፈት።</string>
+
+    <!-- 2026-10-19-10-scrawl-faster-start -->
+    <string name="settings_whatsnew_entry_scrawl_faster_start_title">Scrawl በፍጥነት ይጀምራል</string>
+    <string name="settings_whatsnew_entry_scrawl_faster_start_summary">ማይክሮፎኑና መቅጃው እየተነሱ ሳሉ የScrawl መቆጣጠሪያዎች ይታያሉ።</string>
+    <string name="settings_whatsnew_entry_scrawl_faster_start_detail_1">መቅጃው እየተዘጋጀ ሳለ «ሳል»፣ «ላክ» እና «አስወግድ» ላይ የምታደርጋቸው ንክኪዎች ይቀመጣሉ።</string>
+    <string name="settings_whatsnew_entry_scrawl_faster_start_detail_2">በሦስት ጣቶች ተጭነህ መቆየት ማይክሮፎኑን አስቀድሞ ሳያስነሳ ተደራቢውን እይታ ያዘጋጃል።</string>
+    <string name="settings_whatsnew_entry_scrawl_faster_start_detail_3">የድምፅ መንገድ ሲቀየር የScrawl ማይክሮፎን እንደገና ሲነሳ የሚከሰት የመተግበሪያ መዘጋት ተስተካክሏል።</string>
+    <string name="settings_whatsnew_entry_scrawl_faster_start_example">በተጣመረ መሣሪያ ላይ ቀረጻ ለመጀመር በሦስት ጣቶች ተጭነህ ቆይ</string>
+
+    <!-- 2026-10-20-01-call-tray-docks-in-drawer -->
+    <string name="settings_whatsnew_entry_call_tray_docks_in_drawer_title">የጥሪ መደርደሪያ በጎን ምናሌ</string>
+    <string name="settings_whatsnew_entry_call_tray_docks_in_drawer_summary">የጥሪ መደርደሪያ ሙከራው ሲበራ፣ በጥሪ ጊዜ የጎን ምናሌውን መክፈት መደርደሪያውን ከድምፅ ደረጃው፣ ከ«ድምፅ አጥፋ» እና «ጨርስ» ጋር ከ«አዲስ ክፍለ ጊዜ» ስር ያስቀምጠዋል። ምናሌውን መዝጋትም ወደ ቀድሞው ይመልሰዋል።</string>
+
+    <!-- 2026-10-20-02-markdown-streams-smoothly -->
+    <string name="settings_whatsnew_entry_markdown_streams_smoothly_title">ያለ መንተባተብ የሚመጡ ምላሾች</string>
+    <string name="settings_whatsnew_entry_markdown_streams_smoothly_summary">ረጃጅም ምላሾች በሂደት ሲመጡም ፈጣን ሆነው ይቀጥላሉ። ገና ያልተጠናቀቁ ደማቅ ጽሑፎች፣ ኮድና አገናኞችም እንደ ጥሬ Markdown ሳይሆን ተቀርጸው ይታያሉ።</string>
+
+    <!-- 2026-10-20-04-return-newline-default -->
+    <string name="settings_whatsnew_entry_return_newline_default_title">Return አዲስ መስመር ያክላል</string>
+    <string name="settings_whatsnew_entry_return_newline_default_summary">Return አሁን በነባሪ አዲስ መስመር ያክላል። በReturn ለመላክ በቅንብሮች › ክፍለ-ጊዜዎች ውስጥ «Return ቁልፍ ይላካል» አብራ፤ ወይም በውጫዊ የቁልፍ ሰሌዳ Ctrl+Enter ተጠቀም።</string>
+
+    <!-- 2026-10-20-05-drawer-session-alignment -->
+    <string name="settings_whatsnew_entry_drawer_session_alignment_title">የተሰለፉ የጎን ምናሌ መቆጣጠሪያዎች</string>
+    <string name="settings_whatsnew_entry_drawer_session_alignment_summary">በስልኮችና ታብሌቶች ላይ ፍለጋ፣ አዲስ ክፍለ ጊዜ እና ቅንብሮች ከክፍለ ጊዜው ራስጌና ከመልእክት ሳጥኑ ጋር ተሰልፈዋል።</string>
+
+    <!-- 2026-10-20-06-call-tray-switch-continuity -->
+    <string name="settings_whatsnew_entry_call_tray_switch_continuity_title">የተረጋጉ የጥሪ መቆጣጠሪያዎች</string>
+    <string name="settings_whatsnew_entry_call_tray_switch_continuity_summary">ክፍለ ጊዜ ስትቀይር የጥሪው የድምፅ ሞገድ መንቀሳቀሱን ይቀጥላል። የክፍለ ጊዜ ዝርዝሩን ስትከፍትም መቆጣጠሪያዎቹ ከፍታቸውን ይጠብቃሉ።</string>
+
+    <!-- 2026-10-20-07-voice-delegation-visible-on-admission -->
+    <string name="settings_whatsnew_entry_voice_delegation_visible_on_admission_title">የድምፅ መልእክቶች በፍጥነት ይታያሉ</string>
+    <string name="settings_whatsnew_entry_voice_delegation_visible_on_admission_summary">ድምፅ ወደ ክፍለ ጊዜው የሚልካቸው መልእክቶች፣ የክፍለ ጊዜ ዝማኔዎች ቢዘገዩም፣ አገልጋዩ እንደተቀበላቸው ወዲያው ይታያሉ።</string>
+
+    <!-- 2026-10-20-08-inline-image-links -->
+    <string name="settings_whatsnew_entry_inline_image_links_title">የምስል አገናኝ ቅድመ እይታዎች</string>
+    <string name="settings_whatsnew_entry_inline_image_links_summary">በምላሾች ውስጥ በአገናኝ የተላኩ ምስሎችን ለማየት፣ በቅንብሮች › ሙከራዊ › የውይይት ጽሑፍ ውስጥ «የምስል አገናኝ ቅድመ እይታዎች» አብራ። በሙሉ ማያ ገጽ ለመክፈትና ለማጉላት ድንክዬ ምስሉን ንካ።</string>
+
+    <!-- 2026-10-20-09-smooth-link-preview-arrival -->
+    <string name="settings_whatsnew_entry_smooth_link_preview_arrival_title">ለስላሳ የአገናኝ ቅድመ እይታዎች</string>
+    <string name="settings_whatsnew_entry_smooth_link_preview_arrival_summary">የአገናኝ ቅድመ እይታዎች ሲጫኑ ቀስ ብለው ይታያሉ። የርዕስ ከፍታ ሲቀየርም ከስሩ ያሉት ረድፎች በለስላሳ እንቅስቃሴ ይንቀሳቀሳሉ።</string>
+
+    <!-- 2026-10-20-10-subagent-capsule-press -->
+    <string name="settings_whatsnew_entry_subagent_capsule_press_title">ክብ ጫፍ ያለው የእንቅስቃሴ አመልካች</string>
+    <string name="settings_whatsnew_entry_subagent_capsule_press_summary">የንዑስ ወኪልና የሼል አመልካቹ ስትጫነውም ክብ ጫፎቹን ይጠብቃል።</string>
+
+    <!-- 2026-10-20-11-advanced-settings-open -->
+    <string name="settings_whatsnew_entry_advanced_settings_open_title">ቀለል ያሉ የላቁ ቅንብሮች</string>
+    <string name="settings_whatsnew_entry_advanced_settings_open_summary">በቅንብሮች › ሙከራዊ ያሉ ሙከራዎች ሁሉ በተዘረጉ ቡድኖች ውስጥ ናቸው። የሞዴል መምረጫዎች በአንድ የሞዴል መምረጫ አማራጭ ተሰብስበዋል። አማራጭን ለመቀየር በረድፉ ላይ የትም መታ ያድርጉ።</string>
+
+    <!-- 2026-10-20-12-revert-to-here -->
+    <string name="settings_whatsnew_entry_revert_to_here_title">መልዕክት ቀይር</string>
+    <string name="settings_whatsnew_entry_revert_to_here_summary">ወደዚያ ነጥብ ተመልሰው ለማርትዕ፣ ከመልእክቶችዎ አንዱን ተጭነው ይያዙና «መልዕክት ቀይር» ይምረጡ።</string>
+    <string name="settings_whatsnew_entry_revert_to_here_detail_1">የመልእክቱ ጽሑፍ፣ ፎቶዎችና ፋይሎች ወደ መልእክት ሳጥኑ ይመለሳሉ።</string>
+    <string name="settings_whatsnew_entry_revert_to_here_detail_2">አዲስ መልእክት እስኪልኩ ድረስ፣ «ቀልብስ» ውይይቶቹንና የፋይል ለውጦቻቸውን ይመልሳል።</string>
+    <string name="settings_whatsnew_entry_revert_to_here_detail_3">ወኪሉ እየሠራ ባልሆነበት ጊዜ ይገኛል።</string>
+    <string name="settings_whatsnew_entry_revert_to_here_example">ቀደም ሲል የላኩትን መልእክት ተጭነው ይያዙና «መልዕክት ቀይር» ይምረጡ።</string>
+
+    <!-- 2026-10-20-13-drag-from-transcript -->
+    <string name="settings_whatsnew_entry_drag_from_transcript_title">ከክፍለ ጊዜው ጎትት</string>
+    <string name="settings_whatsnew_entry_drag_from_transcript_summary">ኮድ፣ ምስሎች፣ ፋይሎች፣ አገናኞችና መልእክቶችን ተጭነው በመያዝ ከክፍለ ጊዜ ወደ ሌሎች መተግበሪያዎች ይጎትቱ።</string>
+    <string name="settings_whatsnew_entry_drag_from_transcript_detail_1">የኮድ ብሎኮች ከቋንቋቸው ጋር እንደ ጽሑፍ ይተላለፋሉ።</string>
+    <string name="settings_whatsnew_entry_drag_from_transcript_detail_2">ወኪሉ የጻፋቸው ምስሎችና ፋይሎች እንደ ፋይል ይተላለፋሉ።</string>
+    <string name="settings_whatsnew_entry_drag_from_transcript_detail_3">ለማያያዝ ወይም ለመለጠፍ ማንኛውንም ወደ መልእክት ሳጥኑ ጎትተው ይልቀቁ።</string>
+    <string name="settings_whatsnew_entry_drag_from_transcript_detail_4">ማሸብለል፣ ጽሑፍ መምረጥና ምናሌዎች እንደበፊቱ ይሠራሉ።</string>
+    <string name="settings_whatsnew_entry_drag_from_transcript_example">በምላሽ ውስጥ አንድ የኮድ መስመር ይምረጡ። ከዚያ ምርጫውን ተጭነው ይያዙና ብሎኩን ወደ Notes ይጎትቱ።</string>
+    <string name="settings_whatsnew_entry_drag_from_transcript_prompt">ሕብረቁምፊን የሚገለብጥ አጭር የSwift ተግባር በኮድ ብሎክ ውስጥ ጻፍ።</string>
+
+    <!-- 2026-10-20-14-tuning-glass-tap-targets -->
+    <string name="settings_whatsnew_entry_tuning_glass_tap_targets_title">ቀላል የማስተካከያ መቆጣጠሪያዎች</string>
+    <string name="settings_whatsnew_entry_tuning_glass_tap_targets_summary">የታጠፈው ሞላላ የማስተካከያ ቁልፍና የጠርዝ ትር ሰፋ ያለ የመንኪያ ቦታ አላቸው።</string>
+    <string name="settings_whatsnew_entry_tuning_glass_tap_targets_detail_1">ብርጭቆ መሰል ገጽታቸው መጠኑ አልተቀየረም።</string>
+    <string name="settings_whatsnew_entry_tuning_glass_tap_targets_example">የማስተካከያ ፓነሉን ይሰብስቡ፣ ከዚያ በሞላላ ቁልፉ ወይም በትሩ ጠርዝ አቅራቢያ መታ ያድርጉ</string>
+
+    <!-- 2026-10-20-15-new-session-project-continuity -->
+    <string name="settings_whatsnew_entry_new_session_project_continuity_title">የተረጋጋ የፕሮጀክት ምርጫ</string>
+    <string name="settings_whatsnew_entry_new_session_project_continuity_summary">ፕሮጀክት ሲመርጡ የቅርብ ጊዜ አቃፊዎች ቦታቸውን ይጠብቃሉ፣ የራስጌው ስም በለስላሳ ሽግግር ይቀየራል፣ የፕሮጀክት ፓነሉም የአቃፊ ዱካዎችን በግልጽ ያሳያል።</string>
+
+    <!-- 2026-10-20-16-simple-session-loading -->
+    <string name="settings_whatsnew_entry_simple_session_loading_title">ረጋ ያለ የክፍለ ጊዜ ጭነት</string>
+    <string name="settings_whatsnew_entry_simple_session_loading_summary">ክፍለ ጊዜ ለመጫን ሲዘገይ ብቻ፣ ትንሽ የማይንቀሳቀስ አርማ ቀስ ብሎ ይታያል፤ ከዚያም ለመልእክቶቹ ቦታ እየለቀቀ ይጠፋል።</string>
+
+    <!-- 2026-10-20-17-voice-route-consistency -->
+    <string name="settings_whatsnew_entry_voice_route_consistency_title">የድምፅ ግንኙነት ማስተካከያዎች</string>
+    <string name="settings_whatsnew_entry_voice_route_consistency_summary">አገልጋይዎ ጥሪዎችን ሲያስኬድ Grok የxAI ቁልፍዎን መጠቀሙን ይቀጥላል፣ Gemini ደግሞ ራሱን በትክክል ያስተዋውቃል።</string>
+
+    <!-- 2026-10-20-18-call-tray-edge-continuity -->
+    <string name="settings_whatsnew_entry_call_tray_edge_continuity_title">የጥሪ ፓነል እንቅስቃሴ</string>
+    <string name="settings_whatsnew_entry_call_tray_edge_continuity_summary">የጥሪ ፓነሉ ሲከፈትና ወደ የጎን ምናሌው ሲገባ ወይም ሲወጣ፣ የድምፅ ሞገዱ ክብ ጠርዙን ይከተላል።</string>
+
+    <!-- 2026-10-21-01-call-tray-keyboard-return -->
+    <string name="settings_whatsnew_entry_call_tray_keyboard_return_title">የጥሪ ፓነል መመለስ</string>
+    <string name="settings_whatsnew_entry_call_tray_keyboard_return_summary">የጎን ምናሌው ሲዘጋና የቁልፍ ሰሌዳው ሲመለስ፣ የጥሪ ፓነሉ መታየቱን ይቀጥላል።</string>
+
+    <!-- 2026-10-21-02-drawer-title-fade -->
+    <string name="settings_whatsnew_entry_drawer_title_fade_title">የተሟሉ የክፍለ ጊዜ ርዕሶች</string>
+    <string name="settings_whatsnew_entry_drawer_title_fade_summary">በጎን አሞሌው ያሉ ረጃጅም የክፍለ ጊዜ ርዕሶች በሦስት ነጥብ ቀድመው ከመቆረጥ ይልቅ፣ እስከ ጠርዙ ደርሰው ቀስ ብለው ይደበዝዛሉ።</string>
+
+    <!-- 2026-10-21-03-call-sounds-from-the-tap -->
+    <string name="settings_whatsnew_entry_call_sounds_from_the_tap_title">ፈጣን የጥሪ ድምፆች</string>
+    <string name="settings_whatsnew_entry_call_sounds_from_the_tap_summary">የጥሪ መገናኛ ድምፆች መታ ካደረጉ ከጥቂት ሰከንዶች በኋላ ሳይሆን፣ ከመጀመሪያው የእንቅስቃሴ ዙር ጋር ይጀምራሉ።</string>
+
+    <!-- 2026-10-21-04-calm-wireframe-launch -->
+    <string name="settings_whatsnew_entry_calm_wireframe_launch_title">ረጋ ያለ ጭነት</string>
+    <string name="settings_whatsnew_entry_calm_wireframe_launch_summary">በጊዜያዊ ማከማቻ ያሉ ክፍለ ጊዜዎች ወዲያውኑ ይከፈታሉ። ለመጫን የሚዘገይ ክፍለ ጊዜ ደግሞ ብርሃናቸው እየጨመረና እየቀነሰ የሚታዩ የመልእክት አረፋዎችን ያሳያል፤ እነሱም ቀስ ብለው በመልእክቶችዎ ይተካሉ።</string>
+
+    <!-- 2026-10-21-05-request-dictation-last-line -->
+    <string name="settings_whatsnew_entry_request_dictation_last_line_title">የድምፅ ጽሑፍ መጨረሻ ይታያል</string>
+    <string name="settings_whatsnew_entry_request_dictation_last_line_summary">በiOS 26 ላይ፣ በመጠባበቅ ላይ ላለ ጥያቄ መልስ ሳጥን ውስጥ ረጅም ጽሑፍ በድምፅ አስገብተው ሲያቆሙ፣ የመሃል ጽሑፉ ሳይሆን የመጨረሻ መስመሮቹ ይታያሉ።</string>
+
+    <!-- 2026-10-21-06-first-run-pairing-fixes -->
+    <string name="settings_whatsnew_entry_first_run_pairing_fixes_title">ግልጽ የመጀመሪያ ማጣመር</string>
+    <string name="settings_whatsnew_entry_first_run_pairing_fixes_summary">ቅንጥብ ሰሌዳው ባዶ ሆኖ ለመለጠፍ ሲሞክሩ፣ ከ«ለጥፍ» አጠገብ ይነግርዎታል። ማዋቀሩም በግማሽ ደቂቃ የርቀት መዳረሻ እንደሚዘጋጅ ከእንግዲህ ቃል አይገባም።</string>
+
+    <!-- 2026-10-21-07-welcome-pairing-copy -->
+    <string name="settings_whatsnew_entry_welcome_pairing_copy_title">ከOpenCode መተግበሪያ አጣምር</string>
+    <string name="settings_whatsnew_entry_welcome_pairing_copy_summary">የእንኳን ደህና መጡ ማያ ገጽ በኮምፒውተርዎ ያለውን OpenCode ቅንብሮች → ማጣመር፣ ወይም በተርሚናል /pair እንዲከፍቱ ይመራዎታል። OpenCode ለሌላቸውም የመጫኛ ትዕዛዙን ያሳያል።</string>
+
+    <!-- 2026-10-21-08-session-id-links -->
+    <string name="settings_whatsnew_entry_session_id_links_title">የክፍለ ጊዜ አገናኞች</string>
+    <string name="settings_whatsnew_entry_session_id_links_summary">በምላሽ ውስጥ ያለ የክፍለ ጊዜ ID በዚያ ክፍለ ጊዜ ርዕስ ይታያል። ክፍለ ጊዜውን ለመክፈት መታ ያድርጉት።</string>
+    <string name="settings_whatsnew_entry_session_id_links_detail_1">የንዑስ ወኪል ID አሁን ባሉበት ክፍለ ጊዜ ላይ ይከፈታል፤ «ተመለስ» ደግሞ ይመልስዎታል።</string>
+    <string name="settings_whatsnew_entry_session_id_links_detail_2">IDውን ኮፒ ለማድረግ ተጭነው ይያዙት።</string>
+    <string name="settings_whatsnew_entry_session_id_links_detail_3">ይህ አገልጋይ የማያውቀው ID ባጭሩ ይታያል።</string>
+    <string name="settings_whatsnew_entry_session_id_links_example">ወኪሉ ሌላ ክፍለ ጊዜን በIDው እንዲጠቅስ ይጠይቁ፣ ከዚያ ርዕሱን መታ ያድርጉ።</string>
+    <string name="settings_whatsnew_entry_session_id_links_prompt">አምስቱን የቅርብ ጊዜ የOpenCode ክፍለ ጊዜዎቼን ከክፍለ ጊዜ IDዎቻቸው ጋር ዘርዝር።</string>
+
+    <!-- 2026-10-21-10-ipad-multiple-windows -->
+    <string name="settings_whatsnew_entry_ipad_multiple_windows_title">በታብሌት ላይ ብዙ መስኮቶች</string>
+    <string name="settings_whatsnew_entry_ipad_multiple_windows_summary">በታብሌት ላይ ክፍለ ጊዜዎችን በየራሳቸው መስኮት ይክፈቱና ሁለቱን ጎን ለጎን ያስቀምጡ።</string>
+    <string name="settings_whatsnew_entry_ipad_multiple_windows_detail_1">በጎን አሞሌው ያለ ክፍለ ጊዜ ተጭነው ይያዙና «በአዲስ መስኮት ክፈት» ይምረጡ።</string>
+    <string name="settings_whatsnew_entry_ipad_multiple_windows_detail_2">እያንዳንዱ መስኮት የራሱ ክፍለ ጊዜ፣ የጎን አሞሌና የመልእክት ሳጥን አለው።</string>
+    <string name="settings_whatsnew_entry_ipad_multiple_windows_detail_3">የተሰኩ ንጥሎች፣ የተነበቡ ክፍለ ጊዜዎችና አገልጋዮችዎ በሁሉም መስኮቶች ተመሳሳይ ናቸው።</string>
+    <string name="settings_whatsnew_entry_ipad_multiple_windows_detail_4">መስኮቶች ሲመለሱ ቀድሞ ያሳዩትን ክፍለ ጊዜ ይከፍታሉ።</string>
+    <string name="settings_whatsnew_entry_ipad_multiple_windows_example">በጎን አሞሌው ያለ ክፍለ ጊዜ ተጭነው ይያዙ፣ «በአዲስ መስኮት ክፈት» ይምረጡና ከመጀመሪያው አጠገብ ያስቀምጡት።</string>
+
+    <!-- 2026-10-21-11-plain-launch -->
+    <string name="settings_whatsnew_entry_plain_launch_title">ቀላል አጀማመር</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode በቀላል ማያ ገጽ ይከፈታል። ክፍለ ጊዜዎ እንደተዘጋጀ የመጫን እንቅስቃሴ ሳያሳይ በቀጥታ ወደ እሱ ይሸጋገራል።</string>
+
+    <!-- 2026-10-21-12-breath-ping-call-sounds -->
+    <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">ለስላሳ የጥሪ ድምፆች</string>
+    <string name="settings_whatsnew_entry_breath_ping_call_sounds_summary">ጥሪዎች ሲገናኙ፣ ምልክት ሲሰጡና ሲቋረጡ፣ እንደ እስትንፋስ ባሉ ለስላሳ ድምፆች ውይይቱን ሳይረብሹ ይሰማሉ።</string>
+
+    <!-- 2026-10-21-13-smoother-session-list -->
+    <string name="settings_whatsnew_entry_smoother_session_list_title">ለስላሳ የክፍለ ጊዜ ዝርዝር</string>
+    <string name="settings_whatsnew_entry_smoother_session_list_summary">ክፍለ ጊዜዎች እየሠሩም ቢሆን የጎን ምናሌው የክፍለ ጊዜ ዝርዝር ያለ መቆራረጥ ይንሸራተታል። ክፍለ ጊዜን ተጭነው ሲቆዩ የረድፉ መጠን ሳይቀየር ምናሌው ይከፈታል።</string>
+
+    <!-- 2026-10-22-01-whats-new-actions -->
+    <string name="settings_whatsnew_entry_whats_new_actions_title">ከ«ምን አዲስ ነገር አለ» ክፈትና ሞክር</string>
+    <string name="settings_whatsnew_entry_whats_new_actions_summary">በ«ምን አዲስ ነገር አለ» ውስጥ ያለ ግቤት ገጽ እንደ ገጽታዎች ያለውን ቅንብር የሚከፍት፣ ወይም እንዲሞክሩ ፕሮምፕት የተጻፈበትን አዲስ ክፍለ ጊዜ የሚጀምር አዝራር አለው።</string>
+
+    <!-- 2026-10-22-02-project-icons-current-discovery -->
+    <string name="settings_whatsnew_entry_project_icons_current_discovery_title">የፕሮጀክት አዶ ማስተካከያዎች</string>
+    <string name="settings_whatsnew_entry_project_icons_current_discovery_summary">የፕሮጀክት አዶዎች ሲበሩ፣ የጎን ምናሌው አገልጋይዎ በIcon Composer ጥቅሎች ውስጥ የሚያገኛቸውንም አዶዎች ያሳያል።</string>
+
+    <!-- 2026-10-22-03-new-divider-off-page -->
+    <string name="settings_whatsnew_entry_new_divider_off_page_title">«አዲስ» ሲያስፈልግ ብቻ</string>
+    <string name="settings_whatsnew_entry_new_divider_off_page_summary">የአዲስ መልእክቶች መለያ ሙከራ ሲበራ፣ የመጣው መልእክት ከማያ ገጹ ሲረዝም ብቻ «አዲስ» ተብሎ ይለያል።</string>
+
+    <!-- 2026-10-22-04-catch-up-all-caught-up-row -->
+    <string name="settings_whatsnew_entry_catch_up_all_caught_up_row_title">ሁሉንም አንብበዋል</string>
+    <string name="settings_whatsnew_entry_catch_up_all_caught_up_row_summary">በ«ያመለጠዎትን ይዩ» ውስጥ የመጨረሻውን ክፍለ ጊዜ ሲያነቡ፣ በቀጥታ ወደ ጎን ምናሌው ይመለሳሉ። እዚያም «ያመለጠዎትን ይዩ» በምልክት ተመልክቶ «ሁሉንም አንብበዋል» ይላል።</string>
+
+    <!-- 2026-10-23-01-session-mentions -->
+    <string name="settings_whatsnew_entry_session_mentions_title">ክፍለ ጊዜዎችን ጥቀስ</string>
+    <string name="settings_whatsnew_entry_session_mentions_summary">የመልዕክት መጻፊያው ራስ-ሙላት ሙከራ ሲበራ፣ እንደ ዴስክቶፕ ሌላ ክፍለ ጊዜን በርዕሱ ለመጥቀስ @ ይጻፉ።</string>
+
+    <!-- 2026-10-23-02-gpt-live-own-key -->
+    <string name="settings_whatsnew_entry_gpt_live_own_key_title">የGPT-Live ቁልፎች</string>
+    <string name="settings_whatsnew_entry_gpt_live_own_key_summary">የGPT-Live ጥሪዎች የእርስዎን የOpenAI ቁልፍ፣ የአገልጋይዎን የOpenAI ቁልፍ ወይም የOpenCode Console ግንኙነቱን ሊጠቀሙ ይችላሉ።</string>
+
+    <!-- 2026-10-23-03-pair-opens-drawer -->
+    <string name="settings_whatsnew_entry_pair_opens_drawer_title">ካቆሙበት ይቀጥሉ</string>
+    <string name="settings_whatsnew_entry_pair_opens_drawer_summary">አዲስ ኮምፒውተር ካጣመሩ በኋላ፣ ባዶ ክፍለ ጊዜ ላይ ከመቆየት ይልቅ አንዱን እንዲመርጡ የጎን ምናሌው የቅርብ ጊዜ ክፍለ ጊዜዎቹን ያሳያል።</string>
+
+    <!-- 2026-10-23-04-voice-server-picker -->
+    <string name="settings_whatsnew_entry_voice_server_picker_title">የድምፅ አገልጋይ ምረጥ</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">በቅንብሮች › ድምፅ › የድምፅ አቅራቢ ውስጥ፣ ጥሪዎችዎ የሚያልፉበትን የተቀመጠ አገልጋይ ወይም በዚህ %1$s ላይ ያለውን የራስዎን OpenAI መለያ ይምረጡ።</string>
+
+    <!-- 2026-10-24-01-living-orb-floats -->
+    <string name="settings_whatsnew_entry_living_orb_floats_title">ሕያው ክብ ምልክት በሁሉም ገጾች ላይ</string>
+    <string name="settings_whatsnew_entry_living_orb_floats_summary">ሕያው ክብ ምልክት አሁን በቅንብሮች › ሙከራዊ › ጥሪዎች ውስጥ ተንሳፋፊው የጥሪ ቅጥ ነው። ትልቅ ሆኗል፣ ከቅንብሮችና ከሁሉም ገጾች በላይ ይታያል፣ ከሁለቱም ድምፆች ጋርም ይንቀሳቀሳል። አብራችሁ ስትናገሩ እያንዳንዱ ድምፅ በራሱ ቀለም ይታያል። ወደ ካርድ ለማሳደግ መታ ያድርጉት፣ ሙሉ ጥሪውንና የውይይት ጽሑፉን ለማየት ወደ ላይ፣ መልሶ ለማሳነስ ወደ ታች ይጎትቱት። ከጥሪ ቅጥ ስር ያለው «ክብ ምልክት» መልኩን ይቀይራል።</string>
+
+    <!-- 2026-10-24-02-new-messages-divider-on -->
+    <string name="settings_whatsnew_entry_new_messages_divider_on_title">የአዲስ መልእክቶች መለያ</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_on_summary">በሌሉበት ጊዜ የመጣ ምላሽ ከማያ ገጹ ሲረዝም፣ ክፍለ ጊዜው በምላሹ መጀመሪያ ባለው «አዲስ» መለያ ላይ ይከፈታል።</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_on_detail_1">በማያ ገጹ ላይ የሚበቃ ምላሽ ያለ መለያ መጨረሻው ላይ ይከፈታል።</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_on_detail_2">እያዩ በቀጥታ የሚመጡ ምላሾች ምልክት አይደረግባቸውም።</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_on_detail_3">እስከ መጨረሻው ሲያነቡ መለያው ይጠፋል።</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_on_detail_4">በቅንብሮች › ክፍለ-ጊዜዎች ውስጥ ያጥፉት።</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_on_example">ረጅም ምላሽ ይጠይቁ፣ እስኪያልቅ ወደ ሌላ መተግበሪያ ይቀይሩ፣ ከዚያ ይመለሱ።</string>
+
+    <!-- 2026-10-24-03-composer-keyboard-morph -->
+    <string name="settings_whatsnew_entry_composer_keyboard_morph_title">መጻፊያው የቁልፍ ሰሌዳውን ይከተላል</string>
+    <string name="settings_whatsnew_entry_composer_keyboard_morph_summary">የመልዕክት መጻፊያው መቆጣጠሪያዎች ከቁልፍ ሰሌዳው ጋር ይከፈታሉ፤ ወደ ላይና ወደ ታች ሲጎትቱትም አብረው ይንቀሳቀሳሉ።</string>
+
+    <!-- 2026-10-24-04-composer-photo-viewer -->
+    <string name="settings_whatsnew_entry_composer_photo_viewer_title">የመጻፊያ ፎቶዎች በሙሉ ማያ ገጽ</string>
+    <string name="settings_whatsnew_entry_composer_photo_viewer_summary">በመልዕክት መጻፊያው ውስጥ ያለን ፎቶ በሙሉ ማያ ገጽ ለማየት መታ ያድርጉ፣ በፎቶዎች መካከል ያንሸራትቱ፣ ከመላክዎ በፊትም የማይፈልጉትን ያስወግዱ።</string>
+
+    <!-- 2026-10-24-05-plus-menu-photo-picker -->
+    <string name="settings_whatsnew_entry_plus_menu_photo_picker_title">አዲስ የፎቶ መምረጫ</string>
+    <string name="settings_whatsnew_entry_plus_menu_photo_picker_summary">በቅንብሮች › ሙከራዊ › የመልዕክት መጻፊያ ውስጥ «አዲስ የ+ ምናሌ»ን ያብሩ። ከ+ ምናሌው እስከ 8 የቅርብ ጊዜ ፎቶዎችን ይምረጡ፣ «ሁሉም ፎቶዎች»ን ያስሱ፣ ፎቶዎቹም ወደ መጻፊያው ከዚያም ወደ ክፍለ ጊዜው ሲበሩ ይመልከቱ።</string>
+
+    <!-- 2026-10-24-06-project-icons-lit -->
+    <string name="settings_whatsnew_entry_project_icons_lit_title">የሚያንጸባርቁ የፕሮጀክት አዶዎች</string>
+    <string name="settings_whatsnew_entry_project_icons_lit_summary">የፕሮጀክት አዶዎች ሲበሩ፣ የጎን ምናሌው አዶዎች ብርሃን ያንጸባርቃሉ፤ ከላይ ለስላሳ ብርሃን፣ ቀጭን የመስታወት ጠርዝና ቀላል ጥላ ይኖራቸዋል።</string>
+
+    <!-- 2026-10-24-07-session-live-activity -->
+    <string name="settings_whatsnew_entry_session_live_activity_title">የክፍለ ጊዜ ቀጥታ ዝማኔዎች</string>
+    <string name="settings_whatsnew_entry_session_live_activity_summary">በቅንብሮች › ሙከራዊ › የጎን ምናሌ ውስጥ «የክፍለ ጊዜ ቀጥታ ዝማኔዎች»ን ያብሩ። የላኩትን ሥራ እስኪያልቅ ወይም የእርስዎን ግቤት እስኪፈልግ ድረስ፣ በመቆለፊያ ማያ ገጽም ጭምር በቀጥታ ማሳወቂያ ይከታተሉ።</string>
+
+    <!-- 2026-10-24-08-sign-in-failed-edit-server -->
+    <string name="settings_whatsnew_entry_sign_in_failed_edit_server_title">ያልተፈቀደ መግቢያን አስተካክል</string>
+    <string name="settings_whatsnew_entry_sign_in_failed_edit_server_summary">አገልጋይ የይለፍ ቃልዎን ሳይቀበል ሲቀር፣ በጎን ምናሌው ያለው የአገልጋይ ምናሌ የማይረዳውን «እንደገና ሞክር» ሳይሆን «አገልጋይ አርትዕ…» ያቀርባል። የእንኳን ደህና መጡ ገጹም አሁን በተርሚናል opencode pair --remote እንዲጠቀሙ ይጠቁማል።</string>
+
+    <!-- 2026-10-25-01-voice-app-screenshot -->
+    <string name="settings_whatsnew_entry_voice_app_screenshot_title">በድምፅ የማያ ገጽ ፎቶ ማንሳት</string>
+    <string name="settings_whatsnew_entry_voice_app_screenshot_summary">በድምፅ ጥሪ ላይ «ይህን ተመልከት» ይበሉ፤ የመተግበሪያው ማያ ገጽ ፎቶ ከአስተያየትዎ ጋር ወደ ክፍለ ጊዜ ይላካል።</string>
+    <string name="settings_whatsnew_entry_voice_app_screenshot_detail_1">የመተግበሪያውን የራሱን ማያ ገጽ ብቻ፣ ከገጹ ስምና ከጥሪውና ከመተግበሪያው ሁኔታ ጋር ይልካል።</string>
+    <string name="settings_whatsnew_entry_voice_app_screenshot_detail_2">የጥሪው ወይም የቅርብ ጊዜ የመተግበሪያው ምዝግብ ማስታወሻዎች አብረው እንዲላኩ ይጠይቁ፤ አድራሻዎችና የመግቢያ መረጃዎች ይደበቃሉ።</string>
+    <string name="settings_whatsnew_entry_voice_app_screenshot_detail_3">የመግቢያ ገጽ ወይም የይለፍ ቃል መስክ እየታየ ሳለ ፎቶ አያነሳም።</string>
+    <string name="settings_whatsnew_entry_voice_app_screenshot_example">በድምፅ ጥሪ ላይ «የማያ ገጽ ፎቶ አንሳ፣ ይህ ረድፍ አልተስተካከለም» ይበሉ</string>
+
+    <!-- 2026-10-25-02-voice-background-results -->
+    <string name="settings_whatsnew_entry_voice_background_results_title">የጀርባ ሥራ ውጤቶች በጥሪ ውስጥ</string>
+    <string name="settings_whatsnew_entry_voice_background_results_summary">በጥሪ ወቅት ሥራ የጠየቁት ክፍለ ጊዜ በጀርባ መሥራት ሲጀምር፣ ወደ ሌላ ጉዳይ ቢያልፉም እንኳ እንደጨረሰ ውጤቱን በጥሪው ይነግርዎታል።</string>
+
+    <!-- 2026-10-25-03-sound-effects-experiment -->
+    <string name="settings_whatsnew_entry_sound_effects_experiment_title">የድምጽ ተጽዕኖዎች</string>
+    <string name="settings_whatsnew_entry_sound_effects_experiment_summary">ለምላሾች፣ ለጥያቄዎች፣ ለ«ያመለጠዎትን ይዩ» እና ላልተሳኩ መላኮች ከንዝረት ጋር ለስላሳ ድምፆችን የሚያጫውት ሙከራ።</string>
+    <string name="settings_whatsnew_entry_sound_effects_experiment_detail_1">የዝምታና የንዝረት ሁነታዎች ድምፆቹን ያጠፋሉ፤ ሙዚቃ ግን መጫወቱን ይቀጥላል።</string>
+    <string name="settings_whatsnew_entry_sound_effects_experiment_detail_2">በጥሪ፣ በድምፅ ጽሑፍ ማስገባት ወይም ሚዲያ ማጫወት ወቅት፣ እንዲሁም መተግበሪያው በጀርባ ሲሆን ድምፆቹ አይሰሙም።</string>
+    <string name="settings_whatsnew_entry_sound_effects_experiment_detail_3">የድምጽ መጠንና አማራጭ የመላኪያ ድምጽ ከማብሪያው ስር ይገኛሉ።</string>
+    <string name="settings_whatsnew_entry_sound_effects_experiment_example">በቅንብሮች › ሙከራዊ ውስጥ «የድምጽ ተጽዕኖዎች»ን ያብሩ፣ ከዚያ በሌላ ክፍለ ጊዜ ምላሽ ይጠብቁ</string>
+
+    <!-- 2026-10-25-90-session-title-first-prompt -->
+    <string name="settings_whatsnew_entry_session_title_first_prompt_title">ርዕሶች ከመጀመሪያ ፕሮምፕቶች</string>
+    <string name="settings_whatsnew_entry_session_title_first_prompt_summary">ርዕስ የሌላቸው ክፍለ ጊዜዎች አሁን አገልጋዩ ስም እስኪሰጣቸው ድረስ የመጀመሪያ ፕሮምፕታቸውን በአንድ መስመር ያሳያሉ።</string>
+
+    <!-- 2026-10-26-01-settings-sessions-page -->
+    <string name="settings_whatsnew_entry_settings_sessions_page_title">የክፍለ ጊዜዎች ቅንብሮች</string>
+    <string name="settings_whatsnew_entry_settings_sessions_page_summary">ቅንብሮች ውስጥ አዲስ የክፍለ ጊዜዎች ገጽ አለ። በዚህ ገጽ «የአዲስ መልእክቶች መለያ» ከ«በመመለሻ ቁልፍ ላክ» በላይ ይገኛል። «የላቀ» ደግሞ አሁን «ሙከራዊ» እና «ገንቢ» በሚሉ ሁለት ረድፎች ተተክቷል።</string>
+
+    <!-- 2026-10-26-02-project-icons-default -->
+    <string name="settings_whatsnew_entry_project_icons_default_title">የፕሮጀክት አዶዎች በርተዋል</string>
+    <string name="settings_whatsnew_entry_project_icons_default_summary">የፕሮጀክት አዶዎች አሁን ከክፍለ ጊዜ ርዕሶች ጎን ይታያሉ። በቅንብሮች › ሙከራዊ ውስጥ ያጥፏቸው።</string>
+
+    <!-- 2026-10-26-03-plus-menu-over-keyboard -->
+    <string name="settings_whatsnew_entry_plus_menu_over_keyboard_title">ፎቶዎች ከቁልፍ ሰሌዳው በላይ</string>
+    <string name="settings_whatsnew_entry_plus_menu_over_keyboard_summary">«አዲስ የ+ ምናሌ» ሲበራ፣ የ+ ምናሌው በቁልፍ ሰሌዳው ላይ ይከፈታል። «ፎቶዎች» ከእሱ ተዘርግቶ እስከ ማያ ገጹ ጠርዞች የሚደርስ ፓነል ይሆናል፤ ከዚያም የቁልፍ ሰሌዳውን ሳይዘጋ ተመልሶ ይታጠፋል።</string>
+
+    <!-- 2026-10-26-04-living-orb-connect-motion -->
+    <string name="settings_whatsnew_entry_living_orb_connect_motion_title">የክብ ምልክቱ የመገናኘት እንቅስቃሴ</string>
+    <string name="settings_whatsnew_entry_living_orb_connect_motion_summary">ሕያው ክብ ምልክት ሲበራ፣ የጥሪ አዝራሩ ወደ ክብ ምልክቱ ከፍ ብሎ ጥሪው ሲገናኝ ይሽከረከራል፤ ሲያበቃም ወደ አዝራሩ ይመለሳል። ወዲያው እንደገና መደወል ከመጣበቅ ይልቅ አዲስ ጥሪ ይጀምራል።</string>
+
+    <!-- 2026-10-26-05-living-orb-presets -->
+    <string name="settings_whatsnew_entry_living_orb_presets_title">የክብ ምልክት ዝግጁ ቅንብሮችና ያጌጠ ቅጥ</string>
+    <string name="settings_whatsnew_entry_living_orb_presets_summary">በቅንብሮች › ሙከራዊ › ጥሪዎች ውስጥ ከጥሪ ቅጥ ስር ያለው ክብ ምልክት አሁን በያጌጠ ቅጥ፣ በትልቅ ቀጥታ ቅድመ እይታና በዝግጁ ቅንብሮች ረድፍ ይከፈታል። የራስዎን ያስቀምጡ፣ ስም ይቀይሩ፣ ለማጋራትም ቅንብር ኮፒ ያድርጉ ወይም ይለጥፉ።</string>
+
+    <!-- 2026-10-26-06-send-after-a-pause -->
+    <string name="settings_whatsnew_entry_send_after_a_pause_title">ከእረፍት በኋላ ለስላሳ መላክ</string>
+    <string name="settings_whatsnew_entry_send_after_a_pause_summary">ከእረፍት በኋላ የሚልኩት መልእክት አሁን ከጊዜ ምልክቱ ስር ወደ መጻፊያው መጀመሪያ ዝቅ ከማለት ይልቅ፣ ከመጻፊያው ቀጥታ ወደ መልእክት ሳጥኑ ከፍ ይላል።</string>
+
+    <!-- 2026-10-27-01-steadier-round-trip -->
+    <string name="settings_whatsnew_entry_steadier_round_trip_title">የተረጋጋ የምላሽ ጊዜ</string>
+    <string name="settings_whatsnew_entry_steadier_round_trip_summary">በግንኙነት ካርዱ ላይ ያለው የms ቁጥር አሁን የቅርብ ጥቂት ፍተሻዎች ተንቀሳቃሽ አማካይ ነው። ስለዚህ አንድ የዘገየ ምላሽ ቁጥሩን በድንገት ከማስዘለል ይልቅ ትንሽ ብቻ ይቀይረዋል።</string>
+
+    <!-- 2026-10-27-02-drawer-drag-follows-finger -->
+    <string name="settings_whatsnew_entry_drawer_drag_follows_finger_title">በጎን ምናሌው የሚጎትቱት ጣትዎን ይከተላል</string>
+    <string name="settings_whatsnew_entry_drawer_drag_follows_finger_summary">በጎን ምናሌው የሚጎትቱት ክፍለ ጊዜ አሁን ከጣትዎ ስር ይቆያል፣ ከራስጌው በላይ ይንቀሳቀሳል፣ በዝርዝሩ ጠርዞች ላይ ዝርዝሩን ያሸብልላል፣ ሲለቁትም ወደ ቦታው ይገባል።</string>
+
+    <!-- 2026-10-27-03-inbox-sidebar-experiment -->
+    <string name="settings_whatsnew_entry_inbox_sidebar_experiment_title">የገቢ መልእክቶች የጎን ምናሌ</string>
+    <string name="settings_whatsnew_entry_inbox_sidebar_experiment_summary">ክፍለ-ጊዜዎችን እንደ ገቢ መልእክቶች ለማየት፣ በቅንብሮች › ሙከራዊ › የጎን ምናሌ ውስጥ የገቢ መልእክቶች የጎን ምናሌን ያብሩ። መጀመሪያ ግቤትዎን የሚጠብቁ፣ ቀጥሎ ያልተነበቡ ከፕሮጀክታቸውና ከቅርብ ምላሻቸው ጋር ይታያሉ። እንደተነበበ ለማድረግ ወይም በማህደር ለማስቀመጥ ያንሸራትቱ።</string>
+
+    <!-- 2026-10-28-01-first-pairing-ready-session -->
+    <string name="settings_whatsnew_entry_first_pairing_ready_session_title">ዝግጁ የመጀመሪያ ክፍለ ጊዜ</string>
+    <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">የመጀመሪያ ኮምፒውተርዎን ሲያጣምሩ፣ አሁን በቅርብ በተጠቀሙበት ፕሮጀክት ውስጥ አዲስ ክፍለ ጊዜ ከጥቂት መሞከሪያ ጥያቄዎች ጋር ይከፈታል፤ አንድ መታ ማድረግም መገናኘትዎን ያረጋግጣል። አዲስ ጭነትም «ምን አዲስ ነገር አለ» እንደተነበበ ተደርጎ ይጀምራል።</string>
+
+    <!-- 2026-10-29-01-composer-text-selection -->
+    <string name="settings_whatsnew_entry_composer_text_selection_title">በመጻፊያው ውስጥ ጽሑፍ ምረጥ</string>
+    <string name="settings_whatsnew_entry_composer_text_selection_summary">በረቂቅ ውስጥ የጽሑፍ ምርጫ እጀታዎችን ወይም ማጉያውን መጎተት ከእንግዲህ የቁልፍ ሰሌዳውን አይደብቅም፣ መጻፊያውንም ወደ ላይ ወይም ወደ ታች አይጎትትም።</string>
+
+    <!-- 2026-10-30-01-voice-waits-for-you -->
+    <string name="settings_whatsnew_entry_voice_waits_for_you_title">ጥሪዎች ንግግርዎን እስኪጨርሱ ይጠብቃሉ</string>
+    <string name="settings_whatsnew_entry_voice_waits_for_you_summary">የድምፅ ወኪሉ ከእንግዲህ ንግግርዎን አያቋርጥም፤ የሁኔታ መረጃ ለመስጠት ንግግርዎን እስኪጨርሱ ይጠብቃል፣ እሱ ሲናገር ከተናገሩም ያቆማል።</string>
+
+    <!-- 2026-10-30-02-wisp-call-sounds -->
+    <string name="settings_whatsnew_entry_wisp_call_sounds_title">የድምፅ ጥሪዎች የWisp ድምጾችን ይጠቀማሉ</string>
+    <string name="settings_whatsnew_entry_wisp_call_sounds_summary">ጥሪዎች በለስላሳ ትንፋሽና በዝግታ በሚርገበገብ የመገናኘት ድምጽ ይጀምራሉ። ሲገናኙ ያቃጭላሉ፣ ወኪሉ ነገሮችን ሲመለከት፣ ሲከፍት ወይም ሲያስኬድ ቀስ ብለው ይቆረቁራሉ፣ ሲያበቁም ትንፋሽ ያሰማሉ። በቅንብሮች › ድምፅ › የጥሪ ድምጾች ውስጥ ሌላ ስብስብ ይምረጡ።</string>
+
+    <!-- 2026-10-30-03-wisp-orb -->
+    <string name="settings_whatsnew_entry_wisp_orb_title">የድምፅ ክብ ምልክቱ አሁን Wisp ነው</string>
+    <string name="settings_whatsnew_entry_wisp_orb_summary">የጥሪው ክብ ምልክት አሁን የWisp መልክ አለው፦ በሁለቱም ድምፆች በሚበሩ ነጥቦች ላይ ያለ የብርጭቆ ሌንስ፣ ሲገናኝ፣ ሲያዳምጥ፣ ሲሠራ፣ ሲናገርና እርስዎን ሲጠብቅ የWisp ስሜቶችን ያሳያል። ብቸኛው የክብ ምልክት ቅጥ ስለሆነ፣ የቀድሞ ቅጦችና የክብ ምልክት ቅንብሮች ተወግደዋል።</string>
+
+    <!-- 2026-10-31-02-move-session-folder-gone -->
+    <string name="settings_whatsnew_entry_move_session_folder_gone_title">አቃፊያቸው ቢጠፋም ክፍለ-ጊዜዎች ይቀጥላሉ</string>
+    <string name="settings_whatsnew_entry_move_session_folder_gone_summary">የክፍለ ጊዜ አቃፊ ሲጠፋ፣ ለምሳሌ የGit worktree ሲወገድ፣ መላክ ካልተሳካ ክፍለ ጊዜውን ወደ ፕሮጀክቱ አቃፊ ለማንቀሳቀስ አማራጭ ይቀርባል፣ ከዚያም እንደገና ይላካል።</string>
+
+    <!-- 2026-11-01-01-call-card-takes-over -->
+    <string name="settings_whatsnew_entry_call_card_takes_over_title">የጥሪው ካርድ የማያ ገጹን ታችኛውን ክፍል ይሞላል</string>
+    <string name="settings_whatsnew_entry_call_card_takes_over_summary">በሕያው ክብ ምልክት ውስጥ፣ የጥሪው ካርድ አሁን ከመልእክት መጻፊያው በላይ የማያ ገጹን ታችኛውን ክፍል በእኩል የጠርዝ ክፍተት ይሞላል፤ ስለዚህ የቁልፍ ሰሌዳው አያጨናንቀውም። ለመጻፍ ወደ ክብ ምልክቱ ያሳንሱት።</string>
+
+    <!-- 2026-11-01-01-screenshot-shutter -->
+    <string name="settings_whatsnew_entry_screenshot_shutter_title">የማያ ገጽ ፎቶ መቅረጫ</string>
+    <string name="settings_whatsnew_entry_screenshot_shutter_summary">መተግበሪያው ለክፍለ ጊዜ የራሱን ማያ ገጽ ፎቶ ሲያነሳ፣ ማያ ገጹ ብልጭ ይላል፣ የመቅረጫ ጠቅታም ይሰማል።</string>
+    <string name="settings_whatsnew_entry_screenshot_shutter_detail_1">ብልጭታው ፎቶው ከተነሳ በኋላ ስለሚመጣ፣ በፎቶው ውስጥ አይታይም።</string>
+    <string name="settings_whatsnew_entry_screenshot_shutter_detail_2">«እንቅስቃሴን ቀንስ» ቀስ ያለ መደብዘዝ ያደርገዋል፣ «ብልጭ የሚሉ መብራቶችን አደብዝዝ» ደግሞ ያጠፋዋል።</string>
+    <string name="settings_whatsnew_entry_screenshot_shutter_detail_3">በጥሪ ውስጥ ጠቅታው በጥሪው ድምጽ በኩል ስለሚጫወት፣ ወኪሉ አይሰማውም።</string>
+    <string name="settings_whatsnew_entry_screenshot_shutter_example">በድምፅ ጥሪ ውስጥ «ይህን ተመልከት» ይበሉ</string>
+
+    <!-- 2026-11-01-01-voice-says-whats-running -->
+    <string name="settings_whatsnew_entry_voice_says_whats_running_title">ጥሪዎች እየተሠራ ያለውን ይነግራሉ</string>
+    <string name="settings_whatsnew_entry_voice_says_whats_running_summary">ጥያቄዎ ጊዜ ሲወስድ፣ የድምፅ ወኪሉ ዝም ከማለት ይልቅ ምን እየሠራ እንደሆነ ይነግርዎታል።</string>
+
+    <!-- 2026-11-01-02-living-orb-default -->
+    <string name="settings_whatsnew_entry_living_orb_default_title">ጥሪዎች በክብ ምልክቱ ይንሳፈፋሉ</string>
+    <string name="settings_whatsnew_entry_living_orb_default_summary">የድምፅ ጥሪዎች አሁን ለሁሉም ሰው በሕያው ክብ ምልክት ውስጥ ከሁሉም ማያ ገጾች በላይ ይንሳፈፋሉ፣ የመልእክት መጻፊያውም ለእርስዎ ክፍት ይቆያል።</string>
+    <string name="settings_whatsnew_entry_living_orb_default_detail_1">ክብ ምልክቱን ወደ ጥሪ ካርድ ለማሳደግ ይንኩት፣ ሙሉ ጥሪውንና የውይይት ጽሑፉን ለማየትም ወደ ላይ ይጎትቱ።</string>
+    <string name="settings_whatsnew_entry_living_orb_default_detail_2">ክብ ምልክቱን ወደፈለጉት ቦታ ይጎትቱ፤ ክፍለ-ጊዜዎችን ሲቀይሩ ወይም ቅንብሮችን ሲከፍቱ ባለበት ይቆያል።</string>
+    <string name="settings_whatsnew_entry_living_orb_default_detail_3">በክፍለ ጊዜ ዝርዝሩም ከቅንብሮች አጠገብ ባለው የጥሪ አዝራር ጥሪ ይጀምሩ።</string>
+    <string name="settings_whatsnew_entry_living_orb_default_detail_4">ትሪው ተወግዷል፤ ይጠቀሙበት ከነበረ፣ ጥሪዎችዎም በክብ ምልክቱ ይንሳፈፋሉ።</string>
+    <string name="settings_whatsnew_entry_living_orb_default_detail_5">በቅንብሮች › ሙከራዊ › ጥሪዎች › ሕያው ክብ ምልክት ውስጥ ያጥፉት።</string>
+    <string name="settings_whatsnew_entry_living_orb_default_example">ጥሪ ይጀምሩ፣ ከዚያ የክፍለ ጊዜ ዝርዝሩን ይክፈቱ፤ ክብ ምልክቱ አብሮዎት ይመጣል</string>
+
+    <!-- 2026-11-01-02-quicker-send -->
+    <string name="settings_whatsnew_entry_quicker_send_title">ፈጣን መላክ</string>
+    <string name="settings_whatsnew_entry_quicker_send_summary">የሚልኩት መልእክት አሁን መጀመሪያ በመጻፊያው ከመጠበቅ ይልቅ፣ ከዝርዝሩ ጋር ወደ መልእክት ሳጥኑ ከፍ ይላል።</string>
+
+    <!-- 2026-11-01-02-share-screen-with-agents -->
+    <string name="settings_whatsnew_entry_share_screen_with_agents_title">ማያ ገጽን ከወኪሎች ጋር አጋራ</string>
+    <string name="settings_whatsnew_entry_share_screen_with_agents_summary">በቅንብሮች › ሙከራዊ › ጥሪዎች ውስጥ «ማያ ገጽን ከወኪሎች ጋር አጋራ» ያብሩ። በጥሪ ወቅት ወኪል መተግበሪያውን ለማየት ሊጠይቅ ይችላል፤ ምስል ለመላክ «አጋራ»፣ ካልፈለጉም «አሁን አይደለም» ይንኩ።</string>
+
+    <!-- 2026-11-01-03-audio-in-calls -->
+    <string name="settings_whatsnew_entry_audio_in_calls_title">በጥሪዎች ውስጥ ድምጽ</string>
+    <string name="settings_whatsnew_entry_audio_in_calls_summary">በቅንብሮች › ሙከራዊ › ጥሪዎች ውስጥ «በጥሪዎች ውስጥ ድምጽ» ያብሩ፤ በጥሪ ወቅት ወኪል ሙዚቃ ወይም አጭር ቅንጭብ ሊያጫውትልዎ ይችላል። ከሁለታችሁ አንዱ ሲናገር ድምጹ ይቀንሳል፤ ከመጻፊያው በላይ ለአፍታ ወይም ሙሉ በሙሉ ያቁሙት።</string>
+
+    <!-- 2026-11-01-03-open-links-from-calls -->
+    <string name="settings_whatsnew_entry_open_links_from_calls_title">ከጥሪዎች አገናኞችን ክፈት</string>
+    <string name="settings_whatsnew_entry_open_links_from_calls_summary">በቅንብሮች › ሙከራዊ › ጥሪዎች ውስጥ «ከጥሪዎች አገናኞችን ክፈት» ያብሩ። በጥሪ ወቅት ወኪል እንደ Uber ጉዞ ያለ አገናኝ ሊያቀርብ ይችላል፤ በመተግበሪያው ለመክፈት «ክፍት»፣ ካልፈለጉም «አሁን አይደለም» ይንኩ።</string>
+
+    <!-- 2026-11-02-01-fold-questions -->
+    <string name="settings_whatsnew_entry_fold_questions_title">ጥያቄዎችን አጥፈው ቦታ ያስለቅቁ</string>
+    <string name="settings_whatsnew_entry_fold_questions_summary">ጥያቄን ከመጻፊያው በላይ ወዳለ ትንሽ አሞሌ ለማጠፍ ወደ ታች ይጎትቱት፣ ለመመለስም ይንኩት። መልስ መላክ ካልተሳካ፣ አሁን «እንደገና ሞክር» እስኪነኩ ይጠብቃል።</string>
+
+    <!-- 2026-11-02-01-steadier-following -->
+    <string name="settings_whatsnew_entry_steadier_following_title">የተረጋጋ ክትትል</string>
+    <string name="settings_whatsnew_entry_steadier_following_summary">በሂደት እየደረሰ ያለ ምላሽ፣ «በመስራት ላይ» ሳይዘል ከታች ተሰክቶ ይቆያል። ከመጻፊያው በላይ ካለ ማንኛውም ቦታም ዝርዝሩን ማንሸራተት ይችላሉ።</string>
+
+    <!-- 2026-11-02-40-model-display-names -->
+    <string name="settings_whatsnew_entry_model_display_names_title">የሞዴል ስሞች</string>
+    <string name="settings_whatsnew_entry_model_display_names_summary">የሞዴል ዝርዝሩ ሲጫን ወይም እንደገና ሲገናኝ፣ የመልዕክት መጻፊያው የሞዴል ስሞችን ያስታውሳል።</string>
+
+    <!-- 2026-11-02-41-all-experiments -->
+    <string name="settings_whatsnew_entry_all_experiments_title">ሁሉም ሙከራዎች</string>
+    <string name="settings_whatsnew_entry_all_experiments_summary">በቅንብሮች › ሙከራዊ አናት ያለው አንድ ማብሪያ ሁሉንም ሙከራዎች፣ ወደፊት የሚመጡትንም ጨምሮ፣ ያበራል።</string>
+    <string name="settings_whatsnew_entry_all_experiments_detail_1">የማይፈልጉትን ሙከራ ያጥፉ፤ በሚቀጥለው ጊዜም ጠፍቶ ይቆያል።</string>
+    <string name="settings_whatsnew_entry_all_experiments_detail_2">ሁሉም ሙከራዎችን ሲያጠፉ፣ ማብሪያዎቹ ወደ ቀድሞ ቅንብርዎ ይመለሳሉ።</string>
+    <string name="settings_whatsnew_entry_all_experiments_detail_3">ፍቃድ የሚጠይቁ ሙከራዎችን አሁንም ለየብቻ ይመርጣሉ።</string>
+    <string name="settings_whatsnew_entry_all_experiments_detail_4">ራስ-ሰር ማሟያ፣ በመደመር ምናሌው ያለው የፎቶ መምረጫ፣ አዲሱ የአገልጋይ መቀየሪያ እና የፕሮጀክት አዶዎች አሁን ለሁሉም በርተዋል።</string>
+    <string name="settings_whatsnew_entry_all_experiments_detail_5">አንድ መምረጫ እና ሕያው ክብ ምልክት አሁን መደበኛ ማብሪያዎች ናቸው፤ የጥሪ መደርደሪያ ተወግዷል።</string>
+    <string name="settings_whatsnew_entry_all_experiments_example">ቅንብሮች › ሙከራዊ ይክፈቱና ሁሉም ሙከራዎችን ያብሩ</string>
+
+    <!-- 2026-11-03-01-search-all-sessions -->
+    <string name="settings_whatsnew_entry_search_all_sessions_title">የቆዩ ክፍለ ጊዜዎችን አግኝ</string>
+    <string name="settings_whatsnew_entry_search_all_sessions_summary">የጎን ምናሌው ፍለጋ አሁን የቅርብ ጊዜዎቹን ብቻ ሳይሆን ሁሉንም ክፍለ ጊዜዎች ይፈልጋል። እስከ ታች ሲያንሸራትቱም የቆዩትን ይጭናል።</string>
+
+    <!-- 2026-11-03-01-voice-open-session -->
+    <string name="settings_whatsnew_entry_voice_open_session_title">ክፍለ ጊዜዎችን በድምፅ ቀይር</string>
+    <string name="settings_whatsnew_entry_voice_open_session_summary">የድምፅ ወኪልዎን ክፍለ ጊዜ እንዲከፍት ሲጠይቁ፣ አሁን የጎን ምናሌው ይዘጋል፣ ጥሪዎም እንደተገናኘ ይቆያል።</string>
+
+    <!-- 2026-11-03-02-orb-divider-image-links -->
+    <string name="settings_whatsnew_entry_orb_divider_image_links_title">ሦስት ሙከራዎች ለሁሉም ተለቀቁ</string>
+    <string name="settings_whatsnew_entry_orb_divider_image_links_summary">ሕያው ክብ ምልክት፣ የ«አዲስ» መለያ እና የምስል አገናኝ ቅድመ እይታዎች አሁን ለሁሉም በርተዋል፤ ማብሪያ የላቸውም።</string>
+    <string name="settings_whatsnew_entry_orb_divider_image_links_detail_1">ሁሉም ጥሪዎች በሕያው ክብ ምልክት ውስጥ ይንሳፈፋሉ፤ የድሮው የጥሪ አሞሌ ተወግዷል።</string>
+    <string name="settings_whatsnew_entry_orb_divider_image_links_detail_2">ወደ ክፍለ ጊዜ ሲመለሱ፣ በሌሉበት የደረሱት መልእክቶች በማያ ገጹ ካልተሟሉ፣ የ«አዲስ» መለያ የጀመሩበትን ያሳያል።</string>
+    <string name="settings_whatsnew_entry_orb_divider_image_links_detail_3">በቀጥታ ወደ ምስል የሚያመሩ አገናኞች ምስሉን ከመልእክቱ በታች ያሳያሉ።</string>
+    <string name="settings_whatsnew_entry_orb_divider_image_links_example">ከመልዕክት መጻፊያው ጥሪ ይጀምሩና በክብ ምልክቱ ውስጥ ሲንሳፈፍ ይመልከቱ</string>
+
+    <!-- 2026-11-04-01-call-links-and-audio -->
+    <string name="settings_whatsnew_entry_call_links_and_audio_title">በጥሪ ውስጥ አገናኞች እና ድምጽ</string>
+    <string name="settings_whatsnew_entry_call_links_and_audio_summary">ከጥሪ አገናኞችን መክፈት እና በጥሪ ውስጥ ድምጽ ማጫወት አሁን ለሁሉም በርተዋል፤ ማብሪያ የላቸውም።</string>
+    <string name="settings_whatsnew_entry_call_links_and_audio_detail_1">በጥሪ ወቅት ወኪሉ እንደ Uber ጉዞ ያለ አገናኝ ሊያቀርብ ይችላል። በመተግበሪያው ለመክፈት «ክፍት»ን፣ ወይም «አሁን አይደለም»ን ይንኩ።</string>
+    <string name="settings_whatsnew_entry_call_links_and_audio_detail_2">ወኪሉ በጥሪው ላይ ሙዚቃ ወይም አጭር ቅንጭብ ሊያጫውት ይችላል። ከሁለታችሁ አንዳችሁ ስትናገሩ ድምጹ ይቀንሳል፤ ከመልዕክት መጻፊያው በላይ ለአፍታ ወይም ሙሉ በሙሉ ማቆም ይችላሉ።</string>
+    <string name="settings_whatsnew_entry_call_links_and_audio_example">በጥሪ ላይ ሳሉ ወኪሉን ሙዚቃ እንዲያጫውት ይጠይቁ</string>
+
+    <!-- 2026-11-04-01-composer-editing-caret -->
+    <string name="settings_whatsnew_entry_composer_editing_caret_title">ረቂቆችን ማርትዕ</string>
+    <string name="settings_whatsnew_entry_composer_editing_caret_summary">በረቂቅ መሃል ያለ ቃል ሲያርትዑ፣ ጠቋሚው እየጻፉበት ባለው ቦታ ይቆያል።</string>
+
+    <!-- 2026-11-04-01-loading-touch-recovery -->
+    <string name="settings_whatsnew_entry_loading_touch_recovery_title">ከተጫነ በኋላ ማንሸራተት</string>
+    <string name="settings_whatsnew_entry_loading_touch_recovery_summary">በመጫን ሽግግር ወቅት ወደ መተግበሪያው ሲመለሱ፣ የውይይት ጽሑፉን ወዲያውኑ ማንሸራተት ይችላሉ።</string>
+
+    <!-- 2026-11-05-01-composer-keyboard-width -->
+    <string name="settings_whatsnew_entry_composer_keyboard_width_title">ሲጽፉ ሰፋ ያለ መጻፊያ</string>
+    <string name="settings_whatsnew_entry_composer_keyboard_width_summary">የቁልፍ ሰሌዳው ሲታይ፣ መጻፊያው በሁለቱም ጎን ትንሽና እኩል ክፍተት ብቻ ትቶ ይሰፋል፤ ረጅም ረቂቆችም ወደ ቀጣይ መስመር መውረዳቸው ይቀንሳል።</string>
+
+    <!-- 2026-11-05-02-plus-menu-touch-release -->
+    <string name="settings_whatsnew_entry_plus_menu_touch_release_title">የአባሪ ምናሌውን መዝጋት</string>
+    <string name="settings_whatsnew_entry_plus_menu_touch_release_summary">የአባሪ ምናሌውን ሲዘጉ፣ አቀማመጡ እየተቀየረም ቢሆን ከሥሩ ያለውን ክፍለ ጊዜ መንካት ይችላሉ።</string>
+
+    <!-- 2026-11-05-02-quiet-reconnecting-pill -->
+    <string name="settings_whatsnew_entry_quiet_reconnecting_pill_title">የተረጋጋ አጀማመር</string>
+    <string name="settings_whatsnew_entry_quiet_reconnecting_pill_summary">መተግበሪያውን ሲከፍቱ «እንደገና በመገናኘት ላይ…» ከመጻፊያው በላይ ብልጭ አይልም፣ ክፍለ ጊዜውንም አያንቀሳቅስም። ምልክቱ የሚታየው ዳግም መገናኘቱ ትንሽ ሲቆይ ብቻ ነው።</string>
+
+    <!-- 2026-11-05-03-stuck-touch-recovery -->
+    <string name="settings_whatsnew_entry_stuck_touch_recovery_title">ማንሸራተት በራሱ ይመለሳል</string>
+    <string name="settings_whatsnew_entry_stuck_touch_recovery_summary">የማይታይ ነገር ክፍለ ጊዜውን ከአንድ ሰከንድ በላይ እንዳይንሸራተት ካገደው፣ መተግበሪያው እገዳውን ያስወግዳል።</string>
+
+    <!-- 2026-11-05-04-reply-text-selection -->
+    <string name="settings_whatsnew_entry_reply_text_selection_title">በምላሽ ውስጥ ጽሑፍ ምረጥ</string>
+    <string name="settings_whatsnew_entry_reply_text_selection_summary">በምላሽ ውስጥ ያለ ቃል ተጭነው ይቆዩ ወይም ሁለት ጊዜ ይንኩ፤ ከዚያ የመምረጫ እጀታዎቹን በአንቀጾች፣ ዝርዝሮች፣ ኮድ እና ሰንጠረዦች ላይ ይጎትቱ።</string>
+    <string name="settings_whatsnew_entry_reply_text_selection_detail_1">እጀታውን ከራስጌው ትንሽ በታች ወይም ከመጻፊያው ትንሽ በላይ ይያዙ፤ ምላሹ ይንሸራተታል። ወደ ጠርዙ በተጠጉ ቁጥር ይፈጥናል።</string>
+    <string name="settings_whatsnew_entry_reply_text_selection_detail_2">ኮፒ ሲያደርጉ የዝርዝር ነጥቦችና ቁጥሮች፣ እንዲሁም የሰንጠረዥ ረድፎችና አምዶች ይጠበቃሉ። ጥቅስ የተመረጠውን ወደ መጻፊያው ያክላል፣ ኮዱንም በኮድ ማዕቀፍ ውስጥ ያቆያል።</string>
+    <string name="settings_whatsnew_entry_reply_text_selection_example">በረጅም ምላሽ መጀመሪያ አካባቢ ያለ ቃል ተጭነው ይቆዩ፤ ከዚያ የመጨረሻውን እጀታ ወደ መጻፊያው ይጎትቱና እዚያው ይያዙት</string>
+
+    <!-- 2026-11-06-01-scrolling-unsticks -->
+    <string name="settings_whatsnew_entry_scrolling_unsticks_title">የተጣበቀ ማንሸራተት በራሱ ይፈታል</string>
+    <string name="settings_whatsnew_entry_scrolling_unsticks_summary">አንዳንዴ ወደ ሌላ ክፍለ ጊዜ እስኪቀይሩ ድረስ የማይንሸራተተው ክፍለ ጊዜ፣ አሁን በራሱ እንደገና ይንሸራተታል።</string>
+
+    <!-- 2026-11-06-02-server-addresses -->
+    <string name="settings_whatsnew_entry_server_addresses_title">የተረጋጉ የአገልጋይ ግንኙነቶች</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode ሁሉንም የአገልጋዩን አድራሻዎች በአንድ ጊዜ ይሞክራል፣ መጀመሪያ ምላሽ የሰጠውንም ይጠቀማል። ስለዚህ ከቤት ሲወጡ VPNዎን አጥፍተው ማብራት ሳያስፈልግ እንደገና ይገናኛል።</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_1">በቤትዎ አውታረ መረብ ላይ የሠራ አድራሻ ከእንግዲህ በሌላ ቦታ ሁሉ ቀድሞ አይሞከርም።</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">ለአፍታ መቋረጥ፣ የእርስዎን %1$s መክፈት ወይም ፈጣን ቅንብሮችን ወደ ታች መሳብ ከእንግዲህ ባነር አያሳይም። «እንደገና በመገናኘት ላይ» ከጥቂት ሰከንዶች በኋላ ይታያል፤ «ከመስመር ውጭ» ደግሞ ከ12 ሰከንድ ገደማ በኋላ፣ ወይም የእርስዎ %1$s አውታረ መረብ ከሌለው ከ4 ሰከንድ በኋላ ይታያል።</string>
+    <string name="settings_whatsnew_entry_server_addresses_example">በTailscale በተጣመረ አገልጋይ ላይ ክፍለ ጊዜ ከፍተው፣ Wi-Fiን ያጥፉና ሥራዎን ይቀጥሉ</string>
+
+    <!-- 2026-11-07-01-server-voice -->
+    <string name="settings_whatsnew_entry_server_voice_title">በአገልጋይዎ ቁልፎች መደወል</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">የአገልጋይ ድምፅ አሁን ያለ መቀየሪያ ለሁሉም በርቷል። ጥሪዎች የOpenCode አገልጋይዎን ቁልፎች መጠቀም ይችላሉ፣ ስለዚህ ይህ %1$s የራሱ OpenAI ቁልፍ አያስፈልገውም።</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">«በራስ-ሰር ምረጥ» ሲበራ፣ ጥሪዎች መጀመሪያ ያሉበትን አገልጋይ፣ ከዚያ በዚህ %1$s ላይ ያለውን የእርስዎን OpenAI ቁልፍ፣ ከዚያም ዝግጁ የሆነ ሌላ የተቀመጠ አገልጋይ ይጠቀማሉ።</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">ይህ %1$s እና አገልጋይዎ ሁለቱም OpenAI ቁልፍ ካላቸው፣ ጥሪዎች አሁን የአገልጋዩን ይጠቀማሉ። የእርስዎን መጠቀም ለመቀጠል፣ በ«የድምፅ አቅራቢ» ውስጥ «የእርስዎ OpenAI መለያ»ን ይክፈቱና «ለጥሪዎች ተጠቀም»ን መታ ያድርጉ።</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_3">የGemini ቁልፍ ባላቸው አገልጋዮች ላይ፣ Gemini Live አሁን እንደ አቅራቢ ይገኛል።</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_4">ጥሪ መጀመር ካልቻለ፣ ምክንያቱን ይገልጻል፣ ችግሩን የሚፈታውንም አዝራር ያሳያል።</string>
+    <string name="settings_whatsnew_entry_server_voice_example">ቅንብሮች › ድምፅ ይክፈቱና የድምፅ አቅራቢን ይንኩ</string>
+
+    <!-- 2026-11-07-02-rename-clear-button -->
+    <string name="settings_whatsnew_entry_rename_clear_button_title">ርዕስን በአንድ ንክኪ አጽዳ</string>
+    <string name="settings_whatsnew_entry_rename_clear_button_summary">የክፍለ ጊዜ እና የአገልጋይ ስም መቀየሪያዎች አሁን የማጽጃ አዝራር አላቸው። የድሮውን ርዕስ ፊደል በፊደል ሳይሰርዙ አዲስ መጻፍ ይችላሉ።</string>
+
+    <!-- 2026-11-07-03-one-picker -->
+    <string name="settings_whatsnew_entry_one_picker_title">አዲስ የሞዴል መምረጫ</string>
+    <string name="settings_whatsnew_entry_one_picker_summary">በመልእክት ሳጥኑ ያለውን ሞዴል ይንኩ፤ ዝርዝሩ ከዚያው ይዘረጋል። ተወዳጆች እና የቅርብ ጊዜ ሞዴሎች ከላይ፣ ሁሉም አቅራቢዎች ደግሞ ከታች ይታያሉ።</string>
+    <string name="settings_whatsnew_entry_one_picker_detail_1">ከዝርዝሩ ሳይወጡ የማሰብ ደረጃውን ለመቀየር፣ በሞዴሉ ረድፍ ላይ ያለውን እንደ «ከፍተኛ» ያለ ደረጃ ይንኩ።</string>
+    <string name="settings_whatsnew_entry_one_picker_detail_2">ወደ ተወዳጆች ለማከል ወይም ከዚያ ለማስወገድ፣ ረድፉን ያንሸራትቱ ወይም ተጭነው ይቆዩ።</string>
+    <string name="settings_whatsnew_entry_one_picker_detail_3">ፍለጋ ከታች ነው። ከስሙ በኋላ ደረጃ ሲጽፉ፣ ለምሳሌ «opus high»፣ የመመለሻ ቁልፉን ሲጫኑ ሁለቱም ይመረጣሉ።</string>
+    <string name="settings_whatsnew_entry_one_picker_detail_4">ዝርዝሩን ለማስረዘም መጎተቻውን ወደ ላይ፣ ለመዝጋት ደግሞ ወደ ታች ይጎትቱ።</string>
+    <string name="settings_whatsnew_entry_one_picker_detail_5">አዲሱ መምረጫ የቀድሞውን የሞዴል ፓነል ተክቷል። የአንድ መምረጫ ማብሪያም ከቅንብሮች › ሙከራዊ ተወግዷል።</string>
+    <string name="settings_whatsnew_entry_one_picker_example">በመልእክት ሳጥኑ ውስጥ ሞዴሉን ይንኩ፣ ከዚያ ወደ ተወዳጆች ለማከል ረድፉን ያንሸራትቱ</string>
+
+    <!-- 2026-11-08-01-connecting-caption-glass -->
+    <string name="settings_whatsnew_entry_connecting_caption_glass_title">በቀላሉ የሚነበብ «በ… በኩል በመገናኘት ላይ»</string>
+    <string name="settings_whatsnew_entry_connecting_caption_glass_summary">ጥሪ በአገልጋይ በኩል ሲገናኝ፣ «በ… በኩል በመገናኘት ላይ» የሚለው ጽሑፍ አሁን በመስታወት መሰል ዳራ ላይ ስለሚታይ፣ ከኋላው ካሉ መልእክቶች ጋር አይደባለቅም።</string>
+
+    <!-- 2026-11-08-02-default-model -->
+    <string name="settings_whatsnew_entry_default_model_title">አዲስ ክፍለ ጊዜዎች ነባሪ ሞዴልዎን ይጠቀማሉ</string>
+    <string name="settings_whatsnew_entry_default_model_summary">አዲስ ክፍለ ጊዜዎች ባለፈው ክፍለ ጊዜ ሞዴል ፈንታ፣ በOpenCode ነባሪ ባደረጉት ሞዴልና ለዚያ ሞዴል ለመጨረሻ ጊዜ በመረጡት የማሰብ ደረጃ ይጀምራሉ።</string>
+
+    <!-- 2026-11-11-01-streamed-reply-prefix -->
+    <string name="settings_whatsnew_entry_streamed_reply_prefix_title">ምላሹ እየመጣ ሳለ ክፈት</string>
+    <string name="settings_whatsnew_entry_streamed_reply_prefix_summary">ምላሽ እየመጣ ሳለ ክፍለ ጊዜ ሲከፍቱ፣ ምላሹ እየቀጠለ እስካሁን የደረሰውን ማንበብ ይችላሉ።</string>
+
+    <!-- 2026-11-13-01-draw-on-images -->
+    <string name="settings_whatsnew_entry_draw_on_images_title">በምስሎች ላይ ይሳሉ</string>
+    <string name="settings_whatsnew_entry_draw_on_images_summary">ስለ አንድ ዝርዝር ከመጠየቅዎ በፊት ምልክት ያድርጉበት።</string>
+    <string name="settings_whatsnew_entry_draw_on_images_detail_1">ምስልን በሙሉ ማያ ገጽ ከፍተው የብዕር አዝራሩን ይንኩ። ቀለም መርጠው ይሳሉ፣ ከዚያ ምልክት ያደረጉበትን ምስል ከመልእክትዎ ጋር ለማያያዝ «አክል» ይንኩ። ዋናው ምስል አይቀየርም።</string>
+    <string name="settings_whatsnew_entry_draw_on_images_example">በማያ ገጽ ፎቶ ላይ እንዲንቀሳቀስ የሚፈልጉትን መቆጣጠሪያ በክብ ያመልክቱ፣ ከዚያ ወዴት መሄድ እንዳለበት ይግለጹ።</string>
+
+    <!-- 2026-11-14-01-fullscreen-viewer -->
+    <string name="settings_whatsnew_entry_fullscreen_viewer_title">በፎቶዎችና ቪዲዮዎች መካከል ያንሸራትቱ</string>
+    <string name="settings_whatsnew_entry_fullscreen_viewer_summary">የአንድ ክፍለ ጊዜ ምስሎችንና ቪዲዮዎችን አንድ ላይ ያስሱ።</string>
+    <string name="settings_whatsnew_entry_fullscreen_viewer_detail_1">ወደ ቪዲዮ ያንሸራትቱ፣ ከዚያ ባለው ፍሬም ላይ ምልክት ለማድረግ የብዕር አዝራሩን ይንኩ። «አክል» ምልክት የተደረገበትን ፍሬም ሳይልክ ያያይዛል።</string>
+    <string name="settings_whatsnew_entry_fullscreen_viewer_example">የማሳያ ቪዲዮን መቀየር ያለበት ማያ ገጽ ላይ ለአፍታ ያቁሙ፣ ዝርዝሩን በክብ ያመልክቱና ወደ ረቂቅዎ ያክሉት።</string>
+
+    <!-- 2026-11-15-01-pairing-link-name -->
+    <string name="settings_whatsnew_entry_pairing_link_name_title">ከOpenCode Console በስም የሚመጡ አገልጋዮች</string>
+    <string name="settings_whatsnew_entry_pairing_link_name_summary">ከOpenCode Console የሚያጣምሩት አገልጋይ እንደ “Anomaly Box” ካለ ስሙ ጋር ይመጣል።</string>
+
+    <!-- 2026-11-17-01-session-media -->
+    <string name="settings_whatsnew_entry_session_media_title">የክፍለ ጊዜ ሚዲያ</string>
+    <string name="settings_whatsnew_entry_session_media_summary">የክፍለ ጊዜ ምስሎችን፣ ቪዲዮዎችን፣ ድምጾችን፣ ፋይሎችንና ይፋዊ የድር አገናኞችን አስስ።</string>
+    <string name="settings_whatsnew_entry_session_media_detail_1">ከክፍለ ጊዜው ⋮ ምናሌ «የክፍለ ጊዜ ሚዲያ» ይምረጡ። «ሚዲያ» ምስሎችን፣ ቪዲዮዎችንና ድምጾችን በወር በተመደቡ አቋራጮች ወይም በዝርዝር ያሳያል። «ፋይሎች» እና «አገናኞች» ደግሞ ሰነዶችን፣ የተለጠፉ ጽሑፎችንና የድር አገናኞችን ይዘረዝራሉ።</string>
+    <string name="settings_whatsnew_entry_session_media_example">መላውን ክፍለ ጊዜ ወደ ኋላ ሳያሸብልሉ ዛሬ ጠዋት የላኩትን የማያ ገጽ ፎቶ ያግኙ።</string>
+
+    <!-- 2026-11-18-02-drawer-call-phone -->
+    <string name="settings_whatsnew_entry_drawer_call_phone_title">በጎን ምናሌው ውስጥ ለጥሪዎች የስልክ አዶ</string>
+    <string name="settings_whatsnew_entry_drawer_call_phone_summary">በክፍለ ጊዜዎች ዝርዝር ውስጥ ከ«ቅንብሮች» አጠገብ ያለው የጥሪ አዝራር፣ በመልእክት ሳጥኑ ውስጥ እንዳለው የስልክ አዶ ያሳያል።</string>
+
+    <!-- 2026-11-19-01-background-scripts -->
+    <string name="settings_whatsnew_entry_background_scripts_title">በበስተጀርባ ሥራ ውስጥ ስክሪፕቶች</string>
+    <string name="settings_whatsnew_entry_background_scripts_summary">ወኪሉ ወደ በስተጀርባ የሚያዛውራቸው ስክሪፕቶች ከንዑስ ወኪሎችና ሼሎች ጋር ይታያሉ። የንዑስ ወኪል ምስሎች፣ ቪዲዮዎች ወይም ስክሪፕቶች እየተሠሩ እስካሉ ድረስ ወኪሉ በዝርዝሩ ይቆያል። ሁለቱንም ከዝርዝሩ ማቆም ይችላሉ።</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">አዲስ የማጣመሪያ ማያዎች</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">አዲስ ስልክ ማዋቀር አሁን “ከኮምፒውተርዎ ጋር አጣምር” በሚለው ይጀምራል፦ ለዴስክቶፕ መተግበሪያው ወይም ለCLI የሚሆኑ ደረጃዎች፣ ከዚያም ለጣትዎ ምላሽ በሚሰጥ መስክ ላይ ኮዱን መቃኘት፣ አገናኙን መለጠፍ ወይም አገልጋዩን በእጅ ማከል።</string>
+
+    <!-- 2026-12-10-01-connect-providers -->
+    <string name="settings_whatsnew_entry_connect_providers_title">አቅራቢዎችን አገናኝ</string>
+    <string name="settings_whatsnew_entry_connect_providers_summary">ቅንብሮች › ግንኙነቶች ከእርስዎ %1$s ሆነው በOpenCode አገልጋይዎ ላይ የሞዴል አቅራቢዎችን እንዲያገናኙ ያስችልዎታል፤ በመልዕክት መጻፊያው ውስጥ /connect መጻፍም ይከፍተዋል።</string>
+    <string name="settings_whatsnew_entry_connect_providers_detail_1">ፍለጋ ካለው ዝርዝር ውስጥ አቅራቢን ደረጃ በደረጃ ያክሉ።</string>
+    <string name="settings_whatsnew_entry_connect_providers_detail_2">በአሳሽዎ ይግቡ፣ API ቁልፍ ያስቀምጡ ወይም በOpenCode አገልጋይዎ ላይ ቀድሞ ያለውን መግቢያ ይጠቀሙ።</string>
+    <string name="settings_whatsnew_entry_connect_providers_detail_3">ከተገናኙ በኋላ ወዲያውኑ ከአዲሶቹ ሞዴሎች አንዱን ለመምረጥ ከ/connect ይጀምሩ። መለያዎችን በማንኛውም ጊዜ ይቀይሩ፣ ዳግም ይሰይሙ ወይም ያስወግዱ።</string>
+    <string name="settings_whatsnew_entry_connect_providers_example">በመልዕክት መጻፊያው ውስጥ /connect ይጻፉ እና አቅራቢ ይምረጡ</string>
+</resources>

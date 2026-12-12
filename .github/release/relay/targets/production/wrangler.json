@@ -1,0 +1,19 @@
+{
+  "name": "opencode-notify-relay",
+  "account_id": "15d29c8639fd3733b1b5486a2acfd968",
+  "main": "index.js",
+  "no_bundle": true,
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": {
+    "APNS_TOPIC": "ai.opencode.mobilecode",
+    "APNS_TEAM_ID": "5NZ4Q7NXJ4",
+    "FCM_PROJECT_ID": "opencode-android-push"
+  },
+  "ratelimits": [
+    { "name": "REGISTER_LIMITER", "namespace_id": "4101", "simple": { "limit": 10, "period": 60 } },
+    { "name": "NOTIFY_LIMITER", "namespace_id": "4102", "simple": { "limit": 20, "period": 60 } }
+  ],
+  "observability": { "enabled": false, "logs": { "enabled": false }, "traces": { "enabled": false } }
+}

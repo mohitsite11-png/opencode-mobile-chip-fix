@@ -1,0 +1,3 @@
+nonisolated extension WhatsNewShipped {
+  static let screenshotShutter: WhatsNewEntry = .feature(id: "screenshot-shutter", day: "2026-11-01", audience: .developer, title: "Screenshot Shutter", symbol: "camera.shutter.button", tint: .gray, summary: "When the app screenshots itself for a session, the screen flashes and the shutter clicks.", details: ["The flash comes after the capture, so it’s never in the picture.", "Reduce Motion makes it a soft dim, and Dim Flashing Lights turns it off.", "In a call the click plays through the call, so the agent doesn’t hear it."], example: "In a voice call, say “look at this”")
+}

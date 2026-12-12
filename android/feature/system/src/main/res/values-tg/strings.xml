@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_new_session">Сеанси нав</string>
+    <string name="system_start_call">Зангро оғоз кунед</string>
+    <string name="system_open_session">Сессияро кушоед</string>
+
+    <!-- Shared across screens -->
+    <string name="system_selected_description">Интихобшуда</string>
+    <string name="system_last_viewed_session">Охирин сессияи дидашуда</string>
+
+    <!-- Quick actions (launcher shortcuts) -->
+    <string name="system_quick_action_session_fallback">Сессия</string>
+    <!-- Long label: the session's title, then its project. -->
+    <string name="system_quick_action_long_label">%1$s · %2$s</string>
+
+    <!-- Shortcuts and Ask OpenCode -->
+    <string name="system_session_type_name">Сессия</string>
+    <string name="system_project_type_name">Лоиҳа</string>
+    <string name="system_intent_open_session_description">Сессияро дар OpenCode мекушояд.</string>
+    <string name="system_intent_new_session_description">Дар OpenCode сессияи нав оғоз мекунад.</string>
+    <string name="system_intent_start_voice_call_title">Занги овозиро оғоз кунед</string>
+    <string name="system_intent_start_voice_call_description">Дар сессия бо OpenCode занги овозӣ оғоз мекунад. Агар сессия интихоб нашуда бошад, занг дар охирин сессияи дидаатон оғоз мешавад.</string>
+    <string name="system_intent_background_call_title">Занги овозиро дар замина оғоз кунед</string>
+    <string name="system_intent_background_call_description">Бе кушодани барнома бо OpenCode занги овозӣ оғоз мекунад. Занг дар сатри ҳолат ва экрани қулф нишон дода мешавад.</string>
+    <string name="system_delivery_type_name">Тарзи фиристодан</string>
+    <string name="system_delivery_steer">Роҳнамоӣ</string>
+    <string name="system_delivery_queue">Навбат</string>
+    <string name="system_ask_title">Аз OpenCode пурсед</string>
+    <string name="system_ask_description">Бе кушодани барнома ба сессияи OpenCode паём мефиристад.</string>
+    <string name="system_ask_message_title">Паём</string>
+    <string name="system_ask_message_placeholder">OpenCode бояд чӣ кор кунад?</string>
+    <string name="system_ask_session_title">Сессия</string>
+    <string name="system_ask_started_new_session">Дар %1$s сессияи нав оғоз шуд</string>
+    <string name="system_ask_queued_for">Барои «%1$s» ба навбат гузошта шуд</string>
+    <string name="system_ask_sent_to">Ба «%1$s» фиристода шуд</string>
+    <string name="system_ask_your_session">сессияи шумо</string>
+    <string name="system_ask_no_server">Аввал OpenCode-ро кушоед ва ба сервер пайваст шавед.</string>
+    <string name="system_ask_no_project">Аввал OpenCode-ро кушоед ва сессия оғоз кунед.</string>
+    <string name="system_ask_empty_message">Чизе барои фиристодан нест.</string>
+    <!-- The server's error message follows. -->
+    <string name="system_ask_send_failed">Ба OpenCode фиристода нашуд. %1$s</string>
+
+    <!-- Live Updates: voice call -->
+    <string name="system_call_muted">Садо хомӯш</string>
+    <string name="system_call_unmute">Садоро фаъол кунед</string>
+    <string name="system_call_mute">Садоро хомӯш кунед</string>
+    <string name="system_call_end">Зангро анҷом диҳед</string>
+    <string name="system_call_connecting">Пайваст шуда истодааст…</string>
+    <string name="system_call_reconnecting">Аз нав пайваст шуда истодааст…</string>
+    <string name="system_call_ended">Занг анҷом ёфт</string>
+    <string name="system_call_end_title">Зангро анҷом диҳед</string>
+    <string name="system_call_toggle_mute_title">Садои зангро хомӯш ё фаъол кунед</string>
+
+    <!-- Live Updates: hands-free recording -->
+    <string name="system_recording_active">Сабт</string>
+    <string name="system_recording_stopped">Сабт қатъ шуд</string>
+    <string name="system_recording_stop">Сабтро қатъ кунед</string>
+    <string name="system_recording_stop_title">Сабтро қатъ кунед</string>
+    <string name="system_recording_new_session">Сеанси нав</string>
+
+    <!-- Live Updates: session run -->
+    <string name="system_session_working">Кор карда истодааст</string>
+    <string name="system_session_last_seen_working">Охирин ҳолат: кор мекард</string>
+    <!-- Where the run is (Working), then its current step (a tool name, Thinking or Replying). -->
+    <string name="system_session_status_with_step">%1$s · %2$s</string>
+    <string name="system_session_step_thinking">Андешаронӣ</string>
+    <string name="system_session_step_replying">Ҷавоб дода истодааст</string>
+    <string name="system_session_needs_input">Ба ҷавоби шумо ниёз дорад</string>
+    <string name="system_session_input">Вуруд</string>
+    <string name="system_session_done">Тайёр</string>
+    <string name="system_session_failed">Муваффақ шуд</string>
+
+    <!-- Session notifications -->
+    <string name="system_notification_placeholder_body">Фаъолияти нав</string>
+
+    <!-- Notification channels -->
+    <string name="system_channel_voice_calls">Зангҳои овозӣ</string>
+    <string name="system_channel_recording">Сабт</string>
+    <string name="system_channel_session_runs">Иҷрои сессияҳо</string>
+    <string name="system_channel_session_updates">Навсозиҳои сессия</string>
+    <string name="system_channel_shared_items">Маводҳои мубодилашуда</string>
+    <string name="system_channel_push_attention">Диққати шумо лозим</string>
+    <string name="system_channel_push_finished">Анҷом ёфт</string>
+    <string name="system_channel_push_failed">Ноком шуд</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">Мехоҳад %1$d фармонро иҷро кунад</item>
+        <item quantity="other">Мехоҳад %1$d фармонро иҷро кунад</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">Мехоҳад %1$d файлро таҳрир кунад</item>
+        <item quantity="other">Мехоҳад %1$d файлро таҳрир кунад</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">Мехоҳад %1$d файлро хонад</item>
+        <item quantity="other">Мехоҳад %1$d файлро хонад</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">Мехоҳад саҳифаро гирад</string>
+    <string name="system_push_permission_websearch">Мехоҳад дар веб ҷустуҷӯ кунад</string>
+    <string name="system_push_permission_external_directory">Мехоҳад папкаи берун аз лоиҳаро истифода барад</string>
+    <string name="system_push_permission_other">Мехоҳад %1$s-ро истифода барад</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">Боз %1$d</item>
+        <item quantity="other">Боз %1$d</item>
+    </plurals>
+    <string name="system_push_question_position">Саволи %1$d аз %2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$d вариант</item>
+        <item quantity="other">%1$d вариант</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">Боз %1$d вариант</item>
+        <item quantity="other">Боз %1$d вариант</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">%1$d кори пасзамина ҳанӯз иҷро мешавад</item>
+        <item quantity="other">%1$d кори пасзамина ҳанӯз иҷро мешаванд</item>
+    </plurals>
+    <string name="system_push_finished">Анҷом ёфт</string>
+    <string name="system_push_failed">Ноком шуд</string>
+    <string name="system_push_failed_rate_limit">Ҳадди дархост пур шуд</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">Ҳадди дархост пур шуд. Пас аз %1$d сония аз нав кӯшиш кунед.</item>
+        <item quantity="other">Ҳадди дархост пур шуд. Пас аз %1$d сония аз нав кӯшиш кунед.</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">Ҳадди дархост пур шуд. Пас аз %1$d дақиқа аз нав кӯшиш кунед.</item>
+        <item quantity="other">Ҳадди дархост пур шуд. Пас аз %1$d дақиқа аз нав кӯшиш кунед.</item>
+    </plurals>
+    <string name="system_push_failed_auth">Таъминкунанда воридшавиро қабул накард</string>
+    <string name="system_push_public_permission">Иҷозат лозим</string>
+    <string name="system_push_public_question">Савол дорад</string>
+    <string name="system_push_action_allow">Иҷозат диҳед</string>
+    <string name="system_push_action_always_allow">Ҳамеша иҷозат диҳед</string>
+    <string name="system_push_action_deny">Инкор кардан</string>
+    <string name="system_push_action_reply">Ҷавоб додан</string>
+    <string name="system_push_action_open">Кушодан</string>
+    <string name="system_push_hint_answer">Ҷавоби худро нависед</string>
+    <string name="system_push_hint_reply">Ба OpenCode ҷавоб диҳед</string>
+    <string name="system_push_send_failed">Фиристода нашуд. Барои кушодани сессия ламс кунед.</string>
+
+    <!-- Share sheet: notifications -->
+    <string name="system_share_continue_notification_body">Барои идома дар OpenCode ламс кунед</string>
+
+    <!-- Share sheet -->
+    <string name="system_share_your_server">сервери шумо</string>
+    <string name="system_share_new_session_in_project">Сеанси нав · %1$s</string>
+    <string name="system_share_save_failed_message">Аз нав кӯшиш кунед. Агар такрор шавад, дар ин дастгоҳ каме ҷой холӣ кунед.</string>
+    <!-- The session's title, then its project. -->
+    <string name="system_share_session_chip_description">%1$s, %2$s</string>
+    <string name="system_share_problem_unreachable">Ба %1$s пайваст шудан нашуд</string>
+    <string name="system_share_problem_too_large">Аз ин ҷо фиристодани файлҳои ин қадар калон нашуд</string>
+    <string name="system_share_problem_uploads_unsupported">Ба %1$s бор кардани файлҳо нашуд</string>
+    <string name="system_share_problem_sign_in">Ба %1$s ворид шудан нашуд</string>
+    <string name="system_share_problem_send">Ба %1$s фиристодан нашуд</string>
+    <string name="system_share_problem_no_credentials">Барои аз ин ҷо фиристодан OpenCode-ро як бор кушоед</string>
+    <plurals name="system_share_image_count">
+        <item quantity="one">%d тасвир</item>
+        <item quantity="other">%d тасвир</item>
+    </plurals>
+    <plurals name="system_share_file_count">
+        <item quantity="one">%d файл</item>
+        <item quantity="other">%d файл</item>
+    </plurals>
+    <plurals name="system_share_images_skipped">
+        <item quantity="one">%d тасвир илова нашуд</item>
+        <item quantity="other">%d тасвир илова нашуд</item>
+    </plurals>
+    <plurals name="system_share_files_skipped">
+        <item quantity="one">%d файл илова нашуд</item>
+        <item quantity="other">%d файл илова нашуд</item>
+    </plurals>
+    <string name="system_share_save_failed_title">Барои OpenCode захира кардан нашуд</string>
+    <string name="system_share_continue_description">Дар OpenCode идома диҳед</string>
+    <string name="system_share_no_server_title">Аввал ба сервер пайваст шавед</string>
+    <string name="system_share_no_server_message">OpenCode-ро кушоед ва ба компютери худ пайваст шавед, баъд аз нав мубодила кунед.</string>
+    <string name="system_share_send_later">Баъдтар фиристед</string>
+    <string name="system_share_saved_continue">Захира шуд. Барои идома OpenCode-ро кушоед</string>
+    <string name="system_share_loading_description">Маводҳои мубодилашуда бор карда мешаванд</string>
+    <string name="system_share_image_description">Тасвир</string>
+    <string name="system_share_image_position_description">Тасвири %1$d аз %2$d</string>
+    <string name="system_share_search_sessions_description">Сеансҳои ҷустуҷӯ</string>
+    <string name="system_share_new_session_in_project_description">Сеанси нав дар %1$s</string>
+    <string name="system_share_choose_project_description">Лоиҳаи онро интихоб кунед</string>
+    <string name="system_share_message_placeholder">Паём</string>
+    <string name="system_share_sent_to">Ба %1$s фиристода шуд</string>
+    <string name="system_share_sending_description">Фиристода мешавад</string>
+    <string name="system_share_sent_description">Фиристода шуд</string>
+    <string name="system_share_sessions_title">Сеансхо</string>
+    <string name="system_share_pinned_header">Собитшуда</string>
+    <string name="system_share_recents_header">Охиринҳо</string>
+
+    <!-- Widget configuration -->
+</resources>

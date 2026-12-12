@@ -1,0 +1,12 @@
+{
+  "id": "steer-promote",
+  "title": "Steer Enqueue & Promotion Past Working",
+  "description": "Enqueues two steering messages below Working and promotes the first into transcript history on PromotionMotion's spring.",
+  "playground": "transcript",
+  "seed": 1002,
+  "initialPreset": "streaming",
+  "durationMs": 3600,
+  "steps": [
+    { "atMs": 100, "action": "promote" }
+  ]
+}

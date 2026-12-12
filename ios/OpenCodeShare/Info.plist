@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>OpenCode</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<!--
+	Plain-HTTP connections to private networks, where `opencode serve` usually runs.
+	NSAllowsLocalNetworking covers unqualified names, .local, private IPv4 (RFC 1918,
+	which ZeroTier, WireGuard and Nebula overlays usually assign) and IPv6 unique local
+	addresses (fc00::/7: Tailscale's fd7a:115c:a1e0::/48, ZeroTier and NetBird IPv6),
+	so those need no entry. NSExceptionDomains adds the overlay ranges and names it
+	misses. A curated list: never NSAllowsArbitraryLoads, so public hosts still need
+	HTTPS. ATS silently ignores malformed keys, so verify changes with
+	AppFeatureTests.transportSecurityAllowsPrivateOverlays (TEST_RUNNER_OPENCODE_ATS_PROBE=1).
+	The share extension sends to the same servers, so it keeps an identical copy
+	(ShareCredentialsTests.extensionTransportSecurityMatchesTheApp).
+	-->
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Send shared items to the OpenCode server running on a computer on your network.</string>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+		<key>NSExceptionDomains</key>
+		<dict>
+			<!-- CGNAT 100.64.0.0/10: Tailscale, Headscale, NetBird, Twingate, Cloudflare WARP (100.96.0.0/12). -->
+			<key>100.64.0.0/10</key>
+			<dict>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+			</dict>
+			<!-- Overlay DNS names that resolve only inside the network: Tailscale MagicDNS. -->
+			<key>ts.net</key>
+			<dict>
+				<key>NSIncludesSubdomains</key>
+				<true/>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+			</dict>
+			<!-- NetBird peer names, cloud and self-hosted. -->
+			<key>netbird.cloud</key>
+			<dict>
+				<key>NSIncludesSubdomains</key>
+				<true/>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+			</dict>
+			<key>netbird.selfhosted</key>
+			<dict>
+				<key>NSIncludesSubdomains</key>
+				<true/>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+			</dict>
+			<!-- Names reserved for private networks: home.arpa (RFC 8375) and .internal (ICANN, 2024). -->
+			<key>home.arpa</key>
+			<dict>
+				<key>NSIncludesSubdomains</key>
+				<true/>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+			</dict>
+			<key>internal</key>
+			<dict>
+				<key>NSIncludesSubdomains</key>
+				<true/>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+			</dict>
+		</dict>
+	</dict>
+	<key>NSExtension</key>
+	<dict>
+		<key>NSExtensionAttributes</key>
+		<dict>
+			<!-- Recent sessions appear in the Share Sheet's top row (ShareSuggestion). -->
+			<key>IntentsSupported</key>
+			<array>
+				<string>INSendMessageIntent</string>
+			</array>
+			<!--
+			Apple's dictionary NSExtensionActivationRule maps SupportsFile only to
+			public.file-url and SupportsText only to public.plain-text / public.rtf,
+			which rejects public.json data shares (such as DiagnosticsExport(.json))
+			that conform to public.text + public.data without public.file-url.
+			This predicate preserves the exact per-type limits (10 files/JSON,
+			10 images, 10 movies, 1 web URL, text) while accepting public.json.
+			-->
+			<key>NSExtensionActivationRule</key>
+			<string>SUBQUERY(extensionItems, $extensionItem, SUBQUERY($extensionItem.attachments, $attachment, ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.file-url" OR ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.json").@count &lt;= 10).@count == 1 AND SUBQUERY(extensionItems, $extensionItem, SUBQUERY($extensionItem.attachments, $attachment, ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.movie").@count &lt;= 10).@count == 1 AND SUBQUERY(extensionItems, $extensionItem, SUBQUERY($extensionItem.attachments, $attachment, ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.image").@count &lt;= 10).@count == 1 AND SUBQUERY(extensionItems, $extensionItem, SUBQUERY($extensionItem.attachments, $attachment, ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.url" AND (NOT ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "com.apple.active-webpage") AND (NOT ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.file-url")).@count &lt;= 1).@count == 1 AND SUBQUERY(extensionItems, $extensionItem, SUBQUERY($extensionItem.attachments, $attachment, ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.file-url" OR ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.json" OR ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.movie" OR ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.plain-text" OR ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.rtf" OR ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.image" OR ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.url").@count == $extensionItem.attachments.@count).@count == 1 AND SUBQUERY(extensionItems, $extensionItem, $extensionItem.attachments.@count &gt; 0).@count &gt; 0</string>
+		</dict>
+		<key>NSExtensionPointIdentifier</key>
+		<string>com.apple.share-services</string>
+		<key>NSExtensionPrincipalClass</key>
+		<string>$(PRODUCT_MODULE_NAME).ShareViewController</string>
+	</dict>
+</dict>
+</plist>

@@ -1,0 +1,3 @@
+nonisolated extension WhatsNewShipped {
+  static let dragFromTranscript: WhatsNewEntry = .feature(id: "drag-from-transcript", day: "2026-10-20", title: "Drag from the Session", symbol: "hand.draw", tint: .orange, summary: "Hold and drag code, images, files, links and messages out of a session into other apps.", details: ["Code blocks arrive as text with their language.", "Images and files the agent wrote arrive as files.", "Drop any of them into the message box to attach or paste them.", "Scrolling, selecting text and menus work as before."], example: "Select a line of code in a reply, then hold the selection and drag the block into Notes.", tryIt: .prompt("Write a short Swift function that reverses a string, in a code block."))
+}

@@ -1,0 +1,3 @@
+nonisolated extension WhatsNewShipped {
+  static let uikitDrawerExperiment: WhatsNewEntry = .feature(id: "uikit-drawer-experiment", day: "2026-10-21", audience: .developer, title: "UIKit Drawer", symbol: "list.bullet.rectangle", tint: .gray, summary: "An experiment that draws the sidebar’s session list in UIKit, to compare its smoothness with today’s list.", details: ["Pinning, menus, the time reveal and VoiceOver work as in today’s list.", "Search, New Session and Settings are unchanged."], example: "Turn on UIKit Drawer in Settings › Experimental, then scroll the sidebar while sessions work")
+}

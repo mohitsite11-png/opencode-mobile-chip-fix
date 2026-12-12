@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Motion Probe Player</title>
+<style>
+  :root { color-scheme: dark; --bg: #0b0b0c; --panel: #161618; --line: #2a2a2e; --dim: #8e8e93; --red: #ff453a; --amber: #ffb340; --blue: #0a84ff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: #f2f2f7; font: 15px/1.4 -apple-system, "SF Pro Text", system-ui, sans-serif; }
+  header { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 14px 18px 8px; }
+  h1 { font-size: 19px; font-weight: 650; margin: 0; flex: 1 1 auto; }
+  h1 .sub { display: block; font-size: 13px; font-weight: 400; color: var(--dim); margin-top: 2px; }
+  button, select { font: inherit; color: inherit; background: #242427; border: 1px solid var(--line); border-radius: 9px; padding: 6px 11px; cursor: pointer; }
+  button:hover { background: #2e2e32; }
+  button.on { background: var(--blue); border-color: var(--blue); }
+  main { padding: 0 18px 30px; display: grid; gap: 14px; }
+  #stage { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  #stage.withVideo { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); }
+  @media (max-width: 760px) { #stage.withVideo { grid-template-columns: 1fr; } }
+  .pane { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+  .paneTitle { position: absolute; left: 12px; top: 9px; font-size: 12px; color: var(--dim); letter-spacing: .02em; text-transform: uppercase; z-index: 2; pointer-events: none; }
+  #recon { display: block; width: 100%; aspect-ratio: 2.6; max-height: 420px; min-height: 170px; }
+  #videoPane video { display: block; width: 100%; max-height: min(70vh, 640px); background: #000; }
+  #videoPane .syncBar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; padding: 8px 10px; border-top: 1px solid var(--line); font-size: 13px; color: var(--dim); }
+  #caption { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; font-size: 15px; }
+  #caption .state { font-weight: 600; }
+  #caption .meta { color: var(--dim); font-size: 13px; font-variant-numeric: tabular-nums; }
+  #transport { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  #transport .speeds { display: inline-flex; gap: 4px; }
+  #transport .speeds button { padding: 5px 9px; font-size: 13px; }
+  #play { min-width: 88px; font-weight: 600; }
+  #timeline { display: block; width: 100%; height: 54px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; cursor: pointer; touch-action: none; }
+  #problems h2 { font-size: 15px; margin: 6px 0 8px; font-weight: 650; }
+  #problems ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  #problems li { display: flex; gap: 10px; align-items: baseline; padding: 9px 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 11px; cursor: pointer; }
+  #problems li:hover { border-color: #48484e; }
+  #problems li.current { border-color: var(--blue); }
+  #problems .badge { flex: none; width: 9px; height: 9px; border-radius: 50%; transform: translateY(-1px); }
+  #problems .bad .badge { background: var(--red); }
+  #problems .warn .badge { background: var(--amber); }
+  #problems .info .badge { background: #636366; }
+  #problems .info { color: #c7c7cc; }
+  #problems .occ { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 5px; }
+  #problems .occ a { color: #64d2ff; text-decoration: none; font-size: 12.5px; padding: 1px 7px; border-radius: 6px; background: #1f2a33; }
+  #problems .occ a.current { background: var(--blue); color: #fff; }
+  #problems .when { flex: none; color: var(--dim); font-size: 13px; font-variant-numeric: tabular-nums; min-width: 64px; }
+  #problems .why { display: block; color: var(--dim); font-size: 13px; }
+  #more { margin-top: 8px; font-size: 13px; }
+  #details { display: none; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px; font: 12px/1.45 ui-monospace, "SF Mono", monospace; overflow: auto; max-height: 50vh; }
+  #details.open { display: block; }
+  #details table { border-collapse: collapse; }
+  #details td, #details th { padding: 2px 10px 2px 0; text-align: right; white-space: nowrap; }
+  #details td:first-child, #details th:first-child { text-align: left; }
+  #details .row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; font-family: -apple-system, system-ui; font-size: 13px; }
+  #drop { position: fixed; inset: 0; display: none; place-items: center; background: rgba(10,132,255,.18); border: 3px dashed var(--blue); font-size: 22px; font-weight: 600; z-index: 10; }
+  #drop.show { display: grid; }
+  .kbd { color: var(--dim); font-size: 12px; }
+  #empty { padding: 40px; color: var(--dim); }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Motion Probe Player<span class="sub" id="subtitle">Loading…</span></h1>
+  <select id="captureSelect" aria-label="Capture"></select>
+  <button id="addVideo" title="Open a screen recording to play beside the pill">Add Video…</button>
+  <button id="detailsToggle">Details</button>
+  <input id="videoFile" type="file" accept="video/*" hidden>
+</header>
+<main>
+  <div id="stage">
+    <div class="pane" id="videoPane" hidden>
+      <div class="paneTitle">Screen recording</div>
+      <video id="video" playsinline muted preload="auto"></video>
+      <div class="syncBar">
+        <span id="syncState">Not synced</span>
+        <button id="syncHere" title="Line the recording up so this video moment is the frame shown on the right">Sync to This Frame</button>
+        <button id="nudgeBack" title="Video 1 frame earlier">−1</button>
+        <button id="nudgeFwd" title="Video 1 frame later">+1</button>
+      </div>
+    </div>
+    <div class="pane">
+      <div class="paneTitle">The pill, redrawn from the phone’s measurements</div>
+      <canvas id="recon"></canvas>
+    </div>
+  </div>
+  <div id="caption"><span class="state" id="stateText"></span><span class="meta" id="metaText"></span></div>
+  <div id="transport">
+    <button id="prevKey" title="Previous problem ( [ )">⏮</button>
+    <button id="prevFrame" title="Previous frame ( ← )">◀</button>
+    <button id="play" title="Play / pause (space)">▶ Play</button>
+    <button id="nextFrame" title="Next frame ( → )">▶</button>
+    <button id="nextKey" title="Next problem ( ] )">⏭</button>
+    <span class="speeds" id="speeds"></span>
+    <button id="copyLink" title="Copy a link to this frame">Copy Link</button>
+    <span class="kbd">space · ← → · [ ]</span>
+  </div>
+  <canvas id="timeline" aria-label="Timeline"></canvas>
+  <section id="problems"><h2 id="problemsTitle">What went wrong</h2><ol id="problemList"></ol><button id="more" hidden></button></section>
+  <section id="details">
+    <div class="row">
+      <button id="boxesToggle">Box Outlines &amp; Δ</button>
+      <button id="followToggle">Follow the Pill</button>
+      <button id="layersToggle">Glass Sublayers</button>
+    </div>
+    <div id="detailsBody"></div>
+  </section>
+</main>
+<div id="drop">Drop a screen recording to sync it</div>
+<script>
+'use strict'
+const $ = (id) => document.getElementById(id)
+const params = new URLSearchParams(location.search)
+const SPEEDS = [1, 0.5, 0.25, 0.1]
+const GAP = 0.35            // seconds shown between taps on the timeline
+const STEP = 4              // pt per 120 Hz frame before a step reads as a jump
+const DEFAULT_TEXT = { 'label.prefixAll': 'All', 'label.word': 'Photo', 'label.wordTint': 'Photo', 'label.suffix': 's', 'label.suffixTint': 's', 'label.prefixAdd': 'Add' }
+
+const st = {
+  capture: null, frames: [], bursts: [], problems: [], showMinor: false,
+  i: 0, playing: false, speed: 1, clock: 0, lastNow: 0,
+  boxes: false, follow: false, sublayers: false,
+  video: null, videoOffset: null, flashUntil: 0,
+}
+
+// ---------- loading ----------
+async function loadList() {
+  const list = await (await fetch('/api/captures')).json()
+  const sel = $('captureSelect')
+  sel.innerHTML = list.map((c) => {
+    const parts = c.title.split(' · ')
+    const taps = (parts[3] || '').split(', ').filter(Boolean).length
+    const when = c.createdAt ? new Date(c.createdAt).toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) : ''
+    return `<option value="${esc(c.id)}">${esc(parts.slice(1, 3).join(' · '))} · ${taps} taps · ${esc(when)}</option>`
+  }).join('')
+  const want = params.get('capture') || list[0]?.id
+  if (!want) { $('subtitle').textContent = 'No captures yet: bun scripts/motion-probe.ts import <file>'; return }
+  sel.value = want
+  await loadCapture(want, Number(params.get('frame')) || 0)
+}
+
+async function loadCapture(id, frameNumber) {
+  const res = await fetch('/api/captures/' + encodeURIComponent(id))
+  if (!res.ok) { $('subtitle').textContent = 'Couldn’t load ' + id; return }
+  const capture = await res.json()
+  st.capture = capture
+  st.frames = capture.frames.map((f, i) => ({ ...f, n: i }))
+  buildTimeline()
+  st.problems = findProblems()
+  const words = capture.title.split(' · ')
+  $('title').firstChild.textContent = 'Photo pill · ' + (words[1] || '') + ' · ' + (words[2] || capture.device || '')
+  const bad = groups(st.problems.filter((p) => !p.minor)).filter((g) => g.sev === 'bad').length
+  $('subtitle').textContent = `${st.bursts.length} taps recorded on ${capture.device || 'a phone'} · ` +
+    (bad ? `${bad} kind${bad === 1 ? '' : 's'} of visible problem, in red` : 'no visible problems found') +
+    (capture.timeScale && capture.timeScale < 1 ? ` · recorded at ${capture.timeScale}× slow motion` : '')
+  renderProblems()
+  const idx = frameNumber ? st.frames.findIndex((f) => f.index === frameNumber) : -1
+  seek(idx >= 0 ? idx : 0)
+  if (params.get('video')) loadVideo(params.get('video'), Number(params.get('videoStart')) || undefined)
+}
+
+// Bursts end to end on one clock (`ct`), real gaps between taps shortened.
+function buildTimeline() {
+  st.bursts = []
+  let clock = 0
+  for (const f of st.frames) {
+    let b = st.bursts.at(-1)
+    if (!b || b.id !== f.burst) {
+      if (b) clock = b.end + GAP
+      b = { id: f.burst, event: f.motions?.[0] || '', first: f.n, last: f.n, t0: f.t, start: clock, end: clock }
+      st.bursts.push(b)
+    }
+    b.last = f.n
+    f.ct = b.start + (f.t - b.t0)
+    b.end = f.ct
+    f.b = b
+  }
+  st.total = (st.bursts.at(-1)?.end || 0) + 0.2
+}
+
+// ---------- problem finding ----------
+const glassOf = (f) => f.boxes.find((b) => b.id === 'glass')
+const labelName = (id) => ({ 'label.prefixAll': '“All”', 'label.prefixAdd': '“Add N”', 'label.word': '“Photo”', 'label.wordTint': '“Photo”', 'label.suffix': 'the “s”', 'label.suffixTint': 'the “s”' })[id] || (id.startsWith('label.count') ? 'the count' : id)
+const isLabel = (b) => b.kind === 'label' && !b.id.startsWith('swiftui')
+const pt = (v) => `${Math.abs(v).toFixed(Math.abs(v) < 10 ? 1 : 0)} pt`
+
+function findProblems() {
+  const out = []
+  // Builds before the label text existed also misread positions mid-fade.
+  const oldProbe = !st.frames.some((f) => f.boxes.some((b) => b.text !== undefined))
+  const add = (f, sev, text, why, extra = {}) => out.push({ n: f.n, frame: f.index, sev, text, why, ...extra })
+  for (const b of st.bursts) {
+    const frames = st.frames.slice(b.first, b.last + 1)
+    const g0 = glassOf(frames[0])
+    const restH = restHeight(frames)
+    let sheetNoted = false, slideNoted = false, overlapNoted = false, pressNoted = false
+    const popNoted = new Set()
+    for (let k = 1; k < frames.length; k++) {
+      const f = frames[k], p = frames[k - 1], nx = frames[k + 1]
+      const g = glassOf(f), pg = glassOf(p)
+      if (!g || !pg) continue
+      const scale = 1 / Math.max(f.scale || 1, 0.05)
+      const dt = (f.t - p.t) * 1000
+      const dx = (g.x - pg.x) * scale, dy = (g.y - pg.y) * scale, dw = (g.w - pg.w) * scale
+      const pressed = g.h > restH + 0.75
+      const shrunk = g.h < restH - 0.75
+      const scaled = shrunk || pressed
+      if (Math.abs(dy) > 60 || g.y < 1) {
+        add(f, 'info', 'The pill is drawn somewhere else for a moment', 'Its view moved between windows as the sheet went away. Not on screen, so not visible.', { key: 'remount' })
+        k = frames.length; continue
+      }
+      if (pressed && !pressNoted) {
+        pressNoted = true
+        add(f, 'info', 'The pill swells under the finger', 'The system’s glass press effect: both edges grow evenly.', { key: 'press' })
+      }
+      if (g.h < restH - 0.75 && !sheetNoted) {
+        sheetNoted = true
+        add(f, 'info', 'The sheet closes and the whole pill shrinks with it', 'The sheet itself scales down into the composer; the pill’s own animation isn’t involved.', { key: 'sheet' })
+      }
+      if (!scaled && !slideNoted && g0 && Math.abs(g.x + g.w - (g0.x + g0.w)) > 12 && Math.abs(g.w - g0.w) < 4) {
+        slideNoted = true
+        add(f, 'info', 'The sheet slides and the pill rides along', 'Pill and labels move together; this is the sheet moving, not the pill.', { key: 'slide' })
+      }
+      const back = nx && glassOf(nx) ? (glassOf(nx).x - g.x) * scale : 0
+      if (Math.abs(dx) > 8 && Math.abs(back + dx) < Math.abs(dx) * 0.35) {
+        add(f, scaled || slideNoted ? 'warn' : 'bad', `Pill jumps ${pt(dx)} ${dx < 0 ? 'left' : 'right'} for one frame, then back`,
+          scaled || slideNoted ? 'While the sheet is moving: most likely the sheet’s frame, not the pill.' : 'One frame out of place on screen.', { mag: Math.abs(dx), key: 'jump' + f.n })
+      } else if (!scaled && Math.abs(dw) > STEP) {
+        const press = Math.abs(dx + dw / 2) < 0.6 && dw > 0
+        if (!press) add(f, 'bad', `Pill ${dw > 0 ? 'grows' : 'shrinks'} ${pt(dw)} in one frame`, `A smooth resize stays under ${STEP} pt a frame.`, { mag: Math.abs(dw), key: 'width' })
+      }
+      if (dt > 25 && k > 1) add(f, 'warn', `The app stalls for ${Math.round(dt)} ms (about ${Math.round(dt / 8.33) - 1} frames dropped)`, 'The main thread was busy; the animation catches up in one step.', { minor: true, key: 'stall' + f.n, mag: dt })
+      // Labels.
+      const prev = new Map(p.boxes.map((x) => [x.id, x]))
+      for (const l of f.boxes.filter(isLabel)) {
+        const pl = prev.get(l.id)
+        if (!pl) continue
+        const da = (l.alpha - pl.alpha) * scale
+        if (Math.abs(da) >= 0.45 && !shrunk && !popNoted.has(l.id)) {
+          popNoted.add(l.id)
+          add(f, 'bad', `${cap(labelName(l.id))} ${da > 0 ? 'pops in' : 'vanishes'}: ${Math.round(pl.alpha * 100)}% → ${Math.round(l.alpha * 100)}% in one frame`, 'A fade should take several frames.', { mag: Math.abs(da) * 10, key: 'pop:' + l.id })
+        }
+        const cx = l.x + l.w / 2
+        if (l.alpha > 0.3 && l.w > 1 && (cx < g.x - 6 || cx > g.x + g.w + 6)) {
+          const off = cx < g.x ? g.x - cx : cx - (g.x + g.w)
+          add(f, oldProbe ? 'warn' : 'bad', `${cap(labelName(l.id))} shows ${pt(off)} outside the pill for one frame`,
+            oldProbe ? 'Probably a misreading: older probe builds lost the sheet’s offset while a colour fade was attached. Recheck with the new build.' : 'Text drawn away from its capsule.', { mag: off, key: 'outside:' + l.id })
+        }
+      }
+      const all = f.boxes.find((x) => x.id === 'label.prefixAll'), addB = f.boxes.find((x) => x.id === 'label.prefixAdd')
+      if (!overlapNoted && !shrunk && all && addB && all.alpha > 0.85 && addB.alpha > 0.35) {
+        overlapNoted = true
+        add(f, 'bad', '“All” pops in at full strength while “Add N” is still fading out', 'The two words overlap for a moment. All should fade in only as Add N leaves.', { mag: 5, key: 'overlap' })
+      }
+    }
+  }
+  // The overlap says it better than "All pops in" a frame apart.
+  const overlaps = out.filter((p) => p.key === 'overlap')
+  return out.filter((p) => !(p.key === 'pop:label.prefixAll' && overlaps.some((o) => Math.abs(o.n - p.n) <= 2)))
+    .sort((a, b) => a.n - b.n || rank(a.sev) - rank(b.sev))
+}
+
+function restHeight(frames) {
+  const counts = new Map()
+  for (const f of frames) { const h = glassOf(f)?.h; if (h) counts.set(h.toFixed(1), (counts.get(h.toFixed(1)) || 0) + 1) }
+  return +([...counts].sort((a, b) => b[1] - a[1])[0]?.[0] || 44)
+}
+
+// One row per kind of problem, with every time it happened.
+function groups(list) {
+  const map = new Map()
+  for (const p of list) {
+    const g = map.get(p.key) || { key: p.key, items: [] }
+    g.items.push(p)
+    map.set(p.key, g)
+  }
+  return [...map.values()].map((g) => {
+    const worst = [...g.items].sort((a, b) => rank(a.sev) - rank(b.sev) || (b.mag || 0) - (a.mag || 0))[0]
+    return { ...g, worst, sev: worst.sev, first: g.items[0].n }
+  }).sort((a, b) => rank(a.sev) - rank(b.sev) || a.first - b.first)
+}
+const rank = (s) => ({ bad: 0, warn: 1, info: 2 })[s]
+const cap = (s) => s.charAt(0) === '“' ? '“' + s.charAt(1).toUpperCase() + s.slice(2) : s.charAt(0).toUpperCase() + s.slice(1)
+
+function renderProblems() {
+  const major = st.problems.filter((p) => !p.minor)
+  const minor = st.problems.filter((p) => p.minor)
+  const shown = groups(st.showMinor ? st.problems : major)
+  const bad = shown.filter((g) => g.sev === 'bad').length
+  $('problemsTitle').textContent = bad ? `What went wrong (${bad})` : 'What happened'
+  $('problemList').innerHTML = shown.map((g) =>
+    `<li class="${g.sev}" data-n="${g.worst.n}"><span class="badge"></span>` +
+    `<span>${esc(g.worst.text)}${g.items.length > 1 ? ` <b>· ${g.items.length} times</b>` : ''}<span class="why">${esc(g.worst.why)}</span>` +
+    `<span class="occ">${g.items.map((p) => `<a href="#" data-n="${p.n}">${esc(fmtTime(st.frames[p.n]))}</a>`).join('')}</span></span></li>`).join('') ||
+    '<li class="info"><span class="badge"></span><span>Nothing jumps: every step stays under 4 pt a frame.</span></li>'
+  for (const el of $('problemList').querySelectorAll('[data-n]')) el.onclick = (e) => { e.preventDefault(); e.stopPropagation(); pause(); seek(+el.dataset.n, true) }
+  $('more').hidden = !minor.length
+  $('more').textContent = st.showMinor ? 'Hide stalls' : `Show ${minor.length} short stalls`
+}
+$('more').onclick = () => { st.showMinor = !st.showMinor; renderProblems(); markCurrent() }
+
+// ---------- geometry ----------
+// One zoom per tap: the pill's resting boxes across the burst fill the canvas width.
+function viewFor(f, cw, ch) {
+  let rect
+  if (st.follow) {
+    const g = glassOf(f) || f.boxes[0]
+    rect = { x: g.x, y: g.y, w: g.w, h: g.h }
+  } else {
+    const b = f.b
+    if (!b.view) {
+      const frames = st.frames.slice(b.first, b.last + 1)
+      const restH = Math.max(...frames.map((x) => glassOf(x)?.h || 0))
+      let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity
+      for (const x of frames) {
+        const g = glassOf(x)
+        if (!g || Math.abs(g.h - restH) > 0.75 || g.y < 1) continue
+        x0 = Math.min(x0, g.x); y0 = Math.min(y0, g.y); x1 = Math.max(x1, g.x + g.w); y1 = Math.max(y1, g.y + g.h)
+      }
+      b.view = Number.isFinite(x0) ? { x: x0, y: y0, w: x1 - x0, h: y1 - y0 } : { x: 0, y: 0, w: f.width || 200, h: f.height || 60 }
+    }
+    rect = b.view
+  }
+  const padX = Math.max(24, rect.w * 0.12), padY = 30
+  const z = Math.min((cw - 2 * padX) / rect.w, (ch - 2 * padY) / Math.max(rect.h, 44))
+  return { z, ox: cw / 2 - (rect.x + rect.w / 2) * z, oy: ch / 2 - (rect.y + rect.h / 2) * z }
+}
+
+function capsule(ctx, x, y, w, h) {
+  const r = Math.min(h / 2, w / 2)
+  ctx.beginPath()
+  ctx.moveTo(x + r, y); ctx.lineTo(x + w - r, y); ctx.arc(x + w - r, y + r, r, -Math.PI / 2, Math.PI / 2)
+  ctx.lineTo(x + r, y + h); ctx.arc(x + r, y + r, r, Math.PI / 2, Math.PI * 1.5); ctx.closePath()
+}
+
+function countAt(f) {
+  const m = /(\d+)->(\d+)/.exec(f.motions?.[0] || '')
+  if (!m) return '1'
+  return m[2] !== '0' ? m[2] : m[1]
+}
+
+// ---------- drawing ----------
+function draw() {
+  const f = st.frames[st.i]
+  const c = $('recon'), ctx = c.getContext('2d')
+  const dpr = devicePixelRatio || 1
+  const cw = c.clientWidth, ch = c.clientHeight
+  if (c.width !== Math.round(cw * dpr)) { c.width = Math.round(cw * dpr); c.height = Math.round(ch * dpr) }
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
+  ctx.fillStyle = '#1c1c1e'; ctx.fillRect(0, 0, cw, ch)
+  if (!f) return
+  const { z, ox, oy } = viewFor(f, cw, ch)
+  const X = (v) => ox + v * z, Y = (v) => oy + v * z
+  // Faint 10 pt grid so motion reads against something still.
+  ctx.strokeStyle = 'rgba(255,255,255,0.035)'; ctx.lineWidth = 1
+  const step = 10 * z
+  for (let gx = ((ox % step) + step) % step; gx < cw; gx += step) { ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, ch); ctx.stroke() }
+  for (let gy = ((oy % step) + step) % step; gy < ch; gy += step) { ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(cw, gy); ctx.stroke() }
+
+  const g = glassOf(f)
+  if (g) {
+    capsule(ctx, X(g.x), Y(g.y), g.w * z, g.h * z)
+    ctx.fillStyle = 'rgba(120,120,128,0.42)'; ctx.fill()
+    ctx.strokeStyle = 'rgba(255,255,255,0.22)'; ctx.lineWidth = Math.max(1, z * 0.6); ctx.stroke()
+  }
+  const tint = f.boxes.find((b) => b.id === 'tint')
+  if (tint && tint.alpha > 0.001) {
+    ctx.globalAlpha = tint.alpha
+    capsule(ctx, X(tint.x), Y(tint.y), tint.w * z, tint.h * z)
+    ctx.fillStyle = tint.color || '#0a84ff'; ctx.fill()
+    ctx.globalAlpha = 1
+  }
+  const hasCountBoxes = f.boxes.some((b) => b.id.startsWith('label.count'))
+  // Browsers' system font runs a little off UIKit's: size text so "Photo"
+  // fills its measured box, and everything else by the same factor.
+  const word = f.boxes.find((b) => b.id === 'label.word')
+  let fit = 1
+  if (word && word.w > 1) {
+    ctx.font = `600 100px -apple-system, "SF Pro Text", system-ui, sans-serif`
+    fit = (word.w / (word.fs || 15)) / (ctx.measureText('Photo').width / 100)
+  }
+  for (const l of f.boxes.filter(isLabel)) {
+    if (l.alpha < 0.005 || l.w < 0.2) continue
+    let text = l.text ?? DEFAULT_TEXT[l.id] ?? ''
+    if (l.id === 'label.prefixAdd' && !hasCountBoxes && l.text === undefined) text = 'Add ' + countAt(f)
+    const size = (l.fs || 15) * z * fit * Math.min(1, l.h / 18 || 1)
+    ctx.save()
+    ctx.globalAlpha = Math.min(1, l.alpha)
+    ctx.font = `600 ${size}px -apple-system, "SF Pro Text", system-ui, sans-serif`
+    ctx.fillStyle = l.color || '#ffffff'
+    ctx.textBaseline = 'middle'
+    // The s wipes in through its clip; once fully open, draw it whole.
+    if (l.id.startsWith('label.suffix') && l.w * z < ctx.measureText(text).width * 0.9) { ctx.beginPath(); ctx.rect(X(l.x), Y(l.y) - 4, l.w * z, l.h * z + 8); ctx.clip() }
+    if (l.id.startsWith('label.count')) { ctx.textAlign = 'center'; ctx.fillText(text, X(l.x + l.w / 2), Y(l.y + l.h / 2)) }
+    else { ctx.textAlign = 'left'; ctx.fillText(text, X(l.x), Y(l.y + l.h / 2)) }
+    ctx.restore()
+  }
+  if (st.boxes) drawBoxes(ctx, f, X, Y, z)
+
+  const here = st.problems.filter((p) => p.n === st.i && !p.minor)
+  const worst = here.find((p) => p.sev === 'bad') || here.find((p) => p.sev === 'warn')
+  const now = performance.now()
+  if (worst && (!st.playing || now < st.flashUntil)) {
+    ctx.strokeStyle = worst.sev === 'bad' ? '#ff453a' : '#ffb340'; ctx.lineWidth = 6
+    ctx.strokeRect(3, 3, cw - 6, ch - 6)
+    ctx.fillStyle = ctx.strokeStyle
+    ctx.font = '600 14px -apple-system, system-ui'
+    ctx.textAlign = 'left'; ctx.textBaseline = 'bottom'
+    let text = worst.text
+    while (text.length > 8 && ctx.measureText(text).width > cw - 32) text = text.slice(0, -2).trimEnd() + '…'
+    ctx.fillText(text.replace(/……$/, '…'), 16, ch - 12)
+  } else {
+    ctx.fillStyle = 'rgba(255,255,255,0.45)'; ctx.font = '12px -apple-system, system-ui'; ctx.textAlign = 'right'; ctx.textBaseline = 'bottom'
+    ctx.fillText(`${(1 / z * 100).toFixed(0)} pt ≙ 100 px · ${st.follow ? 'following the pill' : 'fixed camera'}`, cw - 12, ch - 10)
+  }
+}
+
+function drawBoxes(ctx, f, X, Y, z) {
+  const prev = st.i > 0 && st.frames[st.i - 1].burst === f.burst ? new Map(st.frames[st.i - 1].boxes.map((b) => [b.id, b])) : new Map()
+  ctx.font = '11px ui-monospace, monospace'; ctx.textBaseline = 'bottom'; ctx.textAlign = 'left'
+  for (const b of f.boxes) {
+    if (b.kind === 'glass-layer' && !st.sublayers) continue
+    if (b.kind === 'layer') continue
+    const color = b.kind === 'glass' ? '#64d2ff' : b.kind === 'tint' ? '#0a84ff' : b.kind === 'label' ? '#ffd60a' : '#bf5af2'
+    ctx.strokeStyle = color; ctx.lineWidth = 1; ctx.setLineDash(b.alpha < 0.05 ? [3, 3] : [])
+    ctx.strokeRect(X(b.x), Y(b.y), b.w * z, b.h * z)
+    const p = prev.get(b.id)
+    if (p && (b.kind === 'glass' || b.kind === 'label')) {
+      const d = [['Δx', b.x - p.x], ['Δw', b.w - p.w], ['Δy', b.y - p.y]].filter(([, v]) => Math.abs(v) > 0.05).map(([k, v]) => `${k}${v > 0 ? '+' : ''}${v.toFixed(1)}`).join(' ')
+      if (d) { ctx.fillStyle = color; ctx.fillText(d, X(b.x), Y(b.y) - 2) }
+    }
+  }
+  ctx.setLineDash([])
+}
+
+function drawTimeline() {
+  const c = $('timeline'), ctx = c.getContext('2d')
+  const dpr = devicePixelRatio || 1, cw = c.clientWidth, ch = c.clientHeight
+  if (c.width !== Math.round(cw * dpr)) { c.width = Math.round(cw * dpr); c.height = Math.round(ch * dpr) }
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
+  ctx.clearRect(0, 0, cw, ch)
+  const X = (t) => 8 + (t / st.total) * (cw - 16)
+  for (const b of st.bursts) {
+    ctx.fillStyle = '#2c2c30'
+    ctx.fillRect(X(b.start), 14, Math.max(2, X(b.end) - X(b.start)), ch - 28)
+    ctx.fillStyle = '#8e8e93'; ctx.font = '10px -apple-system, system-ui'; ctx.textBaseline = 'top'; ctx.textAlign = 'left'
+    if (X(b.end) - X(b.start) > 26) ctx.fillText(b.event.replace('->', '→'), X(b.start) + 3, 2)
+  }
+  for (const p of st.problems) {
+    if (p.minor && !st.showMinor) continue
+    ctx.fillStyle = p.sev === 'bad' ? '#ff453a' : p.sev === 'warn' ? '#ffb340' : '#636366'
+    const x = X(st.frames[p.n].ct)
+    ctx.fillRect(x - 1.5, p.sev === 'bad' ? 10 : 16, 3, p.sev === 'bad' ? ch - 20 : ch - 32)
+  }
+  const f = st.frames[st.i]
+  if (f) { ctx.fillStyle = '#fff'; ctx.fillRect(X(f.ct) - 1, 4, 2, ch - 8) }
+}
+
+function timelinePick(ev) {
+  const c = $('timeline'), r = c.getBoundingClientRect()
+  const t = ((ev.clientX - r.left - 8) / (r.width - 16)) * st.total
+  pause(); seek(frameAtClock(t), true)
+}
+$('timeline').addEventListener('pointerdown', (e) => { timelinePick(e); $('timeline').setPointerCapture(e.pointerId) })
+$('timeline').addEventListener('pointermove', (e) => { if (e.buttons) timelinePick(e) })
+
+// ---------- playback ----------
+function frameAtClock(t) {
+  let lo = 0, hi = st.frames.length - 1
+  while (lo < hi) { const mid = (lo + hi + 1) >> 1; if (st.frames[mid].ct <= t) lo = mid; else hi = mid - 1 }
+  return lo
+}
+function frameAtReal(t) {
+  let lo = 0, hi = st.frames.length - 1
+  while (lo < hi) { const mid = (lo + hi + 1) >> 1; if (st.frames[mid].t <= t) lo = mid; else hi = mid - 1 }
+  return lo
+}
+
+function seek(i, syncVideo) {
+  st.i = Math.max(0, Math.min(st.frames.length - 1, i))
+  st.clock = st.frames[st.i]?.ct || 0
+  if (syncVideo && st.video && st.videoOffset !== null) st.video.currentTime = Math.max(0, st.frames[st.i].t + st.videoOffset)
+  update()
+}
+
+function update() {
+  const f = st.frames[st.i]
+  if (!f) return
+  const m = /(\d+)->(\d+)/.exec(f.motions?.[0] || '')
+  const name = (n) => n === '0' ? 'All Photos' : n === '1' ? 'Add 1 Photo' : `Add ${n} Photos`
+  $('stateText').textContent = m ? `${name(m[1])} → ${name(m[2])}` : f.phase || ''
+  $('metaText').textContent = `tap ${st.bursts.indexOf(f.b) + 1} of ${st.bursts.length} · ${Math.round((f.t - st.frames[f.b.first].t) * 1000)} ms after the tap · frame ${f.index}` +
+    (f.scale && f.scale < 1 ? ` · ${f.scale}× slow motion` : '')
+  draw(); drawTimeline(); markCurrent()
+  if ($('details').classList.contains('open')) renderDetails()
+}
+
+function markCurrent() {
+  for (const a of $('problemList').querySelectorAll('[data-n]')) a.classList.toggle('current', +a.dataset.n === st.i)
+}
+
+function play() {
+  if (st.i >= st.frames.length - 1) seek(0, true)
+  st.playing = true; st.lastNow = performance.now()
+  $('play').textContent = '❚❚ Pause'
+  if (st.video && st.videoOffset !== null) { st.video.playbackRate = st.speed; st.video.play().catch(() => {}) }
+  requestAnimationFrame(tick)
+}
+function pause() {
+  st.playing = false; $('play').textContent = '▶ Play'
+  if (st.video) st.video.pause()
+}
+
+function tick(now) {
+  if (!st.playing) return
+  const dt = Math.min(0.1, (now - st.lastNow) / 1000) * st.speed
+  st.lastNow = now
+  let next
+  if (st.video && st.videoOffset !== null && !st.video.paused) {
+    // The recording leads: show the probe frame at the same real moment.
+    const t = st.video.currentTime - st.videoOffset
+    next = frameAtReal(t)
+    if (st.video.ended) { pause() }
+  } else {
+    st.clock += dt
+    if (st.clock >= st.total) { st.clock = st.total; pause() }
+    next = frameAtClock(st.clock)
+  }
+  if (next !== st.i) {
+    st.i = next
+    if (st.problems.some((p) => p.n === next && p.sev === 'bad' && !p.minor)) st.flashUntil = now + 220 / st.speed
+    update()
+  } else draw()
+  requestAnimationFrame(tick)
+}
+
+function step(d) { pause(); seek(st.i + d, true) }
+function jumpProblem(d) {
+  pause()
+  const list = st.problems.filter((p) => !p.minor || st.showMinor)
+  const target = d > 0 ? list.find((p) => p.n > st.i) : [...list].reverse().find((p) => p.n < st.i)
+  if (target) seek(target.n, true)
+}
+
+$('play').onclick = () => st.playing ? pause() : play()
+$('prevFrame').onclick = () => step(-1)
+$('nextFrame').onclick = () => step(1)
+$('prevKey').onclick = () => jumpProblem(-1)
+$('nextKey').onclick = () => jumpProblem(1)
+$('speeds').innerHTML = SPEEDS.map((s) => `<button data-s="${s}">${s}×</button>`).join('')
+for (const b of $('speeds').children) b.onclick = () => setSpeed(+b.dataset.s)
+function setSpeed(s) {
+  st.speed = s
+  for (const b of $('speeds').children) b.classList.toggle('on', +b.dataset.s === s)
+  if (st.video) st.video.playbackRate = s
+}
+setSpeed(+(params.get('speed') || 1))
+document.addEventListener('keydown', (e) => {
+  if (e.target.tagName === 'SELECT' || e.target.tagName === 'INPUT') return
+  if (e.key === ' ') { e.preventDefault(); st.playing ? pause() : play() }
+  else if (e.key === 'ArrowLeft') step(-1)
+  else if (e.key === 'ArrowRight') step(1)
+  else if (e.key === '[') jumpProblem(-1)
+  else if (e.key === ']') jumpProblem(1)
+})
+$('copyLink').onclick = () => {
+  const u = new URL(location.href)
+  u.searchParams.set('capture', st.capture.id); u.searchParams.set('frame', st.frames[st.i].index)
+  navigator.clipboard?.writeText(u.toString())
+  history.replaceState(null, '', u)
+  $('copyLink').textContent = 'Copied'; setTimeout(() => ($('copyLink').textContent = 'Copy Link'), 1200)
+}
+$('captureSelect').onchange = (e) => { pause(); loadCapture(e.target.value, 0) }
+
+// ---------- video ----------
+// Synced by the clock: each burst's epoch stamp (new probe builds) against
+// the recording's start; otherwise "Sync to This Frame" lines one tap up.
+function loadVideo(src, startEpoch) {
+  const v = $('video')
+  st.video = v
+  v.src = src
+  $('videoPane').hidden = false
+  $('stage').classList.add('withVideo')
+  v.onloadedmetadata = () => {
+    const epochFrame = st.frames.find((f) => f.epoch)
+    if (startEpoch && epochFrame) {
+      st.videoOffset = (epochFrame.epoch - epochFrame.t) - startEpoch
+      $('syncState').textContent = 'Synced by the phone’s clock'
+    } else $('syncState').textContent = epochFrame ? 'Pick a tap and press Sync' : 'Older capture: find a tap in the video, then press Sync'
+    v.playbackRate = st.speed
+    // Open on the linked frame's moment in the recording too.
+    if (st.videoOffset !== null) seek(st.i, true); else draw()
+  }
+  // Scrubbing the recording drives the pill.
+  v.onseeked = () => {
+    if (st.playing || st.videoOffset === null) return
+    const i = frameAtReal(v.currentTime - st.videoOffset)
+    if (i !== st.i) { st.i = i; st.clock = st.frames[i].ct; update() }
+  }
+  v.controls = true
+}
+$('addVideo').onclick = () => $('videoFile').click()
+$('videoFile').onchange = (e) => useFile(e.target.files[0])
+function useFile(file) {
+  if (!file) return
+  const url = URL.createObjectURL(file)
+  // A saved screen recording's modification time is when it stopped.
+  const probe = document.createElement('video')
+  probe.preload = 'metadata'; probe.src = url
+  probe.onloadedmetadata = () => loadVideo(url, file.lastModified / 1000 - probe.duration)
+}
+$('syncHere').onclick = () => {
+  if (!st.video) return
+  st.videoOffset = st.video.currentTime - st.frames[st.i].t
+  $('syncState').textContent = `Synced at frame ${st.frames[st.i].index}`
+}
+$('nudgeBack').onclick = () => { if (st.videoOffset !== null) { st.videoOffset -= 1 / 60; seek(st.i, true) } }
+$('nudgeFwd').onclick = () => { if (st.videoOffset !== null) { st.videoOffset += 1 / 60; seek(st.i, true) } }
+let dragDepth = 0
+addEventListener('dragenter', (e) => { e.preventDefault(); dragDepth++; $('drop').classList.add('show') })
+addEventListener('dragleave', () => { if (--dragDepth <= 0) $('drop').classList.remove('show') })
+addEventListener('dragover', (e) => e.preventDefault())
+addEventListener('drop', (e) => { e.preventDefault(); dragDepth = 0; $('drop').classList.remove('show'); useFile(e.dataTransfer.files[0]) })
+
+// ---------- details ----------
+$('detailsToggle').onclick = () => { $('details').classList.toggle('open'); $('detailsToggle').classList.toggle('on'); update() }
+$('boxesToggle').onclick = () => { st.boxes = !st.boxes; $('boxesToggle').classList.toggle('on', st.boxes); draw() }
+$('followToggle').onclick = () => { st.follow = !st.follow; $('followToggle').classList.toggle('on', st.follow); draw() }
+$('layersToggle').onclick = () => { st.sublayers = !st.sublayers; $('layersToggle').classList.toggle('on', st.sublayers); draw() }
+function renderDetails() {
+  const f = st.frames[st.i], c = st.capture
+  const prev = st.i > 0 && st.frames[st.i - 1].burst === f.burst ? new Map(st.frames[st.i - 1].boxes.map((b) => [b.id, b])) : new Map()
+  const rows = f.boxes.filter((b) => st.sublayers || b.kind !== 'glass-layer').map((b) => {
+    const p = prev.get(b.id), d = (k) => p ? (b[k] - p[k]).toFixed(2) : ''
+    return `<tr><td>${esc(b.id)}</td><td>${b.x.toFixed(2)}</td><td>${b.y.toFixed(2)}</td><td>${b.w.toFixed(2)}</td><td>${b.h.toFixed(2)}</td><td>${b.alpha.toFixed(2)}</td><td>${d('x')}</td><td>${d('w')}</td><td>${d('y')}</td><td>${p ? (b.alpha - p.alpha).toFixed(2) : ''}</td><td>${esc(b.text ?? '')}</td></tr>`
+  }).join('')
+  $('detailsBody').innerHTML =
+    `<div>${esc(c.id)} · ${esc(c.device || '')} · build ${esc(c.appBuild)} · seed ${esc(c.seed)} · time scale ${c.timeScale || 1}×</div>` +
+    `<div>frame ${f.index} · burst ${f.burst} · t ${f.t.toFixed(4)} · vt ${f.vt?.toFixed?.(4) ?? '–'} · period ${f.periodMs} ms${f.epoch ? ' · epoch ' + f.epoch : ''}</div><br>` +
+    `<table><tr><th>box</th><th>x</th><th>y</th><th>w</th><th>h</th><th>α</th><th>Δx</th><th>Δw</th><th>Δy</th><th>Δα</th><th>text</th></tr>${rows}</table><br>` +
+    `<details><summary>Raw frame</summary><pre>${esc(JSON.stringify(f, (k, v) => k === 'b' ? undefined : v, 1))}</pre></details>`
+}
+
+function fmtTime(f) { return f ? `tap ${st.bursts.indexOf(f.b) + 1} · +${Math.round((f.t - st.frames[f.b.first].t) * 1000)} ms` : '' }
+function esc(s) { return String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]) }
+addEventListener('resize', () => update())
+loadList()
+</script>
+</body>
+</html>

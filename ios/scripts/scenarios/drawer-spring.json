@@ -1,0 +1,13 @@
+{
+  "id": "drawer-spring",
+  "title": "Session List Presets & Toggles",
+  "description": "Steps through Rich Mix, Busy Fleet, and Long Titles in the Session List playground.",
+  "playground": "sessionList",
+  "seed": 1007,
+  "initialPreset": "richMix",
+  "durationMs": 1200,
+  "steps": [
+    { "atMs": 200, "action": "drawerPreset", "value": "busyFleet" },
+    { "atMs": 700, "action": "drawerToggle", "key": "longTitles", "flag": true }
+  ]
+}

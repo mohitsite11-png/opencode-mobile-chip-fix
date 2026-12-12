@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_new_session">Yeni oturum</string>
+    <string name="system_start_call">Arama başlat</string>
+    <string name="system_open_session">Oturumu aç</string>
+
+    <!-- Shared across screens -->
+    <string name="system_selected_description">Seçili</string>
+    <string name="system_last_viewed_session">Son görüntülenen oturum</string>
+
+    <!-- Quick actions (launcher shortcuts) -->
+    <string name="system_quick_action_session_fallback">Oturum</string>
+    <!-- Long label: the session's title, then its project. -->
+    <string name="system_quick_action_long_label">%1$s · %2$s</string>
+
+    <!-- Shortcuts and Ask OpenCode -->
+    <string name="system_session_type_name">Oturum</string>
+    <string name="system_project_type_name">Proje</string>
+    <string name="system_intent_open_session_description">OpenCode\'da bir oturum açar.</string>
+    <string name="system_intent_new_session_description">OpenCode\'da yeni bir oturum başlatır.</string>
+    <string name="system_intent_start_voice_call_title">Sesli arama başlat</string>
+    <string name="system_intent_start_voice_call_description">Bir oturumda OpenCode ile sesli arama başlatır. Oturum seçilmezse arama son görüntülediğiniz oturumda başlar.</string>
+    <string name="system_intent_background_call_title">Arka planda sesli arama başlat</string>
+    <string name="system_intent_background_call_description">Uygulamayı açmadan OpenCode ile sesli arama başlatır. Arama, durum çubuğunda ve kilit ekranında görünür.</string>
+    <string name="system_delivery_type_name">Gönderim</string>
+    <string name="system_delivery_steer">Yönlendir</string>
+    <string name="system_delivery_queue">Sıraya al</string>
+    <string name="system_ask_title">OpenCode\'a sor</string>
+    <string name="system_ask_description">Uygulamayı açmadan bir OpenCode oturumuna mesaj gönderir.</string>
+    <string name="system_ask_message_title">Mesaj</string>
+    <string name="system_ask_message_placeholder">OpenCode ne yapsın?</string>
+    <string name="system_ask_session_title">Oturum</string>
+    <string name="system_ask_started_new_session">%1$s projesinde yeni oturum başlatıldı</string>
+    <string name="system_ask_queued_for">“%1$s” için sıraya alındı</string>
+    <string name="system_ask_sent_to">“%1$s” oturumuna gönderildi</string>
+    <string name="system_ask_your_session">oturumunuz</string>
+    <string name="system_ask_no_server">Önce OpenCode\'u açıp bir sunucuya bağlanın.</string>
+    <string name="system_ask_no_project">Önce OpenCode\'u açıp bir oturum başlatın.</string>
+    <string name="system_ask_empty_message">Gönderilecek bir şey yok.</string>
+    <!-- The server's error message follows. -->
+    <string name="system_ask_send_failed">OpenCode\'a gönderilemedi. %1$s</string>
+
+    <!-- Live Updates: voice call -->
+    <string name="system_call_muted">Sessize alındı</string>
+    <string name="system_call_unmute">Sessizden çıkar</string>
+    <string name="system_call_mute">Sessize al</string>
+    <string name="system_call_end">Aramayı bitir</string>
+    <string name="system_call_connecting">Bağlanılıyor…</string>
+    <string name="system_call_reconnecting">Yeniden bağlanılıyor…</string>
+    <string name="system_call_ended">Arama sona erdi</string>
+    <string name="system_call_end_title">Aramayı bitir</string>
+    <string name="system_call_toggle_mute_title">Aramayı sessize al veya sessizden çıkar</string>
+
+    <!-- Live Updates: hands-free recording -->
+    <string name="system_recording_active">Kaydediliyor</string>
+    <string name="system_recording_stopped">Kayıt durduruldu</string>
+    <string name="system_recording_stop">Kaydı durdur</string>
+    <string name="system_recording_stop_title">Kaydı durdur</string>
+    <string name="system_recording_new_session">Yeni oturum</string>
+
+    <!-- Live Updates: session run -->
+    <string name="system_session_working">Çalışma</string>
+    <string name="system_session_last_seen_working">Son görüldüğünde çalışıyordu</string>
+    <!-- Where the run is (Working), then its current step (a tool name, Thinking or Replying). -->
+    <string name="system_session_status_with_step">%1$s · %2$s</string>
+    <string name="system_session_step_thinking">Düşünüyor</string>
+    <string name="system_session_step_replying">Yanıtlıyor</string>
+    <string name="system_session_needs_input">Girdiniz bekleniyor</string>
+    <string name="system_session_input">Girdi</string>
+    <string name="system_session_done">Bitti</string>
+    <string name="system_session_failed">Başarısız</string>
+
+    <!-- Session notifications -->
+    <string name="system_notification_placeholder_body">Yeni etkinlik</string>
+
+    <!-- Notification channels -->
+    <string name="system_channel_voice_calls">Sesli aramalar</string>
+    <string name="system_channel_recording">Kaydediliyor</string>
+    <string name="system_channel_session_runs">Oturum çalıştırmaları</string>
+    <string name="system_channel_session_updates">Oturum güncellemeleri</string>
+    <string name="system_channel_shared_items">Paylaşılan öğeler</string>
+    <string name="system_channel_push_attention">Sizi bekliyor</string>
+    <string name="system_channel_push_finished">Tamamlandı</string>
+    <string name="system_channel_push_failed">Başarısız</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">%1$d komut çalıştırmak istiyor</item>
+        <item quantity="other">%1$d komut çalıştırmak istiyor</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">%1$d dosya düzenlemek istiyor</item>
+        <item quantity="other">%1$d dosya düzenlemek istiyor</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">%1$d dosya okumak istiyor</item>
+        <item quantity="other">%1$d dosya okumak istiyor</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">Bir sayfa getirmek istiyor</string>
+    <string name="system_push_permission_websearch">Web\'de arama yapmak istiyor</string>
+    <string name="system_push_permission_external_directory">Proje dışında bir klasör kullanmak istiyor</string>
+    <string name="system_push_permission_other">%1$s kullanmak istiyor</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">%1$d tane daha</item>
+        <item quantity="other">%1$d tane daha</item>
+    </plurals>
+    <string name="system_push_question_position">Soru %1$d/%2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$d seçenek</item>
+        <item quantity="other">%1$d seçenek</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">%1$d seçenek daha</item>
+        <item quantity="other">%1$d seçenek daha</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">%1$d arka plan işi hâlâ çalışıyor</item>
+        <item quantity="other">%1$d arka plan işi hâlâ çalışıyor</item>
+    </plurals>
+    <string name="system_push_finished">Tamamlandı</string>
+    <string name="system_push_failed">Başarısız</string>
+    <string name="system_push_failed_rate_limit">Hız sınırına ulaşıldı</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">Hız sınırına ulaşıldı. %1$d saniye sonra tekrar deneyin.</item>
+        <item quantity="other">Hız sınırına ulaşıldı. %1$d saniye sonra tekrar deneyin.</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">Hız sınırına ulaşıldı. %1$d dakika sonra tekrar deneyin.</item>
+        <item quantity="other">Hız sınırına ulaşıldı. %1$d dakika sonra tekrar deneyin.</item>
+    </plurals>
+    <string name="system_push_failed_auth">Sağlayıcı oturum açmayı kabul etmedi</string>
+    <string name="system_push_public_permission">İzin gerekiyor</string>
+    <string name="system_push_public_question">Bir sorusu var</string>
+    <string name="system_push_action_allow">İzin ver</string>
+    <string name="system_push_action_always_allow">Her zaman izin ver</string>
+    <string name="system_push_action_deny">Reddet</string>
+    <string name="system_push_action_reply">Yanıtla</string>
+    <string name="system_push_action_open">Aç</string>
+    <string name="system_push_hint_answer">Kendi yanıtınızı yazın</string>
+    <string name="system_push_hint_reply">OpenCode\'a yanıt verin</string>
+    <string name="system_push_send_failed">Gönderilemedi. Oturumu açmak için dokunun.</string>
+
+    <!-- Share sheet: notifications -->
+    <string name="system_share_continue_notification_body">OpenCode\'da devam etmek için dokunun</string>
+
+    <!-- Share sheet -->
+    <string name="system_share_your_server">sunucunuz</string>
+    <string name="system_share_new_session_in_project">Yeni oturum · %1$s</string>
+    <string name="system_share_save_failed_message">Tekrar deneyin. Sorun sürerse bu cihazda biraz depolama alanı açın.</string>
+    <!-- The session's title, then its project. -->
+    <string name="system_share_session_chip_description">%1$s, %2$s</string>
+    <string name="system_share_problem_unreachable">%1$s ile bağlantı kurulamadı</string>
+    <string name="system_share_problem_too_large">Bu kadar büyük dosyalar buradan gönderilemedi</string>
+    <string name="system_share_problem_uploads_unsupported">%1$s sunucusuna dosya yüklenemedi</string>
+    <string name="system_share_problem_sign_in">%1$s sunucusunda oturum açılamadı</string>
+    <string name="system_share_problem_send">%1$s hedefine gönderilemedi</string>
+    <string name="system_share_problem_no_credentials">Buradan göndermek için OpenCode\'u bir kez açın</string>
+    <plurals name="system_share_image_count">
+        <item quantity="one">%d görsel</item>
+        <item quantity="other">%d görsel</item>
+    </plurals>
+    <plurals name="system_share_file_count">
+        <item quantity="one">%d dosya</item>
+        <item quantity="other">%d dosya</item>
+    </plurals>
+    <plurals name="system_share_images_skipped">
+        <item quantity="one">%d görsel eklenemedi</item>
+        <item quantity="other">%d görsel eklenemedi</item>
+    </plurals>
+    <plurals name="system_share_files_skipped">
+        <item quantity="one">%d dosya eklenemedi</item>
+        <item quantity="other">%d dosya eklenemedi</item>
+    </plurals>
+    <string name="system_share_save_failed_title">OpenCode için kaydedilemedi</string>
+    <string name="system_share_continue_description">OpenCode\'da devam et</string>
+    <string name="system_share_no_server_title">Önce bir sunucuya bağlanın</string>
+    <string name="system_share_no_server_message">OpenCode\'u açıp bilgisayarınıza bağlanın, ardından tekrar paylaşın.</string>
+    <string name="system_share_send_later">Daha sonra gönder</string>
+    <string name="system_share_saved_continue">Kaydedildi. Devam etmek için OpenCode\'u açın</string>
+    <string name="system_share_loading_description">Paylaşılan öğeler yükleniyor</string>
+    <string name="system_share_image_description">Görsel</string>
+    <string name="system_share_image_position_description">%2$d görselden %1$d. görsel</string>
+    <string name="system_share_search_sessions_description">Oturum ara</string>
+    <string name="system_share_new_session_in_project_description">%1$s projesinde yeni oturum</string>
+    <string name="system_share_choose_project_description">Projesini seç</string>
+    <string name="system_share_message_placeholder">Mesaj</string>
+    <string name="system_share_sent_to">%1$s oturumuna gönderildi</string>
+    <string name="system_share_sending_description">Gönderiliyor</string>
+    <string name="system_share_sent_description">Gönderildi</string>
+    <string name="system_share_sessions_title">Oturumlar</string>
+    <string name="system_share_pinned_header">Sabitlenenler</string>
+    <string name="system_share_recents_header">Son kullanılanlar</string>
+
+    <!-- Widget configuration -->
+</resources>

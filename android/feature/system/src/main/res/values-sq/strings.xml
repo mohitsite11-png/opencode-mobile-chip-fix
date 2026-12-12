@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_new_session">Sesion i ri</string>
+    <string name="system_start_call">Nis thirrjen</string>
+    <string name="system_open_session">Hap sesionin</string>
+
+    <!-- Shared across screens -->
+    <string name="system_selected_description">I zgjedhur</string>
+    <string name="system_last_viewed_session">Sesioni i parë së fundi</string>
+
+    <!-- Quick actions (launcher shortcuts) -->
+    <string name="system_quick_action_session_fallback">Sesioni</string>
+    <!-- Long label: the session's title, then its project. -->
+    <string name="system_quick_action_long_label">%1$s · %2$s</string>
+
+    <!-- Shortcuts and Ask OpenCode -->
+    <string name="system_session_type_name">Sesioni</string>
+    <string name="system_project_type_name">Projekti</string>
+    <string name="system_intent_open_session_description">Hap një sesion në OpenCode.</string>
+    <string name="system_intent_new_session_description">Nis një sesion të ri në OpenCode.</string>
+    <string name="system_intent_start_voice_call_title">Nis thirrje zanore</string>
+    <string name="system_intent_start_voice_call_description">Nis një thirrje zanore me OpenCode në një sesion. Pa zgjedhur sesion, thirrja nis në atë që pe së fundi.</string>
+    <string name="system_intent_background_call_title">Nis thirrje zanore në sfond</string>
+    <string name="system_intent_background_call_description">Nis një thirrje zanore me OpenCode pa hapur aplikacionin. Thirrja shfaqet në shiritin e statusit dhe në ekranin e kyçur.</string>
+    <string name="system_delivery_type_name">Dërgimi</string>
+    <string name="system_delivery_steer">Drejto</string>
+    <string name="system_delivery_queue">Vendos në radhë</string>
+    <string name="system_ask_title">Pyet OpenCode</string>
+    <string name="system_ask_description">Dërgon një mesazh në një sesion të OpenCode pa hapur aplikacionin.</string>
+    <string name="system_ask_message_title">Mesazh</string>
+    <string name="system_ask_message_placeholder">Çfarë duhet të bëjë OpenCode?</string>
+    <string name="system_ask_session_title">Sesioni</string>
+    <string name="system_ask_started_new_session">U nis një sesion i ri në %1$s</string>
+    <string name="system_ask_queued_for">U vendos në radhë për “%1$s”</string>
+    <string name="system_ask_sent_to">U dërgua te “%1$s”</string>
+    <string name="system_ask_your_session">sesioni yt</string>
+    <string name="system_ask_no_server">Hap OpenCode dhe lidhu fillimisht me një server.</string>
+    <string name="system_ask_no_project">Hap OpenCode dhe nis fillimisht një sesion.</string>
+    <string name="system_ask_empty_message">Nuk ka asgjë për të dërguar.</string>
+    <!-- The server's error message follows. -->
+    <string name="system_ask_send_failed">Nuk u dërgua dot te OpenCode. %1$s</string>
+
+    <!-- Live Updates: voice call -->
+    <string name="system_call_muted">Pa zë</string>
+    <string name="system_call_unmute">Hiq heshtjen</string>
+    <string name="system_call_mute">Hesht</string>
+    <string name="system_call_end">Mbyll thirrjen</string>
+    <string name="system_call_connecting">Po lidhet…</string>
+    <string name="system_call_reconnecting">Po rilidhet…</string>
+    <string name="system_call_ended">Thirrja përfundoi</string>
+    <string name="system_call_end_title">Mbyll thirrjen</string>
+    <string name="system_call_toggle_mute_title">Hesht ose hiq heshtjen e thirrjes</string>
+
+    <!-- Live Updates: hands-free recording -->
+    <string name="system_recording_active">Po regjistrohet</string>
+    <string name="system_recording_stopped">Regjistrimi u ndal</string>
+    <string name="system_recording_stop">Ndalo regjistrimin</string>
+    <string name="system_recording_stop_title">Ndalo regjistrimin</string>
+    <string name="system_recording_new_session">Sesion i ri</string>
+
+    <!-- Live Updates: session run -->
+    <string name="system_session_working">Duke punuar</string>
+    <string name="system_session_last_seen_working">Së fundi: duke punuar</string>
+    <!-- Where the run is (Working), then its current step (a tool name, Thinking or Replying). -->
+    <string name="system_session_status_with_step">%1$s · %2$s</string>
+    <string name="system_session_step_thinking">Duke menduar</string>
+    <string name="system_session_step_replying">Duke u përgjigjur</string>
+    <string name="system_session_needs_input">Kërkon përgjigjen tënde</string>
+    <string name="system_session_input">Inputi</string>
+    <string name="system_session_done">U krye</string>
+    <string name="system_session_failed">Dështoi</string>
+
+    <!-- Session notifications -->
+    <string name="system_notification_placeholder_body">Aktivitet i ri</string>
+
+    <!-- Notification channels -->
+    <string name="system_channel_voice_calls">Thirrje zanore</string>
+    <string name="system_channel_recording">Po regjistrohet</string>
+    <string name="system_channel_session_runs">Ekzekutimet e sesioneve</string>
+    <string name="system_channel_session_updates">Përditësimet e sesioneve</string>
+    <string name="system_channel_shared_items">Artikujt e ndarë</string>
+    <string name="system_channel_push_attention">Ka nevojë për ty</string>
+    <string name="system_channel_push_finished">Përfundoi</string>
+    <string name="system_channel_push_failed">Dështoi</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">Dëshiron të ekzekutojë %1$d komandë</item>
+        <item quantity="other">Dëshiron të ekzekutojë %1$d komanda</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">Dëshiron të redaktojë %1$d skedar</item>
+        <item quantity="other">Dëshiron të redaktojë %1$d skedarë</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">Dëshiron të lexojë %1$d skedar</item>
+        <item quantity="other">Dëshiron të lexojë %1$d skedarë</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">Dëshiron të marrë një faqe</string>
+    <string name="system_push_permission_websearch">Dëshiron të kërkojë në ueb</string>
+    <string name="system_push_permission_external_directory">Dëshiron të përdorë një dosje jashtë projektit</string>
+    <string name="system_push_permission_other">Dëshiron të përdorë %1$s</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">%1$d tjetër</item>
+        <item quantity="other">%1$d të tjera</item>
+    </plurals>
+    <string name="system_push_question_position">Pyetja %1$d nga %2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$d opsion</item>
+        <item quantity="other">%1$d opsione</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">%1$d opsion tjetër</item>
+        <item quantity="other">%1$d opsione të tjera</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">%1$d detyrë në sfond ende në ekzekutim</item>
+        <item quantity="other">%1$d detyra në sfond ende në ekzekutim</item>
+    </plurals>
+    <string name="system_push_finished">Përfundoi</string>
+    <string name="system_push_failed">Dështoi</string>
+    <string name="system_push_failed_rate_limit">U arrit kufiri i kërkesave</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">U arrit kufiri i kërkesave. Provo sërish pas %1$d sekonde.</item>
+        <item quantity="other">U arrit kufiri i kërkesave. Provo sërish pas %1$d sekondash.</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">U arrit kufiri i kërkesave. Provo sërish pas %1$d minute.</item>
+        <item quantity="other">U arrit kufiri i kërkesave. Provo sërish pas %1$d minutash.</item>
+    </plurals>
+    <string name="system_push_failed_auth">Ofruesi nuk e pranoi hyrjen</string>
+    <string name="system_push_public_permission">Kërkon leje</string>
+    <string name="system_push_public_question">Ka një pyetje</string>
+    <string name="system_push_action_allow">Lejo</string>
+    <string name="system_push_action_always_allow">Lejo gjithmonë</string>
+    <string name="system_push_action_deny">Moho</string>
+    <string name="system_push_action_reply">Përgjigju</string>
+    <string name="system_push_action_open">Hap</string>
+    <string name="system_push_hint_answer">Shkruaj përgjigjen tënde</string>
+    <string name="system_push_hint_reply">Përgjigju në OpenCode</string>
+    <string name="system_push_send_failed">Nuk u dërgua dot. Prek për të hapur sesionin.</string>
+
+    <!-- Share sheet: notifications -->
+    <string name="system_share_continue_notification_body">Prek për të vazhduar në OpenCode</string>
+
+    <!-- Share sheet -->
+    <string name="system_share_your_server">serveri yt</string>
+    <string name="system_share_new_session_in_project">Sesion i ri · %1$s</string>
+    <string name="system_share_save_failed_message">Provo sërish. Nëse vazhdon, liro pak hapësirë në këtë pajisje.</string>
+    <!-- The session's title, then its project. -->
+    <string name="system_share_session_chip_description">%1$s, %2$s</string>
+    <string name="system_share_problem_unreachable">Nuk u lidh dot me %1$s</string>
+    <string name="system_share_problem_too_large">Nuk u dërguan dot skedarë kaq të mëdhenj nga këtu</string>
+    <string name="system_share_problem_uploads_unsupported">Nuk u ngarkuan dot skedarët te %1$s</string>
+    <string name="system_share_problem_sign_in">Nuk u krye dot hyrja te %1$s</string>
+    <string name="system_share_problem_send">Nuk u dërgua dot te %1$s</string>
+    <string name="system_share_problem_no_credentials">Hap OpenCode një herë për të dërguar nga këtu</string>
+    <plurals name="system_share_image_count">
+        <item quantity="one">%d imazh</item>
+        <item quantity="other">%d imazhe</item>
+    </plurals>
+    <plurals name="system_share_file_count">
+        <item quantity="one">%d skedar</item>
+        <item quantity="other">%d skedarë</item>
+    </plurals>
+    <plurals name="system_share_images_skipped">
+        <item quantity="one">%d imazh nuk u shtua dot</item>
+        <item quantity="other">%d imazhe nuk u shtuan dot</item>
+    </plurals>
+    <plurals name="system_share_files_skipped">
+        <item quantity="one">%d skedar nuk u shtua dot</item>
+        <item quantity="other">%d skedarë nuk u shtuan dot</item>
+    </plurals>
+    <string name="system_share_save_failed_title">Nuk u ruajt dot për OpenCode</string>
+    <string name="system_share_continue_description">Vazhdoni në OpenCode</string>
+    <string name="system_share_no_server_title">Lidhu fillimisht me një server</string>
+    <string name="system_share_no_server_message">Hap OpenCode dhe lidhu me kompjuterin tënd, pastaj ndaj sërish.</string>
+    <string name="system_share_send_later">Dërgo më vonë</string>
+    <string name="system_share_saved_continue">U ruajt. Hap OpenCode për të vazhduar</string>
+    <string name="system_share_loading_description">Po ngarkohen artikujt e ndarë</string>
+    <string name="system_share_image_description">Imazhi</string>
+    <string name="system_share_image_position_description">Imazhi %1$d nga %2$d</string>
+    <string name="system_share_search_sessions_description">Kërko seancat</string>
+    <string name="system_share_new_session_in_project_description">Sesion i ri në %1$s</string>
+    <string name="system_share_choose_project_description">Zgjidh projektin e tij</string>
+    <string name="system_share_message_placeholder">Mesazh</string>
+    <string name="system_share_sent_to">U dërgua te %1$s</string>
+    <string name="system_share_sending_description">Po dërgohet</string>
+    <string name="system_share_sent_description">U dërgua</string>
+    <string name="system_share_sessions_title">Sesionet</string>
+    <string name="system_share_pinned_header">Të fiksuara</string>
+    <string name="system_share_recents_header">Të fundit</string>
+
+    <!-- Widget configuration -->
+</resources>

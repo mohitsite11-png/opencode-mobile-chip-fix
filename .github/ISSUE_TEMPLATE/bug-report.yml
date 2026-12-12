@@ -1,0 +1,65 @@
+name: Bug report
+description: Report something that is broken in the Android or iOS app
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android
+        - iOS
+        - Both
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened, and what did you expect instead?
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      description: Shown in the app's Settings
+    validations:
+      required: false
+
+  - type: input
+    id: device
+    attributes:
+      label: Device and OS version
+      placeholder: e.g., Pixel 9 on Android 16, iPhone 16 on iOS 26.1
+    validations:
+      required: false
+
+  - type: input
+    id: opencode-version
+    attributes:
+      label: OpenCode server version
+      description: Run `opencode --version` on the machine the app connects to
+    validations:
+      required: false
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or recording
+      placeholder: Drag and drop a screenshot or screen recording here
+    validations:
+      required: false

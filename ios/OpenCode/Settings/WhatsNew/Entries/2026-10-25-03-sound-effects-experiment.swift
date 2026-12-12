@@ -1,0 +1,3 @@
+nonisolated extension WhatsNewShipped {
+  static let soundEffectsExperiment: WhatsNewEntry = .feature(id: "sound-effects-experiment", day: "2026-10-25", audience: .developer, title: "Sound Effects", symbol: "speaker.wave.2.fill", tint: .gray, summary: "An experiment that plays soft sounds with the haptics for replies, requests, Catch Up and failed sends.", details: ["The silent switch mutes them, and music keeps playing.", "They stay quiet during a call, dictation or media, and in the background.", "Volume and an optional Send Sound sit beneath the switch."], example: "Turn on Sound Effects in Settings › Experimental, then wait for a reply in another session", tryIt: .open(.experiment("sound-effects")))
+}

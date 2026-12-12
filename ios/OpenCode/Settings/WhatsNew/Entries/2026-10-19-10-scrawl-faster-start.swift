@@ -1,0 +1,3 @@
+nonisolated extension WhatsNewShipped {
+  static let scrawlFasterStart: WhatsNewEntry = .feature(id: "scrawl-faster-start", day: "2026-10-19", audience: .developer, title: "Faster Scrawl Start", symbol: "hand.draw", tint: .red, summary: "Scrawl’s controls appear while the microphone and recorder start.", details: ["Draw, Send and Discard taps are kept while recording gets ready.", "A three-finger hold prepares the overlay without starting the microphone early.", "Fixed a crash when Scrawl’s microphone restarts during an audio route change."], example: "On a paired device, hold three fingers to start a recording")
+}

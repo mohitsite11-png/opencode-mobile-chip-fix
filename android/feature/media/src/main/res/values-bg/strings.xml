@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Media attachment that can’t be shown -->
+    <string name="media_image_title">Изображение</string>
+    <string name="media_image_load_failed">Неуспешно зареждане на изображението</string>
+    <string name="media_unavailable">Мултимедийното съдържание не е налично</string>
+    <string name="media_try_again_label">Опитайте отново</string>
+
+    <!-- Media viewer -->
+    <string name="media_viewer_screen_title">Преглед на мултимедия</string>
+    <string name="media_viewer_save_to_photos_description">Запазване в Снимки</string>
+    <string name="media_file_viewer_screen_title">Преглед на файлове</string>
+    <!-- One image of several: the image's label, then its place, as “Image 2 of 3” -->
+    <string name="media_image_page_label">%1$s %2$d от %3$d</string>
+
+    <!-- Draw on Image: an editor that marks up a copy of an image and adds it to the prompt -->
+    <string name="media_drawing_draw_on_image_description">Рисуване върху изображение</string>
+    <string name="media_drawing_undo_description">Отмяна</string>
+    <string name="media_drawing_add_to_prompt_description">Добавяне към подканата</string>
+    <string name="media_drawing_canvas_description">Платно за рисуване</string>
+    <string name="media_drawing_discard_title">Отхвърляне на рисунката?</string>
+    <string name="media_drawing_discard_confirm">Отхвърляне</string>
+    <string name="media_drawing_keep">Продължаване</string>
+    <string name="media_drawing_add_failed_title">Неуспешно добавяне на рисунката</string>
+    <string name="media_drawing_flatten_failed">Изображението не можа да се създаде. Опитайте отново.</string>
+    <string name="media_drawing_prompt_unavailable">В момента към съобщението в тази сесия не може да се прикачват файлове.</string>
+
+    <!-- Draw on Image: ink colours, read by TalkBack -->
+    <string name="media_drawing_ink_white">Бяло</string>
+    <string name="media_drawing_ink_black">Черно</string>
+    <string name="media_drawing_ink_red">Червено</string>
+    <string name="media_drawing_ink_yellow">Жълто</string>
+    <string name="media_drawing_ink_green">Зелено</string>
+    <string name="media_drawing_ink_blue">Синьо</string>
+
+    <!-- Zoomable image -->
+    <string name="media_zoom_zoomed_in_state">Увеличено</string>
+    <string name="media_zoom_out_label">Намаляване</string>
+    <string name="media_zoom_in_label">Увеличаване</string>
+
+    <!-- Audio and video player -->
+    <string name="media_player_pause">Пауза</string>
+    <string name="media_player_play">Възпроизвеждане</string>
+    <string name="media_player_position_description">Позиция на възпроизвеждане</string>
+
+    <!-- Video pages in the full-screen viewer -->
+    <string name="media_video_play_failed">Неуспешно възпроизвеждане на видеото</string>
+    <string name="media_video_position_description">Позиция във видеото</string>
+    <string name="media_video_capture_failed_title">Неуспешно заснемане на кадър</string>
+
+    <!-- File viewer -->
+    <string name="media_file_show_preview_description">Показване на визуализация</string>
+    <string name="media_file_show_source_description">Показване на изходния код</string>
+    <string name="media_file_unwrap_lines_description">Без пренасяне на редовете</string>
+    <string name="media_file_wrap_lines_description">Пренасяне на редовете</string>
+    <string name="media_file_start_pip_description">Включване на картина в картината</string>
+    <string name="media_file_opening">Отваряне…</string>
+    <string name="media_file_share_failed_title">Неуспешно споделяне на файла</string>
+    <string name="media_file_share_downloading_description">Изтегляне за споделяне</string>
+    <string name="media_file_confirm_large_message">Размерът на файла е %1$s. Да се изтегли ли за преглед на това устройство?</string>
+    <string name="media_file_download">Изтегляне</string>
+    <string name="media_file_open_in_another_app">Отворете в друго приложение</string>
+    <string name="media_file_no_app_message">Няма приложение на това устройство, което да отвори файла. Споделете го, за да го запазите или изпратите другаде.</string>
+    <string name="media_file_pdf_page_description">Страница %1$d от %2$d</string>
+
+    <!-- File viewer: why a file couldn’t open -->
+    <string name="media_file_error_not_found_title">Файлът не е намерен</string>
+    <string name="media_file_error_open_failed_title">Неуспешно отваряне на файла</string>
+    <string name="media_file_error_unreadable">Този път не може да бъде прочетен от сървъра.</string>
+    <string name="media_file_error_not_found">Може да е преместен или изтрит.</string>
+    <string name="media_file_error_unauthorized">Сървърът не прие паролата на това устройство.</string>
+    <!-- %1$d is the HTTP status code -->
+    <string name="media_file_error_server">Сървърът не успя да го прочете (HTTP %1$d). Може да е папка.</string>
+    <string name="media_file_error_timed_out">Времето за изчакване на заявката изтече.</string>
+    <string name="media_file_error_unexpected_response">Сървърът изпрати неочакван отговор.</string>
+    <string name="media_file_error_over_limit">Файлът надвишава лимита за размер при изтегляне.</string>
+    <string name="media_file_error_size_unknown">Сървърът не съобщи размера на прикачения файл.</string>
+
+    <!-- File viewer: download progress. %1$s and %2$s are file sizes, as “1.2 MB” -->
+    <string name="media_file_downloading">Изтегляне…</string>
+    <string name="media_file_downloading_size">Изтегляне на %1$s</string>
+    <string name="media_file_downloading_progress">Изтегляне на %1$s от %2$s</string>
+
+    <!-- File sizes in decimal units. %1$s is the formatted number -->
+    <string name="media_file_size_zero">0 КБ</string>
+    <plurals name="media_file_size_bytes">
+        <item quantity="one">%1$d байт</item>
+        <item quantity="other">%1$d байта</item>
+    </plurals>
+    <string name="media_file_size_kilobytes">%1$s КБ</string>
+    <string name="media_file_size_megabytes">%1$s МБ</string>
+    <string name="media_file_size_gigabytes">%1$s ГБ</string>
+    <string name="media_file_size_terabytes">%1$s ТБ</string>
+
+    <!-- Image gallery -->
+    <string name="media_image_not_found">Не е намерено</string>
+    <string name="media_image_load_label">Заредете изображението</string>
+    <string name="media_image_loading_state">Зарежда се</string>
+    <string name="media_image_open_label">Отворете изображението</string>
+    <string name="media_image_tap_to_load">Докоснете за зареждане</string>
+    <string name="media_image_outside_project_value">Извън проекта</string>
+    <string name="media_image_deferred_low_data_value">Отложено заради режима за пестене на данни</string>
+
+    <!-- File attachment cards -->
+    <string name="media_file_card_open_description">Отворете %1$s</string>
+
+    <!-- In-app browser -->
+    <string name="media_browser_back_to_session_description">Назад към сесията</string>
+    <string name="media_browser_ask_description">Попитайте за тази страница</string>
+    <string name="media_browser_forward_description">Напред</string>
+    <string name="media_browser_open_in_browser_description">Отворете в браузър</string>
+    <string name="media_browser_scroll_to_top_label">Превъртете до началото на страницата</string>
+    <string name="media_browser_ask_placeholder">Попитайте за тази страница</string>
+    <string name="media_browser_reply_needs_input">Изисква се отговор</string>
+    <string name="media_browser_reply_working">Работи</string>
+    <string name="media_browser_go_back_to_session_label">Назад към сесията</string>
+    <!-- Shown side by side on one line, in this order: “Reply ready · Back to read it” -->
+    <string name="media_browser_reply_ready">Готов отговор</string>
+    <string name="media_browser_reply_back_to_read">· Назад към отговора</string>
+
+    <!-- Link menu -->
+    <string name="media_link_session_fallback_title">Сесия</string>
+    <string name="media_link_open_in_app_browser">Отворете във вградения браузър</string>
+    <string name="media_link_open_in_browser">Отворете в браузър</string>
+    <string name="media_link_open_in_app">Отворете в приложение</string>
+    <string name="media_link_copy">Копиране на връзката</string>
+    <string name="media_link_share">Споделяне…</string>
+    <string name="media_link_open_session">Отворете сесията</string>
+    <string name="media_link_copy_session_id">Копиране на идентификатора</string>
+
+    <!-- Link menu: TalkBack actions when a text has several links. %1$s names the link, usually its host -->
+    <string name="media_link_copy_session_id_of_description">Копиране на идентификатора на %1$s</string>
+    <string name="media_link_open_session_named_description">Отворете сесия %1$s</string>
+    <string name="media_link_open_host_in_app_browser_description">Отворете %1$s във вградения браузър</string>
+    <string name="media_link_open_host_in_browser_description">Отворете %1$s в браузър</string>
+    <string name="media_link_open_host_in_app_description">Отворете %1$s в приложение</string>
+    <string name="media_link_copy_host_description">Копиране на връзката към %1$s</string>
+    <string name="media_link_share_host_description">Споделяне на връзката към %1$s</string>
+    <!-- A link's own text, then its host, as “docs on example.com” -->
+    <string name="media_link_text_on_host_description">%1$s в %2$s</string>
+    <!-- A link's host, then its place among the text's links, as “example.net link 3” -->
+    <string name="media_link_host_numbered_description">%1$s, връзка %2$d</string>
+    <string name="media_link_more_links_description">Още връзки</string>
+
+    <!-- Link previews -->
+    <string name="media_link_preview_video">Видео</string>
+    <string name="media_link_preview_post">Публикация</string>
+    <string name="media_link_preview_post_unavailable">Публикацията не е налична</string>
+
+    <!-- GitHub link previews: what a link points at -->
+    <string name="media_github_kind_repository">Хранилище</string>
+    <string name="media_github_kind_issue">Проблем</string>
+    <string name="media_github_kind_pull_request">Заявка за сливане</string>
+    <string name="media_github_kind_commit">Комит</string>
+
+    <!-- GitHub link previews: an issue’s or pull request’s state -->
+    <string name="media_github_state_open">Отворено</string>
+    <string name="media_github_state_closed">Затворено</string>
+    <string name="media_github_state_merged">Слято</string>
+    <string name="media_github_state_draft">Чернова</string>
+    <string name="media_github_state_completed">Завършено</string>
+    <string name="media_github_state_not_planned">Не е планирано</string>
+
+    <!-- Mermaid diagram -->
+    <string name="media_mermaid_preview_label">Диаграма, %1$s</string>
+    <string name="media_mermaid_viewer_screen_title">Преглед на диаграми</string>
+    <string name="media_mermaid_diagram_description">Диаграма</string>
+    <string name="media_mermaid_loading_state">%1$s, зарежда се</string>
+    <string name="media_mermaid_view_source">Преглед на изходния код</string>
+    <string name="media_mermaid_source_title">Изходен код на диаграмата</string>
+
+    <!-- Mermaid diagram kinds, read by TalkBack as “Diagram, Flowchart” -->
+    <string name="media_mermaid_type_flowchart">Блок-схема</string>
+    <string name="media_mermaid_type_sequence">Диаграма на последователността</string>
+    <string name="media_mermaid_type_class">Диаграма на класовете</string>
+    <string name="media_mermaid_type_state">Диаграма на състоянията</string>
+    <string name="media_mermaid_type_entity_relationship">Диаграма на същности и връзки</string>
+    <string name="media_mermaid_type_user_journey">Потребителски път</string>
+    <string name="media_mermaid_type_gantt">Диаграма на Гант</string>
+    <string name="media_mermaid_type_pie">Кръгова диаграма</string>
+    <string name="media_mermaid_type_quadrant">Квадрантна диаграма</string>
+    <string name="media_mermaid_type_requirement">Диаграма на изискванията</string>
+    <string name="media_mermaid_type_git_graph">Git граф</string>
+    <string name="media_mermaid_type_c4">C4 диаграма</string>
+    <string name="media_mermaid_type_mind_map">Мисловна карта</string>
+    <string name="media_mermaid_type_timeline">Хронология</string>
+    <string name="media_mermaid_type_sankey">Диаграма на Санки</string>
+    <string name="media_mermaid_type_xy_chart">XY диаграма</string>
+    <string name="media_mermaid_type_block">Блокова диаграма</string>
+    <string name="media_mermaid_type_packet">Диаграма на пакети</string>
+    <string name="media_mermaid_type_kanban">Канбан дъска</string>
+    <string name="media_mermaid_type_architecture">Архитектурна диаграма</string>
+    <string name="media_mermaid_type_radar">Радарна диаграма</string>
+    <string name="media_mermaid_type_treemap">Дървовидна карта</string>
+    <string name="media_viewer_page_counter">%1$d / %2$d</string>
+    <string name="media_diff_added_description">Добавено: %1$s</string>
+    <string name="media_diff_removed_description">Премахнато: %1$s</string>
+
+    <!-- MCP App: a view an MCP server's tool draws under its call in the transcript. %1$s is the MCP server's name -->
+    <string name="media_mcp_app_title">Приложение %1$s</string>
+    <string name="media_mcp_app_loading">Зареждане на приложението</string>
+    <string name="media_mcp_app_failed">Неуспешно показване на приложението %1$s</string>
+</resources>

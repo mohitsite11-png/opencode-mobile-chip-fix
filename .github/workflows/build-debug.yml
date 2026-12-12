@@ -1,0 +1,49 @@
+name: Build debug APK
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-debug-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      # Gradle runs on JDK 21, but every module asks for a JDK 17 toolchain
+      # (build-logic/OpenCodePlugins.kt, jvmToolchain(17)). Install 17 first so Gradle can find it.
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Remember the JDK 17 toolchain
+        run: echo "JAVA_17_HOME=$JAVA_HOME" >> "$GITHUB_ENV"
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: android-actions/setup-android@v3
+
+      - name: Install the SDK platform and build tools
+        run: yes | sdkmanager "platforms;android-37.1" "build-tools;37.0.0" > /dev/null
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Assemble debug APK
+        working-directory: android
+        run: ./gradlew :app:assembleDebug -Dorg.gradle.java.installations.paths="$JAVA_17_HOME"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: app-debug
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 30

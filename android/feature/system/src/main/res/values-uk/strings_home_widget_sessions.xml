@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_home_widget_sessions_title">Сесії</string>
+    <string name="system_home_widget_sessions_description">Ваші сесії — спершу ті, що потребують вашої уваги</string>
+    <plurals name="system_home_widget_sessions_needs_you">
+        <item quantity="one">%d потребує уваги</item>
+        <item quantity="few">%d потребують уваги</item>
+        <item quantity="many">%d потребують уваги</item>
+        <item quantity="other">%d потребують уваги</item>
+    </plurals>
+    <plurals name="system_home_widget_sessions_working">
+        <item quantity="one">%d працює</item>
+        <item quantity="few">%d працюють</item>
+        <item quantity="many">%d працюють</item>
+        <item quantity="other">%d працюють</item>
+    </plurals>
+    <!-- Joins "1 needs you" and "2 working" in the widget's header. -->
+    <string name="system_home_widget_sessions_summary">%1$s · %2$s</string>
+    <!-- %1$s is the clock time the list was last read from the computer. -->
+    <string name="system_home_widget_sessions_offline">Не в мережі · %1$s</string>
+    <string name="system_home_widget_sessions_offline_short">Не в мережі</string>
+    <string name="system_home_widget_sessions_refresh">Оновити</string>
+    <string name="system_home_widget_sessions_empty">Сесій ще немає</string>
+    <string name="system_home_widget_sessions_needs_input">Потрібна ваша відповідь</string>
+    <string name="system_home_widget_sessions_working_now">Працює</string>
+    <string name="system_home_widget_sessions_last_seen_working">Останній відомий стан: працює</string>
+    <string name="system_home_widget_sessions_done">Готово</string>
+    <string name="system_home_widget_sessions_failed">Помилка</string>
+    <plurals name="system_home_widget_sessions_more">
+        <item quantity="one">Ще %d</item>
+        <item quantity="few">Ще %d</item>
+        <item quantity="many">Ще %d</item>
+        <item quantity="other">Ще %d</item>
+    </plurals>
+    <!-- The number of other sessions, below the top one in the smallest widget. -->
+    <string name="system_home_widget_sessions_others">+%1$d</string>
+</resources>

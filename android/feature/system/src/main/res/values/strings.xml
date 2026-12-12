@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_new_session">New Session</string>
+    <string name="system_start_call">Start Call</string>
+    <string name="system_open_session">Open Session</string>
+
+    <!-- Shared across screens -->
+    <string name="system_selected_description">Selected</string>
+    <string name="system_last_viewed_session">Last Viewed Session</string>
+
+    <!-- Quick actions (launcher shortcuts) -->
+    <string name="system_quick_action_session_fallback">Session</string>
+    <!-- Long label: the session's title, then its project. -->
+    <string name="system_quick_action_long_label">%1$s · %2$s</string>
+
+    <!-- Shortcuts and Ask OpenCode -->
+    <string name="system_session_type_name">Session</string>
+    <string name="system_project_type_name">Project</string>
+    <string name="system_intent_open_session_description">Opens a session in OpenCode.</string>
+    <string name="system_intent_new_session_description">Starts a new session in OpenCode.</string>
+    <string name="system_intent_start_voice_call_title">Start Voice Call</string>
+    <string name="system_intent_start_voice_call_description">Starts a voice call with OpenCode in a session. Without a session, the call starts in the one you viewed last.</string>
+    <string name="system_intent_background_call_title">Start Voice Call in Background</string>
+    <string name="system_intent_background_call_description">Starts a voice call with OpenCode without opening the app. The call shows in the status bar and on the lock screen.</string>
+    <string name="system_delivery_type_name">Delivery</string>
+    <string name="system_delivery_steer">Steer</string>
+    <string name="system_delivery_queue">Queue</string>
+    <string name="system_ask_title">Ask OpenCode</string>
+    <string name="system_ask_description">Sends a message to an OpenCode session without opening the app.</string>
+    <string name="system_ask_message_title">Message</string>
+    <string name="system_ask_message_placeholder">What should OpenCode do?</string>
+    <string name="system_ask_session_title">Session</string>
+    <string name="system_ask_started_new_session">Started a new session in %1$s</string>
+    <string name="system_ask_queued_for">Queued for “%1$s”</string>
+    <string name="system_ask_sent_to">Sent to “%1$s”</string>
+    <string name="system_ask_your_session">your session</string>
+    <string name="system_ask_no_server">Open OpenCode and connect to a server first.</string>
+    <string name="system_ask_no_project">Open OpenCode and start a session first.</string>
+    <string name="system_ask_empty_message">There’s nothing to send.</string>
+    <!-- The server's error message follows. -->
+    <string name="system_ask_send_failed">Couldn’t send to OpenCode. %1$s</string>
+
+    <!-- Live Updates: voice call -->
+    <string name="system_call_muted">Muted</string>
+    <string name="system_call_unmute">Unmute</string>
+    <string name="system_call_mute">Mute</string>
+    <string name="system_call_end">End call</string>
+    <string name="system_call_connecting">Connecting…</string>
+    <string name="system_call_reconnecting">Reconnecting…</string>
+    <string name="system_call_ended">Call ended</string>
+    <string name="system_call_end_title">End Call</string>
+    <string name="system_call_toggle_mute_title">Mute or Unmute Call</string>
+
+    <!-- Live Updates: hands-free recording -->
+    <string name="system_recording_active">Recording</string>
+    <string name="system_recording_stopped">Recording stopped</string>
+    <string name="system_recording_stop">Stop recording</string>
+    <string name="system_recording_stop_title">Stop Recording</string>
+    <string name="system_recording_new_session">New session</string>
+
+    <!-- Live Updates: session run -->
+    <string name="system_session_working">Working</string>
+    <string name="system_session_last_seen_working">Last seen working</string>
+    <!-- Where the run is (Working), then its current step (a tool name, Thinking or Replying). -->
+    <string name="system_session_status_with_step">%1$s · %2$s</string>
+    <string name="system_session_step_thinking">Thinking</string>
+    <string name="system_session_step_replying">Replying</string>
+    <string name="system_session_needs_input">Needs your input</string>
+    <string name="system_session_input">Input</string>
+    <string name="system_session_done">Done</string>
+    <string name="system_session_failed">Failed</string>
+
+    <!-- Session notifications -->
+    <string name="system_notification_placeholder_body">New activity</string>
+
+    <!-- Notification channels -->
+    <string name="system_channel_voice_calls">Voice Calls</string>
+    <string name="system_channel_recording">Recording</string>
+    <string name="system_channel_session_runs">Session Runs</string>
+    <string name="system_channel_session_updates">Session Updates</string>
+    <string name="system_channel_shared_items">Shared Items</string>
+    <string name="system_channel_push_attention">Needs You</string>
+    <string name="system_channel_push_finished">Finished</string>
+    <string name="system_channel_push_failed">Failed</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">Wants to run a command</item>
+        <item quantity="other">Wants to run %1$d commands</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">Wants to edit a file</item>
+        <item quantity="other">Wants to edit %1$d files</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">Wants to read a file</item>
+        <item quantity="other">Wants to read %1$d files</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">Wants to fetch a page</string>
+    <string name="system_push_permission_websearch">Wants to search the web</string>
+    <string name="system_push_permission_external_directory">Wants to use a folder outside the project</string>
+    <string name="system_push_permission_other">Wants to use %1$s</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">%1$d more</item>
+        <item quantity="other">%1$d more</item>
+    </plurals>
+    <string name="system_push_question_position">Question %1$d of %2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$d option</item>
+        <item quantity="other">%1$d options</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">%1$d more option</item>
+        <item quantity="other">%1$d more options</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">%1$d background job still running</item>
+        <item quantity="other">%1$d background jobs still running</item>
+    </plurals>
+    <string name="system_push_finished">Finished</string>
+    <string name="system_push_failed">Failed</string>
+    <string name="system_push_failed_rate_limit">Rate limited</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">Rate limited. Try again in %1$d second.</item>
+        <item quantity="other">Rate limited. Try again in %1$d seconds.</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">Rate limited. Try again in %1$d minute.</item>
+        <item quantity="other">Rate limited. Try again in %1$d minutes.</item>
+    </plurals>
+    <string name="system_push_failed_auth">The provider didn’t accept the sign-in</string>
+    <string name="system_push_public_permission">Needs permission</string>
+    <string name="system_push_public_question">Has a question</string>
+    <string name="system_push_action_allow">Allow</string>
+    <string name="system_push_action_always_allow">Always Allow</string>
+    <string name="system_push_action_deny">Deny</string>
+    <string name="system_push_action_reply">Reply</string>
+    <string name="system_push_action_open">Open</string>
+    <string name="system_push_hint_answer">Type your own answer</string>
+    <string name="system_push_hint_reply">Reply to OpenCode</string>
+    <string name="system_push_send_failed">Couldn’t send. Tap to open the session.</string>
+
+    <!-- Share sheet: notifications -->
+    <string name="system_share_continue_notification_body">Tap to continue in OpenCode</string>
+
+    <!-- Share sheet -->
+    <string name="system_share_your_server">your server</string>
+    <string name="system_share_new_session_in_project">New Session · %1$s</string>
+    <string name="system_share_save_failed_message">Try again. If it keeps happening, free up some storage on this device.</string>
+    <!-- The session's title, then its project. -->
+    <string name="system_share_session_chip_description">%1$s, %2$s</string>
+    <string name="system_share_problem_unreachable">Couldn’t reach %1$s</string>
+    <string name="system_share_problem_too_large">Couldn’t send files this large from here</string>
+    <string name="system_share_problem_uploads_unsupported">Couldn’t upload files to %1$s</string>
+    <string name="system_share_problem_sign_in">Couldn’t sign in to %1$s</string>
+    <string name="system_share_problem_send">Couldn’t send to %1$s</string>
+    <string name="system_share_problem_no_credentials">Open OpenCode once to send from here</string>
+    <plurals name="system_share_image_count">
+        <item quantity="one">%d image</item>
+        <item quantity="other">%d images</item>
+    </plurals>
+    <plurals name="system_share_file_count">
+        <item quantity="one">%d file</item>
+        <item quantity="other">%d files</item>
+    </plurals>
+    <plurals name="system_share_images_skipped">
+        <item quantity="one">%d image couldn’t be added</item>
+        <item quantity="other">%d images couldn’t be added</item>
+    </plurals>
+    <plurals name="system_share_files_skipped">
+        <item quantity="one">%d file couldn’t be added</item>
+        <item quantity="other">%d files couldn’t be added</item>
+    </plurals>
+    <string name="system_share_save_failed_title">Couldn’t Save for OpenCode</string>
+    <string name="system_share_continue_description">Continue in OpenCode</string>
+    <string name="system_share_no_server_title">Connect to a Server First</string>
+    <string name="system_share_no_server_message">Open OpenCode and connect to your computer, then share again.</string>
+    <string name="system_share_send_later">Send Later</string>
+    <string name="system_share_saved_continue">Saved. Open OpenCode to continue</string>
+    <string name="system_share_loading_description">Loading shared items</string>
+    <string name="system_share_image_description">Image</string>
+    <string name="system_share_image_position_description">Image %1$d of %2$d</string>
+    <string name="system_share_search_sessions_description">Search sessions</string>
+    <string name="system_share_new_session_in_project_description">New Session in %1$s</string>
+    <string name="system_share_choose_project_description">Choose its project</string>
+    <string name="system_share_message_placeholder">Message</string>
+    <string name="system_share_sent_to">Sent to %1$s</string>
+    <string name="system_share_sending_description">Sending</string>
+    <string name="system_share_sent_description">Sent</string>
+    <string name="system_share_sessions_title">Sessions</string>
+    <string name="system_share_pinned_header">Pinned</string>
+    <string name="system_share_recents_header">Recents</string>
+
+    <!-- Widget configuration -->
+</resources>

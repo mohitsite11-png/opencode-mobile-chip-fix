@@ -1,0 +1,31 @@
+# Adds the android / ios label from the Platform answer in the issue forms (.github/ISSUE_TEMPLATE).
+name: Label issue platform
+
+on:
+  issues:
+    types: [opened]
+
+permissions: {}
+
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - name: Add the platform label
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ISSUE: ${{ github.event.issue.number }}
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          # A form writes each answer as "### <label>", a blank line, then the answer.
+          platform=$(printf '%s\n' "$BODY" | awk '/^### Platform$/ { found = 1; next } found && NF { print; exit }')
+          case "$platform" in
+            Android) gh issue edit "$ISSUE" --add-label android ;;
+            iOS) gh issue edit "$ISSUE" --add-label ios ;;
+            Both) gh issue edit "$ISSUE" --add-label android,ios ;;
+            *) echo "No platform answer in #$ISSUE, adding no label" ;;
+          esac

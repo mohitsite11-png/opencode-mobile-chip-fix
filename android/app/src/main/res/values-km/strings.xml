@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App alerts -->
+    <string name="app_alert_share_failed_title">មិនអាចបន្ថែមធាតុដែលបានចែករំលែកបាន</string>
+    <string name="app_alert_open_session_failed_title">មិនអាចបើកសម័យបាន</string>
+    <string name="app_alert_pairing_failed_title">មិនអាចផ្គូផ្គងជាមួយម៉ាស៊ីនមេបាន</string>
+    <string name="app_pairing_confirm">ផ្គូផ្គង</string>
+
+    <!-- Connection screen -->
+    <string name="app_servers_title">ម៉ាស៊ីនមេ</string>
+    <string name="app_servers_back_description">ត្រឡប់ទៅ %1$s</string>
+    <string name="app_server_fallback_name">ម៉ាស៊ីនមេ</string>
+    <string name="app_connection_intro_returning">បន្តពីកន្លែងដែលអ្នកបានឈប់ ឬផ្គូផ្គងកុំព្យូទ័រមួយទៀត។</string>
+    <string name="app_connection_enter_manually">បញ្ចូលម៉ាស៊ីនមេដោយដៃ</string>
+    <string name="app_connection_scan_pairing_code">ស្កេនកូដផ្គូផ្គង</string>
+
+    <!-- Saved servers -->
+    <string name="app_servers_connecting_description">កំពុងភ្ជាប់</string>
+    <string name="app_servers_edit_description">កែសម្រួល %1$s</string>
+    <string name="app_servers_remove_description">ដក %1$s ចេញ</string>
+    <string name="app_servers_remove_confirm_title">ដក %1$s ចេញ?</string>
+    <string name="app_servers_remove_confirm_message">វានឹងលុបអាសយដ្ឋាន និងពាក្យសម្ងាត់ដែលបានរក្សាទុកលើ %1$s នេះ។ សម័យនៅលើម៉ាស៊ីនមេមិនរងផលប៉ះពាល់ទេ។</string>
+    <string name="app_servers_remove_confirm">ដកម៉ាស៊ីនមេចេញ</string>
+
+    <!-- Connection error card -->
+    <string name="app_error_phase">ដំណាក់កាល៖ %1$s</string>
+    <string name="app_error_server">ម៉ាស៊ីនមេ៖ %1$s</string>
+    <string name="app_error_attempt">ការព្យាយាម៖ %1$d</string>
+    <string name="app_error_copy_report">ចម្លងរបាយការណ៍កំហុស</string>
+
+    <!-- New Server / Edit Server sheet -->
+    <string name="app_server_form_new_title">ម៉ាស៊ីនមេថ្មី</string>
+    <string name="app_server_form_edit_title">កែសម្រួលម៉ាស៊ីនមេ</string>
+    <string name="app_server_form_name">ឈ្មោះ</string>
+    <string name="app_server_form_address">អាសយដ្ឋានម៉ាស៊ីនមេ</string>
+    <string name="app_server_form_username">ឈ្មោះអ្នកប្រើ</string>
+    <string name="app_server_form_password">ពាក្យសម្ងាត់ (ជាជម្រើស)</string>
+    <string name="app_server_form_hide_password_description">លាក់ពាក្យសម្ងាត់</string>
+    <string name="app_server_form_show_password_description">បង្ហាញពាក្យសម្ងាត់</string>
+    <string name="app_server_form_connect">ភ្ជាប់</string>
+    <string name="app_server_form_save_and_connect">រក្សាទុក និងភ្ជាប់</string>
+
+    <!-- Custom headers -->
+    <string name="app_server_form_headers_title">បឋមកថា</string>
+    <string name="app_server_form_header_name">ឈ្មោះ</string>
+    <string name="app_server_form_header_name_description">ឈ្មោះបឋមកថា %1$d</string>
+    <string name="app_server_form_header_value">តម្លៃ</string>
+    <string name="app_server_form_header_value_description">តម្លៃបឋមកថា %1$d</string>
+    <string name="app_server_form_header_remove_description">ដកបឋមកថា %1$d ចេញ</string>
+    <string name="app_server_form_header_add">បន្ថែមបឋមកថា</string>
+    <string name="app_server_form_headers_detail">ផ្ញើជាមួយគ្រប់សំណើ សម្រាប់ប្រូកស៊ីនៅពីមុខម៉ាស៊ីនមេ ដូចជា Cloudflare Access។</string>
+
+    <!-- Server form state (AppFeature) -->
+    <string name="app_server_form_header_invalid_name">“%1$s” មិនមែនជាឈ្មោះបឋមកថាត្រឹមត្រូវទេ</string>
+    <string name="app_server_form_header_invalid_value">តម្លៃរបស់ %1$s មិនអាចមានការចុះបន្ទាត់បានទេ</string>
+    <string name="app_server_form_name_placeholder">ជាជម្រើស</string>
+    <string name="app_connection_progress_pairing">កំពុងផ្គូផ្គង</string>
+    <string name="app_connection_progress_connecting">កំពុងភ្ជាប់</string>
+    <string name="app_connection_progress_loading_sessions">កំពុងផ្ទុកសម័យ</string>
+
+    <!-- Pairing confirmation (AppFeature.PendingPairing) -->
+    <string name="app_pairing_confirm_title">ផ្គូផ្គងជាមួយ %1$s?</string>
+    <string name="app_pairing_confirm_try_one">OpenCode នឹងសាកល្បង %1$s ហើយប្តូរទៅអាសយដ្ឋានដំបូងដែលឆ្លើយតប។</string>
+    <string name="app_pairing_confirm_pair_one">OpenCode នឹងផ្គូផ្គងជាមួយ %1$s ហើយប្តូរទៅវា។</string>
+    <string name="app_pairing_confirm_try_two">OpenCode នឹងសាកល្បង %1$s និង %2$s ហើយប្តូរទៅអាសយដ្ឋានដំបូងដែលឆ្លើយតប។</string>
+    <string name="app_pairing_confirm_try_many">OpenCode នឹងសាកល្បង %1$s និង %2$s ហើយប្តូរទៅអាសយដ្ឋានដំបូងដែលឆ្លើយតប។</string>
+    <string name="app_pairing_confirm_replaces">%1$s ព័ត៌មានចូលប្រើដែលបានរក្សាទុកសម្រាប់ %2$s អាចត្រូវបានជំនួស។</string>
+
+    <!-- Connection error (AppFeature.FailureContext, AppView) -->
+    <string name="app_error_phase_pair">ផ្គូផ្គង</string>
+    <string name="app_error_phase_connect">ភ្ជាប់</string>
+    <string name="app_error_phase_load_sessions">ផ្ទុកសម័យ</string>
+    <string name="app_error_candidate_detail">ជម្រើសទី %1$d៖ %2$s</string>
+    <string name="app_error_invalid_address">មិនអាចប្រើបាន (អាសយដ្ឋានមិនត្រឹមត្រូវ)</string>
+    <string name="app_error_title_pair">មិនអាចផ្គូផ្គងបាន</string>
+    <string name="app_error_title_load_sessions">មិនអាចផ្ទុកសម័យបាន</string>
+    <string name="app_error_title_connect">មិនអាចភ្ជាប់ទៅ %1$s បាន</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">មិនអាចភ្ជាប់ទៅ %1$s បាន</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">ម៉ាស៊ីនមេ</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">ឈ្មោះ</string>
+    <string name="app_error_announcement">%1$s. %2$s</string>
+
+    <!-- App messages (AppFeature) -->
+    <string name="app_paste_clipboard_empty">ក្ដារតម្បៀតខ្ទាស់របស់អ្នកទទេ</string>
+    <string name="app_paste_not_a_pairing_link">នេះមិនមែនជាតំណផ្គូផ្គងទេ</string>
+    <string name="app_server_no_longer_saved">ម៉ាស៊ីនមេនេះលែងត្រូវបានរក្សាទុកលើ %1$s នេះហើយ។ ភ្ជាប់ទៅវាម្តងទៀត ដើម្បីបើកសម័យ។</string>
+    <string name="app_session_no_longer_available">សម័យនេះប្រហែលជាត្រូវបានលុប ឬម៉ាស៊ីនមេមិនអាចប្រើបាន។</string>
+
+    <!-- Pairing (AppFeaturePairing) -->
+    <string name="app_pairing_connected_announcement">បានភ្ជាប់ទៅ %1$s</string>
+    <string name="app_pairing_invalid_code">នេះមិនមែនជាកូដផ្គូផ្គង OpenCode ទេ។ ដំណើរការ opencode pair --remote លើកុំព្យូទ័ររបស់អ្នក រួចស្កេនកូដ QR ឬបិទភ្ជាប់តំណដែលវាបង្ហាញ។</string>
+    <string name="app_pairing_unusable_address">មិនអាចប្រើ “%1$s” ពីកូដផ្គូផ្គងនេះបានទេ៖ វា%2$s។</string>
+    <string name="app_pairing_loopback">ម៉ាស៊ីនមេនោះទទួលការតភ្ជាប់តែលើ localhost ដូច្នេះ %1$s នេះមិនអាចភ្ជាប់ទៅវាបានទេ។ សូមដំណើរការ opencode pair --remote លើកុំព្យូទ័ររបស់អ្នកជំនួសវិញ ដើម្បីភ្ជាប់ពីបណ្តាញណាក៏បាន។</string>
+
+    <!-- Shares (AppFeatureShares) -->
+    <string name="app_share_server_no_longer_saved">ម៉ាស៊ីនមេដែលអ្នកបានចែករំលែកទៅ លែងត្រូវបានរក្សាទុកលើឧបករណ៍នេះហើយ។ ភ្ជាប់ទៅវាម្តងទៀត រួចចែករំលែកម្តងទៀត។</string>
+
+    <!-- Saved server rows and server form hints (AppView) -->
+    <string name="app_servers_last_used">បានប្រើចុងក្រោយ</string>
+    <string name="app_server_form_hint_new">បិទភ្ជាប់តំណដែល `opencode pair --remote` បង្ហាញ ដើម្បីផ្គូផ្គង ឬប្រើអាសយដ្ឋាន និងពាក្យសម្ងាត់ដែលម៉ាស៊ីនមេ OpenCode របស់អ្នកប្រើ។ ជាទូទៅ ឈ្មោះអ្នកប្រើគឺ opencode។</string>
+    <string name="app_server_form_hint_edit_paired">ការផ្លាស់ប្តូរនឹងត្រូវបានរក្សាទុក ពេលភ្ជាប់ទៅម៉ាស៊ីនមេនេះបាន។ ម៉ាស៊ីនមេនេះបានផ្គូផ្គងរួច ដូច្នេះពាក្យសម្ងាត់របស់វាជាថូខឹនសម័យ។ សូមស្កេនកូដផ្គូផ្គងថ្មី ជំនួសឱ្យការប្តូរពាក្យសម្ងាត់។</string>
+    <string name="app_server_form_hint_edit">ការផ្លាស់ប្តូរនឹងត្រូវបានរក្សាទុក ពេលភ្ជាប់ទៅម៉ាស៊ីនមេនេះបាន។</string>
+</resources>

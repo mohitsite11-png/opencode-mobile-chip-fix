@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- RunNotices.kt: background shell and subagent notices -->
+    <string name="server_notice_source_shell">გარსი</string>
+    <string name="server_notice_source_subagent">ქვეაგენტი</string>
+    <string name="server_notice_heading_finished">%1$s დასრულდა</string>
+    <string name="server_notice_heading_failed">%1$s ვერ შედგა</string>
+    <string name="server_notice_heading_interrupted">%1$s შეწყვეტილია</string>
+    <plurals name="server_notice_count_shell_finished">
+        <item quantity="one">%1$d გარსი დასრულდა</item>
+        <item quantity="other">%1$d გარსი დასრულდა</item>
+    </plurals>
+    <plurals name="server_notice_count_shell_failed">
+        <item quantity="one">%1$d გარსის მუშაობა ვერ შედგა</item>
+        <item quantity="other">%1$d გარსის მუშაობა ვერ შედგა</item>
+    </plurals>
+    <plurals name="server_notice_count_shell_interrupted">
+        <item quantity="one">%1$d გარსი შეწყვეტილია</item>
+        <item quantity="other">%1$d გარსი შეწყვეტილია</item>
+    </plurals>
+    <plurals name="server_notice_count_subagent_finished">
+        <item quantity="one">%1$d ქვეაგენტმა მუშაობა დაასრულა</item>
+        <item quantity="other">%1$d ქვეაგენტმა მუშაობა დაასრულა</item>
+    </plurals>
+    <plurals name="server_notice_count_subagent_failed">
+        <item quantity="one">%1$d ქვეაგენტის მუშაობა შეცდომით დასრულდა</item>
+        <item quantity="other">%1$d ქვეაგენტის მუშაობა შეცდომით დასრულდა</item>
+    </plurals>
+    <plurals name="server_notice_count_subagent_interrupted">
+        <item quantity="one">%1$d ქვეაგენტის მუშაობა შეწყდა</item>
+        <item quantity="other">%1$d ქვეაგენტის მუშაობა შეწყდა</item>
+    </plurals>
+
+    <!-- RunNotices.kt: a run that ended early -->
+    <string name="server_run_error_action_compact">კომპაქტური</string>
+    <string name="server_run_error_action_switch_model">მოდელის შეცვლა</string>
+    <string name="server_run_error_aborted">შეწყვეტილია</string>
+    <string name="server_run_error_permission_rejected">შეწყდა მოთხოვნის უარყოფის შემდეგ</string>
+    <string name="server_run_error_content_filter">უსაფრთხოების ფილტრმა პასუხი დაბლოკა</string>
+    <string name="server_run_error_rate_limit">მოთხოვნების სიხშირის ლიმიტი მიღწეულია</string>
+    <string name="server_run_error_quota">გამოყენების ლიმიტი მიღწეულია</string>
+    <string name="server_run_error_auth">პროვაიდერმა გასაღები უარყო</string>
+    <string name="server_run_error_invalid_request">პროვაიდერმა მოთხოვნა უარყო</string>
+    <string name="server_run_error_overloaded">მოდელი გადატვირთულია</string>
+    <string name="server_run_error_internal">პროვაიდერთან პრობლემა შეიქმნა</string>
+    <string name="server_run_error_transport">მოდელთან კავშირი გაწყდა</string>
+    <string name="server_run_error_timeout">მოდელის პასუხის ლოდინის დრო ამოიწურა</string>
+    <string name="server_run_error_invalid_output">მოდელის პასუხის წაკითხვა ვერ მოხერხდა</string>
+    <string name="server_run_error_unavailable">ეს მოდელი მიუწვდომელია</string>
+    <string name="server_run_error_unsupported_operation">ამ მოდელს ეს არ შეუძლია</string>
+    <string name="server_run_error_tool_execution">ხელსაწყოს შეცდომის გამო მუშაობა შეწყდა</string>
+    <string name="server_run_error_free_limit">დღევანდელი უფასო შეტყობინებები ამოწურეთ.</string>
+    <string name="server_run_error_free_limit_reset">დღევანდელი უფასო შეტყობინებები ამოწურეთ. განახლდება %1$s-ზე.</string>
+    <string name="server_run_error_go_limit">OpenCode Go-ს გამოყენების ლიმიტს მიაღწიეთ.</string>
+    <string name="server_run_error_go_limit_reset">OpenCode Go-ს გამოყენების ლიმიტს მიაღწიეთ. განახლდება %1$s-ზე.</string>
+    <string name="server_run_error_budget_limit">სამუშაო სივრცის ბიუჯეტი ამოიწურა · ფასიანი მოდელები განახლებამდე შეჩერებულია · უფასო მოდელები კვლავ მუშაობს</string>
+    <string name="server_run_error_budget_limit_reset">სამუშაო სივრცის ბიუჯეტი ამოიწურა · ფასიანი მოდელები %1$s-მდე შეჩერებულია · უფასო მოდელები კვლავ მუშაობს</string>
+    <string name="server_run_error_model_budget_limit">მოდელის ბიუჯეტი ამოიწურა · ეს მოდელი განახლებამდე შეჩერებულია</string>
+    <string name="server_run_error_model_budget_limit_reset">მოდელის ბიუჯეტი ამოიწურა · ეს მოდელი %1$s-მდე შეჩერებულია</string>
+    <string name="server_run_error_other">მუშაობა შეცდომით შეწყდა</string>
+    <string name="server_run_retry_in_seconds">%1$s · ხელახლა ვცდილობ %2$d წმ-ში</string>
+    <string name="server_run_retry_now">%1$s · ხელახლა ვცდილობ</string>
+
+    <!-- OpenCodeClientError.kt -->
+    <string name="server_error_unreachable">OpenCode სერვერთან დაკავშირება ვერ მოხერხდა</string>
+    <string name="server_error_folder_gone">საქაღალდე აღარ არსებობს</string>
+    <string name="server_error_uploads_unsupported">ამ სერვერს ფაილების მიმაგრების მხარდაჭერა არ აქვს. განაახლეთ OpenCode კომპიუტერზე.</string>
+    <string name="server_error_archiving_unsupported">ამ სერვერს არქივში გადატანის მხარდაჭერა არ აქვს. განაახლეთ OpenCode თქვენს კომპიუტერზე.</string>
+
+    <!-- LocalNetworkPermission.kt -->
+    <string name="server_local_network_denied">OpenCode-ს ადგილობრივი ქსელის მოწყობილობებთან წვდომის ნებართვა არ აქვს. პარამეტრებში OpenCode-სთვის ჩართეთ „ახლომდებარე მოწყობილობები“ და ხელახლა სცადეთ.</string>
+
+    <!-- SessionTitle.kt -->
+    <string name="server_session_title_untitled">უსათაურო სესია</string>
+
+    <!-- OpenCodeToolCall.kt, LiveTranscript.kt -->
+    <string name="server_tool_shell">გარსი</string>
+    <string name="server_tool_shell_killed">გარსი იძულებით შეწყდა</string>
+    <string name="server_tool_shell_exit_code">ბრძანება დასრულდა კოდით %1$d</string>
+    <string name="server_notice_session_update">სესიის განახლება</string>
+
+    <!-- ConnectionFailureDetail.kt -->
+    <string name="server_connection_failed">დაკავშირება ვერ მოხერხდა</string>
+    <string name="server_connection_resolved_address_unknown">მოძიებული მისამართი: უცნობი</string>
+    <string name="server_connection_resolved_address">მოძიებული მისამართი (შეცდომის შემდეგ): %1$s</string>
+    <string name="server_connection_tailnet_dns_mismatch">ამ tailnet სახელისთვის მოძიებული მისამართი Tailscale-ის დიაპაზონს სცდება, ამიტომ შესაძლოა Tailscale DNS არ გამოიყენებოდეს. Tailscale აპში ჩართეთ Tailscale DNS-ის პარამეტრების გამოყენება და გამორთეთ პირადი DNS ან ნებისმიერი VPN პროფილი, რომელიც DNS-ს ცვლის.</string>
+
+    <!-- OpenCodeServer.kt: how the phone reaches the server -->
+    <string name="server_connection_route_local_network">ადგილობრივი ქსელი</string>
+    <string name="server_connection_route_loopback">შიდა კავშირი</string>
+    <string name="server_connection_route_internet">ინტერნეტი</string>
+
+    <!-- OpenCodePairingLink.kt: each one completes the sentence “Couldn’t use “<address>” from this pairing code: it …” -->
+    <string name="server_pairing_origin_not_web_address">ვებმისამართი არ არის</string>
+    <string name="server_pairing_origin_bad_scheme">არ იწყება http:// ან https:// პრეფიქსით</string>
+    <string name="server_pairing_origin_no_host">ჰოსტის სახელი არ აქვს</string>
+    <string name="server_pairing_origin_credentials">მომხმარებლის სახელს ან პაროლს შეიცავს</string>
+    <string name="server_pairing_origin_query">მოთხოვნის პარამეტრებს ან ფრაგმენტს შეიცავს</string>
+    <string name="server_pairing_origin_port">პორტი 1–65535 დიაპაზონს სცდება</string>
+    <string name="server_pairing_origin_path">გზას შეიცავს, სერვერი კი მისამართის ძირში უნდა იყოს</string>
+
+    <!-- OpenCodeServerFriendlyName.kt: an unnamed server -->
+    <string name="server_friendly_name_fallback">სერვერი</string>
+    <string name="server_friendly_name_numbered">სერვერი %1$s</string>
+
+    <!-- OpenCodeClientOperations.kt -->
+    <string name="server_error_prompt_unconfirmed">კავშირი შეტყობინების გაგზავნის შემდეგ გაწყდა, ამიტომ შესაძლოა შეტყობინება მივიდა.</string>
+
+    <!-- LiveCatalog.kt -->
+    <string name="server_error_integration_no_sign_in">ამ ინტეგრაციას შესვლის მეთოდი არ აქვს.</string>
+    <string name="server_error_sign_in_url_invalid">შესვლის გვერდის მისამართი არასწორია.</string>
+    <string name="server_error_load_server_details">სერვერის დეტალები ვერ ჩაიტვირთა</string>
+
+    <!-- LiveConnection.kt -->
+    <string name="server_error_pairing_expired">დაწყვილების კოდს ვადა გაუვიდა ან უკვე გამოყენებულია. ხელახლა გაუშვით `opencode pair --remote`.</string>
+    <string name="server_error_pairing_unsupported">ამ სერვერს დაწყვილების ბმულების მხარდაჭერა არ აქვს. განაახლეთ OpenCode კომპიუტერზე ან ხელით დაამატეთ სერვერი.</string>
+
+    <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
+    <string name="server_error_invalid_url">შეიყვანეთ სერვერის სწორი HTTP ან HTTPS URL.</string>
+    <string name="server_error_credentials_rejected">სერვერმა არ მიიღო ეს ავტორიზაციის მონაცემები.</string>
+    <string name="server_error_http_status">სერვერმა დააბრუნა HTTP %1$d.</string>
+    <string name="server_error_event_stream_http">მოვლენების ნაკადმა დააბრუნა HTTP %1$d.</string>
+    <string name="server_error_event_stream_oversized_frame">მოვლენების ნაკადმა ზედმეტად დიდი კადრი გამოგზავნა.</string>
+    <string name="server_error_response_too_large">სერვერის პასუხი ამ მოწყობილობისთვის ზედმეტად დიდია.</string>
+    <string name="server_error_event_stream_ended">მოვლენების ნაკადი დასრულდა.</string>
+    <string name="server_error_event_stream_server_failure">მოვლენების ნაკადმა სერვერის შეცდომა შეატყობინა.</string>
+    <string name="server_tool_failed">ხელსაწყოს მუშაობა ვერ შედგა</string>
+    <string name="server_error_list_folder">სერვერმა საქაღალდის შიგთავსის ჩვენება ვერ შეძლო</string>
+
+    <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
+    <string name="server_error_load_projects_and_sessions">პროექტები და სესიები ვერ ჩაიტვირთა</string>
+    <string name="server_error_load_session_family">სესიის ოჯახი ვერ ჩაიტვირთა</string>
+    <string name="server_error_load_session_ancestry">აქტიური სესიის წინამორბედი სესიები ვერ ჩაიტვირთა</string>
+
+    <!-- LiveRequests.kt: a question settled elsewhere -->
+    <string name="server_request_already_answered_elsewhere">პასუხი უკვე გაცემულია სხვაგან</string>
+    <string name="server_request_already_dismissed">უკვე უარყოფილია</string>
+    <string name="server_request_already_answered">პასუხი უკვე გაცემულია</string>
+    <string name="server_request_already_dismissed_elsewhere">უკვე უარყოფილია სხვაგან</string>
+    <string name="server_request_no_longer_waiting">პასუხს აღარ ელოდება</string>
+
+    <!-- Composer.kt -->
+    <string name="server_media_unavailable">მედია მიუწვდომელია</string>
+    <string name="server_pasted_text_title">ჩასმული ტექსტი</string>
+    <plurals name="server_pasted_text_summary">
+        <item quantity="one">%1$d სტრიქონი · %2$s</item>
+        <item quantity="other">%1$d სტრიქონი · %2$s</item>
+    </plurals>
+    <plurals name="server_pasted_text_lines">
+        <item quantity="one">%1$d სტრიქონი</item>
+        <item quantity="other">%1$d სტრიქონი</item>
+    </plurals>
+    <string name="server_file_size_zero">0 კბ</string>
+    <plurals name="server_file_size_bytes">
+        <item quantity="one">%1$d ბაიტი</item>
+        <item quantity="other">%1$d ბაიტი</item>
+    </plurals>
+    <string name="server_file_size_kilobytes">%1$s კბ</string>
+    <string name="server_file_size_megabytes">%1$s მბ</string>
+    <string name="server_file_size_gigabytes">%1$s გბ</string>
+    <string name="server_file_size_terabytes">%1$s ტბ</string>
+    <string name="server_autocomplete_folder_project">პროექტი</string>
+
+    <!-- Payloads.kt -->
+    <string name="server_transcript_file_fallback">ფაილი</string>
+
+    <!-- Forms.kt: form answer checks -->
+    <string name="server_form_complete_step">დაასრულეთ ეს ნაბიჯი</string>
+    <string name="server_form_required">სავალდებულო</string>
+    <plurals name="server_form_min_length">
+        <item quantity="one">შეიყვანეთ მინიმუმ %1$d სიმბოლო</item>
+        <item quantity="other">შეიყვანეთ მინიმუმ %1$d სიმბოლო</item>
+    </plurals>
+    <plurals name="server_form_max_length">
+        <item quantity="one">შეიყვანეთ მაქსიმუმ %1$d სიმბოლო</item>
+        <item quantity="other">შეიყვანეთ მაქსიმუმ %1$d სიმბოლო</item>
+    </plurals>
+    <string name="server_form_invalid_format">არასწორი ფორმატი</string>
+    <string name="server_form_choose_option">აირჩიეთ ხელმისაწვდომი ვარიანტი</string>
+    <string name="server_form_invalid_email">შეიყვანეთ ელფოსტის სწორი მისამართი</string>
+    <string name="server_form_invalid_url">შეიყვანეთ სწორი URL</string>
+    <string name="server_form_invalid_date">შეიყვანეთ თარიღი ფორმატით YYYY-MM-DD</string>
+    <string name="server_form_invalid_date_time">შეიყვანეთ სწორი თარიღი და დრო</string>
+    <string name="server_form_minimum">უნდა იყოს მინიმუმ %1$s</string>
+    <string name="server_form_maximum">უნდა იყოს მაქსიმუმ %1$s</string>
+    <string name="server_form_whole_number">შეიყვანეთ მთელი რიცხვი</string>
+    <plurals name="server_form_min_items">
+        <item quantity="one">აირჩიეთ მინიმუმ %1$d</item>
+        <item quantity="other">აირჩიეთ მინიმუმ %1$d</item>
+    </plurals>
+    <plurals name="server_form_max_items">
+        <item quantity="one">აირჩიეთ მაქსიმუმ %1$d</item>
+        <item quantity="other">აირჩიეთ მაქსიმუმ %1$d</item>
+    </plurals>
+    <string name="server_form_invalid_value">არასწორი მნიშვნელობა</string>
+
+    <!-- ModelVisibility.kt -->
+    <string name="server_model_visibility_hide">არჩეულების დამალვა</string>
+    <string name="server_model_visibility_only_show">მხოლოდ არჩეულების ჩვენება</string>
+
+    <!-- Models.kt -->
+    <string name="server_model_variant_off">გამორთული</string>
+    <string name="server_model_variant_extra_high">ძალიან მაღალი</string>
+    <string name="server_model_variant_max">მაქსიმალური</string>
+    <string name="server_delivery_steering">მიმართულების მიცემა</string>
+    <string name="server_delivery_queued">რიგში</string>
+</resources>

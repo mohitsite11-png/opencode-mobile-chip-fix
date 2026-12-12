@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest an idea or improvement for the Android or iOS app
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android
+        - iOS
+        - Both
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What do you want, and why?
+      description: Describe the change and the problem it solves for you
+    validations:
+      required: true

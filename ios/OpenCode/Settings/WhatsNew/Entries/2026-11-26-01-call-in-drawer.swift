@@ -1,0 +1,3 @@
+nonisolated extension WhatsNewShipped {
+  static let callInDrawer: WhatsNewEntry = .feature(id: "call-in-drawer", day: "2026-11-26", title: "One Call Button", symbol: "phone.fill", tint: .green, summary: "Calls now start from the Call button in the sidebar, beside Settings.", details: ["Open the sidebar and tap Call: it calls the session you’re on, or the one you viewed last.", "During a call the same button turns green and shows the call; tap it to bring the call forward.", "The message box keeps dictation only: the mic beside Send when idle, the mic beside Stop while a session works.", "Siri, Control Center and the Home Screen quick action still start calls as before."], example: "Swipe the sidebar open while the agent works and tap Call", tryIt: .call)
+}

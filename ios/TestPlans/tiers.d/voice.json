@@ -1,0 +1,28 @@
+{
+  "areas": {
+    "voice": {
+      "paths": [
+        "OpenCode/Voice/**",
+        "OpenCode/System/LiveActivity/**",
+        "OpenCodeWidgets/**",
+        "OpenCodeUITests/VoiceCallTests.swift",
+        "OpenCodeUITests/VoiceLiveActivityUITests.swift",
+        "OpenCodeUITests/VoicePickerTests.swift",
+        "OpenCodeUITests/FloatingCallTests.swift",
+        "OpenCodeUITests/AccidentalCallTests.swift",
+        "OpenCode/Session/ComposerCallControls.swift"
+      ],
+      "tests": [
+        "VoiceCallTests",
+        "VoiceResumeLabTests",
+        "VoiceLiveActivityUITests",
+        "VoicePickerTests",
+        "SessionLabTests/testVoiceDelegationShowsAVoiceMessage",
+        "SessionLabTests/testSteeringVoiceMessagePromotesInPlace",
+        "FloatingCallTests/testFloatingCallStills",
+        "FloatingCallTests/testOrbDragNeverExpands",
+        "AccidentalCallTests"
+      ]
+    }
+  }
+}

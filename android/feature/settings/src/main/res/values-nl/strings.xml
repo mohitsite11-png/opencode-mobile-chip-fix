@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Appearance -->
+    <string name="settings_appearance_title">Uiterlijk</string>
+    <string name="settings_appearance_mode_header">Modus</string>
+    <string name="settings_appearance_theme">Thema</string>
+
+    <!-- Appearance › Themes -->
+    <string name="settings_themes_title">Thema\'s</string>
+    <string name="settings_themes_search_placeholder">Zoek thema\'s</string>
+    <string name="settings_themes_no_matches">Geen overeenkomende thema\'s</string>
+    <string name="settings_themes_preview_description">Transcriptievoorbeeld</string>
+    <string name="settings_themes_preview_user_message">Help me het sessiescherm te verbeteren. Laat zien wat je vindt en leg de wijzigingen uit.</string>
+    <string name="settings_themes_preview_reply">Ik heb het lay-outprobleem in %1$s gevonden. De transcriptie en berichtinvoer delen de beschikbare hoogte, dus het toetsenbord is een goede stresstest.</string>
+
+    <!-- Language -->
+    <string name="settings_language_title">Taal</string>
+    <string name="settings_language_system_default">Systeemstandaard</string>
+    <string name="settings_language_search_placeholder">Zoek talen</string>
+    <string name="settings_language_suggested_header">Voorgesteld</string>
+    <string name="settings_language_all_header">Alle talen</string>
+    <string name="settings_language_no_matches">Geen overeenkomende talen</string>
+
+    <!-- Experimental -->
+    <string name="settings_experimental_title">Experimenteel</string>
+    <string name="settings_experimental_all_footer">Schakelt ook nieuwe experimenten in, behalve als ze je scherm bekijken of op de achtergrond luisteren.</string>
+    <string name="settings_experimental_all">Alle experimenten</string>
+    <string name="settings_experimental_all_on">Alles aan</string>
+    <plurals name="settings_experimental_on_count">
+        <item quantity="one">%d aan</item>
+        <item quantity="other">%d aan</item>
+    </plurals>
+
+    <!-- Models -->
+    <string name="settings_models_title">Modellen</string>
+    <string name="settings_models_mode_hide">Verbergen</string>
+    <string name="settings_models_mode_only_show">Alleen tonen</string>
+    <string name="settings_models_mode_hide_footer">Schakel de modellen uit die je niet gebruikt.</string>
+    <string name="settings_models_mode_only_show_footer">Schakel alleen de modellen in die je gebruikt.</string>
+    <string name="settings_models_providers_header">Aanbieders</string>
+    <string name="settings_models_stale_header">Niet meer aangeboden</string>
+    <string name="settings_models_forget_unavailable">Niet-beschikbare modellen vergeten</string>
+    <string name="settings_models_show_every_model">Alle modellen tonen</string>
+    <string name="settings_models_load_failed_title">Modellen laden mislukt</string>
+    <string name="settings_models_summary_hidden">Verborgen</string>
+    <string name="settings_models_summary_all">Alle</string>
+    <string name="settings_models_summary_count">%1$d van %2$d</string>
+
+    <!-- Models › Provider -->
+    <string name="settings_models_search_placeholder">Zoek modellen</string>
+    <string name="settings_models_show_provider">Toon %1$s</string>
+
+    <!-- Notifications -->
+    <string name="settings_notifications_title">Meldingen</string>
+    <string name="settings_notifications_notify_about">Meldingen voor</string>
+    <string name="settings_notifications_level_all">Alles</string>
+    <string name="settings_notifications_level_attention">Alleen als ik nodig ben</string>
+    <string name="settings_notifications_off_footer">Ontvang een melding als een sessie klaar is, een vraag stelt of toestemming nodig heeft.</string>
+    <string name="settings_notifications_blocked_footer">Meldingen voor OpenCode staan uit in de Android-instellingen.</string>
+    <string name="settings_notifications_unsupported_footer">Deze server ondersteunt geen meldingen. Werk OpenCode bij op je computer.</string>
+    <string name="settings_notifications_open_android_settings">Android-instellingen openen</string>
+
+    <!-- Sessions -->
+    <string name="settings_sessions_title">Sessies</string>
+    <string name="settings_sessions_composer_header">Berichtinvoer</string>
+    <string name="settings_sessions_return_key_sends">Verzenden met Enter</string>
+    <string name="settings_sessions_dictation">Dicteren</string>
+    <string name="settings_sessions_transcript_header">Transcriptie</string>
+    <string name="settings_sessions_verbosity">Detailniveau</string>
+    <string name="settings_sessions_verbosity_low">Laag</string>
+    <string name="settings_sessions_verbosity_medium">Gemiddeld</string>
+    <string name="settings_sessions_verbosity_high">Hoog</string>
+    <string name="settings_sessions_verbosity_low_summary">Hulpmiddelacties worden samengevouwen tot één regel.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Elke hulpmiddelactie krijgt een eigen regel.</string>
+    <string name="settings_sessions_verbosity_high_summary">Shell-opdrachten, bewerkingen en gedachten tonen ook details.</string>
+    <string name="settings_sessions_show_thinking">Denken tonen</string>
+    <string name="settings_sessions_new_sessions_header">Nieuwe sessies</string>
+    <string name="settings_sessions_server_default">Serverstandaard</string>
+    <string name="settings_sessions_default_agent">Standaardagent</string>
+    <string name="settings_sessions_list_header">Sessielijst</string>
+    <string name="settings_sessions_group_by">Groeperen op</string>
+    <string name="settings_sessions_open_sessions">Open sessies</string>
+    <string name="settings_sessions_open_sessions_footer">Met Open sessies blijven de sessies die je opent bovenaan de lijst staan tot je ze sluit.</string>
+    <string name="settings_sessions_servers_header">Sessies tonen van</string>
+    <string name="settings_sessions_servers_footer">De sessielijst toont ook sessies van je andere servers. Als je er een opent, wissel je naar die server.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">%1$d server tonen</item>
+        <item quantity="other">Alle %1$d servers tonen</item>
+    </plurals>
+
+    <!-- Connections -->
+    <string name="settings_connections_title">Verbindingen</string>
+    <string name="settings_connections_connected_header">Verbonden</string>
+    <string name="settings_connections_none">Nog geen aanbieders verbonden</string>
+    <string name="settings_connections_add_provider">Aanbieder toevoegen</string>
+    <string name="settings_connections_saved_footer">Sleutels en aanmeldingen worden opgeslagen op %1$s.</string>
+    <string name="settings_connections_load_failed_title">Verbindingen laden mislukt</string>
+    <string name="settings_connections_search_placeholder">Aanbieders zoeken</string>
+    <string name="settings_connections_popular_header">Populair</string>
+    <string name="settings_connections_all_header">Alle aanbieders</string>
+    <string name="settings_connections_no_providers">Geen aanbieders</string>
+    <string name="settings_connections_no_results">Geen resultaten</string>
+    <plurals name="settings_connections_count">
+        <item quantity="one">%1$d account</item>
+        <item quantity="other">%1$d accounts</item>
+    </plurals>
+    <string name="settings_connections_method_sign_in">Aanmelden</string>
+    <string name="settings_connections_api_key">API-sleutel</string>
+    <string name="settings_connections_method_external">Extern</string>
+    <string name="settings_connections_method_environment">Omgeving</string>
+    <string name="settings_connections_key_from">Sleutel van %1$s</string>
+    <string name="settings_connections_status_connected">Verbonden</string>
+    <string name="settings_connections_account_default">Standaard</string>
+    <string name="settings_connections_key_footer">De sleutel wordt naar %1$s verzonden en daar opgeslagen, niet op deze %2$s.</string>
+    <string name="settings_connections_code_label">Autorisatiecode</string>
+    <string name="settings_connections_sign_in_expired">Het aanmelden bij %1$s is verlopen. Probeer het opnieuw.</string>
+    <string name="settings_connections_connect_failed">Kon %1$s niet verbinden</string>
+    <string name="settings_connections_code_failed">Kon aanmelden voor %1$s niet voltooien</string>
+    <string name="settings_connections_recommended">Aanbevolen</string>
+    <string name="settings_connections_connect_title">%1$s verbinden</string>
+    <string name="settings_connections_methods_description">Kies hoe je %1$s wilt verbinden.</string>
+    <string name="settings_connections_environment_only">%1$s is ingesteld met omgevingsvariabelen op %2$s. Je hoeft vanaf deze %3$s niets te verbinden.</string>
+    <string name="settings_connections_key_description">Voer je API-sleutel van %1$s in om modellen van %1$s in OpenCode te gebruiken.</string>
+    <string name="settings_connections_key_label">API-sleutel van %1$s</string>
+    <string name="settings_connections_continue">Doorgaan</string>
+    <string name="settings_connections_skip">Overslaan</string>
+    <string name="settings_connections_cancel">Annuleren</string>
+    <string name="settings_connections_copy">Kopiëren</string>
+    <string name="settings_connections_form_yes">Ja</string>
+    <string name="settings_connections_form_no">Nee</string>
+    <string name="settings_connections_form_other">Anders</string>
+    <string name="settings_connections_form_open_link">Link openen</string>
+    <string name="settings_connections_form_finished">Ik ben klaar</string>
+    <string name="settings_connections_form_number">Getal verwacht</string>
+    <string name="settings_connections_connecting">Verbinding maken…</string>
+    <string name="settings_connections_browser_description">Je browser wordt geopend zodat je je kunt aanmelden bij %1$s. Kom hier terug als je klaar bent.</string>
+    <string name="settings_connections_code_description">Je browser wordt geopend zodat je je kunt aanmelden bij %1$s. Plak de autorisatiecode die je krijgt hieronder.</string>
+    <string name="settings_connections_waiting">Wachten op autorisatie</string>
+    <string name="settings_connections_open_browser">Browser openen</string>
+    <string name="settings_connections_device_code">Bevestigingscode</string>
+    <string name="settings_connections_paste_header">Werd de pagina na het aanmelden niet geladen? Plak het adres waar je naartoe ging.</string>
+    <string name="settings_connections_paste_label">Doorstuuradres</string>
+    <string name="settings_connections_external_note">Dit gebruikt de inloggegevens die al op %1$s staan.</string>
+    <string name="settings_connections_connect">Verbinden</string>
+    <string name="settings_connections_run_on">Uitvoeren op %1$s</string>
+    <string name="settings_connections_command_note">%1$s voert deze opdracht uit om aan te melden.</string>
+    <string name="settings_connections_run_command">Opdracht uitvoeren</string>
+    <string name="settings_connections_command_waiting">Wachten tot de opdracht is voltooid</string>
+    <string name="settings_connections_claude_description">Gebruik je Claude-abonnement of een andere Claude Code-aanmelding. Installeer Claude Code op %1$s en meld je daar eerst aan.</string>
+    <string name="settings_connections_connected_title">%1$s verbonden</string>
+    <string name="settings_connections_loading_models">Modellen laden…</string>
+    <string name="settings_connections_choose_model">Kies een model</string>
+    <string name="settings_connections_available_models">Beschikbare modellen</string>
+    <string name="settings_connections_models_note">De modellen staan nu in de modelkiezer.</string>
+    <string name="settings_connections_show_all_models">Toon alle %1$d</string>
+    <string name="settings_connections_done">Klaar</string>
+    <string name="settings_connections_accounts_header">Accounts</string>
+    <string name="settings_connections_add_account">Account toevoegen</string>
+    <string name="settings_connections_account_options">Opties voor %1$s</string>
+    <string name="settings_connections_rename">Hernoemen</string>
+    <string name="settings_connections_rename_label">Accountnaam</string>
+    <string name="settings_connections_save">Opslaan</string>
+    <string name="settings_connections_remove">Verwijderen</string>
+    <string name="settings_connections_remove_title">%1$s verwijderen?</string>
+    <string name="settings_connections_sign_out_title">Overal afmelden bij %1$s?</string>
+    <string name="settings_connections_remove_description">%1$s gebruikt dit account niet meer op %2$s.</string>
+    <string name="settings_connections_needs_sign_in">Aanmelden nodig</string>
+    <!-- Shared values -->
+    <string name="settings_value_on">Aan</string>
+    <string name="settings_value_off">Uit</string>
+
+    <!-- Sound Effects -->
+    <string name="settings_sound_effects_volume">Volume</string>
+    <string name="settings_sound_effects_volume_description">Volume van geluidseffecten</string>
+    <string name="settings_sound_effects_send_sound">Verzendgeluid</string>
+
+    <!-- Voice › Delegator -->
+    <string name="settings_delegator_title">Delegator</string>
+    <string name="settings_delegator_other_server_note">“%1$s” staat op een andere server. Kies er een op deze server of wissel van server.</string>
+    <string name="settings_delegator_mode_footer">Ingebouwd werkt via OpenAI, zonder sessie. OpenCode-sessie werkt in een sessie op je server.</string>
+    <string name="settings_delegator_built_in">Ingebouwd</string>
+    <string name="settings_delegator_opencode_session">OpenCode-sessie</string>
+    <string name="settings_delegator_target_header">Doelsessie</string>
+    <string name="settings_delegator_target_footer">Automatisch gebruikt een sessie met de naam “Voice” op deze server. Huidige sessie gebruikt de sessie op het scherm.</string>
+    <string name="settings_delegator_automatic">Automatisch</string>
+    <string name="settings_delegator_viewed_session">Huidige sessie</string>
+    <string name="settings_delegator_search_placeholder">Zoek sessies</string>
+    <string name="settings_delegator_sessions_header">Kies een sessie</string>
+    <string name="settings_delegator_sessions_footer">Een gekozen sessie behoudt zijn model.</string>
+    <string name="settings_delegator_no_sessions">Geen sessies op deze server</string>
+    <string name="settings_delegator_no_matching_sessions">Geen overeenkomende sessies</string>
+    <string name="settings_delegator_new_session">Nieuwe sessie</string>
+    <string name="settings_delegator_direct">Direct</string>
+    <string name="settings_delegator_direct_session_unavailable">Direct · Sessie niet beschikbaar</string>
+    <string name="settings_delegator_another_server">%1$s · Andere server</string>
+
+    <!-- Voice › Key Editor -->
+    <string name="settings_voice_key_hide_description">Sleutel verbergen</string>
+    <string name="settings_voice_key_show_description">Toon sleutel</string>
+    <string name="settings_voice_key_verify">Controleren</string>
+
+    <!-- Voice › Voice Provider -->
+    <string name="settings_voice_provider_title">Spraakaanbieder</string>
+    <string name="settings_voice_provider_place">Op %1$s</string>
+    <string name="settings_voice_api_key_title">API-sleutel</string>
+    <string name="settings_voice_provider_automatic_footer">Als %1$s niet klaar is voor gebruik, gebruiken oproepen een andere aanbieder die dat wel is.</string>
+    <string name="settings_voice_provider_choose_automatically">Automatisch kiezen</string>
+    <string name="settings_voice_provider_others_header">Andere aanbieders</string>
+    <string name="settings_voice_provider_use_description">%1$s gebruiken</string>
+    <string name="settings_voice_provider_use">Gebruiken</string>
+    <string name="settings_voice_provider_set_up">Instellen</string>
+    <plurals name="settings_voice_provider_not_available_count">
+        <item quantity="one">%d niet beschikbaar</item>
+        <item quantity="other">%d niet beschikbaar</item>
+    </plurals>
+
+    <!-- Voice › API Key -->
+    <string name="settings_voice_account_title">Je OpenAI-account</string>
+    <string name="settings_voice_account_place">Op deze telefoon</string>
+    <string name="settings_voice_account_place_tablet">Op deze tablet</string>
+    <string name="settings_voice_account_key_footer">Oproepen gebruiken je OpenAI-account in plaats van een server.</string>
+    <string name="settings_voice_account_use_for_calls">Gebruiken voor oproepen</string>
+
+    <!-- Voice -->
+    <string name="settings_voice_title">Spraak</string>
+    <string name="settings_voice_call_setup_header">Oproepinstellingen</string>
+    <string name="settings_voice_calls_header">Oproepen</string>
+    <string name="settings_voice_raise_to_talk_hint">Schakel in of uit dat een oproep via de oorspeaker start wanneer je in een sessie je telefoon naar je oor brengt</string>
+    <string name="settings_voice_enable">Spraak inschakelen</string>
+    <string name="settings_voice_model">Model</string>
+    <string name="settings_voice_model_description">Spraakmodel</string>
+    <string name="settings_voice_call_voice">Stem</string>
+    <string name="settings_voice_raise_to_talk">Optillen om te praten</string>
+    <string name="settings_voice_call_sounds">Oproepgeluiden</string>
+    <string name="settings_voice_call_history">Oproepgeschiedenis</string>
+    <string name="settings_voice_edit_key_label">Je API-sleutel voor %1$s bewerken</string>
+    <string name="settings_voice_key_verified">Geverifieerd</string>
+    <string name="settings_voice_key_checking">Controleren…</string>
+    <string name="settings_voice_key_saved">Opgeslagen</string>
+    <string name="settings_voice_key_missing">Ontbreekt</string>
+    <string name="settings_voice_preview_disabled_hint">Voeg je sleutel voor %1$s toe om stemmen te beluisteren</string>
+
+    <!-- Voice › Voice Picker -->
+    <string name="settings_voice_picker_add_key_footer">Voeg je sleutel voor %1$s toe om stemmen te beluisteren.</string>
+    <string name="settings_voice_picker_unavailable_footer">%1$s is niet beschikbaar op %2$s, dus oproepen gebruiken %3$s.</string>
+    <string name="settings_voice_stop_preview_description">Stemvoorbeeld van %1$s stoppen</string>
+    <string name="settings_voice_preview_description">%1$s beluisteren</string>
+    <string name="settings_voice_preview_playing">Wordt afgespeeld</string>
+    <string name="settings_voice_call_voice_unavailable">%1$s · %2$s niet beschikbaar</string>
+
+    <!-- Settings root -->
+    <string name="settings_whats_new_title">Wat is er nieuw</string>
+    <string name="settings_developer_title">Ontwikkelaar</string>
+    <string name="settings_app_version">Versie %1$s (%2$s)</string>
+    <string name="settings_app_version_commit">Versie %1$s (%2$s) · %3$s</string>
+
+    <!-- Connection card -->
+    <string name="settings_connection_show_server_label">Toon de server</string>
+    <string name="settings_connection_milliseconds">%1$d ms</string>
+    <string name="settings_connection_card_value_description">%1$s, %2$s, %3$s</string>
+    <string name="settings_connection_status_connected">Verbonden</string>
+    <string name="settings_connection_status_slow">Traag</string>
+    <string name="settings_connection_status_unstable">Instabiel</string>
+    <string name="settings_connection_status_reconnecting">Opnieuw verbinden</string>
+    <string name="settings_connection_status_offline">Offline</string>
+    <string name="settings_connection_status_sign_in_failed">Aanmelden mislukt</string>
+    <string name="settings_connection_status_switching">Overschakelen</string>
+    <string name="settings_connection_status_switching_to">Overschakelen naar %1$s</string>
+    <string name="settings_connection_status_code">%1$s · %2$d</string>
+    <string name="settings_connection_status_http_description">%1$s, HTTP %2$d</string>
+    <plurals name="settings_connection_status_milliseconds_description">
+        <item quantity="one">%1$s, %2$d milliseconde</item>
+        <item quantity="other">%1$s, %2$d milliseconden</item>
+    </plurals>
+
+    <!-- Server page -->
+    <string name="settings_server_title">Server</string>
+    <string name="settings_server_address">Adres</string>
+    <string name="settings_server_connection">Verbinding</string>
+    <string name="settings_server_version">Versie</string>
+    <string name="settings_server_edit_server">Server bewerken…</string>
+    <string name="settings_server_rename_server_ellipsis">Server hernoemen…</string>
+    <string name="settings_server_rename_title">Server hernoemen</string>
+    <string name="settings_server_rename_message">Alleen deze %1$s gebruikt de naam. Laat leeg voor ‘%2$s’.</string>
+    <string name="settings_server_status">Status</string>
+    <string name="settings_server_status_milliseconds">%1$s · %2$d ms</string>
+
+    <!-- Servers section -->
+    <string name="settings_servers_header">Servers</string>
+    <string name="settings_servers_edit_server">%1$s bewerken…</string>
+    <string name="settings_servers_rename_message">Alleen deze %1$s gebruikt de naam. Laat leeg om de computernaam te gebruiken.</string>
+    <string name="settings_servers_remove_title">%1$s verwijderen?</string>
+    <string name="settings_servers_remove_message">Dit verwijdert het adres en wachtwoord op deze %1$s. Sessies op de server blijven behouden.</string>
+    <string name="settings_servers_remove_server">Server verwijderen</string>
+    <string name="settings_servers_current_server_state">Huidige server, %1$s</string>
+    <string name="settings_servers_switch_label">Overschakelen naar deze server</string>
+    <string name="settings_servers_options_description">Opties voor %1$s</string>
+    <string name="settings_servers_rename_menu">Hernoemen…</string>
+    <string name="settings_servers_edit_menu">Bewerken…</string>
+    <string name="settings_servers_remove_menu">Verwijderen…</string>
+    <string name="settings_servers_add_server">Server toevoegen</string>
+    <string name="settings_servers_scan_pairing_code">Koppelcode scannen</string>
+    <string name="settings_servers_enter_address">Adres invoeren</string>
+
+    <!-- Pairing scanner -->
+    <string name="settings_pairing_paste">Plakken</string>
+    <string name="settings_pairing_no_camera_title">Geen camera beschikbaar</string>
+    <string name="settings_pairing_no_camera_message">Kopieer de link die `opencode pair` op je computer toont en plak die hier.</string>
+    <string name="settings_pairing_camera_off_title">Cameratoegang uitgeschakeld</string>
+    <string name="settings_pairing_camera_off_message">Sta cameratoegang toe in Instellingen om de QR-code te scannen, of plak de link die `opencode pair` toont.</string>
+    <string name="settings_pairing_nothing_to_paste_title">Niets om te plakken</string>
+    <string name="settings_pairing_nothing_to_paste_message">Er staat geen koppellink op je klembord. Kopieer de link die opencode pair toont en probeer het opnieuw.</string>
+    <string name="settings_pairing_point_camera">Richt je camera op de QR-code</string>
+    <string name="settings_pairing_paste_link">Koppellink plakken</string>
+    <string name="settings_pairing_computer_hint">Open op je computer Instellingen → Koppelen in OpenCode, of voer %1$s uit in een terminal.</string>
+</resources>

@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Appearance -->
+    <string name="settings_appearance_title">모양</string>
+    <string name="settings_appearance_mode_header">모드</string>
+    <string name="settings_appearance_theme">테마</string>
+
+    <!-- Appearance › Themes -->
+    <string name="settings_themes_title">테마</string>
+    <string name="settings_themes_search_placeholder">테마 검색</string>
+    <string name="settings_themes_no_matches">일치하는 테마 없음</string>
+    <string name="settings_themes_preview_description">대화 기록 미리보기</string>
+    <string name="settings_themes_preview_user_message">세션 화면을 개선해 줘. 발견한 문제와 변경 사항을 설명해 줘.</string>
+    <string name="settings_themes_preview_reply">%1$s에서 레이아웃 문제를 찾았어요. 대화 기록과 입력창이 화면 높이를 나눠 쓰므로, 키보드를 띄워 보면 문제를 확인하기 좋아요.</string>
+
+    <!-- Language -->
+    <string name="settings_language_title">언어</string>
+    <string name="settings_language_system_default">시스템 기본값</string>
+    <string name="settings_language_search_placeholder">언어 검색</string>
+    <string name="settings_language_suggested_header">추천</string>
+    <string name="settings_language_all_header">모든 언어</string>
+    <string name="settings_language_no_matches">일치하는 언어 없음</string>
+
+    <!-- Experimental -->
+    <string name="settings_experimental_title">실험적</string>
+    <string name="settings_experimental_all_footer">새 실험 기능도 자동으로 켜요. 단, 화면을 보거나 백그라운드에서 듣는 기능은 제외해요.</string>
+    <string name="settings_experimental_all">모든 실험 기능</string>
+    <string name="settings_experimental_all_on">모두 켜짐</string>
+    <plurals name="settings_experimental_on_count">
+        <item quantity="other">%d개 켜짐</item>
+    </plurals>
+
+    <!-- Models -->
+    <string name="settings_models_title">모델</string>
+    <string name="settings_models_mode_hide">숨기기</string>
+    <string name="settings_models_mode_only_show">선택 항목만 표시</string>
+    <string name="settings_models_mode_hide_footer">쓰지 않는 모델을 꺼 주세요.</string>
+    <string name="settings_models_mode_only_show_footer">쓰는 모델만 켜 주세요.</string>
+    <string name="settings_models_providers_header">공급자</string>
+    <string name="settings_models_stale_header">제공 중단</string>
+    <string name="settings_models_forget_unavailable">사용 불가 모델 목록 지우기</string>
+    <string name="settings_models_show_every_model">모든 모델 표시</string>
+    <string name="settings_models_load_failed_title">모델을 불러올 수 없어요</string>
+    <string name="settings_models_summary_hidden">숨김</string>
+    <string name="settings_models_summary_all">전체</string>
+    <string name="settings_models_summary_count">%2$d개 중 %1$d개</string>
+
+    <!-- Models › Provider -->
+    <string name="settings_models_search_placeholder">모델 검색</string>
+    <string name="settings_models_show_provider">%1$s 표시</string>
+
+    <!-- Notifications -->
+    <string name="settings_notifications_title">알림</string>
+    <string name="settings_notifications_notify_about">알림 항목</string>
+    <string name="settings_notifications_level_all">모든 것</string>
+    <string name="settings_notifications_level_attention">확인이 필요할 때만</string>
+    <string name="settings_notifications_off_footer">세션이 완료되거나, 질문이 있거나, 권한이 필요할 때 알림을 받아요.</string>
+    <string name="settings_notifications_blocked_footer">Android 설정에서 OpenCode 알림이 꺼져 있어요.</string>
+    <string name="settings_notifications_unsupported_footer">이 서버는 알림을 지원하지 않아요. 컴퓨터에서 OpenCode를 업데이트해 주세요.</string>
+    <string name="settings_notifications_open_android_settings">Android 설정 열기</string>
+
+    <!-- Sessions -->
+    <string name="settings_sessions_title">세션</string>
+    <string name="settings_sessions_composer_header">입력창</string>
+    <string name="settings_sessions_return_key_sends">엔터 키로 보내기</string>
+    <string name="settings_sessions_dictation">음성 입력</string>
+    <string name="settings_sessions_transcript_header">대화 기록</string>
+    <string name="settings_sessions_verbosity">상세 수준</string>
+    <string name="settings_sessions_verbosity_low">낮음</string>
+    <string name="settings_sessions_verbosity_medium">보통</string>
+    <string name="settings_sessions_verbosity_high">높음</string>
+    <string name="settings_sessions_verbosity_low_summary">도구 호출이 한 줄로 접혀요.</string>
+    <string name="settings_sessions_verbosity_medium_summary">각 도구 호출이 한 줄씩 표시돼요.</string>
+    <string name="settings_sessions_verbosity_high_summary">셸 명령어, 편집, 생각의 세부 정보도 표시돼요.</string>
+    <string name="settings_sessions_show_thinking">생각 과정 표시</string>
+    <string name="settings_sessions_new_sessions_header">새 세션</string>
+    <string name="settings_sessions_server_default">서버 기본값</string>
+    <string name="settings_sessions_default_agent">기본 에이전트</string>
+    <string name="settings_sessions_list_header">세션 목록</string>
+    <string name="settings_sessions_group_by">그룹화 기준</string>
+    <string name="settings_sessions_open_sessions">열린 세션</string>
+    <string name="settings_sessions_open_sessions_footer">열린 세션은 내가 연 세션을 닫을 때까지 목록 맨 위에 유지해요.</string>
+    <string name="settings_sessions_servers_header">세션을 표시할 서버</string>
+    <string name="settings_sessions_servers_footer">세션 목록에 다른 서버의 세션도 표시돼요. 세션을 열면 해당 서버로 전환돼요.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="other">서버 %1$d개 모두 표시</item>
+    </plurals>
+
+    <!-- Connections -->
+    <string name="settings_connections_title">연결</string>
+    <string name="settings_connections_connected_header">연결됨</string>
+    <string name="settings_connections_none">아직 연결된 프로바이더가 없어요</string>
+    <string name="settings_connections_add_provider">프로바이더 추가</string>
+    <string name="settings_connections_saved_footer">키와 로그인 정보는 %1$s에 저장됩니다.</string>
+    <string name="settings_connections_load_failed_title">연결을 불러올 수 없어요</string>
+    <string name="settings_connections_search_placeholder">프로바이더 검색</string>
+    <string name="settings_connections_popular_header">인기</string>
+    <string name="settings_connections_all_header">모든 프로바이더</string>
+    <string name="settings_connections_no_providers">프로바이더 없음</string>
+    <string name="settings_connections_no_results">결과 없음</string>
+    <plurals name="settings_connections_count">
+        <item quantity="other">계정 %1$d개</item>
+    </plurals>
+    <string name="settings_connections_method_sign_in">로그인</string>
+    <string name="settings_connections_api_key">API 키</string>
+    <string name="settings_connections_method_external">외부</string>
+    <string name="settings_connections_method_environment">환경</string>
+    <string name="settings_connections_key_from">%1$s에서 가져온 키</string>
+    <string name="settings_connections_status_connected">연결됨</string>
+    <string name="settings_connections_account_default">기본값</string>
+    <string name="settings_connections_key_footer">키는 %1$s에 전송되어 저장되고, 이 %2$s에는 저장되지 않아요.</string>
+    <string name="settings_connections_code_label">인증 코드</string>
+    <string name="settings_connections_sign_in_expired">%1$s 로그인이 만료됐어요. 다시 시도해 주세요.</string>
+    <string name="settings_connections_connect_failed">%1$s에 연결할 수 없어요</string>
+    <string name="settings_connections_code_failed">%1$s 로그인을 완료할 수 없어요</string>
+    <string name="settings_connections_recommended">추천</string>
+    <string name="settings_connections_connect_title">%1$s 연결</string>
+    <string name="settings_connections_methods_description">%1$s 연결 방법을 선택하세요.</string>
+    <string name="settings_connections_environment_only">%1$s 프로바이더는 %2$s에서 환경 변수로 설정되어 있습니다. 이 %3$s에서 연결할 항목이 없습니다.</string>
+    <string name="settings_connections_key_description">OpenCode에서 %1$s 모델을 사용하려면 %1$s API 키를 입력하세요.</string>
+    <string name="settings_connections_key_label">%1$s API 키</string>
+    <string name="settings_connections_continue">계속</string>
+    <string name="settings_connections_skip">건너뛰기</string>
+    <string name="settings_connections_cancel">취소</string>
+    <string name="settings_connections_copy">복사</string>
+    <string name="settings_connections_form_yes">예</string>
+    <string name="settings_connections_form_no">아니요</string>
+    <string name="settings_connections_form_other">기타</string>
+    <string name="settings_connections_form_open_link">링크 열기</string>
+    <string name="settings_connections_form_finished">완료했습니다</string>
+    <string name="settings_connections_form_number">숫자를 입력하세요</string>
+    <string name="settings_connections_connecting">연결 중…</string>
+    <string name="settings_connections_browser_description">브라우저가 열리면 %1$s에 로그인하세요. 완료되면 여기로 돌아오세요.</string>
+    <string name="settings_connections_code_description">브라우저가 열리면 %1$s에 로그인하세요. 받은 인증 코드를 아래에 붙여넣으세요.</string>
+    <string name="settings_connections_waiting">인증 대기 중</string>
+    <string name="settings_connections_open_browser">브라우저 열기</string>
+    <string name="settings_connections_device_code">확인 코드</string>
+    <string name="settings_connections_paste_header">로그인 후 페이지가 열리지 않나요? 이동한 주소를 붙여넣으세요.</string>
+    <string name="settings_connections_paste_label">리디렉션 주소</string>
+    <string name="settings_connections_external_note">%1$s에 이미 있는 로그인 정보를 사용해요.</string>
+    <string name="settings_connections_connect">연결</string>
+    <string name="settings_connections_run_on">%1$s에서 실행</string>
+    <string name="settings_connections_command_note">%1$s에서 로그인을 위해 이 명령어를 실행합니다.</string>
+    <string name="settings_connections_run_command">명령어 실행</string>
+    <string name="settings_connections_command_waiting">명령어 완료 대기 중</string>
+    <string name="settings_connections_claude_description">Claude 요금제나 다른 Claude Code 로그인을 사용합니다. 먼저 %1$s에 Claude Code를 설치하고 로그인하세요.</string>
+    <string name="settings_connections_connected_title">%1$s 연결됨</string>
+    <string name="settings_connections_loading_models">모델 로딩 중…</string>
+    <string name="settings_connections_choose_model">모델 선택</string>
+    <string name="settings_connections_available_models">사용 가능한 모델</string>
+    <string name="settings_connections_models_note">이제 모델 선택 목록에 해당 모델이 표시됩니다.</string>
+    <string name="settings_connections_show_all_models">%1$d개 모두 표시</string>
+    <string name="settings_connections_done">완료</string>
+    <string name="settings_connections_accounts_header">계정</string>
+    <string name="settings_connections_add_account">계정 추가</string>
+    <string name="settings_connections_account_options">%1$s 옵션</string>
+    <string name="settings_connections_rename">이름 바꾸기</string>
+    <string name="settings_connections_rename_label">계정 이름</string>
+    <string name="settings_connections_save">저장</string>
+    <string name="settings_connections_remove">제거</string>
+    <string name="settings_connections_remove_title">%1$s 계정을 제거할까요?</string>
+    <string name="settings_connections_sign_out_title">모든 곳에서 %1$s 로그아웃할까요?</string>
+    <string name="settings_connections_remove_description">%2$s의 %1$s에서 이 계정을 더 이상 사용하지 않습니다.</string>
+    <string name="settings_connections_needs_sign_in">로그인 필요</string>
+    <!-- Shared values -->
+    <string name="settings_value_on">켜기</string>
+    <string name="settings_value_off">끄기</string>
+
+    <!-- Sound Effects -->
+    <string name="settings_sound_effects_volume">음량</string>
+    <string name="settings_sound_effects_volume_description">효과음 음량</string>
+    <string name="settings_sound_effects_send_sound">전송 소리</string>
+
+    <!-- Voice › Delegator -->
+    <string name="settings_delegator_title">위임 에이전트</string>
+    <string name="settings_delegator_other_server_note">“%1$s” 항목은 다른 서버에 있어요. 이 서버의 항목을 선택하거나 서버를 전환해 주세요.</string>
+    <string name="settings_delegator_mode_footer">내장 기능은 세션 없이 OpenAI에서 실행돼요. OpenCode 세션은 내 서버의 세션에서 작동해요.</string>
+    <string name="settings_delegator_built_in">내장</string>
+    <string name="settings_delegator_opencode_session">OpenCode 세션</string>
+    <string name="settings_delegator_target_header">대상 세션</string>
+    <string name="settings_delegator_target_footer">자동은 이 서버의 “Voice” 세션을 사용해요. 현재 세션은 화면에 열린 세션을 사용해요.</string>
+    <string name="settings_delegator_automatic">자동</string>
+    <string name="settings_delegator_viewed_session">현재 세션</string>
+    <string name="settings_delegator_search_placeholder">세션 검색</string>
+    <string name="settings_delegator_sessions_header">세션 선택</string>
+    <string name="settings_delegator_sessions_footer">선택한 세션은 기존 모델을 유지해요.</string>
+    <string name="settings_delegator_no_sessions">이 서버에 세션 없음</string>
+    <string name="settings_delegator_no_matching_sessions">일치하는 세션 없음</string>
+    <string name="settings_delegator_new_session">새 세션</string>
+    <string name="settings_delegator_direct">직접</string>
+    <string name="settings_delegator_direct_session_unavailable">직접 · 세션 사용 불가</string>
+    <string name="settings_delegator_another_server">%1$s · 다른 서버</string>
+
+    <!-- Voice › Key Editor -->
+    <string name="settings_voice_key_hide_description">키 숨기기</string>
+    <string name="settings_voice_key_show_description">키 보기</string>
+    <string name="settings_voice_key_verify">확인</string>
+
+    <!-- Voice › Voice Provider -->
+    <string name="settings_voice_provider_title">음성 공급자</string>
+    <string name="settings_voice_provider_place">%1$s에서</string>
+    <string name="settings_voice_api_key_title">API 키</string>
+    <string name="settings_voice_provider_automatic_footer">%1$s 사용이 불가능하면 통화에 사용 가능한 다른 공급자를 사용해요.</string>
+    <string name="settings_voice_provider_choose_automatically">자동 선택</string>
+    <string name="settings_voice_provider_others_header">기타 공급자</string>
+    <string name="settings_voice_provider_use_description">%1$s 사용</string>
+    <string name="settings_voice_provider_use">사용</string>
+    <string name="settings_voice_provider_set_up">설정</string>
+    <plurals name="settings_voice_provider_not_available_count">
+        <item quantity="other">%d개 사용 불가</item>
+    </plurals>
+
+    <!-- Voice › API Key -->
+    <string name="settings_voice_account_title">내 OpenAI 계정</string>
+    <string name="settings_voice_account_place">이 휴대폰에서</string>
+    <string name="settings_voice_account_place_tablet">이 태블릿에서</string>
+    <string name="settings_voice_account_key_footer">통화에 서버 대신 내 OpenAI 계정을 사용해요.</string>
+    <string name="settings_voice_account_use_for_calls">통화에 사용</string>
+
+    <!-- Voice -->
+    <string name="settings_voice_title">음성</string>
+    <string name="settings_voice_call_setup_header">통화 설정</string>
+    <string name="settings_voice_calls_header">통화</string>
+    <string name="settings_voice_raise_to_talk_hint">세션에서 휴대폰을 귀에 대면 수화부로 통화를 시작하는 기능을 켜거나 꺼요</string>
+    <string name="settings_voice_enable">음성 기능 사용</string>
+    <string name="settings_voice_model">모델</string>
+    <string name="settings_voice_model_description">음성 모델</string>
+    <string name="settings_voice_call_voice">목소리</string>
+    <string name="settings_voice_raise_to_talk">귀에 대고 말하기</string>
+    <string name="settings_voice_call_sounds">통화 소리</string>
+    <string name="settings_voice_call_history">통화 기록</string>
+    <string name="settings_voice_edit_key_label">%1$s API 키 편집</string>
+    <string name="settings_voice_key_verified">확인됨</string>
+    <string name="settings_voice_key_checking">확인 중…</string>
+    <string name="settings_voice_key_saved">저장됨</string>
+    <string name="settings_voice_key_missing">없음</string>
+    <string name="settings_voice_preview_disabled_hint">목소리를 미리 들으려면 %1$s 키를 추가해 주세요</string>
+
+    <!-- Voice › Voice Picker -->
+    <string name="settings_voice_picker_add_key_footer">목소리를 미리 들으려면 %1$s 키를 추가해 주세요.</string>
+    <string name="settings_voice_picker_unavailable_footer">%2$s에서 %1$s 사용이 불가능해 통화에 %3$s 사용 중이에요.</string>
+    <string name="settings_voice_stop_preview_description">%1$s 미리 듣기 중지</string>
+    <string name="settings_voice_preview_description">%1$s 미리 듣기</string>
+    <string name="settings_voice_preview_playing">재생 중</string>
+    <string name="settings_voice_call_voice_unavailable">%1$s · %2$s 사용 불가</string>
+
+    <!-- Settings root -->
+    <string name="settings_whats_new_title">새로운 소식</string>
+    <string name="settings_developer_title">개발자</string>
+    <string name="settings_app_version">버전 %1$s (%2$s)</string>
+    <string name="settings_app_version_commit">버전 %1$s (%2$s) · %3$s</string>
+
+    <!-- Connection card -->
+    <string name="settings_connection_show_server_label">서버 보기</string>
+    <string name="settings_connection_milliseconds">%1$d ms</string>
+    <string name="settings_connection_card_value_description">%1$s, %2$s, %3$s</string>
+    <string name="settings_connection_status_connected">연결됨</string>
+    <string name="settings_connection_status_slow">느림</string>
+    <string name="settings_connection_status_unstable">불안정</string>
+    <string name="settings_connection_status_reconnecting">다시 연결 중</string>
+    <string name="settings_connection_status_offline">오프라인</string>
+    <string name="settings_connection_status_sign_in_failed">로그인 실패</string>
+    <string name="settings_connection_status_switching">전환 중</string>
+    <string name="settings_connection_status_switching_to">%1$s 서버로 전환 중</string>
+    <string name="settings_connection_status_code">%1$s · %2$d</string>
+    <string name="settings_connection_status_http_description">%1$s, HTTP %2$d</string>
+    <plurals name="settings_connection_status_milliseconds_description">
+        <item quantity="other">%1$s, %2$d밀리초</item>
+    </plurals>
+
+    <!-- Server page -->
+    <string name="settings_server_title">서버</string>
+    <string name="settings_server_address">주소</string>
+    <string name="settings_server_connection">연결</string>
+    <string name="settings_server_version">버전</string>
+    <string name="settings_server_edit_server">서버 편집…</string>
+    <string name="settings_server_rename_server_ellipsis">서버 이름 바꾸기…</string>
+    <string name="settings_server_rename_title">서버 이름 바꾸기</string>
+    <string name="settings_server_rename_message">이 이름은 이 %1$s에서만 사용해요. 비워 두면 “%2$s” 이름을 사용해요.</string>
+    <string name="settings_server_status">상태</string>
+    <string name="settings_server_status_milliseconds">%1$s · %2$d ms</string>
+
+    <!-- Servers section -->
+    <string name="settings_servers_header">서버</string>
+    <string name="settings_servers_edit_server">%1$s 편집…</string>
+    <string name="settings_servers_rename_message">이 이름은 이 %1$s에서만 사용해요. 비워 두면 컴퓨터의 이름을 사용해요.</string>
+    <string name="settings_servers_remove_title">%1$s 서버를 제거할까요?</string>
+    <string name="settings_servers_remove_message">이 %1$s에 저장된 주소와 비밀번호를 삭제해요. 서버의 세션에는 영향이 없어요.</string>
+    <string name="settings_servers_remove_server">서버 제거</string>
+    <string name="settings_servers_current_server_state">현재 서버, %1$s</string>
+    <string name="settings_servers_switch_label">이 서버로 전환</string>
+    <string name="settings_servers_options_description">%1$s 옵션</string>
+    <string name="settings_servers_rename_menu">이름 바꾸기…</string>
+    <string name="settings_servers_edit_menu">편집…</string>
+    <string name="settings_servers_remove_menu">제거…</string>
+    <string name="settings_servers_add_server">서버 추가</string>
+    <string name="settings_servers_scan_pairing_code">페어링 코드 스캔</string>
+    <string name="settings_servers_enter_address">주소 입력</string>
+
+    <!-- Pairing scanner -->
+    <string name="settings_pairing_paste">붙여넣기</string>
+    <string name="settings_pairing_no_camera_title">사용 가능한 카메라 없음</string>
+    <string name="settings_pairing_no_camera_message">컴퓨터에서 `opencode pair`가 출력한 링크를 복사해 여기에 붙여넣으세요.</string>
+    <string name="settings_pairing_camera_off_title">카메라 접근 꺼짐</string>
+    <string name="settings_pairing_camera_off_message">설정에서 카메라 접근을 허용해 QR 코드를 스캔하거나, `opencode pair`가 출력한 링크를 붙여넣으세요.</string>
+    <string name="settings_pairing_nothing_to_paste_title">붙여넣을 내용 없음</string>
+    <string name="settings_pairing_nothing_to_paste_message">클립보드에 페어링 링크가 없어요. opencode pair가 출력한 링크를 복사한 뒤 다시 시도하세요.</string>
+    <string name="settings_pairing_point_camera">카메라로 QR 코드를 비추세요</string>
+    <string name="settings_pairing_paste_link">페어링 링크 붙여넣기</string>
+    <string name="settings_pairing_computer_hint">컴퓨터에서 OpenCode의 설정 → 페어링을 열거나 터미널에서 %1$s 명령을 실행하세요.</string>
+</resources>

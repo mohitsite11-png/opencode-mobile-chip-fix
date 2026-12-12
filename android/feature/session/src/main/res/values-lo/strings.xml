@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Agent activity glyph -->
+    <string name="session_activity_running_description">ກຳລັງເຮັດວຽກ</string>
+    <!-- Background work panel -->
+    <string name="session_background_work_show_label">ສະແດງຕົວແທນຍ່ອຍ, ສະຄຣິບ ແລະ shell ທີ່ກຳລັງເຮັດວຽກ</string>
+    <string name="session_background_work_collapsed_description">ຫຍໍ້ແລ້ວ</string>
+    <string name="session_background_work_expanded_description">ຂະຫຍາຍແລ້ວ</string>
+    <string name="session_background_work_open_subagent_label">ເປີດເຊດຊັນຂອງຕົວແທນຍ່ອຍ</string>
+    <string name="session_background_work_show_shell_label">ສະແດງຜົນລັບຂອງ shell</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">ສະແດງເປົ້າໝາຍ</string>
+    <string name="session_goal_following">ກຳລັງເຮັດຕາມເປົ້າໝາຍ</string>
+    <string name="session_goal_paused">ຢຸດເປົ້າໝາຍຊົ່ວຄາວແລ້ວ</string>
+    <string name="session_goal_reached">ບັນລຸເປົ້າໝາຍແລ້ວ</string>
+    <string name="session_goal_pause">ຢຸດຊົ່ວຄາວ</string>
+    <string name="session_goal_resume">ສືບຕໍ່</string>
+    <string name="session_goal_clear">ລ້າງ</string>
+    <string name="session_goal_command_failed">ອັບເດດເປົ້າໝາຍບໍ່ໄດ້</string>
+    <string name="session_btw_show_label">ສະແດງຄຳຖາມເສີມ</string>
+    <string name="session_btw_summary">ຄຳຖາມເສີມ</string>
+    <string name="session_btw_summary_answering">ກຳລັງຕອບຄຳຖາມເສີມ</string>
+    <string name="session_btw_summary_unread">ຄຳຕອບໃໝ່ສຳລັບຄຳຖາມເສີມ</string>
+    <string name="session_btw_summary_failed">ຕອບຄຳຖາມເສີມບໍ່ໄດ້</string>
+    <string name="session_btw_show_answer">ສະແດງຄຳຕອບ</string>
+    <string name="session_btw_answering">ກຳລັງຕອບ</string>
+    <string name="session_btw_failed">ຕອບຄຳຖາມນັ້ນບໍ່ໄດ້</string>
+    <string name="session_btw_empty">ຕົວແບບຕອບກັບໂດຍບໍ່ມີຂໍ້ຄວາມ.</string>
+    <string name="session_btw_copy">ສຳເນົາຄຳຕອບ</string>
+    <string name="session_btw_forget">ລືມຄຳຖາມນີ້</string>
+    <!-- The session's images and videos, paged in the full-screen viewer -->
+    <string name="session_visual_attached_image">ຮູບພາບທີ່ແນບ</string>
+    <string name="session_visual_tool_image">ຮູບພາບຈາກເຄື່ອງມື</string>
+    <string name="session_visual_image">ຮູບພາບ</string>
+    <!-- One image of several: the image's label, then its place, as “Attached image 2 of 3” -->
+    <string name="session_visual_image_page_label">%1$s %2$d ຈາກ %3$d</string>
+    <!-- A diagram's label, read by TalkBack. %1$s is its kind, as “Diagram, Flowchart” -->
+    <string name="session_visual_diagram_label">ແຜນວາດ, %1$s</string>
+    <!-- Jump to latest -->
+    <string name="session_scroll_to_latest_description">ເລື່ອນໄປຫາຫຼ້າສຸດ</string>
+    <!-- Dictation bar -->
+    <string name="session_dictation_finishing_description">ກຳລັງສິ້ນສຸດການປ້ອນດ້ວຍສຽງ</string>
+    <string name="session_dictation_stop_recording_description">ຢຸດບັນທຶກສຽງ</string>
+    <string name="session_dictation_stop_recording_hint">ໃສ່ຄຳເວົ້າໃນຂໍ້ຄວາມຂອງເຈົ້າ</string>
+    <string name="session_sending_message_description">ກຳລັງສົ່ງຂໍ້ຄວາມ</string>
+    <string name="session_delivery_steer_label">ຊີ້ນຳໃນຂັ້ນຕອນຕໍ່ໄປ</string>
+    <string name="session_delivery_queue_label">ຈັດເຂົ້າຄິວຫຼັງຄຳຕອບນີ້</string>
+    <string name="session_delivery_steer">ຊີ້ນຳ</string>
+    <string name="session_delivery_queue">ຈັດເຂົ້າຄິວ</string>
+    <!-- Draft project picker -->
+    <string name="session_draft_project_choose_label">ເລືອກບ່ອນເລີ່ມເຊດຊັນ</string>
+    <string name="session_project_choose_folder">ເລືອກໂຟນເດີ…</string>
+    <string name="session_project_all_projects">ໂຄງການທັງໝົດ</string>
+    <string name="session_project_selected_description">ເລືອກແລ້ວ</string>
+    <string name="session_project_picker_title">ໂຄງການ</string>
+    <!-- Folder browser -->
+    <string name="session_folder_select_description">ເລືອກໂຟນເດີ</string>
+    <string name="session_folder_path_description">ເສັ້ນທາງ</string>
+    <string name="session_folder_title">ໂຟນເດີ</string>
+    <string name="session_folder_select">ເລືອກ</string>
+    <string name="session_folder_open_failed_title">ເປີດໂຟນເດີບໍ່ໄດ້</string>
+    <string name="session_folder_empty_title">ບໍ່ມີໂຟນເດີ</string>
+    <string name="session_folder_search_empty_title">ບໍ່ມີຜົນໄດ້ຮັບສຳລັບ “%1$s”</string>
+    <string name="session_folder_search_empty_message">ກວດເບິ່ງການສະກົດ ຫຼືລອງຄົ້ນຫາໃໝ່.</string>
+    <!-- Server connection pill -->
+    <string name="session_server_edit">ແກ້ໄຂເຊີບເວີ…</string>
+    <!-- Starter prompts -->
+    <string name="session_starter_prompts_title">ລອງຖາມ</string>
+    <string name="session_starter_prompt_pick_label">ພິມໃສ່ຂໍ້ຄວາມ</string>
+    <!-- Session sheet -->
+    <string name="session_sheet_rename_failed">ປ່ຽນຊື່ບໍ່ໄດ້</string>
+    <string name="session_sheet_status_description">ສະຖານະ</string>
+    <string name="session_rename_title">ປ່ຽນຊື່ເຊດຊັນ</string>
+    <string name="session_untitled_title">ເຊດຊັນ</string>
+    <string name="session_pin">ປັກໝຸດ</string>
+    <string name="session_pinned">ປັກໝຸດໄວ້</string>
+    <string name="session_unread">ຍັງບໍ່ອ່ານ</string>
+    <string name="session_mute">ປິດສຽງ</string>
+    <string name="session_muted">ປິດສຽງໄວ້</string>
+    <string name="session_compact">ກະທັດຮັດ</string>
+    <string name="session_fork">ແຍກເຊດຊັນ</string>
+    <string name="session_toggle_on_description">ເປີດ</string>
+    <string name="session_toggle_off_description">ປິດ</string>
+    <string name="session_export">ສົ່ງອອກ</string>
+    <string name="session_export_markdown">Markdown</string>
+    <string name="session_export_json">JSON</string>
+    <string name="session_sheet_model">ຕົວແບບ</string>
+    <string name="session_sheet_context">ບໍລິບົດ</string>
+    <string name="session_sheet_unknown_description">ບໍ່ຮູ້ຈັກ</string>
+    <string name="session_sheet_context_tokens">%1$s ໂທເຄັນ</string>
+    <string name="session_sheet_cost">ຄ່າໃຊ້ຈ່າຍ</string>
+    <string name="session_sheet_media">ສື່</string>
+    <string name="session_sheet_media_value">ໄຟລ໌ ແລະລິ້ງ</string>
+    <string name="session_delete_session">ລຶບເຊດຊັນ</string>
+    <string name="session_rename_placeholder">ຊື່</string>
+    <string name="session_auto_rename">ປ່ຽນຊື່ອັດຕະໂນມັດ</string>
+    <string name="session_delete_confirm_title">ລຶບ “%1$s” ບໍ?</string>
+    <string name="session_delete_confirm_message">ການນີ້ຈະລຶບເຊດຊັນອອກຈາກເຊີບເວີສຳລັບທຸກແອັບທີ່ເຊື່ອມຕໍ່.</string>
+    <!-- Transcript -->
+    <string name="session_move_to_background">ຍ້າຍໄປເບື້ອງຫຼັງ</string>
+    <string name="session_move_to_background_hint">ໃຫ້ວຽກເຮັດຕໍ່ໃນເບື້ອງຫຼັງ ເພື່ອໃຫ້ຕົວແທນອ່ານຂໍ້ຄວາມຕໍ່ໄປຂອງເຈົ້າ</string>
+    <!-- Attachments -->
+    <string name="session_attachment_add_image_failed_title">ເພີ່ມຮູບພາບບໍ່ໄດ້</string>
+    <string name="session_attachment_upload">ອັບໂຫຼດ</string>
+    <string name="session_attachment_remove_image_description">ເອົາຮູບພາບແນບ %1$d ອອກ</string>
+    <string name="session_attachment_remove_description">ເອົາ %1$s ອອກ</string>
+    <string name="session_attachment_file_description">ໄຟລ໌ແນບ %1$s</string>
+    <string name="session_attachment_cancel_upload_description">ຍົກເລີກການອັບໂຫຼດ %1$s</string>
+    <string name="session_attachment_open_photo_label">ເປີດຮູບຖ່າຍເຕັມຈໍ</string>
+    <string name="session_attachment_image_description">ຮູບພາບແນບ %1$d</string>
+    <string name="session_attachment_video_description">ວິດີໂອແນບ %1$d</string>
+    <!-- Composer controls -->
+    <string name="session_answer_own_description">ຄຳຕອບຂອງເຈົ້າເອງ</string>
+    <string name="session_answer_own_type_label">ພິມ ຫຼື ເວົ້າຄຳຕອບຂອງເຈົ້າ</string>
+    <string name="session_answer_own_clear_label">ພັກຄຳຕອບຂອງເຈົ້າໄວ້ກ່ອນ</string>
+    <string name="session_answer_own_choose_label">ຕອບດ້ວຍຄຳຂອງເຈົ້າເອງ</string>
+    <string name="session_answer_decline_with_words_label">ບອກຕົວແທນວ່າໃຫ້ເຮັດຫຍັງແທນ</string>
+    <string name="session_answer_required_description">ເລືອກຄຳຕອບ ຫຼື ພິມຄຳຕອບເອງ</string>
+    <string name="session_dictate_message_description">ປ້ອນຂໍ້ຄວາມດ້ວຍສຽງ</string>
+    <string name="session_dictate_message_hint">ເວົ້າເພື່ອປ້ອນຂໍ້ຄວາມ ຫຼື ແຕະຄ້າງເພື່ອບັນທຶກສຽງແລະສົ່ງ</string>
+    <string name="session_send_waiting_for_uploads_description">ຈະສົ່ງຫຼັງຈາກອັບໂຫຼດແລ້ວ</string>
+    <string name="session_steer_message_description">ຂໍ້ຄວາມຊີ້ນຳ</string>
+    <string name="session_stopping_description">ກຳລັງຢຸດ</string>
+    <string name="session_start_voice_call">ເລີ່ມການໂທດ້ວຍສຽງ</string>
+    <string name="session_dictation_stop_description">ຢຸດປ້ອນຂໍ້ຄວາມດ້ວຍສຽງ</string>
+    <!-- Composer -->
+    <string name="session_requests_load_failed_title">ໂຫຼດຄຳຂໍບໍ່ໄດ້</string>
+    <plurals name="session_queued_count">
+        <item quantity="other">ໃນຄິວ %1$d</item>
+    </plurals>
+    <string name="session_queued_show_label">ສະແດງຂໍ້ຄວາມທີ່ລໍຖ້າໃຫ້ການຕອບນີ້ສຳເລັດ</string>
+    <plurals name="session_queued_messages_description">
+        <item quantity="other">%1$d ຂໍ້ຄວາມໃນຄິວ</item>
+    </plurals>
+    <string name="session_dictation_preparing">ກຳລັງກຽມປ້ອນຂໍ້ຄວາມດ້ວຍສຽງ…</string>
+    <string name="session_message_placeholder">ຂໍ້ຄວາມ</string>
+    <!-- Session header -->
+    <string name="session_back_to_main_description">ກັບໄປທີ່ເຊດຊັນຫຼັກ</string>
+    <string name="session_header_open_from_catch_up_label">ເປີດເຊດຊັນແລະອອກຈາກການຕິດຕາມອັບເດດ</string>
+    <string name="session_header_show_details_label">ສະແດງລາຍລະອຽດເຊດຊັນ</string>
+    <string name="session_header_idle_description">ວ່າງ</string>
+    <string name="session_header_syncing_description">ກຳລັງຊິງຂໍ້ມູນ</string>
+    <string name="session_header_last_known_description">ທີ່ຮູ້ຫຼ້າສຸດ</string>
+    <string name="session_menu_more_description">ເພີ່ມເຕີມ</string>
+    <string name="session_unpin">ຖອນໝຸດ</string>
+    <string name="session_copy_session_id">ສຳເນົາ ID ເຊດຊັນ</string>
+    <string name="session_mark_as_read">ໝາຍວ່າອ່ານແລ້ວ</string>
+    <string name="session_mark_as_unread">ໝາຍວ່າຍັງບໍ່ອ່ານ</string>
+    <string name="session_unmute">ເປີດສຽງ</string>
+    <string name="session_menu_export_expanded_description">ຂະຫຍາຍແລ້ວ</string>
+    <string name="session_menu_export_collapsed_description">ຫຍໍ້ແລ້ວ</string>
+    <string name="session_info">ຂໍ້ມູນເຊດຊັນ</string>
+    <!-- Session screen -->
+    <string name="session_load_failed_title">ໂຫຼດເຊດຊັນບໍ່ໄດ້</string>
+    <string name="session_location_share_failed_title">ແບ່ງປັນສະຖານທີ່ບໍ່ໄດ້</string>
+    <!-- Shell output -->
+    <string name="session_shell_stop_confirm_title">ຢຸດ shell ນີ້ບໍ?</string>
+    <string name="session_shell_stop_confirm_message">ຄຳສັ່ງຈະຢຸດດຽວນີ້. ຜົນລັບທີ່ສະແດງຢູ່ນີ້ຈະຍັງຢູ່ຈົນກວ່າເຈົ້າຈະປິດ.</string>
+    <string name="session_shell_stop">ຢຸດ shell</string>
+    <string name="session_shell_copy_output">ສຳເນົາຜົນລັບ</string>
+    <string name="session_shell_share_output">ແບ່ງປັນຜົນລັບ</string>
+    <string name="session_shell_earlier_output_hidden">ຜົນລັບກ່ອນໜ້າຖືກເຊື່ອງໄວ້</string>
+    <string name="session_shell_showing_last_output">ສະແດງ 4 MB ສຸດທ້າຍ</string>
+    <string name="session_shell_load_earlier">ໂຫຼດກ່ອນໜ້າ</string>
+    <string name="session_shell_output_unavailable_title">ບໍ່ມີຜົນລັບ</string>
+    <string name="session_shell_output_unavailable_message">ເຊີບເວີບໍ່ມີຜົນລັບຂອງ shell ນີ້ແລ້ວ.</string>
+    <string name="session_shell_no_output_yet_title">ຍັງບໍ່ມີຜົນລັບ</string>
+    <string name="session_shell_no_output_title">ບໍ່ມີຜົນລັບ</string>
+    <string name="session_shell_no_output_yet_message">ຜົນລັບຈະປາກົດຢູ່ນີ້ເມື່ອຄຳສັ່ງສົ່ງອອກມາ.</string>
+    <string name="session_shell_status_stopping">ກຳລັງຢຸດ…</string>
+    <string name="session_shell_status_unavailable">ບໍ່ພ້ອມໃຊ້ງານ</string>
+    <string name="session_shell_status_interrupted">ຂັດຂວາງ</string>
+    <string name="session_shell_status_timed_out">ໝົດເວລາ</string>
+    <string name="session_shell_status_exited_with_code">ສິ້ນສຸດດ້ວຍລະຫັດ %1$d</string>
+    <string name="session_shell_status_exited">ສິ້ນສຸດແລ້ວ</string>
+    <plurals name="session_shell_elapsed_hours">
+        <item quantity="other">%1$d ຊົ່ວໂມງ</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_minutes">
+        <item quantity="other">%1$d ນາທີ</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_seconds">
+        <item quantity="other">%1$d ວິນາທີ</item>
+    </plurals>
+
+    <!-- Agent activity (glyph labels and titles) -->
+    <string name="session_activity_idle">ວ່າງ</string>
+    <string name="session_activity_starting_up">ກຳລັງເລີ່ມ</string>
+    <string name="session_activity_thinking">ຄິດ</string>
+    <string name="session_activity_long_work">ວຽກໃຊ້ເວລາດົນ</string>
+    <string name="session_activity_tool_burst">ໃຊ້ເຄື່ອງມືຕໍ່ເນື່ອງ</string>
+    <string name="session_activity_streaming_output">ກຳລັງສົ່ງຜົນລັບ</string>
+    <string name="session_activity_waiting_for_input">ລໍຖ້າຄຳຕອບ</string>
+    <string name="session_activity_handing_off">ກຳລັງສົ່ງຕໍ່ວຽກ</string>
+    <string name="session_activity_done">ສຳເລັດ</string>
+    <string name="session_activity_failed">ລົ້ມເຫລວ</string>
+    <string name="session_working_stopping">ກຳລັງຢຸດ…</string>
+    <string name="session_status_working">ເຮັດວຽກ</string>
+    <string name="session_status_needs_input">ຕ້ອງການຄຳຕອບຈາກເຈົ້າ</string>
+    <string name="session_status_done">ສຳເລັດ</string>
+
+    <!-- Lists: joins two or three phrases -->
+    <string name="session_list_two">%1$s, %2$s</string>
+    <string name="session_list_three">%1$s, %2$s, %3$s</string>
+
+    <!-- Background work panel -->
+    <plurals name="session_background_work_subagent_count">
+        <item quantity="other">%1$d ຕົວແທນຍ່ອຍ</item>
+    </plurals>
+    <plurals name="session_background_work_shell_count">
+        <item quantity="other">%1$d shell</item>
+    </plurals>
+    <plurals name="session_background_work_script_count">
+        <item quantity="other">%1$d ສະຄຣິບ</item>
+    </plurals>
+    <string name="session_background_work_summary">%1$s · %2$s</string>
+    <string name="session_background_work_elapsed_seconds">%1$d ວິ.</string>
+    <string name="session_background_work_elapsed_minutes">%1$d ນທ. %2$s ວິ.</string>
+    <string name="session_background_work_elapsed_hours">%1$d ຊມ. %2$s ນທ.</string>
+    <string name="session_background_work_stop_script_label">ຢຸດສະຄຣິບ</string>
+    <string name="session_background_work_stop_subagent_label">ຢຸດຕົວແທນຍ່ອຍ</string>
+    <string name="session_background_work_stop_shell_label">ຢຸດ shell</string>
+    <string name="session_background_work_stop_script_failed">ຢຸດສະຄຣິບບໍ່ໄດ້</string>
+    <string name="session_background_work_stop_subagent_failed">ຢຸດຕົວແທນຍ່ອຍບໍ່ໄດ້</string>
+
+    <!-- Composer buttons -->
+    <string name="session_send_message_description">ສົ່ງຂໍ້ຄວາມ</string>
+    <string name="session_stop_description">ຢຸດ</string>
+    <string name="session_start_voice_call_description">ເລີ່ມການໂທດ້ວຍສຽງ</string>
+    <string name="session_model_level_default">ຄ່າເລີ່ມຕົ້ນ</string>
+
+    <!-- Server connection pill -->
+    <string name="session_server_reconnecting">ກຳລັງເຊື່ອມຕໍ່ກັບ %1$s ໃໝ່…</string>
+    <string name="session_server_connect_failed">ເຊື່ອມຕໍ່ກັບ %1$s ບໍ່ໄດ້</string>
+    <string name="session_server_sign_in_failed">ເຂົ້າລະບົບ %1$s ບໍ່ໄດ້</string>
+    <string name="session_server_pair_again">ຈັບຄູ່ໃໝ່</string>
+    <string name="session_server_try_again_click_label">ລອງໃໝ່</string>
+    <string name="session_server_pair_again_click_label">ຈັບຄູ່ໃໝ່</string>
+
+    <!-- Export -->
+    <string name="session_export_folder_failed">ສ້າງໂຟນເດີສົ່ງອອກບໍ່ໄດ້</string>
+    <string name="session_export_save_failed">ບັນທຶກຂໍ້ມູນສົ່ງອອກບໍ່ໄດ້</string>
+
+    <!-- Session errors -->
+    <string name="session_agent_fallback_name">ຕົວແທນ</string>
+    <string name="session_something_went_wrong">ມີບາງຢ່າງຜິດພາດ</string>
+    <string name="session_something_went_wrong_sentence">ມີບາງຢ່າງຜິດພາດ.</string>
+    <string name="session_load_earlier_failed">ໂຫຼດຂໍ້ຄວາມກ່ອນໜ້າບໍ່ໄດ້</string>
+    <string name="session_move_to_background_failed">ຍ້າຍໄປເບື້ອງຫຼັງບໍ່ໄດ້: %1$s</string>
+    <string name="session_move_failed_reason">ຍ້າຍເຊດຊັນບໍ່ໄດ້</string>
+    <string name="session_delivery_waiting_to_send">ລໍຖ້າສົ່ງ</string>
+    <string name="session_create_failed">ສ້າງເຊດຊັນບໍ່ໄດ້.</string>
+    <string name="session_switch_agent_failed">ປ່ຽນຕົວແທນບໍ່ໄດ້: %1$s</string>
+    <string name="session_switch_model_failed">ປ່ຽນຕົວແບບບໍ່ໄດ້: %1$s</string>
+    <string name="session_pending_send_now_failed_details">ສົ່ງຂໍ້ຄວາມທີ່ລໍຖ້າຕອນນີ້ບໍ່ໄດ້: %1$s</string>
+    <string name="session_pending_cancel_failed_details">ຍົກເລີກຂໍ້ຄວາມທີ່ລໍຖ້າບໍ່ໄດ້: %1$s</string>
+    <string name="session_pending_queue_failed_details">ຈັດຂໍ້ຄວາມທີ່ລໍຖ້າເຂົ້າຄິວບໍ່ໄດ້: %1$s</string>
+    <string name="session_stopped_before_sent">ຖືກຂັດຂວາງກ່ອນສົ່ງ</string>
+    <string name="session_stop_failed">ຢຸດເຊດຊັນບໍ່ໄດ້</string>
+    <string name="session_undo_message_failed">ຍົກເລີກຂໍ້ຄວາມບໍ່ໄດ້: %1$s</string>
+    <string name="session_revert_failed">ກັບຄືນບໍ່ໄດ້</string>
+    <string name="session_revert_failed_details">ກັບຄືນບໍ່ໄດ້: %1$s</string>
+
+    <!-- Session sheet errors -->
+    <string name="session_sheet_rename_failed_title">ປ່ຽນຊື່ເຊດຊັນບໍ່ໄດ້</string>
+    <string name="session_sheet_compact_failed_title">ບີບອັດເຊດຊັນບໍ່ໄດ້</string>
+    <string name="session_sheet_fork_failed_title">ແຍກເຊດຊັນບໍ່ໄດ້</string>
+    <string name="session_sheet_save_export_failed">ບັນທຶກໄຟລ໌ສົ່ງອອກບໍ່ໄດ້</string>
+    <string name="session_sheet_export_failed_title">ສົ່ງອອກເຊດຊັນບໍ່ໄດ້</string>
+
+    <!-- Attachments -->
+    <string name="session_attachment_files_unsupported">ເຊີບເວີບໍ່ຮອງຮັບໄຟລ໌</string>
+    <string name="session_attachment_upload_failed">ອັບໂຫຼດບໍ່ໄດ້</string>
+    <string name="session_attachment_file_fallback_name">ໄຟລ໌</string>
+    <string name="session_attachment_image_too_large">ເລືອກຮູບພາບທີ່ນ້ອຍກວ່າ 20 MB.</string>
+    <string name="session_attachment_image_load_failed">ໂຫຼດຮູບພາບນີ້ບໍ່ໄດ້. ລອງເລືອກຮູບຖ່າຍອື່ນ.</string>
+    <string name="session_attachment_file_add_failed">ເພີ່ມໄຟລ໌ນີ້ບໍ່ໄດ້. ລອງເລືອກໄຟລ໌ອື່ນ.</string>
+    <plurals name="session_attachment_files_add_failed">
+        <item quantity="other">ເພີ່ມໄຟລ໌ %1$d ໄຟລ໌ບໍ່ໄດ້.</item>
+    </plurals>
+    <string name="session_large_upload_title">ອັບໂຫຼດ %1$s ບໍ?</string>
+    <string name="session_large_upload_message_one">“%1$s” ເປັນໄຟລ໌ຂະໜາດໃຫຍ່. ຂໍ້ຄວາມຈະຖືກສົ່ງເມື່ອອັບໂຫຼດໄປຫາເຊີບເວີຂອງເຈົ້າສຳເລັດ.</string>
+    <plurals name="session_large_upload_message_many">
+        <item quantity="other">ມີໄຟລ໌ຂະໜາດໃຫຍ່ %1$d ໄຟລ໌. ຂໍ້ຄວາມຈະຖືກສົ່ງເມື່ອອັບໂຫຼດໄປຫາເຊີບເວີຂອງເຈົ້າສຳເລັດ.</item>
+    </plurals>
+
+    <!-- Header and screens -->
+    <string name="session_new_session_title">ເຊດຊັນໃໝ່</string>
+    <string name="session_pasted_text_screen_title">ຂໍ້ຄວາມທີ່ວາງ</string>
+    <string name="session_pasted_text_viewer_screen_title">ຕົວເບິ່ງຂໍ້ຄວາມທີ່ວາງ</string>
+    <string name="session_context_summary">%1$d%% ຂອງ %2$s</string>
+    <string name="session_context_accessibility_value">ໃຊ້ແລ້ວ %1$d%% ຈາກ %2$s ໂທເຄັນ</string>
+
+    <!-- Starter prompts (shown, then sent as the person’s message) -->
+    <string name="session_starter_project_purpose">ໂຄງການນີ້ເຮັດຫຍັງ?</string>
+    <string name="session_starter_code_tour">ຊ່ວຍອະທິບາຍພາບລວມຂອງໂຄດໃຫ້ຟັງແບບສັ້ນໆ</string>
+    <string name="session_starter_recent_changes">ມີຫຍັງປ່ຽນແປງຢູ່ນີ້ແດ່ໃນຊ່ວງຜ່ານມາ?</string>
+
+    <!-- Shell output -->
+    <string name="session_shell_refresh_failed">ອັບເດດຜົນລັບບໍ່ໄດ້</string>
+    <string name="session_shell_load_earlier_failed">ໂຫຼດຜົນລັບກ່ອນໜ້າບໍ່ໄດ້</string>
+    <string name="session_shell_stop_failed">ຢຸດແກະບໍ່ໄດ້</string>
+    <string name="session_quote_remove_description">ເອົາການອ້າງອີງອອກ</string>
+    <string name="session_quote_comment_placeholder">ເພີ່ມຄຳເຫັນ (ທາງເລືອກ)…</string>
+    <string name="session_media_title">ສື່ຂອງເຊດຊັນ</string>
+    <string name="session_media_filter_media">ສື່</string>
+    <string name="session_media_filter_files">ໄຟລ໌</string>
+    <string name="session_media_filter_links">ລິ້ງ</string>
+    <string name="session_media_layout_description">ການຈັດວາງສື່</string>
+    <string name="session_media_layout_tiles">ປຸ່ມລັດ</string>
+    <string name="session_media_layout_list">ລາຍການ</string>
+    <string name="session_media_origin_user">ເຈົ້າສົ່ງ</string>
+    <string name="session_media_origin_agent">ຕົວແທນແບ່ງປັນ</string>
+    <string name="session_media_open_click_label">ເປີດ</string>
+    <string name="session_media_open_link_click_label">ເປີດລິ້ງ</string>
+    <string name="session_media_empty_media_title">ບໍ່ມີສື່</string>
+    <string name="session_media_empty_media_message">ຮູບພາບ, ວິດີໂອ ແລະສຽງທີ່ແບ່ງປັນໃນເຊດຊັນນີ້ຈະສະແດງຢູ່ບ່ອນນີ້.</string>
+    <string name="session_media_empty_files_title">ບໍ່ມີໄຟລ໌</string>
+    <string name="session_media_empty_files_message">ເອກະສານ ແລະຂໍ້ຄວາມທີ່ວາງຈາກເຊດຊັນນີ້ຈະສະແດງຢູ່ບ່ອນນີ້.</string>
+    <string name="session_media_empty_links_title">ບໍ່ມີລິ້ງ</string>
+    <string name="session_media_empty_links_message">ລິ້ງເວັບທີ່ແບ່ງປັນໃນເຊດຊັນນີ້ຈະສະແດງຢູ່ບ່ອນນີ້.</string>
+    <string name="session_media_earlier_note">ຂໍ້ຄວາມກ່ອນໜ້ານີ້ຍັງບໍ່ໄດ້ໂຫຼດເທື່ອ.</string>
+    <string name="session_media_load_earlier">ໂຫຼດຂໍ້ຄວາມກ່ອນໜ້າ</string>
+    <string name="session_media_loading_earlier">ກຳລັງໂຫຼດ…</string>
+    <string name="session_media_earlier_failed">ໂຫຼດຂໍ້ຄວາມກ່ອນໜ້າບໍ່ໄດ້. ກວດການເຊື່ອມຕໍ່ຂອງເຈົ້າແລ້ວລອງໃໝ່.</string>
+    <string name="session_media_earlier_nothing_new">ຂໍ້ຄວາມທີ່ຫາກໍໂຫຼດບໍ່ມີຫຍັງໃໝ່. ຂໍ້ຄວາມກ່ອນໜ້າອາດມີເພີ່ມ.</string>
+</resources>

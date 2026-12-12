@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Agent picker -->
+    <string name="composer_agent_choose_description">エージェントを選択</string>
+    <string name="composer_agent_loading">エージェントを読み込み中…</string>
+    <string name="composer_agent_server_default">サーバーのデフォルト</string>
+    <string name="composer_agent_default_title">デフォルトのエージェント</string>
+    <string name="composer_agent_default_footer">新しいセッションはこのエージェントで始まります。選んだエージェントはセッションごとに記憶されます。</string>
+
+    <!-- Camera -->
+    <string name="composer_camera_viewfinder_description">ファインダー</string>
+    <string name="composer_camera_flash_description">フラッシュ</string>
+    <string name="composer_camera_focus_lock">AE/AFロック</string>
+    <string name="composer_camera_close_description">カメラを閉じる</string>
+    <string name="composer_camera_take_photo_description">写真を撮る</string>
+    <string name="composer_camera_switch_description">カメラを切り替え</string>
+
+    <!-- Plus button -->
+    <string name="composer_plus_cancel_dictation_description">音声入力をキャンセル</string>
+    <string name="composer_plus_adding_attachment_description">添付ファイルを追加中</string>
+    <string name="composer_plus_add_attachment_description">添付ファイルを追加</string>
+
+    <!-- Autocomplete -->
+    <string name="composer_autocomplete_suggestions_description">入力候補</string>
+
+    <!-- Composer -->
+    <string name="composer_message_placeholder">メッセージ</string>
+
+    <!-- Dictation notification -->
+    <string name="composer_dictation_channel_name">録音</string>
+    <string name="composer_dictation_notification_text">録音中</string>
+
+    <!-- File attachment chip -->
+    <string name="composer_file_retry_description">%1$sのアップロードを再試行</string>
+    <string name="composer_file_attachment_description">添付ファイル %1$s</string>
+    <string name="composer_file_uploading_progress">%1$sをアップロード中</string>
+
+    <!-- Pasted text -->
+    <string name="composer_pasted_text_open_action">テキストを開く</string>
+    <string name="composer_pasted_text_unwrap_description">行を折り返さない</string>
+    <string name="composer_pasted_text_wrap_description">行を折り返す</string>
+
+    <!-- Permission request -->
+    <string name="composer_request_scope_title">今後確認しない対象</string>
+    <string name="composer_request_always_allow">常に許可</string>
+
+    <!-- Queued messages -->
+    <string name="composer_queued_title">待機中のメッセージ</string>
+    <string name="composer_queued_empty">待機中のメッセージはありません</string>
+    <string name="composer_queued_image">画像</string>
+    <plurals name="composer_queued_images">
+        <item quantity="other">画像%1$d枚</item>
+    </plurals>
+    <string name="composer_queued_position">待機中のメッセージ %2$d件中%1$d件目</string>
+    <string name="composer_queued_send_now">今すぐ送信</string>
+    <string name="composer_queued_cancel_message">メッセージをキャンセル</string>
+    <string name="composer_queued_show_less">一部のみ表示</string>
+    <string name="composer_queued_show_more">さらに表示</string>
+    <string name="composer_queued_media_unavailable">%1$s · メディアを利用できません</string>
+
+    <!-- Request dock -->
+    <string name="composer_request_needs_input_description">入力が必要です、%1$s</string>
+    <string name="composer_request_page_progress">%1$d / %2$d</string>
+    <string name="composer_request_page_progress_description">質問 %2$d問中%1$d問目</string>
+    <string name="composer_request_dismiss_action">代わりに回答内容をエージェントに伝える</string>
+    <string name="composer_request_pending_description">保留中のリクエスト</string>
+    <string name="composer_request_question">質問</string>
+    <string name="composer_request_collapse_action">折りたたむ</string>
+    <plurals name="composer_request_questions_left">
+        <item quantity="other">残り%1$d問</item>
+    </plurals>
+    <string name="composer_request_expand_action">質問を表示</string>
+    <string name="composer_request_choose_multiple">1つ以上選択</string>
+    <string name="composer_request_form">フォーム</string>
+    <string name="composer_request_review">レビュー</string>
+    <string name="composer_request_summary_expanded">展開済み</string>
+    <string name="composer_request_summary_collapsed">折りたたみ済み</string>
+    <string name="composer_request_summary_hide_action">詳細を非表示</string>
+    <string name="composer_request_summary_show_command_action">コマンド全体を表示</string>
+    <string name="composer_request_summary_show_details_action">詳細をすべて表示</string>
+    <string name="composer_request_show_scope_action">今後確認しない対象を表示</string>
+    <string name="composer_request_allow_once">今回のみ許可</string>
+    <string name="composer_request_sending_description">送信中</string>
+
+    <!-- Request review sheet -->
+    <string name="composer_review_requested_by">リクエスト元: %1$s</string>
+    <string name="composer_review_open_step">ステップを開く</string>
+    <string name="composer_review_completed">完了</string>
+    <string name="composer_review_add_own_placeholder">自分で追加</string>
+    <string name="composer_review_own_words_placeholder">自分の言葉で回答</string>
+    <string name="composer_review_answer_placeholder">回答</string>
+    <string name="composer_review_answer_description">回答</string>
+
+    <!-- Shared location -->
+    <string name="composer_location_shared_title">共有した場所</string>
+    <string name="composer_location_card_with_address_description">場所: %1$s、%2$s</string>
+    <string name="composer_location_card_description">場所: %1$s</string>
+    <string name="composer_location_open_in_maps_action">マップで開く</string>
+    <string name="composer_location_remove_description">場所を削除</string>
+    <string name="composer_location_cancel_description">場所の取得をキャンセル</string>
+    <string name="composer_location_finding">現在地を取得中…</string>
+    <string name="composer_location_current_coordinates">現在地の座標</string>
+
+    <!-- Model picker -->
+    <string name="composer_model_no_results_title">「%1$s」の検索結果はありません</string>
+    <string name="composer_model_no_results_message">入力を確認するか、別の言葉で検索してください。</string>
+    <string name="composer_model_load_failed_title">モデルを読み込めませんでした</string>
+    <string name="composer_model_empty_title">モデルがありません</string>
+    <string name="composer_model_empty_message">パソコンのOpenCodeでプロバイダーに接続してから、もう一度試してください。</string>
+    <string name="composer_model_unfavorite">お気に入りを解除</string>
+    <string name="composer_model_favorite">お気に入りに登録</string>
+    <string name="composer_model_choose_description">モデルを選択</string>
+    <string name="composer_model_remove_favorite_action">お気に入りから削除</string>
+    <string name="composer_model_add_favorite_action">お気に入りに追加</string>
+    <string name="composer_model_level_description">思考レベル: %1$s</string>
+    <string name="composer_model_level_higher_action">思考レベルを上げる</string>
+    <string name="composer_model_level_lower_action">思考レベルを下げる</string>
+    <string name="composer_model_show_fewer">モデルを一部のみ表示</string>
+    <string name="composer_model_show_all">すべてのモデルを表示</string>
+    <plurals name="composer_model_hidden_count">
+        <item quantity="other">%1$d件を非表示</item>
+    </plurals>
+    <string name="composer_sheet_grabber_description">シートのドラッグハンドル</string>
+    <string name="composer_model_grabber_compact_action">選択画面をコンパクトにする</string>
+    <string name="composer_model_grabber_expand_action">選択画面を展開</string>
+    <string name="composer_model_search_placeholder">モデルを検索</string>
+    <string name="composer_model_clear_search_description">検索をクリア</string>
+    <string name="composer_model_hide_keyboard_description">キーボードを非表示</string>
+
+    <!-- Plus menu -->
+
+    <!-- Camera lenses and flash (AttachmentCameraLenses) -->
+    <string name="composer_camera_lens_ultra_wide_description">超広角</string>
+    <string name="composer_camera_lens_wide_description">広角</string>
+    <string name="composer_camera_lens_wide_zoom_description">広角 %1$s×</string>
+    <string name="composer_camera_lens_telephoto_description">望遠 %1$s×</string>
+    <string name="composer_camera_flash_off">オフ</string>
+    <string name="composer_camera_flash_auto">自動</string>
+    <string name="composer_camera_flash_on">オン</string>
+    <!-- Camera messages (AttachmentCameraView) -->
+    <string name="composer_camera_opening">カメラを開いています…</string>
+    <string name="composer_camera_access_restricted">カメラへのアクセスが制限されています。</string>
+    <string name="composer_camera_access_needed">写真を撮るには、設定でカメラへのアクセスを許可してください。</string>
+    <string name="composer_camera_open_failed">カメラを開けませんでした。</string>
+    <string name="composer_camera_none_available">このデバイスには利用可能なカメラがありません。</string>
+    <string name="composer_camera_unavailable">カメラを利用できません。</string>
+    <string name="composer_camera_temporarily_unavailable">カメラを一時的に利用できません。</string>
+    <string name="composer_camera_capture_failed">写真を撮れませんでした。もう一度試してください。</string>
+    <string name="composer_camera_switch_failed">カメラを切り替えられませんでした。</string>
+    <string name="composer_camera_interrupted">カメラが中断されました。利用可能になると再開します。</string>
+    <string name="composer_camera_stopped">カメラが停止しました。もう一度試してください。</string>
+    <!-- Attachment menu (AttachmentPicker) -->
+    <string name="composer_attachment_menu_camera">カメラ</string>
+    <string name="composer_attachment_menu_photos">写真</string>
+    <string name="composer_attachment_menu_files">ファイル</string>
+    <string name="composer_attachment_menu_location">場所</string>
+    <string name="composer_attachment_menu_paste">貼り付け</string>
+    <!-- Autocomplete items (AutocompleteModels) -->
+    <string name="composer_autocomplete_new_session">新しいセッション</string>
+    <string name="composer_autocomplete_skill">スキル</string>
+    <string name="composer_autocomplete_subagent">サブエージェント</string>
+    <string name="composer_autocomplete_command">コマンド</string>
+    <string name="composer_autocomplete_btw">本題とは別に質問する</string>
+    <string name="composer_autocomplete_connect">プロバイダーを接続</string>
+    <string name="composer_autocomplete_no_matches">「%1$s」に一致するものはありません</string>
+    <string name="composer_autocomplete_skill_description">スキル、%1$s</string>
+    <string name="composer_autocomplete_subagent_description">サブエージェント、%1$s</string>
+    <string name="composer_autocomplete_file_description">ファイル、%1$s、%2$s</string>
+    <string name="composer_autocomplete_session_description">セッション、%1$s、%2$s</string>
+    <string name="composer_autocomplete_command_description">コマンド、%1$s</string>
+    <string name="composer_autocomplete_command_with_label_description">コマンド、%1$s、%2$s</string>
+    <!-- Send and upload failures -->
+    <string name="composer_send_failed_with_reason">メッセージを送信できませんでした: %1$s</string>
+    <string name="composer_send_failed">メッセージを送信できませんでした</string>
+    <string name="composer_upload_failed">アップロードできませんでした</string>
+
+    <!-- Photo viewer -->
+    <string name="composer_photo_viewer_image_label">添付画像、%2$d枚中%1$d枚目</string>
+    <string name="composer_photo_viewer_image_format">画像</string>
+    <!-- Dictation errors -->
+    <string name="composer_dictation_microphone_denied">OpenCodeのマイクへのアクセスがオフです。設定で有効にしてください。</string>
+    <string name="composer_dictation_locale_unsupported">お使いの言語では、まだ音声入力を利用できません。</string>
+    <string name="composer_dictation_audio_unavailable">音声入力の音声セッションを開始できませんでした。</string>
+    <string name="composer_dictation_recognizer_failed">音声を文字に変換できませんでした（エラー %1$d）</string>
+
+    <!-- File attachments -->
+    <string name="composer_file_uploading_description">アップロード中、%1$s</string>
+    <!-- Diff preview -->
+    <!-- Request dock -->
+    <string name="composer_request_dismiss_failed">リクエストを閉じられませんでした</string>
+    <string name="composer_request_answer_failed">回答を送信できませんでした</string>
+    <string name="composer_request_reply_failed">返信を送信できませんでした</string>
+    <string name="composer_request_deny">拒否</string>
+    <string name="composer_request_decline_placeholder">代わりにしてほしいことを入力</string>
+    <string name="composer_request_reason_description">理由</string>
+    <string name="composer_request_failed">リクエストに失敗しました</string>
+    <!-- Location -->
+    <string name="composer_location_denied">OpenCodeの位置情報へのアクセスがオフです。設定で有効にしてください。</string>
+    <string name="composer_location_unavailable">現在地を取得できませんでした。</string>
+    <string name="composer_request_yes">はい</string>
+    <string name="composer_request_no">いいえ</string>
+    <!-- Model picker -->
+    <string name="composer_model_level_default">デフォルト</string>
+    <string name="composer_model_section_favorites">お気に入り</string>
+    <string name="composer_model_section_recent">最近使用</string>
+    <string name="composer_model_section_all_models">すべてのモデル</string>
+    <string name="composer_model_placeholder">モデル</string>
+    <string name="composer_model_list_full_description">全画面</string>
+    <string name="composer_model_list_half_description">半画面</string>
+    <string name="composer_model_favorite_description">お気に入りに登録</string>
+</resources>

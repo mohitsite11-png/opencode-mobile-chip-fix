@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Agent activity glyph -->
+    <string name="session_activity_running_description">Ishlamoqda</string>
+    <!-- Background work panel -->
+    <string name="session_background_work_show_label">Ishlayotgan subagentlar, skriptlar va shelllarni ko‘rsatish</string>
+    <string name="session_background_work_collapsed_description">Yig\'ilgan</string>
+    <string name="session_background_work_expanded_description">Kengaytirilgan</string>
+    <string name="session_background_work_open_subagent_label">Subagent sessiyasini ochish</string>
+    <string name="session_background_work_show_shell_label">Shell natijasini ko‘rsatish</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Maqsadni ko‘rsatish</string>
+    <string name="session_goal_following">Maqsad bajarilmoqda</string>
+    <string name="session_goal_paused">Maqsad pauzada</string>
+    <string name="session_goal_reached">Maqsadga erishildi</string>
+    <string name="session_goal_pause">Pauza</string>
+    <string name="session_goal_resume">Davom ettirish</string>
+    <string name="session_goal_clear">Tozalash</string>
+    <string name="session_goal_command_failed">Maqsadni yangilab bo‘lmadi</string>
+    <string name="session_btw_show_label">Qo‘shimcha savollarni ko‘rsatish</string>
+    <string name="session_btw_summary">Qo‘shimcha savollar</string>
+    <string name="session_btw_summary_answering">Qo‘shimcha savolga javob berilmoqda</string>
+    <string name="session_btw_summary_unread">Qo‘shimcha savolga yangi javob</string>
+    <string name="session_btw_summary_failed">Qo‘shimcha savolga javob berib bo‘lmadi</string>
+    <string name="session_btw_show_answer">Javobni ko‘rsatish</string>
+    <string name="session_btw_answering">Javob berilmoqda</string>
+    <string name="session_btw_failed">Bu savolga javob berib bo‘lmadi</string>
+    <string name="session_btw_empty">Model matnsiz javob berdi.</string>
+    <string name="session_btw_copy">Javobni nusxalash</string>
+    <string name="session_btw_forget">Bu savolni unutish</string>
+    <!-- The session's images and videos, paged in the full-screen viewer -->
+    <string name="session_visual_attached_image">Biriktirilgan rasm</string>
+    <string name="session_visual_tool_image">Vosita rasmi</string>
+    <string name="session_visual_image">Rasm</string>
+    <!-- One image of several: the image's label, then its place, as “Attached image 2 of 3” -->
+    <string name="session_visual_image_page_label">%1$s, %3$d tadan %2$d-si</string>
+    <!-- A diagram's label, read by TalkBack. %1$s is its kind, as “Diagram, Flowchart” -->
+    <string name="session_visual_diagram_label">Diagramma, %1$s</string>
+    <!-- Jump to latest -->
+    <string name="session_scroll_to_latest_description">Eng oxirgisiga oʻtish</string>
+    <!-- Dictation bar -->
+    <string name="session_dictation_finishing_description">Ovozli kiritish yakunlanmoqda</string>
+    <string name="session_dictation_stop_recording_description">Yozib olishni to‘xtatish</string>
+    <string name="session_dictation_stop_recording_hint">Aytilganlarni xabaringizga kiritish</string>
+    <string name="session_sending_message_description">Xabar yuborilmoqda</string>
+    <string name="session_delivery_steer_label">Keyingi qadamda yo‘naltirish</string>
+    <string name="session_delivery_queue_label">Shu javobdan keyin navbatga qo‘yish</string>
+    <string name="session_delivery_steer">Yo‘naltirish</string>
+    <string name="session_delivery_queue">Navbatga qo‘yish</string>
+    <!-- Draft project picker -->
+    <string name="session_draft_project_choose_label">Sessiya qayerda boshlanishini tanlang</string>
+    <string name="session_project_choose_folder">Jildni tanlang…</string>
+    <string name="session_project_all_projects">Barcha loyihalar</string>
+    <string name="session_project_selected_description">Tanlangan</string>
+    <string name="session_project_picker_title">Loyiha</string>
+    <!-- Folder browser -->
+    <string name="session_folder_select_description">Jildni tanlang</string>
+    <string name="session_folder_path_description">Yo‘l</string>
+    <string name="session_folder_title">Jild</string>
+    <string name="session_folder_select">Tanlash</string>
+    <string name="session_folder_open_failed_title">Jildni ochib bo‘lmadi</string>
+    <string name="session_folder_empty_title">Jildlar yo‘q</string>
+    <string name="session_folder_search_empty_title">“%1$s” uchun hech qanday natija topilmadi</string>
+    <string name="session_folder_search_empty_message">Yozilishini tekshiring yoki boshqa so‘z bilan qidiring.</string>
+    <!-- Server connection pill -->
+    <string name="session_server_edit">Serverni tahrirlash…</string>
+    <!-- Starter prompts -->
+    <string name="session_starter_prompts_title">So‘rab ko‘ring</string>
+    <string name="session_starter_prompt_pick_label">Xabarga kiritish</string>
+    <!-- Session sheet -->
+    <string name="session_sheet_rename_failed">Nomini o‘zgartirib bo‘lmadi</string>
+    <string name="session_sheet_status_description">Holat</string>
+    <string name="session_rename_title">Sessiya nomini o\'zgartirish</string>
+    <string name="session_untitled_title">Sessiya</string>
+    <string name="session_pin">Mahkamlash</string>
+    <string name="session_pinned">Mahkamlangan</string>
+    <string name="session_unread">O‘qilmagan</string>
+    <string name="session_mute">Bildirishnomalarni o‘chirish</string>
+    <string name="session_muted">Bildirishnomalar o‘chirilgan</string>
+    <string name="session_compact">Ixcham</string>
+    <string name="session_fork">Tarmoqlash</string>
+    <string name="session_toggle_on_description">Yoqilgan</string>
+    <string name="session_toggle_off_description">O‘chirilgan</string>
+    <string name="session_export">Eksport</string>
+    <string name="session_export_markdown">Markdown</string>
+    <string name="session_export_json">JSON</string>
+    <string name="session_sheet_model">Model</string>
+    <string name="session_sheet_context">Kontekst</string>
+    <string name="session_sheet_unknown_description">Noma\'lum</string>
+    <string name="session_sheet_context_tokens">%1$s token</string>
+    <string name="session_sheet_cost">Xarajat</string>
+    <string name="session_sheet_media">Media</string>
+    <string name="session_sheet_media_value">Fayllar va havolalar</string>
+    <string name="session_delete_session">Seansni o\'chirish</string>
+    <string name="session_rename_placeholder">Sarlavha</string>
+    <string name="session_auto_rename">Avtomatik nomlash</string>
+    <string name="session_delete_confirm_title">“%1$s” o‘chirilsinmi?</string>
+    <string name="session_delete_confirm_message">Bu sessiyani barcha mijozlar uchun serverdan olib tashlaydi.</string>
+    <!-- Transcript -->
+    <string name="session_move_to_background">Fonga o‘tkazish</string>
+    <string name="session_move_to_background_hint">Agent keyingi xabaringizni o‘qishi uchun joriy ishni fonda davom ettiring</string>
+    <!-- Attachments -->
+    <string name="session_attachment_add_image_failed_title">Rasmni qo‘shib bo‘lmadi</string>
+    <string name="session_attachment_upload">Yuklash</string>
+    <string name="session_attachment_remove_image_description">%1$d-rasm biriktirmasini olib tashlash</string>
+    <string name="session_attachment_remove_description">%1$s ni olib tashlash</string>
+    <string name="session_attachment_file_description">Fayl biriktirmasi: %1$s</string>
+    <string name="session_attachment_cancel_upload_description">%1$s yuklanishini bekor qilish</string>
+    <string name="session_attachment_open_photo_label">Suratni to‘liq ekranda ochish</string>
+    <string name="session_attachment_image_description">%1$d-rasm biriktirmasi</string>
+    <string name="session_attachment_video_description">%1$d-video biriktirmasi</string>
+    <!-- Composer controls -->
+    <string name="session_answer_own_description">O‘z javobingiz</string>
+    <string name="session_answer_own_type_label">O‘z javobingizni yozing yoki ayting</string>
+    <string name="session_answer_own_clear_label">O‘z javobingizni chetga surish</string>
+    <string name="session_answer_own_choose_label">O‘z so‘zlaringiz bilan javob berish</string>
+    <string name="session_answer_decline_with_words_label">Agentga buning o‘rniga nima qilishni ayting</string>
+    <string name="session_answer_required_description">Javobni tanlang yoki o‘zingiz yozing</string>
+    <string name="session_dictate_message_description">Xabarni aytib yozdirish</string>
+    <string name="session_dictate_message_hint">Xabarni aytib yozdiring yoki yozib olib yuborish uchun bosib turing</string>
+    <string name="session_send_waiting_for_uploads_description">Yuklash tugagach yuboriladi</string>
+    <string name="session_steer_message_description">Xabarni yo‘naltirish</string>
+    <string name="session_stopping_description">To‘xtatilmoqda</string>
+    <string name="session_start_voice_call">Ovozli qo‘ng‘iroqni boshlash</string>
+    <string name="session_dictation_stop_description">Aytib yozdirishni to‘xtatish</string>
+    <!-- Composer -->
+    <string name="session_requests_load_failed_title">So‘rovlarni yuklab bo‘lmadi</string>
+    <plurals name="session_queued_count">
+        <item quantity="one">%1$d ta navbatda</item>
+        <item quantity="other">%1$d ta navbatda</item>
+    </plurals>
+    <string name="session_queued_show_label">Bu javob tugashini kutayotgan xabarlarni ko‘rsatish</string>
+    <plurals name="session_queued_messages_description">
+        <item quantity="one">Navbatda %1$d ta xabar</item>
+        <item quantity="other">Navbatda %1$d ta xabar</item>
+    </plurals>
+    <string name="session_dictation_preparing">Aytib yozdirish tayyorlanmoqda…</string>
+    <string name="session_message_placeholder">Xabar</string>
+    <!-- Session header -->
+    <string name="session_back_to_main_description">Asosiy sessiyaga qaytish</string>
+    <string name="session_header_open_from_catch_up_label">Sessiyani ochish va yangiliklarni ko‘rishdan chiqish</string>
+    <string name="session_header_show_details_label">Sessiya tafsilotlarini ko‘rsatish</string>
+    <string name="session_header_idle_description">Kutmoqda</string>
+    <string name="session_header_syncing_description">Sinxronlanmoqda</string>
+    <string name="session_header_last_known_description">Oxirgi ma’lum holat</string>
+    <string name="session_menu_more_description">Yana</string>
+    <string name="session_unpin">Mahkamlashni bekor qilish</string>
+    <string name="session_copy_session_id">Sessiya ID-sini nusxalash</string>
+    <string name="session_mark_as_read">O‘qilgan deb belgilash</string>
+    <string name="session_mark_as_unread">O‘qilmagan deb belgilash</string>
+    <string name="session_unmute">Bildirishnomalarni yoqish</string>
+    <string name="session_menu_export_expanded_description">Kengaytirilgan</string>
+    <string name="session_menu_export_collapsed_description">Yig\'ilgan</string>
+    <string name="session_info">Sessiya haqida</string>
+    <!-- Session screen -->
+    <string name="session_load_failed_title">Sessiyani yuklab bo‘lmadi</string>
+    <string name="session_location_share_failed_title">Joylashuvni ulashib bo‘lmadi</string>
+    <!-- Shell output -->
+    <string name="session_shell_stop_confirm_title">Bu Shell to‘xtatilsinmi?</string>
+    <string name="session_shell_stop_confirm_message">Buyruq hozir to‘xtaydi. Bu yerdagi natija uni yopmaguningizcha qoladi.</string>
+    <string name="session_shell_stop">Shellni to‘xtatish</string>
+    <string name="session_shell_copy_output">Natijani nusxalash</string>
+    <string name="session_shell_share_output">Natijani ulashish</string>
+    <string name="session_shell_earlier_output_hidden">Oldingi natija yashirilgan</string>
+    <string name="session_shell_showing_last_output">Oxirgi 4 MB ko‘rsatilmoqda</string>
+    <string name="session_shell_load_earlier">Oldingilarini yuklash</string>
+    <string name="session_shell_output_unavailable_title">Natija mavjud emas</string>
+    <string name="session_shell_output_unavailable_message">Bu shellning natijasi endi serverda yo‘q.</string>
+    <string name="session_shell_no_output_yet_title">Hali natija yo‘q</string>
+    <string name="session_shell_no_output_title">Natija yo‘q</string>
+    <string name="session_shell_no_output_yet_message">Buyruq natijasi shu yerda ko‘rinadi.</string>
+    <string name="session_shell_status_stopping">To‘xtatilmoqda…</string>
+    <string name="session_shell_status_unavailable">Mavjud emas</string>
+    <string name="session_shell_status_interrupted">Uzildi</string>
+    <string name="session_shell_status_timed_out">Vaqti tugadi</string>
+    <string name="session_shell_status_exited_with_code">%1$d kodi bilan yakunlandi</string>
+    <string name="session_shell_status_exited">Yakunlandi</string>
+    <plurals name="session_shell_elapsed_hours">
+        <item quantity="one">%1$d soat</item>
+        <item quantity="other">%1$d soat</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_minutes">
+        <item quantity="one">%1$d daqiqa</item>
+        <item quantity="other">%1$d daqiqa</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_seconds">
+        <item quantity="one">%1$d soniya</item>
+        <item quantity="other">%1$d soniya</item>
+    </plurals>
+
+    <!-- Agent activity (glyph labels and titles) -->
+    <string name="session_activity_idle">Kutmoqda</string>
+    <string name="session_activity_starting_up">Ishga tushmoqda</string>
+    <string name="session_activity_thinking">Fikrlash</string>
+    <string name="session_activity_long_work">Uzoq davom etuvchi ish</string>
+    <string name="session_activity_tool_burst">Vositalar faol ishlamoqda</string>
+    <string name="session_activity_streaming_output">Natija uzatilmoqda</string>
+    <string name="session_activity_waiting_for_input">Javob kutilmoqda</string>
+    <string name="session_activity_handing_off">Ish topshirilmoqda</string>
+    <string name="session_activity_done">Tayyor</string>
+    <string name="session_activity_failed">Muvaffaqiyatsiz</string>
+    <string name="session_working_stopping">To‘xtatilmoqda…</string>
+    <string name="session_status_working">Bajarilmoqda</string>
+    <string name="session_status_needs_input">Javobingiz kerak</string>
+    <string name="session_status_done">Tayyor</string>
+
+    <!-- Lists: joins two or three phrases -->
+    <string name="session_list_two">%1$s, %2$s</string>
+    <string name="session_list_three">%1$s, %2$s, %3$s</string>
+
+    <!-- Background work panel -->
+    <plurals name="session_background_work_subagent_count">
+        <item quantity="one">%1$d subagent</item>
+        <item quantity="other">%1$d subagent</item>
+    </plurals>
+    <plurals name="session_background_work_shell_count">
+        <item quantity="one">%1$d ta shell</item>
+        <item quantity="other">%1$d ta shell</item>
+    </plurals>
+    <plurals name="session_background_work_script_count">
+        <item quantity="one">%1$d ta skript</item>
+        <item quantity="other">%1$d ta skript</item>
+    </plurals>
+    <string name="session_background_work_summary">%1$s · %2$s</string>
+    <string name="session_background_work_elapsed_seconds">%1$d son</string>
+    <string name="session_background_work_elapsed_minutes">%1$d daq %2$s son</string>
+    <string name="session_background_work_elapsed_hours">%1$d soat %2$s daq</string>
+    <string name="session_background_work_stop_script_label">Skriptni to‘xtatish</string>
+    <string name="session_background_work_stop_subagent_label">Subagentni to‘xtatish</string>
+    <string name="session_background_work_stop_shell_label">Shellni to‘xtatish</string>
+    <string name="session_background_work_stop_script_failed">Skriptni to‘xtatib bo‘lmadi</string>
+    <string name="session_background_work_stop_subagent_failed">Subagentni to‘xtatib bo‘lmadi</string>
+
+    <!-- Composer buttons -->
+    <string name="session_send_message_description">Xabar yuborish</string>
+    <string name="session_stop_description">To\'xtang</string>
+    <string name="session_start_voice_call_description">Ovozli qo‘ng‘iroqni boshlash</string>
+    <string name="session_model_level_default">Standart</string>
+
+    <!-- Server connection pill -->
+    <string name="session_server_reconnecting">%1$s bilan qayta ulanmoqda…</string>
+    <string name="session_server_connect_failed">%1$s bilan ulanib bo‘lmadi</string>
+    <string name="session_server_sign_in_failed">%1$s tizimiga kirib bo‘lmadi</string>
+    <string name="session_server_pair_again">Qayta juftlash</string>
+    <string name="session_server_try_again_click_label">qayta urinish</string>
+    <string name="session_server_pair_again_click_label">qayta juftlash</string>
+
+    <!-- Export -->
+    <string name="session_export_folder_failed">Eksport jildini yaratib bo‘lmadi</string>
+    <string name="session_export_save_failed">Eksportni saqlab bo‘lmadi</string>
+
+    <!-- Session errors -->
+    <string name="session_agent_fallback_name">Agent</string>
+    <string name="session_something_went_wrong">Nimadir xato ketdi</string>
+    <string name="session_something_went_wrong_sentence">Nimadir xato ketdi.</string>
+    <string name="session_load_earlier_failed">Oldingi xabarlarni yuklab bo‘lmadi</string>
+    <string name="session_move_to_background_failed">Fonga o‘tkazib bo‘lmadi: %1$s</string>
+    <string name="session_move_failed_reason">Sessiyani ko‘chirib bo‘lmadi</string>
+    <string name="session_delivery_waiting_to_send">Yuborish kutilmoqda</string>
+    <string name="session_create_failed">Sessiyani yaratib bo‘lmadi.</string>
+    <string name="session_switch_agent_failed">Agentni almashtirib bo‘lmadi: %1$s</string>
+    <string name="session_switch_model_failed">Modelni almashtirib bo‘lmadi: %1$s</string>
+    <string name="session_pending_send_now_failed_details">Kutilayotgan xabarni hozir yuborib bo‘lmadi: %1$s</string>
+    <string name="session_pending_cancel_failed_details">Kutilayotgan xabarni bekor qilib bo‘lmadi: %1$s</string>
+    <string name="session_pending_queue_failed_details">Kutilayotgan xabarni navbatga qo‘yib bo‘lmadi: %1$s</string>
+    <string name="session_stopped_before_sent">Yuborilishidan oldin uzildi</string>
+    <string name="session_stop_failed">Sessiyani to‘xtatib bo‘lmadi</string>
+    <string name="session_undo_message_failed">Xabarni bekor qilib bo‘lmadi: %1$s</string>
+    <string name="session_revert_failed">Ortga qaytarib bo‘lmadi</string>
+    <string name="session_revert_failed_details">Ortga qaytarib bo‘lmadi: %1$s</string>
+
+    <!-- Session sheet errors -->
+    <string name="session_sheet_rename_failed_title">Sessiya nomini o‘zgartirib bo‘lmadi</string>
+    <string name="session_sheet_compact_failed_title">Seansni siqish amalga oshmadi</string>
+    <string name="session_sheet_fork_failed_title">Sessiyani tarmoqlab bo‘lmadi</string>
+    <string name="session_sheet_save_export_failed">Eksportni saqlab bo‘lmadi</string>
+    <string name="session_sheet_export_failed_title">Sessiyani eksport qilib bo‘lmadi</string>
+
+    <!-- Attachments -->
+    <string name="session_attachment_files_unsupported">Server fayllarni qo‘llab-quvvatlamaydi</string>
+    <string name="session_attachment_upload_failed">Yuklab bo‘lmadi</string>
+    <string name="session_attachment_file_fallback_name">Fayl</string>
+    <string name="session_attachment_image_too_large">20 MB dan kichik rasm tanlang.</string>
+    <string name="session_attachment_image_load_failed">Bu rasmni yuklab bo‘lmadi. Boshqa suratni sinab ko‘ring.</string>
+    <string name="session_attachment_file_add_failed">Bu faylni qo‘shib bo‘lmadi. Boshqa faylni sinab ko‘ring.</string>
+    <plurals name="session_attachment_files_add_failed">
+        <item quantity="one">%1$d ta faylni qo‘shib bo‘lmadi.</item>
+        <item quantity="other">%1$d ta faylni qo‘shib bo‘lmadi.</item>
+    </plurals>
+    <string name="session_large_upload_title">%1$s yuklansinmi?</string>
+    <string name="session_large_upload_message_one">“%1$s” — katta fayl. Serveringizga yuklash tugagach, xabar yuboriladi.</string>
+    <plurals name="session_large_upload_message_many">
+        <item quantity="one">%1$d ta fayl katta. Serveringizga yuklash tugagach, xabar yuboriladi.</item>
+        <item quantity="other">%1$d ta fayl katta. Serveringizga yuklash tugagach, xabar yuboriladi.</item>
+    </plurals>
+
+    <!-- Header and screens -->
+    <string name="session_new_session_title">Yangi sessiya</string>
+    <string name="session_pasted_text_screen_title">Joylangan matn</string>
+    <string name="session_pasted_text_viewer_screen_title">Joylangan matnni ko‘rish</string>
+    <string name="session_context_summary">%2$s dan %1$d%%</string>
+    <string name="session_context_accessibility_value">%2$s tokendan %1$d%% ishlatilgan</string>
+
+    <!-- Starter prompts (shown, then sent as the person’s message) -->
+    <string name="session_starter_project_purpose">Bu loyiha nima qiladi?</string>
+    <string name="session_starter_code_tour">Kodni qisqacha tushuntirib bering</string>
+    <string name="session_starter_recent_changes">Yaqinda bu yerda nima o‘zgardi?</string>
+
+    <!-- Shell output -->
+    <string name="session_shell_refresh_failed">Natijani yangilab bo‘lmadi</string>
+    <string name="session_shell_load_earlier_failed">Oldingi natijani yuklab bo‘lmadi</string>
+    <string name="session_shell_stop_failed">Shellni to‘xtatib bo‘lmadi</string>
+    <string name="session_quote_remove_description">Iqtibosni olib tashlash</string>
+    <string name="session_quote_comment_placeholder">Izoh qo\'shing (ixtiyoriy)…</string>
+    <string name="session_media_title">Sessiya mediasi</string>
+    <string name="session_media_filter_media">Media</string>
+    <string name="session_media_filter_files">Fayllar</string>
+    <string name="session_media_filter_links">Havolalar</string>
+    <string name="session_media_layout_description">Media joylashuvi</string>
+    <string name="session_media_layout_tiles">Plitkalar</string>
+    <string name="session_media_layout_list">Roʻyxat</string>
+    <string name="session_media_origin_user">Siz yuborgansiz</string>
+    <string name="session_media_origin_agent">Agent ulashgan</string>
+    <string name="session_media_open_click_label">Ochish</string>
+    <string name="session_media_open_link_click_label">Havolani ochish</string>
+    <string name="session_media_empty_media_title">Media yo‘q</string>
+    <string name="session_media_empty_media_message">Bu sessiyada ulashilgan rasmlar, videolar va audiolar shu yerda ko‘rinadi.</string>
+    <string name="session_media_empty_files_title">Fayllar yo‘q</string>
+    <string name="session_media_empty_files_message">Bu sessiyadagi hujjatlar va joylangan matnlar shu yerda ko‘rinadi.</string>
+    <string name="session_media_empty_links_title">Havolalar yo‘q</string>
+    <string name="session_media_empty_links_message">Bu sessiyada ulashilgan veb-havolalar shu yerda ko‘rinadi.</string>
+    <string name="session_media_earlier_note">Oldingi xabarlar hali yuklanmagan.</string>
+    <string name="session_media_load_earlier">Oldingi xabarlarni yuklash</string>
+    <string name="session_media_loading_earlier">Yuklanmoqda…</string>
+    <string name="session_media_earlier_failed">Oldingi xabarlarni yuklab bo‘lmadi. Ulanishni tekshirib, qayta urinib ko‘ring.</string>
+    <string name="session_media_earlier_nothing_new">Hozir yuklangan xabarlarda yangilik yo‘q. Oldingilarida bo‘lishi mumkin.</string>
+</resources>

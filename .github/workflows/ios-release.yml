@@ -1,0 +1,63 @@
+# Releases the iOS app (ios/) from dev: cuts an ios/vX.Y.Z tag and GitHub release, and the tag
+# starts the Xcode Cloud "Default" workflow (tag start condition ios/v), which builds, uploads to
+# App Store Connect and ships to TestFlight (ios/docs/releasing.md). Runs at noon and 6 p.m. Central
+# when ios/ changed since the last release, or when dispatched from dev. The version comes from
+# ios/scripts/version.sh, which counts only commits that touch ios/.
+name: iOS release
+
+on:
+  schedule:
+    # GitHub cron is UTC. These cover noon and 6 p.m. in both CST and CDT; the hour check drops the
+    # two that don't match.
+    - cron: "0 0,17,18,23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ios-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Check the branch and time
+        id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+          REF_NAME: ${{ github.ref_name }}
+        run: |
+          [ "$REF_NAME" = dev ] || { echo "::error::Releases run from dev, not $REF_NAME."; exit 1; }
+          hour=$(TZ=America/Chicago date +%H)
+          if [ "$EVENT" = schedule ] && [ "$hour" != 12 ] && [ "$hour" != 18 ]; then
+            echo "Not a release hour in Chicago ($hour); skipping."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        if: steps.gate.outputs.skip != 'true'
+        with:
+          ref: dev
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Cut the release
+        if: steps.gate.outputs.skip != 'true'
+        env:
+          EVENT: ${{ github.event_name }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha=$(git rev-parse HEAD)
+          # A scheduled run skips quietly; a dispatch says why it can't release.
+          refuse() { if [ "$EVENT" = schedule ]; then echo "$*; skipping." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi; echo "::error::$*"; exit 1; }
+          last=$(git tag --list 'ios/v*' --sort=-v:refname | head -1)
+          if [ -n "$last" ]; then
+            [ "$(git rev-list -n1 "$last")" != "$sha" ] || refuse "dev ($sha) is already released as $last"
+            [ -n "$(git diff --name-only "$last" "$sha" -- ios)" ] || refuse "Nothing under ios/ changed since $last"
+          fi
+          tag="ios/v$(ios/scripts/version.sh "$sha")"
+          ! git rev-parse -q --verify "refs/tags/$tag" > /dev/null || refuse "$tag already exists"
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$sha" --title "iOS ${tag#ios/}" \
+            --generate-notes --latest=false
+          echo "Released $tag at $sha; Xcode Cloud builds it." >> "$GITHUB_STEP_SUMMARY"

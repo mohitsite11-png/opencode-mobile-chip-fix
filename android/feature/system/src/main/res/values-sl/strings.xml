@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_new_session">Nova seja</string>
+    <string name="system_start_call">Začni klic</string>
+    <string name="system_open_session">Odpri sejo</string>
+
+    <!-- Shared across screens -->
+    <string name="system_selected_description">Izbrana</string>
+    <string name="system_last_viewed_session">Nazadnje prikazana seja</string>
+
+    <!-- Quick actions (launcher shortcuts) -->
+    <string name="system_quick_action_session_fallback">Seja</string>
+    <!-- Long label: the session's title, then its project. -->
+    <string name="system_quick_action_long_label">%1$s · %2$s</string>
+
+    <!-- Shortcuts and Ask OpenCode -->
+    <string name="system_session_type_name">Seja</string>
+    <string name="system_project_type_name">Projekt</string>
+    <string name="system_intent_open_session_description">Odpre sejo v OpenCode.</string>
+    <string name="system_intent_new_session_description">Začne novo sejo v OpenCode.</string>
+    <string name="system_intent_start_voice_call_title">Začni glasovni klic</string>
+    <string name="system_intent_start_voice_call_description">Začne glasovni klic z OpenCode v seji. Če seja ni izbrana, se klic začne v nazadnje prikazani seji.</string>
+    <string name="system_intent_background_call_title">Začni glasovni klic v ozadju</string>
+    <string name="system_intent_background_call_description">Začne glasovni klic z OpenCode, ne da bi odprl aplikacijo. Klic je prikazan v vrstici stanja in na zaklenjenem zaslonu.</string>
+    <string name="system_delivery_type_name">Način pošiljanja</string>
+    <string name="system_delivery_steer">Usmeri</string>
+    <string name="system_delivery_queue">Dodaj v čakalno vrsto</string>
+    <string name="system_ask_title">Vprašaj OpenCode</string>
+    <string name="system_ask_description">Pošlje sporočilo v sejo OpenCode, ne da bi odprl aplikacijo.</string>
+    <string name="system_ask_message_title">Sporočilo</string>
+    <string name="system_ask_message_placeholder">Kaj naj OpenCode naredi?</string>
+    <string name="system_ask_session_title">Seja</string>
+    <string name="system_ask_started_new_session">Nova seja začeta v %1$s</string>
+    <string name="system_ask_queued_for">Dodano v čakalno vrsto za »%1$s«</string>
+    <string name="system_ask_sent_to">Poslano v »%1$s«</string>
+    <string name="system_ask_your_session">vašo sejo</string>
+    <string name="system_ask_no_server">Najprej odprite OpenCode in se povežite s strežnikom.</string>
+    <string name="system_ask_no_project">Najprej odprite OpenCode in začnite sejo.</string>
+    <string name="system_ask_empty_message">Ni ničesar za pošiljanje.</string>
+    <!-- The server's error message follows. -->
+    <string name="system_ask_send_failed">Pošiljanje v OpenCode ni uspelo. %1$s</string>
+
+    <!-- Live Updates: voice call -->
+    <string name="system_call_muted">Utišano</string>
+    <string name="system_call_unmute">Vklopi mikrofon</string>
+    <string name="system_call_mute">Utišaj</string>
+    <string name="system_call_end">Končaj klic</string>
+    <string name="system_call_connecting">Povezovanje…</string>
+    <string name="system_call_reconnecting">Ponovno povezovanje…</string>
+    <string name="system_call_ended">Klic končan</string>
+    <string name="system_call_end_title">Končaj klic</string>
+    <string name="system_call_toggle_mute_title">Utišaj ali vklopi mikrofon</string>
+
+    <!-- Live Updates: hands-free recording -->
+    <string name="system_recording_active">Snemanje</string>
+    <string name="system_recording_stopped">Snemanje ustavljeno</string>
+    <string name="system_recording_stop">Ustavi snemanje</string>
+    <string name="system_recording_stop_title">Ustavi snemanje</string>
+    <string name="system_recording_new_session">Nova seja</string>
+
+    <!-- Live Updates: session run -->
+    <string name="system_session_working">Deluje</string>
+    <string name="system_session_last_seen_working">Zadnje znano stanje: deluje</string>
+    <!-- Where the run is (Working), then its current step (a tool name, Thinking or Replying). -->
+    <string name="system_session_status_with_step">%1$s · %2$s</string>
+    <string name="system_session_step_thinking">Razmišljanje</string>
+    <string name="system_session_step_replying">Odgovarjanje</string>
+    <string name="system_session_needs_input">Potreben je vaš vnos</string>
+    <string name="system_session_input">Vnos</string>
+    <string name="system_session_done">Končano</string>
+    <string name="system_session_failed">Ni uspelo</string>
+
+    <!-- Session notifications -->
+    <string name="system_notification_placeholder_body">Nova dejavnost</string>
+
+    <!-- Notification channels -->
+    <string name="system_channel_voice_calls">Glasovni klici</string>
+    <string name="system_channel_recording">Snemanje</string>
+    <string name="system_channel_session_runs">Izvajanja sej</string>
+    <string name="system_channel_session_updates">Posodobitve sej</string>
+    <string name="system_channel_shared_items">Deljeni elementi</string>
+    <string name="system_channel_push_attention">Potrebuje vas</string>
+    <string name="system_channel_push_finished">Končano</string>
+    <string name="system_channel_push_failed">Ni uspelo</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">Želi izvesti %1$d ukaz</item>
+        <item quantity="two">Želi izvesti %1$d ukaza</item>
+        <item quantity="few">Želi izvesti %1$d ukaze</item>
+        <item quantity="other">Želi izvesti %1$d ukazov</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">Želi urediti %1$d datoteko</item>
+        <item quantity="two">Želi urediti %1$d datoteki</item>
+        <item quantity="few">Želi urediti %1$d datoteke</item>
+        <item quantity="other">Želi urediti %1$d datotek</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">Želi prebrati %1$d datoteko</item>
+        <item quantity="two">Želi prebrati %1$d datoteki</item>
+        <item quantity="few">Želi prebrati %1$d datoteke</item>
+        <item quantity="other">Želi prebrati %1$d datotek</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">Želi pridobiti stran</string>
+    <string name="system_push_permission_websearch">Želi iskati po spletu</string>
+    <string name="system_push_permission_external_directory">Želi uporabiti mapo zunaj projekta</string>
+    <string name="system_push_permission_other">Želi uporabiti %1$s</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">Še %1$d</item>
+        <item quantity="two">Še %1$d</item>
+        <item quantity="few">Še %1$d</item>
+        <item quantity="other">Še %1$d</item>
+    </plurals>
+    <string name="system_push_question_position">Vprašanje %1$d od %2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$d možnost</item>
+        <item quantity="two">%1$d možnosti</item>
+        <item quantity="few">%1$d možnosti</item>
+        <item quantity="other">%1$d možnosti</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">Še %1$d možnost</item>
+        <item quantity="two">Še %1$d možnosti</item>
+        <item quantity="few">Še %1$d možnosti</item>
+        <item quantity="other">Še %1$d možnosti</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">%1$d opravilo v ozadju se še izvaja</item>
+        <item quantity="two">%1$d opravili v ozadju se še izvajata</item>
+        <item quantity="few">%1$d opravila v ozadju se še izvajajo</item>
+        <item quantity="other">%1$d opravil v ozadju se še izvaja</item>
+    </plurals>
+    <string name="system_push_finished">Končano</string>
+    <string name="system_push_failed">Ni uspelo</string>
+    <string name="system_push_failed_rate_limit">Presežena omejitev zahtev</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">Presežena omejitev zahtev. Poskusi znova čez %1$d sekundo.</item>
+        <item quantity="two">Presežena omejitev zahtev. Poskusi znova čez %1$d sekundi.</item>
+        <item quantity="few">Presežena omejitev zahtev. Poskusi znova čez %1$d sekunde.</item>
+        <item quantity="other">Presežena omejitev zahtev. Poskusi znova čez %1$d sekund.</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">Presežena omejitev zahtev. Poskusi znova čez %1$d minuto.</item>
+        <item quantity="two">Presežena omejitev zahtev. Poskusi znova čez %1$d minuti.</item>
+        <item quantity="few">Presežena omejitev zahtev. Poskusi znova čez %1$d minute.</item>
+        <item quantity="other">Presežena omejitev zahtev. Poskusi znova čez %1$d minut.</item>
+    </plurals>
+    <string name="system_push_failed_auth">Ponudnik ni sprejel prijave</string>
+    <string name="system_push_public_permission">Potrebuje dovoljenje</string>
+    <string name="system_push_public_question">Ima vprašanje</string>
+    <string name="system_push_action_allow">Dovoli</string>
+    <string name="system_push_action_always_allow">Dovoli vedno</string>
+    <string name="system_push_action_deny">Zavrni</string>
+    <string name="system_push_action_reply">Odgovori</string>
+    <string name="system_push_action_open">Odpri</string>
+    <string name="system_push_hint_answer">Vnesi svoj odgovor</string>
+    <string name="system_push_hint_reply">Odgovor za OpenCode</string>
+    <string name="system_push_send_failed">Pošiljanje ni uspelo. Tapni za odprtje seje.</string>
+
+    <!-- Share sheet: notifications -->
+    <string name="system_share_continue_notification_body">Tapni za nadaljevanje v OpenCode</string>
+
+    <!-- Share sheet -->
+    <string name="system_share_your_server">vaš strežnik</string>
+    <string name="system_share_new_session_in_project">Nova seja · %1$s</string>
+    <string name="system_share_save_failed_message">Poskusi znova. Če se težava ponavlja, sprosti nekaj prostora v napravi.</string>
+    <!-- The session's title, then its project. -->
+    <string name="system_share_session_chip_description">%1$s, %2$s</string>
+    <string name="system_share_problem_unreachable">Povezava s strežnikom %1$s ni uspela</string>
+    <string name="system_share_problem_too_large">Tako velikih datotek od tu ni bilo mogoče poslati</string>
+    <string name="system_share_problem_uploads_unsupported">Nalaganje datotek na %1$s ni uspelo</string>
+    <string name="system_share_problem_sign_in">Prijava v %1$s ni uspela</string>
+    <string name="system_share_problem_send">Pošiljanje v %1$s ni uspelo</string>
+    <string name="system_share_problem_no_credentials">Za pošiljanje od tu najprej odpri OpenCode</string>
+    <plurals name="system_share_image_count">
+        <item quantity="one">%d slika</item>
+        <item quantity="two">%d sliki</item>
+        <item quantity="few">%d slike</item>
+        <item quantity="other">%d slik</item>
+    </plurals>
+    <plurals name="system_share_file_count">
+        <item quantity="one">%d datoteka</item>
+        <item quantity="two">%d datoteki</item>
+        <item quantity="few">%d datoteke</item>
+        <item quantity="other">%d datotek</item>
+    </plurals>
+    <plurals name="system_share_images_skipped">
+        <item quantity="one">%d slika ni bila dodana</item>
+        <item quantity="two">%d sliki nista bili dodani</item>
+        <item quantity="few">%d slike niso bile dodane</item>
+        <item quantity="other">%d slik ni bilo dodanih</item>
+    </plurals>
+    <plurals name="system_share_files_skipped">
+        <item quantity="one">%d datoteka ni bila dodana</item>
+        <item quantity="two">%d datoteki nista bili dodani</item>
+        <item quantity="few">%d datoteke niso bile dodane</item>
+        <item quantity="other">%d datotek ni bilo dodanih</item>
+    </plurals>
+    <string name="system_share_save_failed_title">Shranjevanje za OpenCode ni uspelo</string>
+    <string name="system_share_continue_description">Nadaljuj v OpenCode</string>
+    <string name="system_share_no_server_title">Najprej se poveži s strežnikom</string>
+    <string name="system_share_no_server_message">Odpri OpenCode in se poveži z računalnikom, nato poskusi znova deliti.</string>
+    <string name="system_share_send_later">Pošlji pozneje</string>
+    <string name="system_share_saved_continue">Shranjeno. Za nadaljevanje odpri OpenCode</string>
+    <string name="system_share_loading_description">Nalaganje deljenih elementov</string>
+    <string name="system_share_image_description">Slika</string>
+    <string name="system_share_image_position_description">Slika %1$d od %2$d</string>
+    <string name="system_share_search_sessions_description">Seje iskanja</string>
+    <string name="system_share_new_session_in_project_description">Nova seja v %1$s</string>
+    <string name="system_share_choose_project_description">Izberite projekt zanjo</string>
+    <string name="system_share_message_placeholder">Sporočilo</string>
+    <string name="system_share_sent_to">Poslano v %1$s</string>
+    <string name="system_share_sending_description">Pošiljanje</string>
+    <string name="system_share_sent_description">Poslano</string>
+    <string name="system_share_sessions_title">Seje</string>
+    <string name="system_share_pinned_header">Pripete</string>
+    <string name="system_share_recents_header">Nedavne</string>
+
+    <!-- Widget configuration -->
+</resources>

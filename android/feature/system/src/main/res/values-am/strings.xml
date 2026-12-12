@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_new_session">አዲስ ክፍለ ጊዜ</string>
+    <string name="system_start_call">ጥሪ ጀምር</string>
+    <string name="system_open_session">ክፍለ ጊዜውን ክፈት</string>
+
+    <!-- Shared across screens -->
+    <string name="system_selected_description">ተመርጧል</string>
+    <string name="system_last_viewed_session">ለመጨረሻ ጊዜ ያዩት ክፍለ ጊዜ</string>
+
+    <!-- Quick actions (launcher shortcuts) -->
+    <string name="system_quick_action_session_fallback">ክፍለ ጊዜ</string>
+    <!-- Long label: the session's title, then its project. -->
+    <string name="system_quick_action_long_label">%1$s · %2$s</string>
+
+    <!-- Shortcuts and Ask OpenCode -->
+    <string name="system_session_type_name">ክፍለ ጊዜ</string>
+    <string name="system_project_type_name">ፕሮጀክት</string>
+    <string name="system_intent_open_session_description">በOpenCode ክፍለ ጊዜ ይከፍታል።</string>
+    <string name="system_intent_new_session_description">በOpenCode አዲስ ክፍለ ጊዜ ይጀምራል።</string>
+    <string name="system_intent_start_voice_call_title">የድምፅ ጥሪ ጀምር</string>
+    <string name="system_intent_start_voice_call_description">በክፍለ ጊዜ ውስጥ ከOpenCode ጋር የድምፅ ጥሪ ይጀምራል። ክፍለ ጊዜ ካልመረጡ፣ ጥሪው ለመጨረሻ ጊዜ ባዩት ክፍለ ጊዜ ይጀምራል።</string>
+    <string name="system_intent_background_call_title">በዳራ የድምፅ ጥሪ ጀምር</string>
+    <string name="system_intent_background_call_description">መተግበሪያውን ሳይከፍት ከOpenCode ጋር የድምፅ ጥሪ ይጀምራል። ጥሪው በሁኔታ አሞሌው እና በመቆለፊያ ማያ ገጹ ላይ ይታያል።</string>
+    <string name="system_delivery_type_name">የመላኪያ ዘዴ</string>
+    <string name="system_delivery_steer">አቅጣጫ ስጥ</string>
+    <string name="system_delivery_queue">ወረፋ</string>
+    <string name="system_ask_title">OpenCodeን ጠይቅ</string>
+    <string name="system_ask_description">መተግበሪያውን ሳይከፍት ወደ OpenCode ክፍለ ጊዜ መልእክት ይልካል።</string>
+    <string name="system_ask_message_title">መልእክት</string>
+    <string name="system_ask_message_placeholder">OpenCode ምን ያድርግ?</string>
+    <string name="system_ask_session_title">ክፍለ ጊዜ</string>
+    <string name="system_ask_started_new_session">በ%1$s አዲስ ክፍለ ጊዜ ተጀምሯል</string>
+    <string name="system_ask_queued_for">ለ“%1$s” ወረፋ ላይ ገብቷል</string>
+    <string name="system_ask_sent_to">ወደ “%1$s” ተልኳል</string>
+    <string name="system_ask_your_session">የእርስዎ ክፍለ ጊዜ</string>
+    <string name="system_ask_no_server">መጀመሪያ OpenCodeን ከፍተው ከአገልጋይ ጋር ይገናኙ።</string>
+    <string name="system_ask_no_project">መጀመሪያ OpenCodeን ከፍተው ክፍለ ጊዜ ይጀምሩ።</string>
+    <string name="system_ask_empty_message">የሚላክ ምንም የለም።</string>
+    <!-- The server's error message follows. -->
+    <string name="system_ask_send_failed">ወደ OpenCode መላክ አልተቻለም። %1$s</string>
+
+    <!-- Live Updates: voice call -->
+    <string name="system_call_muted">ድምፀ ከል የተደረገ</string>
+    <string name="system_call_unmute">ድምፅ ክፈት</string>
+    <string name="system_call_mute">ድምፅ አጥፋ</string>
+    <string name="system_call_end">ጥሪ ጨርስ</string>
+    <string name="system_call_connecting">በመገናኘት ላይ…</string>
+    <string name="system_call_reconnecting">እንደገና በመገናኘት ላይ…</string>
+    <string name="system_call_ended">ጥሪው ተጠናቋል</string>
+    <string name="system_call_end_title">ጥሪ ጨርስ</string>
+    <string name="system_call_toggle_mute_title">የጥሪውን ድምፅ አጥፋ ወይም ክፈት</string>
+
+    <!-- Live Updates: hands-free recording -->
+    <string name="system_recording_active">በመቅዳት ላይ</string>
+    <string name="system_recording_stopped">መቅዳት ቆሟል</string>
+    <string name="system_recording_stop">መቅዳት አቁም</string>
+    <string name="system_recording_stop_title">መቅዳት አቁም</string>
+    <string name="system_recording_new_session">አዲስ ክፍለ ጊዜ</string>
+
+    <!-- Live Updates: session run -->
+    <string name="system_session_working">በመስራት ላይ</string>
+    <string name="system_session_last_seen_working">ለመጨረሻ ጊዜ ሲታይ በመስራት ላይ ነበር</string>
+    <!-- Where the run is (Working), then its current step (a tool name, Thinking or Replying). -->
+    <string name="system_session_status_with_step">%1$s · %2$s</string>
+    <string name="system_session_step_thinking">ማሰብ</string>
+    <string name="system_session_step_replying">መልስ በመስጠት ላይ</string>
+    <string name="system_session_needs_input">የእርስዎን ግቤት ይፈልጋል</string>
+    <string name="system_session_input">ግቤት</string>
+    <string name="system_session_done">ተጠናቋል</string>
+    <string name="system_session_failed">አልተሳካም</string>
+
+    <!-- Session notifications -->
+    <string name="system_notification_placeholder_body">አዲስ እንቅስቃሴ</string>
+
+    <!-- Notification channels -->
+    <string name="system_channel_voice_calls">የድምፅ ጥሪዎች</string>
+    <string name="system_channel_recording">በመቅዳት ላይ</string>
+    <string name="system_channel_session_runs">የክፍለ ጊዜ ሂደቶች</string>
+    <string name="system_channel_session_updates">የክፍለ ጊዜ ዝማኔዎች</string>
+    <string name="system_channel_shared_items">የተጋሩ ንጥሎች</string>
+    <string name="system_channel_push_attention">እርስዎን ይፈልጋል</string>
+    <string name="system_channel_push_finished">ተጠናቋል</string>
+    <string name="system_channel_push_failed">አልተሳካም</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">%1$d ትዕዛዝ ማስኬድ ይፈልጋል</item>
+        <item quantity="other">%1$d ትዕዛዞች ማስኬድ ይፈልጋል</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">%1$d ፋይል ማርትዕ ይፈልጋል</item>
+        <item quantity="other">%1$d ፋይሎች ማርትዕ ይፈልጋል</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">%1$d ፋይል ማንበብ ይፈልጋል</item>
+        <item quantity="other">%1$d ፋይሎች ማንበብ ይፈልጋል</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">ገጽ ማምጣት ይፈልጋል</string>
+    <string name="system_push_permission_websearch">የድር ፍለጋ ማድረግ ይፈልጋል</string>
+    <string name="system_push_permission_external_directory">ከፕሮጀክቱ ውጭ ያለ አቃፊ መጠቀም ይፈልጋል</string>
+    <string name="system_push_permission_other">%1$s መጠቀም ይፈልጋል</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s፦ %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">ተጨማሪ %1$d</item>
+        <item quantity="other">ተጨማሪ %1$d</item>
+    </plurals>
+    <string name="system_push_question_position">ጥያቄ %1$d ከ%2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$d አማራጭ</item>
+        <item quantity="other">%1$d አማራጮች</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">ተጨማሪ %1$d አማራጭ</item>
+        <item quantity="other">ተጨማሪ %1$d አማራጮች</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">%1$d የጀርባ ሥራ አሁንም እየሠራ ነው</item>
+        <item quantity="other">%1$d የጀርባ ሥራዎች አሁንም እየሠሩ ነው</item>
+    </plurals>
+    <string name="system_push_finished">ተጠናቋል</string>
+    <string name="system_push_failed">አልተሳካም</string>
+    <string name="system_push_failed_rate_limit">የጥያቄ ገደብ ተደርሷል</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">የጥያቄ ገደብ ተደርሷል። ከ%1$d ሰከንድ በኋላ እንደገና ሞክር።</item>
+        <item quantity="other">የጥያቄ ገደብ ተደርሷል። ከ%1$d ሰከንዶች በኋላ እንደገና ሞክር።</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">የጥያቄ ገደብ ተደርሷል። ከ%1$d ደቂቃ በኋላ እንደገና ሞክር።</item>
+        <item quantity="other">የጥያቄ ገደብ ተደርሷል። ከ%1$d ደቂቃዎች በኋላ እንደገና ሞክር።</item>
+    </plurals>
+    <string name="system_push_failed_auth">አቅራቢው መግቢያውን አልተቀበለውም</string>
+    <string name="system_push_public_permission">ፍቃድ ያስፈልገዋል</string>
+    <string name="system_push_public_question">ጥያቄ አለው</string>
+    <string name="system_push_action_allow">ፍቀድ</string>
+    <string name="system_push_action_always_allow">ሁልጊዜ ፍቀድ</string>
+    <string name="system_push_action_deny">ክድ</string>
+    <string name="system_push_action_reply">ምላሽ ስጥ</string>
+    <string name="system_push_action_open">ክፈት</string>
+    <string name="system_push_hint_answer">የራስዎን መልስ ይጻፉ</string>
+    <string name="system_push_hint_reply">ለOpenCode ምላሽ ስጥ</string>
+    <string name="system_push_send_failed">መላክ አልተቻለም። ክፍለ ጊዜውን ለመክፈት መታ ያድርጉ።</string>
+
+    <!-- Share sheet: notifications -->
+    <string name="system_share_continue_notification_body">በOpenCode ለመቀጠል መታ ያድርጉ</string>
+
+    <!-- Share sheet -->
+    <string name="system_share_your_server">የእርስዎ አገልጋይ</string>
+    <string name="system_share_new_session_in_project">አዲስ ክፍለ ጊዜ · %1$s</string>
+    <string name="system_share_save_failed_message">እንደገና ሞክር። ከቀጠለ፣ በዚህ መሣሪያ ላይ የማከማቻ ቦታ አስለቅቅ።</string>
+    <!-- The session's title, then its project. -->
+    <string name="system_share_session_chip_description">%1$s፣ %2$s</string>
+    <string name="system_share_problem_unreachable">%1$s ላይ መድረስ አልተቻለም</string>
+    <string name="system_share_problem_too_large">ይህን ያህል ትልቅ ፋይሎች ከዚህ መላክ አልተቻለም</string>
+    <string name="system_share_problem_uploads_unsupported">ፋይሎችን ወደ %1$s መስቀል አልተቻለም</string>
+    <string name="system_share_problem_sign_in">ወደ %1$s መግባት አልተቻለም</string>
+    <string name="system_share_problem_send">ወደ %1$s መላክ አልተቻለም</string>
+    <string name="system_share_problem_no_credentials">ከዚህ ለመላክ OpenCodeን አንድ ጊዜ ክፈት</string>
+    <plurals name="system_share_image_count">
+        <item quantity="one">%d ምስል</item>
+        <item quantity="other">%d ምስሎች</item>
+    </plurals>
+    <plurals name="system_share_file_count">
+        <item quantity="one">%d ፋይል</item>
+        <item quantity="other">%d ፋይሎች</item>
+    </plurals>
+    <plurals name="system_share_images_skipped">
+        <item quantity="one">%d ምስል መጨመር አልተቻለም</item>
+        <item quantity="other">%d ምስሎችን መጨመር አልተቻለም</item>
+    </plurals>
+    <plurals name="system_share_files_skipped">
+        <item quantity="one">%d ፋይል መጨመር አልተቻለም</item>
+        <item quantity="other">%d ፋይሎችን መጨመር አልተቻለም</item>
+    </plurals>
+    <string name="system_share_save_failed_title">ለOpenCode ማስቀመጥ አልተቻለም</string>
+    <string name="system_share_continue_description">በOpenCode ቀጥል</string>
+    <string name="system_share_no_server_title">መጀመሪያ ከአገልጋይ ጋር ተገናኝ</string>
+    <string name="system_share_no_server_message">OpenCodeን ክፈትና ከኮምፒውተርህ ጋር ተገናኝ፣ ከዚያ እንደገና አጋራ።</string>
+    <string name="system_share_send_later">በኋላ ላክ</string>
+    <string name="system_share_saved_continue">ተቀምጧል። ለመቀጠል OpenCodeን ክፈት</string>
+    <string name="system_share_loading_description">የተጋሩ ንጥሎችን በመጫን ላይ</string>
+    <string name="system_share_image_description">ምስል</string>
+    <string name="system_share_image_position_description">ምስል %1$d ከ%2$d</string>
+    <string name="system_share_search_sessions_description">የፍለጋ ክፍለ-ጊዜዎች</string>
+    <string name="system_share_new_session_in_project_description">በ%1$s ውስጥ አዲስ ክፍለ ጊዜ</string>
+    <string name="system_share_choose_project_description">ፕሮጀክቱን ምረጥ</string>
+    <string name="system_share_message_placeholder">መልእክት</string>
+    <string name="system_share_sent_to">ወደ %1$s ተልኳል</string>
+    <string name="system_share_sending_description">በመላክ ላይ</string>
+    <string name="system_share_sent_description">ተልኳል</string>
+    <string name="system_share_sessions_title">ክፍለ-ጊዜዎች</string>
+    <string name="system_share_pinned_header">የተሰኩ</string>
+    <string name="system_share_recents_header">የቅርብ ጊዜ</string>
+
+    <!-- Widget configuration -->
+</resources>

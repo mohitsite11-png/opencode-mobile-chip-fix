@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Agent activity glyph -->
+    <string name="session_activity_running_description">Во тек</string>
+    <!-- Background work panel -->
+    <string name="session_background_work_show_label">Прикажи активни субагенси, скрипти и школки</string>
+    <string name="session_background_work_collapsed_description">Склопено</string>
+    <string name="session_background_work_expanded_description">Проширено</string>
+    <string name="session_background_work_open_subagent_label">Отвори ја сесијата на субагенсот</string>
+    <string name="session_background_work_show_shell_label">Прикажи го излезот од школката</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Прикажи ја целта</string>
+    <string name="session_goal_following">Се следи целта</string>
+    <string name="session_goal_paused">Целта е паузирана</string>
+    <string name="session_goal_reached">Целта е постигната</string>
+    <string name="session_goal_pause">Паузирај</string>
+    <string name="session_goal_resume">Продолжи</string>
+    <string name="session_goal_clear">Исчисти</string>
+    <string name="session_goal_command_failed">Не успеа ажурирањето на целта</string>
+    <string name="session_btw_show_label">Прикажи споредни прашања</string>
+    <string name="session_btw_summary">Споредни прашања</string>
+    <string name="session_btw_summary_answering">Се одговара на споредно прашање</string>
+    <string name="session_btw_summary_unread">Нов одговор на споредно прашање</string>
+    <string name="session_btw_summary_failed">Не можеше да се одговори на споредно прашање</string>
+    <string name="session_btw_show_answer">Прикажи го одговорот</string>
+    <string name="session_btw_answering">Се одговара</string>
+    <string name="session_btw_failed">Не можеше да се одговори на тоа прашање</string>
+    <string name="session_btw_empty">Моделот одговори без текст.</string>
+    <string name="session_btw_copy">Копирај одговор</string>
+    <string name="session_btw_forget">Заборави го ова прашање</string>
+    <!-- The session's images and videos, paged in the full-screen viewer -->
+    <string name="session_visual_attached_image">Приложена слика</string>
+    <string name="session_visual_tool_image">Слика од алатката</string>
+    <string name="session_visual_image">Слика</string>
+    <!-- One image of several: the image's label, then its place, as “Attached image 2 of 3” -->
+    <string name="session_visual_image_page_label">%1$s %2$d од %3$d</string>
+    <!-- A diagram's label, read by TalkBack. %1$s is its kind, as “Diagram, Flowchart” -->
+    <string name="session_visual_diagram_label">Дијаграм, %1$s</string>
+    <!-- Jump to latest -->
+    <string name="session_scroll_to_latest_description">Скокни до најновото</string>
+    <!-- Dictation bar -->
+    <string name="session_dictation_finishing_description">Диктирањето се завршува</string>
+    <string name="session_dictation_stop_recording_description">Запри го снимањето</string>
+    <string name="session_dictation_stop_recording_hint">Внеси ги зборовите во пораката</string>
+    <string name="session_sending_message_description">Се испраќа порака</string>
+    <string name="session_delivery_steer_label">Насочи на следниот чекор</string>
+    <string name="session_delivery_queue_label">Стави во ред по овој одговор</string>
+    <string name="session_delivery_steer">Насочи</string>
+    <string name="session_delivery_queue">Стави во ред</string>
+    <!-- Draft project picker -->
+    <string name="session_draft_project_choose_label">Избери каде да започне сесијата</string>
+    <string name="session_project_choose_folder">Изберете папка…</string>
+    <string name="session_project_all_projects">Сите проекти</string>
+    <string name="session_project_selected_description">Избрано</string>
+    <string name="session_project_picker_title">Проект</string>
+    <!-- Folder browser -->
+    <string name="session_folder_select_description">Изберете папка</string>
+    <string name="session_folder_path_description">Патека</string>
+    <string name="session_folder_title">Папка</string>
+    <string name="session_folder_select">Избери</string>
+    <string name="session_folder_open_failed_title">Папката не се отвори</string>
+    <string name="session_folder_empty_title">Нема папки</string>
+    <string name="session_folder_search_empty_title">Нема резултати за „%1$s“</string>
+    <string name="session_folder_search_empty_message">Провери го правописот или пребарај повторно.</string>
+    <!-- Server connection pill -->
+    <string name="session_server_edit">Уреди сервер…</string>
+    <!-- Starter prompts -->
+    <string name="session_starter_prompts_title">Пробај да прашаш</string>
+    <string name="session_starter_prompt_pick_label">Внеси го во пораката</string>
+    <!-- Session sheet -->
+    <string name="session_sheet_rename_failed">Преименувањето не успеа</string>
+    <string name="session_sheet_status_description">Статус</string>
+    <string name="session_rename_title">Преименувај сесија</string>
+    <string name="session_untitled_title">Сесија</string>
+    <string name="session_pin">Закачи</string>
+    <string name="session_pinned">Закачена</string>
+    <string name="session_unread">Непрочитана</string>
+    <string name="session_mute">Исклучи известувања</string>
+    <string name="session_muted">Без известувања</string>
+    <string name="session_compact">Компактен</string>
+    <string name="session_fork">Разграни</string>
+    <string name="session_toggle_on_description">Вклучено</string>
+    <string name="session_toggle_off_description">Исклучено</string>
+    <string name="session_export">Извоз</string>
+    <string name="session_export_markdown">Markdown</string>
+    <string name="session_export_json">JSON</string>
+    <string name="session_sheet_model">Модел</string>
+    <string name="session_sheet_context">Контекст</string>
+    <string name="session_sheet_unknown_description">Непознат</string>
+    <string name="session_sheet_context_tokens">%1$s токени</string>
+    <string name="session_sheet_cost">Трошок</string>
+    <string name="session_sheet_media">Медиуми</string>
+    <string name="session_sheet_media_value">Датотеки и врски</string>
+    <string name="session_delete_session">Избришете ја сесијата</string>
+    <string name="session_rename_placeholder">Наслов</string>
+    <string name="session_auto_rename">Автоматско преименување</string>
+    <string name="session_delete_confirm_title">Да се избрише „%1$s“?</string>
+    <string name="session_delete_confirm_message">Ова ја отстранува сесијата од серверот за сите клиенти.</string>
+    <!-- Transcript -->
+    <string name="session_move_to_background">Премести во заднина</string>
+    <string name="session_move_to_background_hint">Остави ја тековната работа во заднина за агентот да ја прочита следната порака</string>
+    <!-- Attachments -->
+    <string name="session_attachment_add_image_failed_title">Не успеа додавањето на сликата</string>
+    <string name="session_attachment_upload">Постави</string>
+    <string name="session_attachment_remove_image_description">Отстрани го прилогот со слика %1$d</string>
+    <string name="session_attachment_remove_description">Отстрани %1$s</string>
+    <string name="session_attachment_file_description">Приложена датотека %1$s</string>
+    <string name="session_attachment_cancel_upload_description">Откажи го поставувањето на %1$s</string>
+    <string name="session_attachment_open_photo_label">Отвори ја фотографијата на цел екран</string>
+    <string name="session_attachment_image_description">Прилог со слика %1$d</string>
+    <string name="session_attachment_video_description">Прилог со видео %1$d</string>
+    <!-- Composer controls -->
+    <string name="session_answer_own_description">Твој одговор</string>
+    <string name="session_answer_own_type_label">Напиши или издиктирај свој одговор</string>
+    <string name="session_answer_own_clear_label">Остави го својот одговор настрана</string>
+    <string name="session_answer_own_choose_label">Одговори со свои зборови</string>
+    <string name="session_answer_decline_with_words_label">Кажи му на агентот што да направи наместо тоа</string>
+    <string name="session_answer_required_description">Избери одговор или напиши свој</string>
+    <string name="session_dictate_message_description">Диктирај порака</string>
+    <string name="session_dictate_message_hint">Диктирај ја пораката или допри и задржи за да снимиш и испратиш</string>
+    <string name="session_send_waiting_for_uploads_description">Ќе се испрати по завршувањето на поставувањата</string>
+    <string name="session_steer_message_description">Насочи порака</string>
+    <string name="session_stopping_description">Се запира</string>
+    <string name="session_start_voice_call">Започни гласовен повик</string>
+    <string name="session_dictation_stop_description">Запри го диктирањето</string>
+    <!-- Composer -->
+    <string name="session_requests_load_failed_title">Не успеа вчитувањето на барањата</string>
+    <plurals name="session_queued_count">
+        <item quantity="one">%1$d во редица</item>
+        <item quantity="other">%1$d во редица</item>
+    </plurals>
+    <string name="session_queued_show_label">Прикажи ги пораките што чекаат да заврши овој одговор</string>
+    <plurals name="session_queued_messages_description">
+        <item quantity="one">%1$d порака во редица</item>
+        <item quantity="other">%1$d пораки во редица</item>
+    </plurals>
+    <string name="session_dictation_preparing">Се подготвува диктирањето…</string>
+    <string name="session_message_placeholder">Порака</string>
+    <!-- Session header -->
+    <string name="session_back_to_main_description">Назад на главната сесија</string>
+    <string name="session_header_open_from_catch_up_label">Отвори ја сесијата и излези од „Биди во тек“</string>
+    <string name="session_header_show_details_label">Прикажи детали за сесијата</string>
+    <string name="session_header_idle_description">Во мирување</string>
+    <string name="session_header_syncing_description">Се синхронизира</string>
+    <string name="session_header_last_known_description">Последно познато</string>
+    <string name="session_menu_more_description">Повеќе</string>
+    <string name="session_unpin">Откачи</string>
+    <string name="session_copy_session_id">Копирај ID на сесијата</string>
+    <string name="session_mark_as_read">Означи како прочитано</string>
+    <string name="session_mark_as_unread">Означи како непрочитано</string>
+    <string name="session_unmute">Вклучи известувања</string>
+    <string name="session_menu_export_expanded_description">Проширено</string>
+    <string name="session_menu_export_collapsed_description">Склопено</string>
+    <string name="session_info">Информации за сесијата</string>
+    <!-- Session screen -->
+    <string name="session_load_failed_title">Не успеа вчитувањето на сесијата</string>
+    <string name="session_location_share_failed_title">Не успеа споделувањето на локацијата</string>
+    <!-- Shell output -->
+    <string name="session_shell_stop_confirm_title">Да се запре оваа школка?</string>
+    <string name="session_shell_stop_confirm_message">Наредбата завршува веднаш. Прикажаниот излез останува тука додека не го затвориш.</string>
+    <string name="session_shell_stop">Запри ја школката</string>
+    <string name="session_shell_copy_output">Копирај излез</string>
+    <string name="session_shell_share_output">Сподели излез</string>
+    <string name="session_shell_earlier_output_hidden">Претходниот излез е скриен</string>
+    <string name="session_shell_showing_last_output">Се прикажуваат последните 4 MB</string>
+    <string name="session_shell_load_earlier">Вчитај претходен излез</string>
+    <string name="session_shell_output_unavailable_title">Излезот е недостапен</string>
+    <string name="session_shell_output_unavailable_message">Серверот повеќе го нема излезот од оваа школка.</string>
+    <string name="session_shell_no_output_yet_title">Сè уште нема излез</string>
+    <string name="session_shell_no_output_title">Нема излез</string>
+    <string name="session_shell_no_output_yet_message">Излезот се прикажува тука додека наредбата го испишува.</string>
+    <string name="session_shell_status_stopping">Се запира…</string>
+    <string name="session_shell_status_unavailable">Недостапно</string>
+    <string name="session_shell_status_interrupted">Прекинато</string>
+    <string name="session_shell_status_timed_out">Времето истече</string>
+    <string name="session_shell_status_exited_with_code">Завршено со код %1$d</string>
+    <string name="session_shell_status_exited">Завршено</string>
+    <plurals name="session_shell_elapsed_hours">
+        <item quantity="one">%1$d час</item>
+        <item quantity="other">%1$d часа</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_minutes">
+        <item quantity="one">%1$d минута</item>
+        <item quantity="other">%1$d минути</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_seconds">
+        <item quantity="one">%1$d секунда</item>
+        <item quantity="other">%1$d секунди</item>
+    </plurals>
+
+    <!-- Agent activity (glyph labels and titles) -->
+    <string name="session_activity_idle">Во мирување</string>
+    <string name="session_activity_starting_up">Се стартува</string>
+    <string name="session_activity_thinking">Размислување</string>
+    <string name="session_activity_long_work">Подолга работа</string>
+    <string name="session_activity_tool_burst">Низа повици до алатки</string>
+    <string name="session_activity_streaming_output">Испишување излез</string>
+    <string name="session_activity_waiting_for_input">Се чека внес</string>
+    <string name="session_activity_handing_off">Предавање на работата</string>
+    <string name="session_activity_done">Готово</string>
+    <string name="session_activity_failed">Не успеа</string>
+    <string name="session_working_stopping">Се запира…</string>
+    <string name="session_status_working">Работи</string>
+    <string name="session_status_needs_input">Се бара твој внес</string>
+    <string name="session_status_done">Готово</string>
+
+    <!-- Lists: joins two or three phrases -->
+    <string name="session_list_two">%1$s, %2$s</string>
+    <string name="session_list_three">%1$s, %2$s, %3$s</string>
+
+    <!-- Background work panel -->
+    <plurals name="session_background_work_subagent_count">
+        <item quantity="one">%1$d субагенс</item>
+        <item quantity="other">%1$d субагенси</item>
+    </plurals>
+    <plurals name="session_background_work_shell_count">
+        <item quantity="one">%1$d школка</item>
+        <item quantity="other">%1$d школки</item>
+    </plurals>
+    <plurals name="session_background_work_script_count">
+        <item quantity="one">%1$d скрипта</item>
+        <item quantity="other">%1$d скрипти</item>
+    </plurals>
+    <string name="session_background_work_summary">%1$s · %2$s</string>
+    <string name="session_background_work_elapsed_seconds">%1$dс</string>
+    <string name="session_background_work_elapsed_minutes">%1$dм %2$sс</string>
+    <string name="session_background_work_elapsed_hours">%1$dч %2$sм</string>
+    <string name="session_background_work_stop_script_label">Запри ја скриптата</string>
+    <string name="session_background_work_stop_subagent_label">Запри го субагенсот</string>
+    <string name="session_background_work_stop_shell_label">Запри ја школката</string>
+    <string name="session_background_work_stop_script_failed">Не успеа запирањето на скриптата</string>
+    <string name="session_background_work_stop_subagent_failed">Не успеа запирањето на субагенсот</string>
+
+    <!-- Composer buttons -->
+    <string name="session_send_message_description">Испрати порака</string>
+    <string name="session_stop_description">Стоп</string>
+    <string name="session_start_voice_call_description">Започни гласовен повик</string>
+    <string name="session_model_level_default">Стандардно</string>
+
+    <!-- Server connection pill -->
+    <string name="session_server_reconnecting">Повторно се поврзува со %1$s…</string>
+    <string name="session_server_connect_failed">Поврзувањето со %1$s не успеа</string>
+    <string name="session_server_sign_in_failed">Најавувањето на %1$s не успеа</string>
+    <string name="session_server_pair_again">Спари повторно</string>
+    <string name="session_server_try_again_click_label">обиди се повторно</string>
+    <string name="session_server_pair_again_click_label">спари повторно</string>
+
+    <!-- Export -->
+    <string name="session_export_folder_failed">Не успеа создавањето на папката за извоз</string>
+    <string name="session_export_save_failed">Не успеа зачувувањето на извозот</string>
+
+    <!-- Session errors -->
+    <string name="session_agent_fallback_name">Агент</string>
+    <string name="session_something_went_wrong">Нешто тргна наопаку</string>
+    <string name="session_something_went_wrong_sentence">Нешто тргна наопаку.</string>
+    <string name="session_load_earlier_failed">Не успеа вчитувањето на претходните пораки</string>
+    <string name="session_move_to_background_failed">Не успеа преместувањето во позадина: %1$s</string>
+    <string name="session_move_failed_reason">Не успеа преместувањето на сесијата</string>
+    <string name="session_delivery_waiting_to_send">Се чека испраќање</string>
+    <string name="session_create_failed">Не успеа создавањето на сесијата.</string>
+    <string name="session_switch_agent_failed">Не успеа менувањето на агентот: %1$s</string>
+    <string name="session_switch_model_failed">Не успеа менувањето на моделот: %1$s</string>
+    <string name="session_pending_send_now_failed_details">Пораката на чекање не може да се испрати сега: %1$s</string>
+    <string name="session_pending_cancel_failed_details">Не успеа откажувањето на пораката на чекање: %1$s</string>
+    <string name="session_pending_queue_failed_details">Не успеа ставањето на пораката на чекање во ред: %1$s</string>
+    <string name="session_stopped_before_sent">Прекинато пред испраќањето</string>
+    <string name="session_stop_failed">Не успеа запирањето на сесијата</string>
+    <string name="session_undo_message_failed">Не успеа враќањето на пораката: %1$s</string>
+    <string name="session_revert_failed">Не успеа враќањето</string>
+    <string name="session_revert_failed_details">Не успеа враќањето: %1$s</string>
+
+    <!-- Session sheet errors -->
+    <string name="session_sheet_rename_failed_title">Не успеа преименувањето на сесијата</string>
+    <string name="session_sheet_compact_failed_title">Не успеа компактирањето на сесијата</string>
+    <string name="session_sheet_fork_failed_title">Не успеа разгранувањето на сесијата</string>
+    <string name="session_sheet_save_export_failed">Не успеа зачувувањето на извозот</string>
+    <string name="session_sheet_export_failed_title">Не успеа извозот на сесијата</string>
+
+    <!-- Attachments -->
+    <string name="session_attachment_files_unsupported">Серверот не поддржува датотеки</string>
+    <string name="session_attachment_upload_failed">Поставувањето не успеа</string>
+    <string name="session_attachment_file_fallback_name">Датотека</string>
+    <string name="session_attachment_image_too_large">Избери слика помала од 20 MB.</string>
+    <string name="session_attachment_image_load_failed">Сликата не можеше да се вчита. Пробај со друга фотографија.</string>
+    <string name="session_attachment_file_add_failed">Датотеката не можеше да се додаде. Пробај со друга датотека.</string>
+    <plurals name="session_attachment_files_add_failed">
+        <item quantity="one">Не можеше да се додаде %1$d датотека.</item>
+        <item quantity="other">Не можеа да се додадат %1$d датотеки.</item>
+    </plurals>
+    <string name="session_large_upload_title">Да се постави %1$s?</string>
+    <string name="session_large_upload_message_one">„%1$s“ е голема датотека. Пораката ќе се испрати кога ќе заврши поставувањето на твојот сервер.</string>
+    <plurals name="session_large_upload_message_many">
+        <item quantity="one">%1$d датотека е голема. Пораката ќе се испрати кога ќе заврши поставувањето на твојот сервер.</item>
+        <item quantity="other">%1$d датотеки се големи. Пораката ќе се испрати кога ќе заврши поставувањето на твојот сервер.</item>
+    </plurals>
+
+    <!-- Header and screens -->
+    <string name="session_new_session_title">Нова сесија</string>
+    <string name="session_pasted_text_screen_title">Залепен текст</string>
+    <string name="session_pasted_text_viewer_screen_title">Прегледувач на залепен текст</string>
+    <string name="session_context_summary">%1$d%% од %2$s</string>
+    <string name="session_context_accessibility_value">Искористени %1$d%% од %2$s токени</string>
+
+    <!-- Starter prompts (shown, then sent as the person’s message) -->
+    <string name="session_starter_project_purpose">Што прави овој проект?</string>
+    <string name="session_starter_code_tour">Накратко објасни ми го кодот</string>
+    <string name="session_starter_recent_changes">Што се промени тука неодамна?</string>
+
+    <!-- Shell output -->
+    <string name="session_shell_refresh_failed">Не успеа освежувањето на излезот</string>
+    <string name="session_shell_load_earlier_failed">Не успеа вчитувањето на претходниот излез</string>
+    <string name="session_shell_stop_failed">Не успеа запирањето на школката</string>
+    <string name="session_quote_remove_description">Отстрани цитат</string>
+    <string name="session_quote_comment_placeholder">Додадете коментар по желба…</string>
+    <string name="session_media_title">Медиуми од сесијата</string>
+    <string name="session_media_filter_media">Медиуми</string>
+    <string name="session_media_filter_files">Датотеки</string>
+    <string name="session_media_filter_links">Врски</string>
+    <string name="session_media_layout_description">Распоред на медиумите</string>
+    <string name="session_media_layout_tiles">Плочки</string>
+    <string name="session_media_layout_list">Список</string>
+    <string name="session_media_origin_user">Испратено од тебе</string>
+    <string name="session_media_origin_agent">Споделено од агентот</string>
+    <string name="session_media_open_click_label">Отвори</string>
+    <string name="session_media_open_link_click_label">Отвори врска</string>
+    <string name="session_media_empty_media_title">Нема медиуми</string>
+    <string name="session_media_empty_media_message">Сликите, видеата и аудиото споделени во оваа сесија се појавуваат овде.</string>
+    <string name="session_media_empty_files_title">Нема датотеки</string>
+    <string name="session_media_empty_files_message">Документите и залепениот текст од оваа сесија се појавуваат овде.</string>
+    <string name="session_media_empty_links_title">Нема врски</string>
+    <string name="session_media_empty_links_message">Веб-врските споделени во оваа сесија се прикажуваат овде.</string>
+    <string name="session_media_earlier_note">Претходните пораки сè уште не се вчитани.</string>
+    <string name="session_media_load_earlier">Вчитај претходни пораки</string>
+    <string name="session_media_loading_earlier">Се вчитува…</string>
+    <string name="session_media_earlier_failed">Претходните пораки не се вчитаа. Провери ја врската и обиди се повторно.</string>
+    <string name="session_media_earlier_nothing_new">Нема ништо ново во штотуку вчитаните пораки. Претходните може да имаат повеќе.</string>
+</resources>

@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Agent activity glyph -->
+    <string name="session_activity_running_description">実行中</string>
+    <!-- Background work panel -->
+    <string name="session_background_work_show_label">実行中のサブエージェント、スクリプト、シェルを表示</string>
+    <string name="session_background_work_collapsed_description">折りたたみ済み</string>
+    <string name="session_background_work_expanded_description">展開済み</string>
+    <string name="session_background_work_open_subagent_label">サブエージェントのセッションを開く</string>
+    <string name="session_background_work_show_shell_label">シェルの出力を表示</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">目標を表示</string>
+    <string name="session_goal_following">目標に沿って進行中</string>
+    <string name="session_goal_paused">目標を一時停止中</string>
+    <string name="session_goal_reached">目標を達成</string>
+    <string name="session_goal_pause">一時停止</string>
+    <string name="session_goal_resume">再開</string>
+    <string name="session_goal_clear">クリア</string>
+    <string name="session_goal_command_failed">目標を更新できませんでした</string>
+    <string name="session_btw_show_label">本題とは別の質問を表示</string>
+    <string name="session_btw_summary">本題とは別の質問</string>
+    <string name="session_btw_summary_answering">本題とは別の質問に回答中</string>
+    <string name="session_btw_summary_unread">本題とは別の質問への新しい回答</string>
+    <string name="session_btw_summary_failed">本題とは別の質問に回答できませんでした</string>
+    <string name="session_btw_show_answer">回答を表示</string>
+    <string name="session_btw_answering">回答中</string>
+    <string name="session_btw_failed">その質問に回答できませんでした</string>
+    <string name="session_btw_empty">モデルの応答にテキストがありませんでした。</string>
+    <string name="session_btw_copy">回答をコピー</string>
+    <string name="session_btw_forget">この質問を削除</string>
+    <!-- The session's images and videos, paged in the full-screen viewer -->
+    <string name="session_visual_attached_image">添付画像</string>
+    <string name="session_visual_tool_image">ツールの画像</string>
+    <string name="session_visual_image">画像</string>
+    <!-- One image of several: the image's label, then its place, as “Attached image 2 of 3” -->
+    <string name="session_visual_image_page_label">%1$s（%3$d枚中%2$d枚目）</string>
+    <!-- A diagram's label, read by TalkBack. %1$s is its kind, as “Diagram, Flowchart” -->
+    <string name="session_visual_diagram_label">図、%1$s</string>
+    <!-- Jump to latest -->
+    <string name="session_scroll_to_latest_description">最新へスクロール</string>
+    <!-- Dictation bar -->
+    <string name="session_dictation_finishing_description">音声入力を終了中</string>
+    <string name="session_dictation_stop_recording_description">録音を停止</string>
+    <string name="session_dictation_stop_recording_hint">入力した内容をメッセージに挿入</string>
+    <string name="session_sending_message_description">メッセージを送信中</string>
+    <string name="session_delivery_steer_label">次のステップで方向を指示</string>
+    <string name="session_delivery_queue_label">この応答の後にキューに追加</string>
+    <string name="session_delivery_steer">方向を指示</string>
+    <string name="session_delivery_queue">キューに追加</string>
+    <!-- Draft project picker -->
+    <string name="session_draft_project_choose_label">セッションの開始場所を選択</string>
+    <string name="session_project_choose_folder">フォルダを選択…</string>
+    <string name="session_project_all_projects">すべてのプロジェクト</string>
+    <string name="session_project_selected_description">選択済み</string>
+    <string name="session_project_picker_title">プロジェクト</string>
+    <!-- Folder browser -->
+    <string name="session_folder_select_description">フォルダを選択</string>
+    <string name="session_folder_path_description">パス</string>
+    <string name="session_folder_title">フォルダ</string>
+    <string name="session_folder_select">選択</string>
+    <string name="session_folder_open_failed_title">フォルダを開けませんでした</string>
+    <string name="session_folder_empty_title">フォルダがありません</string>
+    <string name="session_folder_search_empty_title">「%1$s」の検索結果はありません</string>
+    <string name="session_folder_search_empty_message">入力を確認するか、別の言葉で検索してください。</string>
+    <!-- Server connection pill -->
+    <string name="session_server_edit">サーバーを編集…</string>
+    <!-- Starter prompts -->
+    <string name="session_starter_prompts_title">こんな質問をしてみよう</string>
+    <string name="session_starter_prompt_pick_label">メッセージ欄に入力</string>
+    <!-- Session sheet -->
+    <string name="session_sheet_rename_failed">名前を変更できませんでした</string>
+    <string name="session_sheet_status_description">状態</string>
+    <string name="session_rename_title">セッション名を変更</string>
+    <string name="session_untitled_title">セッション</string>
+    <string name="session_pin">ピン留め</string>
+    <string name="session_pinned">ピン留め済み</string>
+    <string name="session_unread">未読</string>
+    <string name="session_mute">ミュート</string>
+    <string name="session_muted">ミュート中</string>
+    <string name="session_compact">コンパクト</string>
+    <string name="session_fork">フォーク</string>
+    <string name="session_toggle_on_description">オン</string>
+    <string name="session_toggle_off_description">オフ</string>
+    <string name="session_export">エクスポート</string>
+    <string name="session_export_markdown">Markdown</string>
+    <string name="session_export_json">JSON</string>
+    <string name="session_sheet_model">モデル</string>
+    <string name="session_sheet_context">コンテキスト</string>
+    <string name="session_sheet_unknown_description">不明</string>
+    <string name="session_sheet_context_tokens">%1$sトークン</string>
+    <string name="session_sheet_cost">費用</string>
+    <string name="session_sheet_media">メディア</string>
+    <string name="session_sheet_media_value">ファイルとリンク</string>
+    <string name="session_delete_session">セッションを削除</string>
+    <string name="session_rename_placeholder">タイトル</string>
+    <string name="session_auto_rename">名前を自動設定</string>
+    <string name="session_delete_confirm_title">「%1$s」を削除しますか？</string>
+    <string name="session_delete_confirm_message">サーバーからセッションを削除します。すべてのクライアントから利用できなくなります。</string>
+    <!-- Transcript -->
+    <string name="session_move_to_background">バックグラウンドに移動</string>
+    <string name="session_move_to_background_hint">実行中の作業をバックグラウンドで続け、エージェントが次のメッセージを読めるようにします</string>
+    <!-- Attachments -->
+    <string name="session_attachment_add_image_failed_title">画像を追加できませんでした</string>
+    <string name="session_attachment_upload">アップロード</string>
+    <string name="session_attachment_remove_image_description">添付画像%1$dを削除</string>
+    <string name="session_attachment_remove_description">%1$sを削除</string>
+    <string name="session_attachment_file_description">添付ファイル %1$s</string>
+    <string name="session_attachment_cancel_upload_description">%1$sのアップロードをキャンセル</string>
+    <string name="session_attachment_open_photo_label">写真を全画面で開く</string>
+    <string name="session_attachment_image_description">添付画像%1$d</string>
+    <string name="session_attachment_video_description">添付動画%1$d</string>
+    <!-- Composer controls -->
+    <string name="session_answer_own_description">自分の言葉での回答</string>
+    <string name="session_answer_own_type_label">自分の回答を入力または音声入力</string>
+    <string name="session_answer_own_clear_label">自分の回答を使わない</string>
+    <string name="session_answer_own_choose_label">自分の言葉で回答</string>
+    <string name="session_answer_decline_with_words_label">代わりに何をするかエージェントに伝える</string>
+    <string name="session_answer_required_description">回答を選ぶか、自分で入力してください</string>
+    <string name="session_dictate_message_description">メッセージを音声入力</string>
+    <string name="session_dictate_message_hint">メッセージを音声入力するか、長押しして録音・送信します</string>
+    <string name="session_send_waiting_for_uploads_description">アップロード完了後に送信</string>
+    <string name="session_steer_message_description">メッセージで方向を指示</string>
+    <string name="session_stopping_description">停止中</string>
+    <string name="session_start_voice_call">音声通話を開始</string>
+    <string name="session_dictation_stop_description">音声入力を停止</string>
+    <!-- Composer -->
+    <string name="session_requests_load_failed_title">リクエストを読み込めませんでした</string>
+    <plurals name="session_queued_count">
+        <item quantity="other">%1$d件待機中</item>
+    </plurals>
+    <string name="session_queued_show_label">この応答の完了を待っているメッセージを表示</string>
+    <plurals name="session_queued_messages_description">
+        <item quantity="other">%1$d件のメッセージが待機中</item>
+    </plurals>
+    <string name="session_dictation_preparing">音声入力を準備中…</string>
+    <string name="session_message_placeholder">メッセージ</string>
+    <!-- Session header -->
+    <string name="session_back_to_main_description">メインセッションに戻る</string>
+    <string name="session_header_open_from_catch_up_label">セッションを開いて未読の確認を終了</string>
+    <string name="session_header_show_details_label">セッションの詳細を表示</string>
+    <string name="session_header_idle_description">待機中</string>
+    <string name="session_header_syncing_description">同期中</string>
+    <string name="session_header_last_known_description">前回確認時</string>
+    <string name="session_menu_more_description">その他</string>
+    <string name="session_unpin">ピン留めを解除</string>
+    <string name="session_copy_session_id">セッション ID をコピー</string>
+    <string name="session_mark_as_read">既読にする</string>
+    <string name="session_mark_as_unread">未読にする</string>
+    <string name="session_unmute">ミュートを解除</string>
+    <string name="session_menu_export_expanded_description">展開済み</string>
+    <string name="session_menu_export_collapsed_description">折りたたみ済み</string>
+    <string name="session_info">セッション情報</string>
+    <!-- Session screen -->
+    <string name="session_load_failed_title">セッションを読み込めませんでした</string>
+    <string name="session_location_share_failed_title">位置情報を共有できませんでした</string>
+    <!-- Shell output -->
+    <string name="session_shell_stop_confirm_title">このシェルを停止しますか？</string>
+    <string name="session_shell_stop_confirm_message">コマンドを今すぐ終了します。ここに表示されている出力は、閉じるまで残ります。</string>
+    <string name="session_shell_stop">シェルを停止</string>
+    <string name="session_shell_copy_output">出力をコピー</string>
+    <string name="session_shell_share_output">出力を共有</string>
+    <string name="session_shell_earlier_output_hidden">以前の出力は非表示</string>
+    <string name="session_shell_showing_last_output">末尾の4 MBを表示中</string>
+    <string name="session_shell_load_earlier">以前の出力を読み込む</string>
+    <string name="session_shell_output_unavailable_title">出力を取得できません</string>
+    <string name="session_shell_output_unavailable_message">このシェルの出力はサーバーに残っていません。</string>
+    <string name="session_shell_no_output_yet_title">まだ出力がありません</string>
+    <string name="session_shell_no_output_title">出力がありません</string>
+    <string name="session_shell_no_output_yet_message">コマンドの出力がここに順次表示されます。</string>
+    <string name="session_shell_status_stopping">停止中…</string>
+    <string name="session_shell_status_unavailable">利用できません</string>
+    <string name="session_shell_status_interrupted">中断</string>
+    <string name="session_shell_status_timed_out">タイムアウト</string>
+    <string name="session_shell_status_exited_with_code">コード%1$dで終了</string>
+    <string name="session_shell_status_exited">終了</string>
+    <plurals name="session_shell_elapsed_hours">
+        <item quantity="other">%1$d時間</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_minutes">
+        <item quantity="other">%1$d分</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_seconds">
+        <item quantity="other">%1$d秒</item>
+    </plurals>
+
+    <!-- Agent activity (glyph labels and titles) -->
+    <string name="session_activity_idle">待機中</string>
+    <string name="session_activity_starting_up">起動中</string>
+    <string name="session_activity_thinking">思考中</string>
+    <string name="session_activity_long_work">長時間の作業中</string>
+    <string name="session_activity_tool_burst">ツールを集中実行中</string>
+    <string name="session_activity_streaming_output">出力中</string>
+    <string name="session_activity_waiting_for_input">入力待ち</string>
+    <string name="session_activity_handing_off">作業を委任中</string>
+    <string name="session_activity_done">完了</string>
+    <string name="session_activity_failed">失敗</string>
+    <string name="session_working_stopping">停止中…</string>
+    <string name="session_status_working">作業中</string>
+    <string name="session_status_needs_input">入力が必要です</string>
+    <string name="session_status_done">完了</string>
+
+    <!-- Lists: joins two or three phrases -->
+    <string name="session_list_two">%1$s、%2$s</string>
+    <string name="session_list_three">%1$s、%2$s、%3$s</string>
+
+    <!-- Background work panel -->
+    <plurals name="session_background_work_subagent_count">
+        <item quantity="other">サブエージェント%1$d個</item>
+    </plurals>
+    <plurals name="session_background_work_shell_count">
+        <item quantity="other">シェル%1$d個</item>
+    </plurals>
+    <plurals name="session_background_work_script_count">
+        <item quantity="other">%1$d件のスクリプト</item>
+    </plurals>
+    <string name="session_background_work_summary">%1$s · %2$s</string>
+    <string name="session_background_work_elapsed_seconds">%1$d秒</string>
+    <string name="session_background_work_elapsed_minutes">%1$d分%2$s秒</string>
+    <string name="session_background_work_elapsed_hours">%1$d時間%2$s分</string>
+    <string name="session_background_work_stop_script_label">スクリプトを停止</string>
+    <string name="session_background_work_stop_subagent_label">サブエージェントを停止</string>
+    <string name="session_background_work_stop_shell_label">シェルを停止</string>
+    <string name="session_background_work_stop_script_failed">スクリプトを停止できませんでした</string>
+    <string name="session_background_work_stop_subagent_failed">サブエージェントを停止できませんでした</string>
+
+    <!-- Composer buttons -->
+    <string name="session_send_message_description">メッセージを送信</string>
+    <string name="session_stop_description">停止</string>
+    <string name="session_start_voice_call_description">音声通話を開始</string>
+    <string name="session_model_level_default">デフォルト</string>
+
+    <!-- Server connection pill -->
+    <string name="session_server_reconnecting">%1$sに再接続中…</string>
+    <string name="session_server_connect_failed">%1$sに接続できませんでした</string>
+    <string name="session_server_sign_in_failed">%1$sにサインインできませんでした</string>
+    <string name="session_server_pair_again">再ペアリング</string>
+    <string name="session_server_try_again_click_label">もう一度試す</string>
+    <string name="session_server_pair_again_click_label">再ペアリング</string>
+
+    <!-- Export -->
+    <string name="session_export_folder_failed">エクスポート先のフォルダを作成できませんでした</string>
+    <string name="session_export_save_failed">エクスポートを保存できませんでした</string>
+
+    <!-- Session errors -->
+    <string name="session_agent_fallback_name">エージェント</string>
+    <string name="session_something_went_wrong">問題が発生しました</string>
+    <string name="session_something_went_wrong_sentence">問題が発生しました。</string>
+    <string name="session_load_earlier_failed">以前のメッセージを読み込めませんでした</string>
+    <string name="session_move_to_background_failed">バックグラウンドに移動できませんでした: %1$s</string>
+    <string name="session_move_failed_reason">セッションを移動できませんでした</string>
+    <string name="session_delivery_waiting_to_send">送信待ち</string>
+    <string name="session_create_failed">セッションを作成できませんでした。</string>
+    <string name="session_switch_agent_failed">エージェントを切り替えられませんでした: %1$s</string>
+    <string name="session_switch_model_failed">モデルを切り替えられませんでした: %1$s</string>
+    <string name="session_pending_send_now_failed_details">待機中のメッセージを今すぐ送信できませんでした: %1$s</string>
+    <string name="session_pending_cancel_failed_details">待機中のメッセージをキャンセルできませんでした: %1$s</string>
+    <string name="session_pending_queue_failed_details">待機中のメッセージをキューに追加できませんでした: %1$s</string>
+    <string name="session_stopped_before_sent">送信前に中断されました</string>
+    <string name="session_stop_failed">セッションを停止できませんでした</string>
+    <string name="session_undo_message_failed">メッセージを元に戻せませんでした: %1$s</string>
+    <string name="session_revert_failed">リセットできませんでした</string>
+    <string name="session_revert_failed_details">リセットできませんでした: %1$s</string>
+
+    <!-- Session sheet errors -->
+    <string name="session_sheet_rename_failed_title">セッション名を変更できませんでした</string>
+    <string name="session_sheet_compact_failed_title">セッションを圧縮できませんでした</string>
+    <string name="session_sheet_fork_failed_title">セッションをフォークできませんでした</string>
+    <string name="session_sheet_save_export_failed">エクスポートを保存できませんでした</string>
+    <string name="session_sheet_export_failed_title">セッションをエクスポートできませんでした</string>
+
+    <!-- Attachments -->
+    <string name="session_attachment_files_unsupported">サーバーがファイルに対応していません</string>
+    <string name="session_attachment_upload_failed">アップロードできませんでした</string>
+    <string name="session_attachment_file_fallback_name">ファイル</string>
+    <string name="session_attachment_image_too_large">20 MB未満の画像を選んでください。</string>
+    <string name="session_attachment_image_load_failed">この画像を読み込めませんでした。別の写真を試してください。</string>
+    <string name="session_attachment_file_add_failed">このファイルを追加できませんでした。別のファイルを試してください。</string>
+    <plurals name="session_attachment_files_add_failed">
+        <item quantity="other">%1$d個のファイルを追加できませんでした。</item>
+    </plurals>
+    <string name="session_large_upload_title">%1$sをアップロードしますか？</string>
+    <string name="session_large_upload_message_one">「%1$s」は大きなファイルです。サーバーへのアップロードが完了すると、メッセージが送信されます。</string>
+    <plurals name="session_large_upload_message_many">
+        <item quantity="other">%1$d個のファイルのサイズが大きいです。サーバーへのアップロードが完了すると、メッセージが送信されます。</item>
+    </plurals>
+
+    <!-- Header and screens -->
+    <string name="session_new_session_title">新しいセッション</string>
+    <string name="session_pasted_text_screen_title">貼り付けたテキスト</string>
+    <string name="session_pasted_text_viewer_screen_title">貼り付けたテキストのビューアー</string>
+    <string name="session_context_summary">%2$sの%1$d%%</string>
+    <string name="session_context_accessibility_value">%2$sトークンのうち%1$d%%を使用</string>
+
+    <!-- Starter prompts (shown, then sent as the person’s message) -->
+    <string name="session_starter_project_purpose">このプロジェクトは何をするもの？</string>
+    <string name="session_starter_code_tour">コードの概要を教えて</string>
+    <string name="session_starter_recent_changes">最近どんな変更があった？</string>
+
+    <!-- Shell output -->
+    <string name="session_shell_refresh_failed">出力を更新できませんでした</string>
+    <string name="session_shell_load_earlier_failed">以前の出力を読み込めませんでした</string>
+    <string name="session_shell_stop_failed">シェルを停止できませんでした</string>
+    <string name="session_quote_remove_description">引用を削除</string>
+    <string name="session_quote_comment_placeholder">コメントを追加（任意）…</string>
+    <string name="session_media_title">セッションのメディア</string>
+    <string name="session_media_filter_media">メディア</string>
+    <string name="session_media_filter_files">ファイル</string>
+    <string name="session_media_filter_links">リンク</string>
+    <string name="session_media_layout_description">メディアのレイアウト</string>
+    <string name="session_media_layout_tiles">タイル</string>
+    <string name="session_media_layout_list">一覧表示</string>
+    <string name="session_media_origin_user">あなたが送信</string>
+    <string name="session_media_origin_agent">エージェントが共有</string>
+    <string name="session_media_open_click_label">開く</string>
+    <string name="session_media_open_link_click_label">リンクを開く</string>
+    <string name="session_media_empty_media_title">メディアはありません</string>
+    <string name="session_media_empty_media_message">このセッションで共有された画像、動画、音声がここに表示されます。</string>
+    <string name="session_media_empty_files_title">ファイルがありません</string>
+    <string name="session_media_empty_files_message">このセッションのドキュメントや貼り付けたテキストがここに表示されます。</string>
+    <string name="session_media_empty_links_title">リンクがありません</string>
+    <string name="session_media_empty_links_message">このセッションで共有されたWebリンクがここに表示されます。</string>
+    <string name="session_media_earlier_note">以前のメッセージはまだ読み込まれていません。</string>
+    <string name="session_media_load_earlier">以前のメッセージを読み込む</string>
+    <string name="session_media_loading_earlier">読み込み中…</string>
+    <string name="session_media_earlier_failed">以前のメッセージを読み込めませんでした。接続を確認して、もう一度お試しください。</string>
+    <string name="session_media_earlier_nothing_new">読み込んだメッセージに新しい内容はありません。さらに以前のメッセージに続きがあるかもしれません。</string>
+</resources>

@@ -1,0 +1,1745 @@
+{
+  "format": "opencode-workload-recording-v1",
+  "privacy": {
+    "sanitizedInMemoryBeforeWrite": true,
+    "textReplacedWithDeterministicSameLengthPlaceholders": true,
+    "idsRemappedConsistently": true,
+    "modelsReplacedWithFictionalCatalog": true,
+    "syntheticSample": true
+  },
+  "startedAtEpochMs": 1789850000000,
+  "durationMs": 5960,
+  "primaryRootSessionID": "ses_0bb5f9a80001RplSample01",
+  "stats": {
+    "recordedAt": 1789850000000,
+    "durationSeconds": 5.96,
+    "projectsCount": 2,
+    "sessions": {
+      "totalSeen": 5,
+      "rootCount": 3,
+      "subagentCount": 2,
+      "rootsWithSubagents": 1,
+      "subagentsPerRoot": {
+        "count": 3,
+        "min": 0,
+        "p50": 0,
+        "p90": 2,
+        "max": 2,
+        "mean": 0.67
+      },
+      "subagentsPerNonEmptyFamily": {
+        "count": 1,
+        "min": 2,
+        "p50": 2,
+        "p90": 2,
+        "max": 2,
+        "mean": 2.0
+      },
+      "maxFamilyDepth": 1,
+      "concurrentActive": {
+        "count": 1,
+        "min": 3,
+        "p50": 3,
+        "p90": 3,
+        "max": 3,
+        "mean": 3.0
+      },
+      "uniqueActiveSessions": 3,
+      "sessionsWithMessagesCaptured": 3,
+      "totalMessagesCaptured": 7
+    },
+    "stream": {
+      "totalEvents": 92,
+      "meanEventsPerSecond": 15.44,
+      "peak1sEventsPerSecond": 25,
+      "peak10sEventsPerSecond": 15.44,
+      "activeEventSeconds": 5,
+      "byType": {
+        "session.execution.started": 1,
+        "session.step.started": 1,
+        "session.tool.input.started": 1,
+        "session.tool.called": 1,
+        "session.text.delta": 80,
+        "session.tool.success": 1,
+        "session.text.started": 1,
+        "session.inbox.enqueued": 1,
+        "session.text.ended": 1,
+        "session.step.ended": 1,
+        "session.inbox.delivered": 1,
+        "session.execution.succeeded": 2
+      },
+      "topActiveSessionsByEvents": {
+        "ses_0bb5f9a80001RplSample01": 90,
+        "ses_0bb5f9e68002RplSample02": 2
+      }
+    },
+    "deltas": {
+      "textDeltaBytes": {
+        "count": 80,
+        "min": 2,
+        "p50": 6,
+        "p90": 10,
+        "max": 14,
+        "mean": 6.2
+      },
+      "reasoningDeltaBytes": {
+        "count": 0,
+        "min": 0,
+        "p50": 0,
+        "p90": 0,
+        "max": 0,
+        "mean": 0
+      },
+      "toolInputDeltaBytes": {
+        "count": 0,
+        "min": 0,
+        "p50": 0,
+        "p90": 0,
+        "max": 0,
+        "mean": 0
+      }
+    },
+    "tools": {
+      "callsByTool": {
+        "shell": 1,
+        "read": 1,
+        "subagent": 1
+      },
+      "outputBytes": {
+        "count": 2,
+        "min": 47,
+        "p50": 55,
+        "p90": 55,
+        "max": 55,
+        "mean": 51.0
+      },
+      "shellsCaptured": 1
+    },
+    "restReads": {
+      "totalRequests": 8,
+      "latencyMsByKind": {
+        "session.list": {
+          "count": 1,
+          "min": 4.2,
+          "p50": 4.2,
+          "p90": 4.2,
+          "max": 4.2,
+          "mean": 4.2
+        }
+      },
+      "payloadBytesByKind": {
+        "session.list": {
+          "count": 1,
+          "min": 1840,
+          "p50": 1840,
+          "p90": 1840,
+          "max": 1840,
+          "mean": 1840
+        }
+      }
+    }
+  },
+  "models": [
+    {
+      "id": "cirrus-4",
+      "modelID": "cirrus-4",
+      "providerID": "opencode",
+      "name": "Cirrus 4",
+      "variants": [
+        "low",
+        "medium",
+        "high",
+        "max"
+      ],
+      "context": 400000
+    },
+    {
+      "id": "cirrus-4-mini",
+      "modelID": "cirrus-4-mini",
+      "providerID": "opencode",
+      "name": "Cirrus 4 Mini",
+      "variants": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "context": 400000
+    },
+    {
+      "id": "basalt-pro",
+      "modelID": "basalt-pro",
+      "providerID": "opencode",
+      "name": "Basalt Pro",
+      "variants": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "context": 400000
+    },
+    {
+      "id": "ember-3",
+      "modelID": "ember-3",
+      "providerID": "opencode",
+      "name": "Ember 3",
+      "variants": [
+        "minimal",
+        "low",
+        "medium",
+        "high",
+        "xhigh"
+      ],
+      "context": 400000
+    },
+    {
+      "id": "quill-coder",
+      "modelID": "quill-coder",
+      "providerID": "opencode",
+      "name": "Quill Coder",
+      "variants": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "context": 400000
+    },
+    {
+      "id": "lumen-r1",
+      "modelID": "lumen-r1",
+      "providerID": "halcyon",
+      "name": "Lumen R1",
+      "variants": [
+        "low",
+        "high"
+      ],
+      "context": 400000
+    },
+    {
+      "id": "tundra-70b",
+      "modelID": "tundra-70b",
+      "providerID": "openrouter",
+      "name": "Tundra 70B",
+      "variants": [],
+      "context": 200000
+    },
+    {
+      "id": "wren-2",
+      "modelID": "wren-2",
+      "providerID": "halcyon",
+      "name": "Wren 2",
+      "variants": [],
+      "context": 200000
+    }
+  ],
+  "projects": [
+    {
+      "id": "prj_replay_00001",
+      "canonical": "/fixture/workspace/project-01",
+      "name": "project-01",
+      "time": {
+        "created": 1789763600000
+      },
+      "sandboxes": []
+    },
+    {
+      "id": "prj_replay_00002",
+      "canonical": "/fixture/workspace/project-02",
+      "name": "project-02",
+      "time": {
+        "created": 1789763600000
+      },
+      "sandboxes": []
+    }
+  ],
+  "initial": {
+    "sessions": [
+      {
+        "id": "ses_0bb5f9a80001RplSample01",
+        "projectID": "prj_replay_00001",
+        "title": "Audit transcript scroll and streaming layout",
+        "time": {
+          "created": 1789849700000,
+          "updated": 1789850000000,
+          "idle": 1789849990000
+        },
+        "location": {
+          "directory": "/fixture/workspace/project-01"
+        },
+        "model": {
+          "id": "cirrus-4",
+          "providerID": "opencode",
+          "variant": "high"
+        },
+        "agent": "build",
+        "cost": 0.42
+      },
+      {
+        "id": "ses_0bb5f9e68002RplSample02",
+        "projectID": "prj_replay_00001",
+        "parentID": "ses_0bb5f9a80001RplSample01",
+        "title": "Profile markdown block parsing",
+        "time": {
+          "created": 1789849880000,
+          "updated": 1789849995000
+        },
+        "location": {
+          "directory": "/fixture/workspace/project-01"
+        },
+        "model": {
+          "id": "cirrus-4-mini",
+          "providerID": "opencode",
+          "variant": "medium"
+        },
+        "agent": "explore",
+        "cost": 0.08
+      },
+      {
+        "id": "ses_0bb5fa250003RplSample03",
+        "projectID": "prj_replay_00001",
+        "parentID": "ses_0bb5f9a80001RplSample01",
+        "title": "Check drawer row switch timing",
+        "time": {
+          "created": 1789849910000,
+          "updated": 1789849998000
+        },
+        "location": {
+          "directory": "/fixture/workspace/project-01"
+        },
+        "model": {
+          "id": "basalt-pro",
+          "providerID": "opencode",
+          "variant": "high"
+        },
+        "agent": "general",
+        "cost": 0.11
+      },
+      {
+        "id": "ses_0bb5eb020004RplSample04",
+        "projectID": "prj_replay_00002",
+        "title": "Verify background shell output paging",
+        "time": {
+          "created": 1789849400000,
+          "updated": 1789849940000,
+          "idle": 1789849940000
+        },
+        "location": {
+          "directory": "/fixture/workspace/project-02"
+        },
+        "model": {
+          "id": "ember-3",
+          "providerID": "opencode",
+          "variant": "high"
+        },
+        "agent": "build",
+        "cost": 0.19
+      },
+      {
+        "id": "ses_0bb5cdb60005RplSample05",
+        "projectID": "prj_replay_00001",
+        "title": "Refine composer attachment transitions",
+        "time": {
+          "created": 1789849100000,
+          "updated": 1789849820000,
+          "idle": 1789849820000,
+          "viewed": 1789849820000
+        },
+        "location": {
+          "directory": "/fixture/workspace/project-01"
+        },
+        "model": {
+          "id": "cirrus-4",
+          "providerID": "opencode",
+          "variant": "high"
+        },
+        "agent": "build",
+        "cost": 0.31
+      }
+    ],
+    "activeSessionIDs": [
+      "ses_0bb5f9a80001RplSample01",
+      "ses_0bb5f9e68002RplSample02",
+      "ses_0bb5fa250003RplSample03"
+    ],
+    "messagesBySession": {
+      "ses_0bb5f9a80001RplSample01": [
+        {
+          "id": "msg_0bb5f7370003RplSample03",
+          "type": "user",
+          "time": {
+            "created": 1789849990000
+          },
+          "text": "Trace the streaming burst while two subagents and a background shell are active."
+        },
+        {
+          "id": "msg_0bb5efe40002RplSample02",
+          "type": "assistant",
+          "time": {
+            "created": 1789849960000
+          },
+          "model": {
+            "id": "cirrus-4",
+            "providerID": "opencode",
+            "variant": "high"
+          },
+          "tokens": {
+            "input": 42000,
+            "output": 850,
+            "reasoning": 200,
+            "cache": {
+              "read": 30000,
+              "write": 1200
+            }
+          },
+          "content": [
+            {
+              "type": "tool",
+              "id": "call_replay_00001",
+              "name": "read",
+              "state": {
+                "status": "completed",
+                "input": {
+                  "path": "/fixture/workspace/project-01/OpenCode/File001.swift"
+                },
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "1: import SwiftUI\n2: struct TranscriptRowView: View {}"
+                  }
+                ],
+                "metadata": {}
+              }
+            },
+            {
+              "type": "tool",
+              "id": "call_replay_00002",
+              "name": "subagent",
+              "state": {
+                "status": "completed",
+                "input": {
+                  "agent": "explore",
+                  "description": "Profile markdown block parsing",
+                  "notify": false
+                },
+                "content": [],
+                "metadata": {
+                  "sessionID": "ses_0bb5f9e68002RplSample02",
+                  "status": "running"
+                }
+              }
+            },
+            {
+              "type": "text",
+              "text": "## Initial findings\n\n- Streaming deltas coalesce in 75 ms batches.\n- Subagent status updates arrive on the shared event stream."
+            }
+          ]
+        },
+        {
+          "id": "msg_lab_user",
+          "type": "user",
+          "time": {
+            "created": 1789849950000
+          },
+          "text": "Inspect the transcript layout under concurrent subagent load."
+        }
+      ],
+      "ses_0bb5f9e68002RplSample02": [
+        {
+          "id": "msg_0bb5decd000aRplSample10",
+          "type": "assistant",
+          "time": {
+            "created": 1789849890000
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Scanning inline cache and code fence segments."
+            }
+          ]
+        },
+        {
+          "id": "msg_0bb5dc5c0009RplSample09",
+          "type": "user",
+          "time": {
+            "created": 1789849880000
+          },
+          "text": "You are a subagent spawned by another session.\nProfile markdown block parsing."
+        }
+      ],
+      "ses_0bb5eb020004RplSample04": [
+        {
+          "id": "msg_0bb5eb020014RplSample20",
+          "type": "assistant",
+          "time": {
+            "created": 1789849940000
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Background shell output paging verified up to 1 MB window."
+            }
+          ]
+        },
+        {
+          "id": "msg_0bb5e8910013RplSample19",
+          "type": "user",
+          "time": {
+            "created": 1789849930000
+          },
+          "text": "Verify shell output cursor paging."
+        }
+      ]
+    },
+    "inboxesBySession": {
+      "ses_0bb5f9a80001RplSample01": []
+    },
+    "shells": [
+      {
+        "id": "sh_replay_00001",
+        "status": "running",
+        "command": "bun run dev --port 4300",
+        "cwd": "/fixture/workspace/project-01",
+        "shell": "/bin/zsh",
+        "file": "/tmp/sh_replay_00001.out",
+        "metadata": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "background": true
+        },
+        "time": {
+          "started": 1789849940000
+        }
+      }
+    ],
+    "shellOutputs": {
+      "sh_replay_00001": "$ bun run dev --port 4300\n[0001] Ready on http://localhost:4300\n[0002] Watching files...\n"
+    },
+    "permissionsByDirectory": {},
+    "formsByDirectory": {}
+  },
+  "sessions": [
+    {
+      "id": "ses_0bb5f9a80001RplSample01",
+      "projectID": "prj_replay_00001",
+      "title": "Audit transcript scroll and streaming layout",
+      "time": {
+        "created": 1789849700000,
+        "updated": 1789850000000,
+        "idle": 1789849990000
+      },
+      "location": {
+        "directory": "/fixture/workspace/project-01"
+      },
+      "model": {
+        "id": "cirrus-4",
+        "providerID": "opencode",
+        "variant": "high"
+      },
+      "agent": "build",
+      "cost": 0.42
+    },
+    {
+      "id": "ses_0bb5f9e68002RplSample02",
+      "projectID": "prj_replay_00001",
+      "parentID": "ses_0bb5f9a80001RplSample01",
+      "title": "Profile markdown block parsing",
+      "time": {
+        "created": 1789849880000,
+        "updated": 1789849995000
+      },
+      "location": {
+        "directory": "/fixture/workspace/project-01"
+      },
+      "model": {
+        "id": "cirrus-4-mini",
+        "providerID": "opencode",
+        "variant": "medium"
+      },
+      "agent": "explore",
+      "cost": 0.08
+    },
+    {
+      "id": "ses_0bb5fa250003RplSample03",
+      "projectID": "prj_replay_00001",
+      "parentID": "ses_0bb5f9a80001RplSample01",
+      "title": "Check drawer row switch timing",
+      "time": {
+        "created": 1789849910000,
+        "updated": 1789849998000
+      },
+      "location": {
+        "directory": "/fixture/workspace/project-01"
+      },
+      "model": {
+        "id": "basalt-pro",
+        "providerID": "opencode",
+        "variant": "high"
+      },
+      "agent": "general",
+      "cost": 0.11
+    },
+    {
+      "id": "ses_0bb5eb020004RplSample04",
+      "projectID": "prj_replay_00002",
+      "title": "Verify background shell output paging",
+      "time": {
+        "created": 1789849400000,
+        "updated": 1789849940000,
+        "idle": 1789849940000
+      },
+      "location": {
+        "directory": "/fixture/workspace/project-02"
+      },
+      "model": {
+        "id": "ember-3",
+        "providerID": "opencode",
+        "variant": "high"
+      },
+      "agent": "build",
+      "cost": 0.19
+    },
+    {
+      "id": "ses_0bb5cdb60005RplSample05",
+      "projectID": "prj_replay_00001",
+      "title": "Refine composer attachment transitions",
+      "time": {
+        "created": 1789849100000,
+        "updated": 1789849820000,
+        "idle": 1789849820000,
+        "viewed": 1789849820000
+      },
+      "location": {
+        "directory": "/fixture/workspace/project-01"
+      },
+      "model": {
+        "id": "cirrus-4",
+        "providerID": "opencode",
+        "variant": "high"
+      },
+      "agent": "build",
+      "cost": 0.31
+    }
+  ],
+  "events": [
+    {
+      "tMs": 100,
+      "event": {
+        "type": "session.execution.started",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01"
+        }
+      }
+    },
+    {
+      "tMs": 200,
+      "event": {
+        "type": "session.step.started",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "agent": "build",
+          "model": {
+            "id": "cirrus-4",
+            "providerID": "opencode",
+            "variant": "high"
+          },
+          "started": 1789850000200
+        }
+      }
+    },
+    {
+      "tMs": 350,
+      "event": {
+        "type": "session.tool.input.started",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "id": "call_replay_00003",
+          "name": "shell"
+        }
+      }
+    },
+    {
+      "tMs": 500,
+      "event": {
+        "type": "session.tool.called",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "id": "call_replay_00003",
+          "input": {
+            "command": "swift test --filter TranscriptMotionTests",
+            "description": "Run motion suite"
+          },
+          "executed": true
+        }
+      }
+    },
+    {
+      "tMs": 750,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9e68002RplSample02",
+          "assistantMessageID": "msg_0bb5decd000aRplSample10",
+          "ordinal": 0,
+          "delta": " Completed check."
+        }
+      }
+    },
+    {
+      "tMs": 1100,
+      "event": {
+        "type": "session.tool.success",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "id": "call_replay_00003",
+          "content": [
+            {
+              "type": "text",
+              "text": "Test Suite 'TranscriptMotionTests' passed (0.42 seconds)."
+            }
+          ],
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "tMs": 1250,
+      "event": {
+        "type": "session.text.started",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0
+        }
+      }
+    },
+    {
+      "tMs": 1300,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": "###"
+        }
+      }
+    },
+    {
+      "tMs": 1340,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " Streaming"
+        }
+      }
+    },
+    {
+      "tMs": 1380,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " replay"
+        }
+      }
+    },
+    {
+      "tMs": 1420,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " verification"
+        }
+      }
+    },
+    {
+      "tMs": 1460,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": "\n\nThe"
+        }
+      }
+    },
+    {
+      "tMs": 1500,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " replay"
+        }
+      }
+    },
+    {
+      "tMs": 1540,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " server"
+        }
+      }
+    },
+    {
+      "tMs": 1580,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " drives"
+        }
+      }
+    },
+    {
+      "tMs": 1620,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " both"
+        }
+      }
+    },
+    {
+      "tMs": 1660,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " the"
+        }
+      }
+    },
+    {
+      "tMs": 1700,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " drawer"
+        }
+      }
+    },
+    {
+      "tMs": 1740,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " activity"
+        }
+      }
+    },
+    {
+      "tMs": 1780,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " indicators"
+        }
+      }
+    },
+    {
+      "tMs": 1820,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " and"
+        }
+      }
+    },
+    {
+      "tMs": 1860,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " live"
+        }
+      }
+    },
+    {
+      "tMs": 1900,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " transcript"
+        }
+      }
+    },
+    {
+      "tMs": 1940,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " rows:"
+        }
+      }
+    },
+    {
+      "tMs": 1980,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": "\n\n1."
+        }
+      }
+    },
+    {
+      "tMs": 2020,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " Subagents"
+        }
+      }
+    },
+    {
+      "tMs": 2060,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " emit"
+        }
+      }
+    },
+    {
+      "tMs": 2100,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " tool"
+        }
+      }
+    },
+    {
+      "tMs": 2140,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " bursts"
+        }
+      }
+    },
+    {
+      "tMs": 2180,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " and"
+        }
+      }
+    },
+    {
+      "tMs": 2220,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " text"
+        }
+      }
+    },
+    {
+      "tMs": 2260,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " deltas"
+        }
+      }
+    },
+    {
+      "tMs": 2300,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " concurrently."
+        }
+      }
+    },
+    {
+      "tMs": 2340,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": "\n2."
+        }
+      }
+    },
+    {
+      "tMs": 2380,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " Background"
+        }
+      }
+    },
+    {
+      "tMs": 2420,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " shells"
+        }
+      }
+    },
+    {
+      "tMs": 2460,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " update"
+        }
+      }
+    },
+    {
+      "tMs": 2500,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " their"
+        }
+      }
+    },
+    {
+      "tMs": 2540,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " capture"
+        }
+      }
+    },
+    {
+      "tMs": 2580,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " size."
+        }
+      }
+    },
+    {
+      "tMs": 2620,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": "\n3."
+        }
+      }
+    },
+    {
+      "tMs": 2660,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " Steering"
+        }
+      }
+    },
+    {
+      "tMs": 2700,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " messages"
+        }
+      }
+    },
+    {
+      "tMs": 2740,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " enqueue"
+        }
+      }
+    },
+    {
+      "tMs": 2780,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " and"
+        }
+      }
+    },
+    {
+      "tMs": 2820,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " deliver"
+        }
+      }
+    },
+    {
+      "tMs": 2860,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " on"
+        }
+      }
+    },
+    {
+      "tMs": 2900,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " the"
+        }
+      }
+    },
+    {
+      "tMs": 2940,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " recorded"
+        }
+      }
+    },
+    {
+      "tMs": 2980,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " timeline."
+        }
+      }
+    },
+    {
+      "tMs": 3020,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": "\n\n```swift"
+        }
+      }
+    },
+    {
+      "tMs": 3060,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": "\nlet"
+        }
+      }
+    },
+    {
+      "tMs": 3100,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " speed:"
+        }
+      }
+    },
+    {
+      "tMs": 3140,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " Double"
+        }
+      }
+    },
+    {
+      "tMs": 3180,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " ="
+        }
+      }
+    },
+    {
+      "tMs": 3220,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " 2.0"
+        }
+      }
+    },
+    {
+      "tMs": 3260,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": "\nlet"
+        }
+      }
+    },
+    {
+      "tMs": 3300,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " interval"
+        }
+      }
+    },
+    {
+      "tMs": 3340,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " ="
+        }
+      }
+    },
+    {
+      "tMs": 3380,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " baseDelay"
+        }
+      }
+    },
+    {
+      "tMs": 3420,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " /"
+        }
+      }
+    },
+    {
+      "tMs": 3460,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " speed"
+        }
+      }
+    },
+    {
+      "tMs": 3500,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": "\n```"
+        }
+      }
+    },
+    {
+      "tMs": 3540,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": "\n\n|"
+        }
+      }
+    },
+    {
+      "tMs": 3580,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " Metric"
+        }
+      }
+    },
+    {
+      "tMs": 3620,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " |"
+        }
+      }
+    },
+    {
+      "tMs": 3660,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " Value"
+        }
+      }
+    },
+    {
+      "tMs": 3700,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " |"
+        }
+      }
+    },
+    {
+      "tMs": 3740,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": "\n|"
+        }
+      }
+    },
+    {
+      "tMs": 3780,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " ---"
+        }
+      }
+    },
+    {
+      "tMs": 3820,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " |"
+        }
+      }
+    },
+    {
+      "tMs": 3860,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " ---"
+        }
+      }
+    },
+    {
+      "tMs": 3900,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " |"
+        }
+      }
+    },
+    {
+      "tMs": 3940,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": "\n|"
+        }
+      }
+    },
+    {
+      "tMs": 3980,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " Active"
+        }
+      }
+    },
+    {
+      "tMs": 4020,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " sessions"
+        }
+      }
+    },
+    {
+      "tMs": 4060,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " |"
+        }
+      }
+    },
+    {
+      "tMs": 4100,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " 3"
+        }
+      }
+    },
+    {
+      "tMs": 4140,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " |"
+        }
+      }
+    },
+    {
+      "tMs": 4180,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": "\n|"
+        }
+      }
+    },
+    {
+      "tMs": 4220,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " Peak"
+        }
+      }
+    },
+    {
+      "tMs": 4260,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " rate"
+        }
+      }
+    },
+    {
+      "tMs": 4300,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " |"
+        }
+      }
+    },
+    {
+      "tMs": 4340,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " 24"
+        }
+      }
+    },
+    {
+      "tMs": 4380,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " ev/s"
+        }
+      }
+    },
+    {
+      "tMs": 4420,
+      "event": {
+        "type": "session.text.delta",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "delta": " |"
+        }
+      }
+    },
+    {
+      "tMs": 4560,
+      "event": {
+        "type": "session.inbox.enqueued",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "inboxID": "msg_0bb5fabec005RplSample05",
+          "item": {
+            "type": "user",
+            "delivery": "steer",
+            "payload": {
+              "text": "Also check the drawer badge state."
+            }
+          }
+        }
+      }
+    },
+    {
+      "tMs": 5060,
+      "event": {
+        "type": "session.text.ended",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "ordinal": 0,
+          "text": "### Streaming replay verification\n\nThe replay server drives both the drawer activity indicators and live transcript rows:\n\n1. Subagents emit tool bursts and text deltas concurrently.\n2. Background shells update their capture size.\n3. Steering messages enqueue and deliver on the recorded timeline.\n\n```swift\nlet speed: Double = 2.0\nlet interval = baseDelay / speed\n```\n\n| Metric | Value |\n| --- | --- |\n| Active sessions | 3 |\n| Peak rate | 24 ev/s |"
+        }
+      }
+    },
+    {
+      "tMs": 5160,
+      "event": {
+        "type": "session.step.ended",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "assistantMessageID": "msg_0bb5f9c74004RplSample04",
+          "finish": "stop",
+          "cost": 0.03,
+          "tokens": {
+            "input": 44000,
+            "output": 420,
+            "reasoning": 80,
+            "cache": {
+              "read": 32000,
+              "write": 500
+            }
+          }
+        }
+      }
+    },
+    {
+      "tMs": 5310,
+      "event": {
+        "type": "session.inbox.delivered",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01",
+          "inboxID": "msg_0bb5fabec005RplSample05"
+        }
+      }
+    },
+    {
+      "tMs": 5560,
+      "event": {
+        "type": "session.execution.succeeded",
+        "data": {
+          "sessionID": "ses_0bb5f9e68002RplSample02"
+        }
+      }
+    },
+    {
+      "tMs": 5760,
+      "event": {
+        "type": "session.execution.succeeded",
+        "data": {
+          "sessionID": "ses_0bb5f9a80001RplSample01"
+        }
+      }
+    }
+  ],
+  "restReads": []
+}

@@ -1,0 +1,322 @@
+/* ios-kit viewer.css: the shared prototype viewer's phone chrome. See viewer.js. */
+
+#pv-probe { position: fixed; left: 0; top: 0; width: 0; height: 0; padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px); visibility: hidden; pointer-events: none; }
+.pv-pill, .pv-toast, .pv-scrim, .pv-sheet, .pv-ghost, .pv-coach, .pv-rail, .pv-panel { display: none; }
+.pv-hide { display: none !important; }
+
+html[data-pv-theme="light"] {
+  --pv-label: #000; --pv-label2: rgba(60, 60, 67, .6); --pv-label3: rgba(60, 60, 67, .3); --pv-sep: rgba(60, 60, 67, .2);
+  --pv-fill: rgba(118, 118, 128, .12); --pv-fill2: rgba(118, 118, 128, .2); --pv-grouped: #f2f2f7; --pv-cell: #fff;
+  --pv-pill: rgba(255, 255, 255, .9); --pv-pill-edge: rgba(0, 0, 0, .08); --pv-shadow: 0 6px 24px rgba(0, 0, 0, .14), 0 1px 3px rgba(0, 0, 0, .08);
+  --pv-blue: #0088ff; --pv-star: #ff9500; --pv-sel: rgba(0, 136, 255, .1);
+}
+html[data-pv-theme="dark"] {
+  --pv-label: #fff; --pv-label2: rgba(235, 235, 245, .6); --pv-label3: rgba(235, 235, 245, .3); --pv-sep: rgba(84, 84, 88, .55);
+  --pv-fill: rgba(118, 118, 128, .24); --pv-fill2: rgba(118, 118, 128, .32); --pv-grouped: #1c1c1e; --pv-cell: #2c2c2e;
+  --pv-pill: rgba(44, 44, 46, .9); --pv-pill-edge: rgba(255, 255, 255, .12); --pv-shadow: 0 6px 24px rgba(0, 0, 0, .5), 0 1px 3px rgba(0, 0, 0, .3);
+  --pv-blue: #0091ff; --pv-star: #ff9f0a; --pv-sel: rgba(0, 145, 255, .16);
+}
+
+/* ───────── Phone layout: the option fills the screen; the page's chrome steps aside ───────── */
+html.pv-phone, html.pv-phone body { height: 100%; overflow: hidden; overscroll-behavior: none; }
+html.pv-phone.pv-fill, html.pv-phone.pv-fill body { background: var(--pv-bg, #000); }
+html.pv-phone body { margin: 0; -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+html.pv-phone .pv-hide { display: none !important; }
+html.pv-phone .pv-stage.pv-fit-phone {
+  position: fixed !important; z-index: 1; left: 0 !important; right: 0 !important; top: var(--pv-top, 0) !important; bottom: var(--pv-dock, 0) !important;
+  width: auto !important; height: auto !important; margin: 0 !important; padding: 0 !important; overflow: hidden !important;
+  display: block !important; zoom: 1 !important; background: var(--pv-bg);
+}
+html.pv-phone .pv-stage.pv-fit-phone > :not(ios-phone):has(ios-phone) { display: block !important; margin: 0 !important; padding: 0 !important; width: auto !important; zoom: 1 !important; }
+html.pv-phone .pv-stage.pv-fit-width {
+  position: fixed !important; z-index: 1; left: 0 !important; right: 0 !important; top: var(--pv-top, 0) !important; bottom: var(--pv-dock, 0) !important;
+  margin: 0 !important; overflow: auto !important; overscroll-behavior: contain; background: var(--pv-bg);
+}
+html.pv-phone .pv-stage.pv-fit-none { z-index: 1; }
+
+ios-phone.pv-fit { display: block !important; }
+ios-phone.pv-fit .ios-device { padding: 0 !important; background: none !important; box-shadow: none !important; border-radius: 0 !important; }
+ios-phone.pv-fit .ios-screen { width: 440px !important; height: var(--pv-screen-h, 956px) !important; border-radius: 0 !important; }
+ios-phone.pv-fit .ios-statusbar, ios-phone.pv-fit .ios-island, ios-phone.pv-fit .ios-home { display: none !important; }
+
+/* ───────── Pill ───────── */
+html.pv-phone .pv-pill {
+  /* Full width, so it never resizes as names change and the whole width is the scrub track. */
+  position: fixed; z-index: 2147483000; left: 12px; right: 12px; bottom: var(--pv-pill-bottom, 8px); height: 40px;
+  display: flex; align-items: center; padding: 0 3px 0 4px; border-radius: 20px;
+  background: var(--pv-pill); box-shadow: var(--pv-shadow), inset 0 0 0 .5px var(--pv-pill-edge);
+  -webkit-backdrop-filter: blur(24px) saturate(1.8); backdrop-filter: blur(24px) saturate(1.8);
+  font: 600 15px/20px system-ui, -apple-system, sans-serif; color: var(--pv-label);
+  touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+  transition: opacity .2s, translate .3s cubic-bezier(.32, .72, 0, 1), scale .22s cubic-bezier(.2, .9, .25, 1);
+}
+/* Held while scrubbing: a touch larger, so it reads as grabbed. */
+html.pv-phone .pv-pill.scrubbing { scale: 1.015; transition: opacity .2s, scale .18s cubic-bezier(.2, .9, .25, 1); }
+@media (prefers-reduced-motion: reduce) { html.pv-phone .pv-pill.scrubbing { scale: 1; } }
+.pv-label { display: flex; align-items: center; gap: 8px; flex: 1; min-width: 0; }
+html.pv-phone.pv-typing .pv-pill, html.pv-phone.pv-sheet-open .pv-pill { opacity: 0; translate: 0 12px; pointer-events: none; }
+:where(.pv-pill) button { all: unset; box-sizing: border-box; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.pv-main { display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 8px 0 4px; min-width: 0; flex: 1; }
+.pv-letter { display: inline-grid; place-items: center; min-width: 26px; height: 26px; padding: 0 6px; border-radius: 13px; background: var(--pv-label); color: var(--pv-cell); font: 700 13px/1 system-ui, -apple-system, sans-serif; }
+html[data-pv-theme="dark"] .pv-letter { color: #000; }
+.pv-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.pv-count { color: var(--pv-label2); font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pv-btn { width: 36px; height: 36px; border-radius: 18px; display: grid; place-items: center; color: var(--pv-label2); }
+.pv-btn svg { width: 20px; height: 20px; }
+.pv-btn:active { background: var(--pv-fill); }
+.pv-pick.on { color: var(--pv-star); }
+.pv-quick { color: var(--pv-label); }
+.pv-quick svg { width: 19px; height: 19px; }
+.pv-pick + .pv-quick { margin-left: -2px; }
+.pv-main:active { opacity: .6; }
+.pv-pill.scrubbing .pv-main:active { opacity: 1; }
+
+/* Page dots: they take the count's place during a swipe and briefly after one lands. */
+.pv-dots { display: none; position: relative; align-items: center; gap: 5px; padding: 0 2px; }
+.pv-pill.paging:not(.nodots) .pv-count { display: none; }
+.pv-pill.paging:not(.nodots) .pv-dots { display: flex; }
+.pv-dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--pv-label3); }
+/* The thumb: one bright dot over the dim ones, moved and stretched by viewer.js thumbTo. */
+.pv-dots b { position: absolute; left: 2px; top: 50%; width: 6px; height: 6px; margin-top: -3px; border-radius: 3px; background: var(--pv-label); will-change: translate, width; }
+
+/* The incoming option, until the page renders it. */
+html.pv-phone .pv-ghost { position: fixed; z-index: 5; inset: 0; display: grid; place-items: center; background: var(--pv-bg, #000); visibility: hidden; pointer-events: none; }
+html.pv-phone .pv-ghost.on { visibility: visible; }
+.pv-ghost-in { display: grid; will-change: transform; justify-items: center; gap: 10px; transform: translateY(-4vh); }
+.pv-ghost-letter { display: grid; place-items: center; min-width: 64px; height: 64px; padding: 0 14px; border-radius: 20px; background: var(--pv-fill); color: var(--pv-label); font: 700 30px/1 system-ui, -apple-system, sans-serif; }
+.pv-ghost-name { font: 600 22px/28px system-ui, -apple-system, sans-serif; color: var(--pv-label); }
+.pv-ghost-count { font: 500 15px/20px system-ui, -apple-system, sans-serif; color: var(--pv-label2); font-variant-numeric: tabular-nums; }
+
+/* ───────── Toast and coach mark ───────── */
+html.pv-phone .pv-toast, html.pv-phone .pv-coach {
+  position: fixed; z-index: 2147483001; left: 50%; bottom: calc(var(--pv-pill-bottom, 8px) + 52px); display: flex; align-items: center; gap: 6px;
+  padding: 9px 14px; border-radius: 18px; background: var(--pv-label); color: var(--pv-cell); white-space: nowrap;
+  font: 600 14px/18px system-ui, -apple-system, sans-serif; box-shadow: var(--pv-shadow);
+  opacity: 0; transform: translate(-50%, 8px) scale(.96); transition: opacity .22s, transform .3s cubic-bezier(.32, .72, 0, 1); pointer-events: none;
+}
+html[data-pv-theme="dark"] .pv-toast, html[data-pv-theme="dark"] .pv-coach { color: #000; }
+html.pv-phone .pv-toast.on, html.pv-phone .pv-coach.on { opacity: 1; transform: translate(-50%, 0) scale(1); }
+html.pv-phone .pv-coach.on { pointer-events: auto; cursor: pointer; }
+.pv-toast svg { width: 16px; height: 16px; color: var(--pv-star); }
+.pv-coach::after { content: ""; position: absolute; left: 50%; bottom: -5px; width: 10px; height: 10px; margin-left: -5px; background: inherit; transform: rotate(45deg); border-radius: 2px; }
+
+/* ───────── Sheet ───────── */
+html.pv-phone .pv-scrim { display: block; position: fixed; z-index: 2147483002; inset: 0; background: rgba(0, 0, 0, .28); opacity: 0; pointer-events: none; transition: opacity .3s; }
+html.pv-phone.pv-sheet-open .pv-scrim { opacity: 1; pointer-events: auto; }
+html.pv-phone .pv-sheet {
+  display: flex; flex-direction: column; position: fixed; z-index: 2147483003; left: 0; right: 0; bottom: 0; max-height: min(86dvh, calc(100dvh - 40px));
+  border-radius: 26px 26px 0 0; background: var(--pv-grouped); color: var(--pv-label); box-shadow: 0 -8px 40px rgba(0, 0, 0, .18);
+  font: 15px/20px system-ui, -apple-system, sans-serif; transform: translateY(105%); transition: transform .42s cubic-bezier(.32, .72, 0, 1);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+html.pv-phone.pv-sheet-open .pv-sheet { transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html.pv-phone .pv-sheet { transition: opacity .2s; transform: none; opacity: 0; pointer-events: none; }
+  html.pv-phone.pv-sheet-open .pv-sheet { opacity: 1; pointer-events: auto; }
+}
+.pv-grip { flex: none; height: 16px; display: grid; place-items: center; touch-action: none; cursor: grab; }
+.pv-grip i { width: 36px; height: 5px; border-radius: 3px; background: var(--pv-label3); }
+.pv-head { flex: none; display: flex; align-items: center; gap: 8px; padding: 0 12px 6px 20px; min-height: 40px; touch-action: none; }
+.pv-head b { flex: 1; font: 700 20px/25px system-ui, -apple-system, sans-serif; }
+:where(.pv-sheet) button { all: unset; box-sizing: border-box; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.pv-close { width: 32px; height: 32px; border-radius: 16px; background: var(--pv-fill); color: var(--pv-label2); display: grid; place-items: center; }
+.pv-close svg { width: 13px; height: 13px; }
+.pv-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding: 0 16px 20px; }
+.pv-body h4 { margin: 18px 4px 6px; font: 600 13px/18px system-ui, -apple-system, sans-serif; color: var(--pv-label2); }
+.pv-body h4:first-child { margin-top: 4px; }
+.pv-gap { height: 16px; }
+
+.pv-list, .pv-group { background: var(--pv-cell); border-radius: 14px; overflow: hidden; }
+.pv-opt + .pv-opt { box-shadow: inset 0 .5px 0 var(--pv-sep); }
+.pv-opt-row { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 8px 8px 8px 12px; cursor: pointer; outline: none; }
+.pv-opt-row:active { background: var(--pv-fill); }
+.pv-opt.cur { background: var(--pv-sel); }
+.pv-badge { flex: none; display: grid; place-items: center; min-width: 28px; height: 28px; padding: 0 6px; border-radius: 8px; background: var(--pv-fill); color: var(--pv-label); font: 700 14px/1 system-ui, -apple-system, sans-serif; }
+.pv-opt.cur .pv-badge { background: var(--pv-label); color: var(--pv-cell); }
+html[data-pv-theme="dark"] .pv-opt.cur .pv-badge { color: #000; }
+.pv-opt-t { flex: 1; min-width: 0; display: grid; gap: 1px; }
+.pv-opt-n { display: flex; align-items: center; gap: 6px; font: 600 16px/21px system-ui, -apple-system, sans-serif; }
+.pv-opt-b { font: 13px/18px system-ui, -apple-system, sans-serif; color: var(--pv-label2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pv-tag, .pv-rec { font: 600 11px/16px system-ui, -apple-system, sans-serif; padding: 0 6px; border-radius: 6px; white-space: nowrap; }
+.pv-tag { color: var(--pv-star); background: color-mix(in srgb, var(--pv-star) 16%, transparent); }
+.pv-rec { color: #34c759; background: rgba(52, 199, 89, .16); }
+.pv-cur { flex: none; width: 36px; display: grid; place-items: center; color: var(--pv-blue); }
+.pv-cur svg { width: 18px; height: 18px; }
+.pv-more { flex: none; width: 36px; height: 36px; border-radius: 18px; display: grid; place-items: center; color: var(--pv-label3); }
+.pv-more svg { width: 14px; height: 14px; transition: transform .25s; }
+.pv-opt.open .pv-more svg { transform: rotate(90deg); }
+.pv-note { padding: 0 14px 14px 52px; font: 14px/20px system-ui, -apple-system, sans-serif; color: var(--pv-label2); display: grid; gap: 10px; }
+.pv-note > * { margin: 0; }
+.pv-opt.cur .pv-note { color: var(--pv-label); }
+.pv-note b, .pv-note strong { color: var(--pv-label); }
+.pv-note a { color: var(--pv-blue); }
+.pv-note img { max-width: 100%; border-radius: 12px; }
+.pv-note ul { margin: 0; padding-left: 18px; }
+.pv-pickbtn { justify-self: start; display: inline-flex !important; align-items: center; gap: 6px; height: 36px; padding: 0 14px 0 12px !important; border-radius: 18px; background: var(--pv-label); color: var(--pv-cell); font: 600 15px/20px system-ui, -apple-system, sans-serif; }
+html[data-pv-theme="dark"] .pv-pickbtn { color: #000; }
+.pv-pickbtn svg { width: 17px; height: 17px; }
+.pv-pickbtn.on { background: color-mix(in srgb, var(--pv-star) 18%, transparent); color: var(--pv-star) !important; }
+
+.pv-field { padding: 10px 12px; }
+.pv-field + .pv-field, .pv-toggle + .pv-field, .pv-field + .pv-toggle, .pv-toggle + .pv-toggle, .pv-custom + *, * + .pv-custom { box-shadow: inset 0 .5px 0 var(--pv-sep); }
+.pv-flabel { display: block; font: 13px/18px system-ui, -apple-system, sans-serif; color: var(--pv-label2); margin: 0 2px 8px; }
+.pv-choices { display: flex; flex-wrap: wrap; gap: 6px; }
+.pv-choices button { height: 34px; padding: 0 13px !important; border-radius: 17px; background: var(--pv-fill); color: var(--pv-label); font: 500 15px/34px system-ui, -apple-system, sans-serif; white-space: nowrap; }
+.pv-choices button.on { background: var(--pv-label); color: var(--pv-cell); font-weight: 600; }
+html[data-pv-theme="dark"] .pv-choices button.on { color: #000; }
+.pv-toggle { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 12px 0 14px; cursor: pointer; font: 16px/21px system-ui, -apple-system, sans-serif; }
+.pv-toggle span { flex: 1; }
+.pv-toggle input { position: absolute; opacity: 0; pointer-events: none; }
+.pv-toggle i { position: relative; width: 51px; height: 31px; border-radius: 16px; background: var(--pv-fill2); transition: background-color .2s; flex: none; }
+.pv-toggle i::after { content: ""; position: absolute; left: 2px; top: 2px; width: 27px; height: 27px; border-radius: 50%; background: #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .2); transition: transform .25s cubic-bezier(.3, 1.3, .5, 1); }
+.pv-toggle input:checked + i { background: #34c759; }
+.pv-toggle input:checked + i::after { transform: translateX(20px); }
+.pv-toggle input:focus-visible + i { outline: 2px solid var(--pv-blue); outline-offset: 2px; }
+.pv-actions { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 12px; }
+.pv-group > .pv-actions:not(:first-child) { box-shadow: inset 0 .5px 0 var(--pv-sep); }
+.pv-act { display: inline-flex !important; align-items: center; gap: 6px; height: 36px; padding: 0 14px !important; border-radius: 18px; background: var(--pv-fill); color: var(--pv-blue); font: 600 15px/20px system-ui, -apple-system, sans-serif; white-space: nowrap; }
+.pv-act svg { width: 17px; height: 17px; }
+.pv-act.on { background: var(--pv-blue); color: #fff; }
+.pv-act[disabled] { opacity: .35; pointer-events: none; }
+.pv-act:active, .pv-choices button:active { opacity: .6; }
+.pv-custom { padding: 10px 12px; }
+.pv-about { padding: 12px 14px; font: 14px/20px system-ui, -apple-system, sans-serif; color: var(--pv-label2); }
+.pv-about a { color: var(--pv-blue); }
+.pv-about ul { margin: 6px 0 0; padding-left: 18px; display: grid; gap: 4px; }
+.pv-pickrow { display: flex; align-items: baseline; gap: 10px; padding: 11px 14px; font: 15px/20px system-ui, -apple-system, sans-serif; }
+.pv-pickrow + .pv-pickrow { box-shadow: inset 0 .5px 0 var(--pv-sep); }
+.pv-pickrow span { flex: 1; color: var(--pv-label2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pv-pickrow b { font-weight: 600; text-align: right; }
+.pv-pickrow.here b { color: var(--pv-star); }
+.pv-empty { padding: 12px 14px; color: var(--pv-label3); }
+.pv-pill [hidden], .pv-ghost [hidden] { display: none !important; }
+.pv-note .pc { font: inherit !important; color: inherit; }
+.pv-opt:not(:has(.pv-badge)) .pv-note { padding-left: 14px; }
+
+/* On the team board (board-link.js): Feedback in the pill, tallies and Note/Record in the sheet */
+.pv-fbacts { display: inline-flex; gap: 8px; margin-left: 8px; vertical-align: middle; }
+.pv-fbacts .pv-act svg { width: 16px; height: 16px; }
+.pv-tally { color: var(--pv-sub, inherit); opacity: .85; }
+
+/* ───────── Desktop: options rail · framed option · notes and settings ───────── */
+html.pv-desktop, html.pv-desktop body { height: 100%; overflow: hidden; background: #0c0c0e; }
+html.pv-desktop body { margin: 0; }
+html.pv-desktop .pv-rail, html.pv-desktop .pv-panel {
+  --pv-label: #fff; --pv-label2: rgba(235, 235, 245, .6); --pv-label3: rgba(235, 235, 245, .3); --pv-sep: rgba(84, 84, 88, .5);
+  --pv-fill: rgba(118, 118, 128, .24); --pv-fill2: rgba(118, 118, 128, .32); --pv-grouped: #141416; --pv-cell: #1f1f22;
+  --pv-blue: #0a84ff; --pv-star: #ff9f0a; --pv-sel: rgba(255, 255, 255, .08);
+  display: block; position: fixed; z-index: 20; top: 0; bottom: 0; overflow-y: auto; overscroll-behavior: contain;
+  background: var(--pv-grouped); color: var(--pv-label); font: 14px/20px system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; scrollbar-width: thin;
+}
+html.pv-desktop .pv-rail { left: 0; width: var(--pv-rail-w, 248px); border-right: 1px solid #222226; display: flex; flex-direction: column; overflow: hidden; }
+html.pv-desktop .pv-panel { right: 0; width: var(--pv-panel-w, 340px); border-left: 1px solid #222226; padding: 18px 18px 40px; }
+html.pv-desktop.pv-compact .pv-rail { display: none; }
+.pv-rhead { flex: none; padding: 16px 16px 10px; display: grid; gap: 8px; }
+.pv-rhead b { font: 700 18px/23px system-ui, -apple-system, sans-serif; }
+.pv-panel > .pv-rhead { padding: 0 0 12px; }
+.pv-rbody { flex: 1; min-height: 0; overflow-y: auto; padding: 0 8px 24px; scrollbar-width: thin; }
+.pv-rail h4, .pv-panel h4 { margin: 16px 8px 6px; font: 600 12px/16px system-ui, -apple-system, sans-serif; color: var(--pv-label2); }
+.pv-panel h4 { margin-left: 4px; }
+.pv-rlist { display: grid; gap: 2px; }
+.pv-ropt .pv-opt-row { display: flex; align-items: center; gap: 10px; min-height: 46px; padding: 6px 8px; border-radius: 10px; cursor: pointer; outline: none; }
+.pv-ropt .pv-opt-row:hover { background: rgba(255, 255, 255, .05); }
+.pv-ropt.cur .pv-opt-row { background: var(--pv-sel); }
+.pv-ropt .pv-badge { min-width: 26px; height: 26px; font-size: 13px; border-radius: 7px; }
+.pv-ropt.cur .pv-badge { background: #fff; color: #000; }
+.pv-ropt .pv-opt-n { font: 600 14px/19px system-ui, -apple-system, sans-serif; }
+.pv-ropt .pv-opt-b { font-size: 12px; line-height: 16px; }
+.pv-rstar { flex: none; width: 18px; color: var(--pv-star); display: grid; place-items: center; }
+.pv-rstar svg { width: 16px; height: 16px; }
+.pv-pcompact { margin: 0 -8px 12px; }
+.pv-phead { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.pv-phead .pv-badge { min-width: 36px; height: 36px; font-size: 17px; border-radius: 10px; background: #fff; color: #000; }
+.pv-ptitle { display: grid; gap: 1px; min-width: 0; }
+.pv-ptitle b { font: 700 20px/25px system-ui, -apple-system, sans-serif; }
+.pv-ptitle span { font-size: 12.5px; color: var(--pv-label2); }
+.pv-ptitle em { font-style: normal; color: #30d158; }
+.pv-pnote { color: rgba(235, 235, 245, .82); font-size: 14px; line-height: 21px; display: grid; gap: 10px; }
+.pv-pnote > * { margin: 0; }
+.pv-pnote b, .pv-pnote strong { color: #fff; }
+.pv-pnote a { color: var(--pv-blue); }
+.pv-pnote img { max-width: 100%; border-radius: 12px; }
+.pv-pnote ul { margin: 0; padding-left: 18px; }
+.pv-pnote .pc { font: inherit !important; color: inherit; }
+.pv-pacts { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px; }
+.pv-panel button { all: unset; box-sizing: border-box; cursor: pointer; }
+.pv-panel .pv-pickbtn { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 14px 0 12px; border-radius: 17px; background: #fff; color: #000; font: 600 14px/20px system-ui, -apple-system, sans-serif; }
+.pv-panel .pv-pickbtn svg { width: 16px; height: 16px; }
+.pv-panel .pv-pickbtn.on { background: rgba(255, 159, 10, .18); color: var(--pv-star); }
+.pv-panel .pv-act { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 13px; border-radius: 17px; background: var(--pv-fill); color: var(--pv-blue); font: 600 14px/20px system-ui, -apple-system, sans-serif; white-space: nowrap; }
+.pv-panel .pv-act svg { width: 16px; height: 16px; }
+.pv-panel .pv-act.on { background: var(--pv-blue); color: #fff; }
+.pv-panel .pv-act[disabled] { opacity: .35; pointer-events: none; }
+.pv-panel .pv-choices button { height: 30px; padding: 0 11px; border-radius: 15px; background: var(--pv-fill); color: var(--pv-label); font: 500 13.5px/30px system-ui, -apple-system, sans-serif; white-space: nowrap; }
+.pv-panel .pv-choices button.on { background: #fff; color: #000; font-weight: 600; }
+.pv-panel .pv-toggle { min-height: 42px; font-size: 14px; }
+.pv-panel .pv-toggle i { width: 42px; height: 26px; }
+.pv-panel .pv-toggle i::after { width: 22px; height: 22px; }
+.pv-panel .pv-toggle input:checked + i::after { transform: translateX(16px); }
+.pv-panel .pv-flabel { font-size: 12px; margin-bottom: 6px; }
+.pv-panel .pv-about, .pv-panel .pv-pickrow { font-size: 13px; }
+
+/* The option in the middle: the page's own phone, or a full-screen page put in a kit frame, or a canvas. */
+html.pv-desktop .pv-stage.pv-fit-phone, html.pv-desktop .pv-center {
+  position: fixed !important; z-index: 1; left: var(--pv-rail-w, 248px) !important; right: var(--pv-panel-w, 340px) !important; top: 0 !important; bottom: 0 !important;
+  width: auto !important; height: auto !important; margin: 0 !important; padding: 0 !important; display: grid !important; place-items: center;
+  overflow: hidden; zoom: 1 !important; background: none !important; transform: none;
+}
+html.pv-desktop.pv-compact .pv-stage.pv-fit-phone, html.pv-desktop.pv-compact .pv-center, html.pv-desktop.pv-compact .pv-stage.pv-canvas { left: 0 !important; }
+html.pv-desktop .pv-stage.pv-fit-phone > :not(ios-phone):has(ios-phone) { display: grid !important; place-items: center; margin: 0 !important; padding: 0 !important; width: auto !important; zoom: 1 !important; overflow: visible !important; }
+html.pv-desktop .pv-stage.pv-fit-phone ios-phone:not(.pv-framed) { display: none; }
+ios-phone.pv-framed .ios-device { box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .18), inset 0 0 0 6px #0c0c0d, 0 24px 70px rgba(0, 0, 0, .55) !important; }
+.ios-screen > .pv-stage.pv-in-frame {
+  position: absolute !important; inset: 0 !important; width: auto !important; height: auto !important; max-width: none !important; margin: 0 !important;
+  transform: none !important; border-radius: 0 !important; box-shadow: none !important; zoom: 1 !important;
+}
+.ios-screen > .pv-stage.pv-in-frame.pv-fit-width { overflow: auto; display: flex !important; flex-direction: column; justify-content: flex-end; padding: 60px 0 30px !important; scrollbar-width: none; }
+html.pv-desktop .pv-stage.pv-canvas {
+  position: fixed !important; z-index: 1; left: var(--pv-rail-w, 248px) !important; right: var(--pv-panel-w, 340px) !important; top: 0 !important; bottom: 0 !important;
+  margin: 0 !important; overflow: auto !important; background: var(--pv-canvas, transparent); zoom: 1;
+}
+/* A page's own controls, moved into the dark panel, read with the kit's dark tokens. */
+.pv-panel .pv-custom { color: var(--pv-label); --label: #fff; --label2: rgba(235, 235, 245, .6); --label3: rgba(235, 235, 245, .3); --sep: rgba(84, 84, 88, .55);
+  --fill3: rgba(118, 118, 128, .24); --fill4: rgba(118, 118, 128, .18); --bg: #1f1f22; --bg2: #2c2c2e; --ink: #fff; --ink2: rgba(235, 235, 245, .6); --muted: #8e8e93; --chip: rgba(118, 118, 128, .24); --tile: #2c2c2e; --page: #141416; color-scheme: dark; }
+
+/* Keyboard: the active group and the ? overlay. No focus rings. */
+.pv-rail :focus, .pv-panel :focus, .pv-sheet :focus { outline: none; }
+.pv-rail h4.cur { color: #fff; }
+.pv-rail h4.cur::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #fff; margin-right: 7px; vertical-align: 1px; }
+.pv-keys { display: none; position: fixed; z-index: 2147483004; inset: 0; background: rgba(0, 0, 0, .35); place-items: center; }
+.pv-keys.on { display: grid; }
+.pv-keys-in { min-width: 300px; padding: 14px 18px; border-radius: 16px; background: #1f1f22; color: #fff; box-shadow: 0 20px 60px rgba(0, 0, 0, .5), inset 0 0 0 .5px rgba(255, 255, 255, .12);
+  display: grid; gap: 8px; font: 14px/20px system-ui, -apple-system, sans-serif; }
+.pv-keys-in div { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.pv-keys-in span { display: flex; gap: 4px; }
+.pv-keys-in b { font-weight: 500; color: rgba(235, 235, 245, .75); }
+.pv-keys-in kbd { min-width: 22px; height: 22px; padding: 0 6px; border-radius: 6px; display: grid; place-items: center; box-sizing: border-box;
+  font: 600 12px/1 ui-monospace, "SF Mono", Menlo, monospace; background: rgba(255, 255, 255, .1); box-shadow: inset 0 -1px 0 rgba(255, 255, 255, .08); }
+html.pv-desktop .pv-toast { display: flex; position: fixed; z-index: 30; left: calc((var(--pv-rail-w, 248px) + 100vw - var(--pv-panel-w, 340px)) / 2); bottom: 22px; align-items: center; gap: 6px;
+  padding: 8px 14px; border-radius: 17px; background: #fff; color: #000; font: 600 13px/18px system-ui, -apple-system, sans-serif; box-shadow: 0 8px 30px rgba(0, 0, 0, .4);
+  opacity: 0; transform: translate(-50%, 6px); transition: opacity .2s, transform .25s cubic-bezier(.32, .72, 0, 1); pointer-events: none; }
+html.pv-desktop .pv-toast.on { opacity: 1; transform: translate(-50%, 0); }
+html.pv-desktop .pv-toast svg { width: 15px; height: 15px; color: #ff9500; }
+
+/* An option's description: three lines tall whatever its length, so switching options doesn't move what's below; More for the rest */
+.pv-clip { height: 63px; overflow: hidden; }
+.pv-note .pv-clip { height: 60px; }
+.pv-clip.open { height: auto; }
+.pv-clip.over { -webkit-mask-image: linear-gradient(#000 calc(100% - 18px), transparent); mask-image: linear-gradient(#000 calc(100% - 18px), transparent); }
+.pv-clipin { display: grid; gap: 10px; }
+.pv-clipin > * { margin: 0; }
+:where(.pv-panel, .pv-sheet) .pv-clipmore { all: unset; justify-self: start; margin-top: -4px; font: 500 13px/18px system-ui, -apple-system, sans-serif; color: var(--pv-blue); cursor: pointer; }
+.pv-clipmore[hidden] { display: none; }
+.pv-clipmore:focus-visible { outline: 2px solid var(--pv-blue); outline-offset: 2px; border-radius: 4px; }
+
+/* ───────── Embedded in the board (?embed=board): only the option, fitted in the frame; the board has the rest ───────── */
+html.pv-embed :is(.pv-pill, .pv-toast, .pv-scrim, .pv-sheet, .pv-ghost, .pv-coach, .pv-rail, .pv-panel, .pv-keys, .pv-bkeys, .pv-skbar, .pv-sknote, .pv-skcap) { display: none !important; }
+/* Transparent over the board's stage: the frame and the page agree on a colour scheme, or the browser paints it opaque. */
+html.pv-embed { --pv-rail-w: 0px !important; --pv-panel-w: 0px !important; color-scheme: normal; }
+html.pv-embed.pv-desktop, html.pv-embed.pv-desktop body { background: transparent; }
+/* A capture page (stills, clips): the whole screen, contained, never cropped. */
+html.pv-embed .pv-stage.pv-canvas:has(> img, > video) { display: grid !important; grid-template: minmax(0, 1fr) / minmax(0, 1fr); place-items: center; overflow: hidden !important; padding: 16px !important; box-sizing: border-box; }
+html.pv-embed .pv-stage.pv-canvas > :is(img, video) { grid-area: 1 / 1; width: auto !important; height: auto !important; max-width: 100% !important; max-height: 100% !important; object-fit: contain; }

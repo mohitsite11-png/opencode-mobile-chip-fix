@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Appearance -->
+    <string name="settings_appearance_title">চেহারা</string>
+    <string name="settings_appearance_mode_header">মোড</string>
+    <string name="settings_appearance_theme">থিম</string>
+
+    <!-- Appearance › Themes -->
+    <string name="settings_themes_title">থিম</string>
+    <string name="settings_themes_search_placeholder">থিম অনুসন্ধান করুন</string>
+    <string name="settings_themes_no_matches">মিলে যাওয়া কোনো থিম নেই</string>
+    <string name="settings_themes_preview_description">ট্রান্সক্রিপ্টের পূর্বরূপ</string>
+    <string name="settings_themes_preview_user_message">সেশনের পর্দা আরও ভালো করতে সাহায্য করুন। যা খুঁজে পান তা দেখান আর পরিবর্তনগুলো বুঝিয়ে দিন।</string>
+    <string name="settings_themes_preview_reply">%1$s-এ লেআউটের সমস্যাটি পেয়েছি। ট্রান্সক্রিপ্ট আর কম্পোজার পর্দার উচ্চতা ভাগ করে নেয়, তাই কীবোর্ড খুলে চাপের মধ্যে লেআউট পরীক্ষা করা যায়।</string>
+
+    <!-- Language -->
+    <string name="settings_language_title">ভাষা</string>
+    <string name="settings_language_system_default">সিস্টেমের ডিফল্ট</string>
+    <string name="settings_language_search_placeholder">ভাষা অনুসন্ধান করুন</string>
+    <string name="settings_language_suggested_header">প্রস্তাবিত</string>
+    <string name="settings_language_all_header">সব ভাষা</string>
+    <string name="settings_language_no_matches">মিলে যাওয়া কোনো ভাষা নেই</string>
+
+    <!-- Experimental -->
+    <string name="settings_experimental_title">পরীক্ষামূলক</string>
+    <string name="settings_experimental_all_footer">নতুন পরীক্ষামূলক সুবিধাগুলোও চালু হবে, তবে যেগুলো আপনার পর্দা দেখে বা ব্যাকগ্রাউন্ডে শোনে সেগুলো নয়।</string>
+    <string name="settings_experimental_all">সব পরীক্ষামূলক সুবিধা</string>
+    <string name="settings_experimental_all_on">সব চালু</string>
+    <plurals name="settings_experimental_on_count">
+        <item quantity="one">%dটি চালু</item>
+        <item quantity="other">%dটি চালু</item>
+    </plurals>
+
+    <!-- Models -->
+    <string name="settings_models_title">মডেল</string>
+    <string name="settings_models_mode_hide">লুকান</string>
+    <string name="settings_models_mode_only_show">শুধু দেখান</string>
+    <string name="settings_models_mode_hide_footer">যে মডেলগুলো ব্যবহার করেন না সেগুলো বন্ধ করুন।</string>
+    <string name="settings_models_mode_only_show_footer">শুধু যে মডেলগুলো ব্যবহার করেন সেগুলো চালু করুন।</string>
+    <string name="settings_models_providers_header">প্রদানকারী</string>
+    <string name="settings_models_stale_header">আর পাওয়া যায় না</string>
+    <string name="settings_models_forget_unavailable">অনুপলব্ধ মডেলগুলো ভুলে যান</string>
+    <string name="settings_models_show_every_model">সব মডেল দেখান</string>
+    <string name="settings_models_load_failed_title">মডেল লোড করা যায়নি</string>
+    <string name="settings_models_summary_hidden">লুকানো</string>
+    <string name="settings_models_summary_all">সব</string>
+    <string name="settings_models_summary_count">%2$dটির মধ্যে %1$dটি</string>
+
+    <!-- Models › Provider -->
+    <string name="settings_models_search_placeholder">মডেল অনুসন্ধান করুন</string>
+    <string name="settings_models_show_provider">%1$s দেখান</string>
+
+    <!-- Notifications -->
+    <string name="settings_notifications_title">বিজ্ঞপ্তি</string>
+    <string name="settings_notifications_notify_about">বিজ্ঞপ্তির বিষয়</string>
+    <string name="settings_notifications_level_all">সবকিছু</string>
+    <string name="settings_notifications_level_attention">শুধু আমাকে প্রয়োজন হলে</string>
+    <string name="settings_notifications_off_footer">কোনো সেশন শেষ হলে, প্রশ্ন করলে বা অনুমতির প্রয়োজন হলে বিজ্ঞপ্তি পান।</string>
+    <string name="settings_notifications_blocked_footer">Android সেটিংসে OpenCode-এর জন্য বিজ্ঞপ্তি বন্ধ করা আছে।</string>
+    <string name="settings_notifications_unsupported_footer">এই সার্ভার বিজ্ঞপ্তি সমর্থন করে না। আপনার কম্পিউটারে OpenCode আপডেট করুন।</string>
+    <string name="settings_notifications_open_android_settings">Android সেটিংস খুলুন</string>
+
+    <!-- Sessions -->
+    <string name="settings_sessions_title">সেশন</string>
+    <string name="settings_sessions_composer_header">কম্পোজার</string>
+    <string name="settings_sessions_return_key_sends">রিটার্ন কী দিয়ে পাঠান</string>
+    <string name="settings_sessions_dictation">শ্রুতিলিখন</string>
+    <string name="settings_sessions_transcript_header">ট্রান্সক্রিপ্ট</string>
+    <string name="settings_sessions_verbosity">বিবরণের মাত্রা</string>
+    <string name="settings_sessions_verbosity_low">কম</string>
+    <string name="settings_sessions_verbosity_medium">মাঝারি</string>
+    <string name="settings_sessions_verbosity_high">বেশি</string>
+    <string name="settings_sessions_verbosity_low_summary">টুল কলগুলো এক লাইনে গুটিয়ে থাকে।</string>
+    <string name="settings_sessions_verbosity_medium_summary">প্রতিটি টুল কল আলাদা লাইনে দেখায়।</string>
+    <string name="settings_sessions_verbosity_high_summary">শেল কমান্ড, সম্পাদনা ও চিন্তাভাবনার বিবরণও দেখায়।</string>
+    <string name="settings_sessions_show_thinking">চিন্তা দেখান</string>
+    <string name="settings_sessions_new_sessions_header">নতুন সেশন</string>
+    <string name="settings_sessions_server_default">সার্ভারের ডিফল্ট</string>
+    <string name="settings_sessions_default_agent">ডিফল্ট এজেন্ট</string>
+    <string name="settings_sessions_list_header">সেশন তালিকা</string>
+    <string name="settings_sessions_group_by">গোষ্ঠীবদ্ধ করুন</string>
+    <string name="settings_sessions_open_sessions">খোলা সেশন</string>
+    <string name="settings_sessions_open_sessions_footer">খোলা সেশন চালু থাকলে আপনি যে সেশনগুলো খোলেন, বন্ধ না করা পর্যন্ত সেগুলো তালিকার ওপরে থাকে।</string>
+    <string name="settings_sessions_servers_header">যেখান থেকে সেশন দেখাবেন</string>
+    <string name="settings_sessions_servers_footer">সেশন তালিকায় আপনার অন্যান্য সার্ভারের সেশনও দেখানো হয়। কোনোটি খুললে সেটির সার্ভারে সুইচ হয়।</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">সব %1$dটি সার্ভার দেখান</item>
+        <item quantity="other">সব %1$dটি সার্ভার দেখান</item>
+    </plurals>
+
+    <!-- Connections -->
+    <string name="settings_connections_title">সংযোগ</string>
+    <string name="settings_connections_connected_header">সংযুক্ত</string>
+    <string name="settings_connections_none">এখনও কোনো প্রদানকারী সংযুক্ত নেই</string>
+    <string name="settings_connections_add_provider">প্রদানকারী যোগ করুন</string>
+    <string name="settings_connections_saved_footer">কী ও সাইন-ইন %1$s-এ সেভ করা হয়।</string>
+    <string name="settings_connections_load_failed_title">সংযোগ লোড করা যায়নি</string>
+    <string name="settings_connections_search_placeholder">প্রদানকারী অনুসন্ধান করুন</string>
+    <string name="settings_connections_popular_header">জনপ্রিয়</string>
+    <string name="settings_connections_all_header">সব প্রদানকারী</string>
+    <string name="settings_connections_no_providers">কোনো প্রদানকারী নেই</string>
+    <string name="settings_connections_no_results">কোন ফলাফল নেই</string>
+    <plurals name="settings_connections_count">
+        <item quantity="one">%1$dটি অ্যাকাউন্ট</item>
+        <item quantity="other">%1$dটি অ্যাকাউন্ট</item>
+    </plurals>
+    <string name="settings_connections_method_sign_in">সাইন-ইন</string>
+    <string name="settings_connections_api_key">API কী</string>
+    <string name="settings_connections_method_external">বাহ্যিক</string>
+    <string name="settings_connections_method_environment">পরিবেশ</string>
+    <string name="settings_connections_key_from">%1$s থেকে কী</string>
+    <string name="settings_connections_status_connected">সংযুক্ত</string>
+    <string name="settings_connections_account_default">ডিফল্ট</string>
+    <string name="settings_connections_key_footer">কীটি %1$s-এ পাঠানো হয় এবং সেখানেই সংরক্ষণ করা হয়, এই %2$s-এ নয়।</string>
+    <string name="settings_connections_code_label">অনুমোদন কোড</string>
+    <string name="settings_connections_sign_in_expired">%1$s-এ সাইন-ইনের মেয়াদ শেষ হয়ে গেছে। আবার চেষ্টা করুন।</string>
+    <string name="settings_connections_connect_failed">%1$s সংযুক্ত করা যায়নি</string>
+    <string name="settings_connections_code_failed">%1$s-এর সাইন-ইন সম্পন্ন করা যায়নি</string>
+    <string name="settings_connections_recommended">প্রস্তাবিত</string>
+    <string name="settings_connections_connect_title">%1$s সংযোগ করুন</string>
+    <string name="settings_connections_methods_description">%1$s কীভাবে সংযোগ করবেন তা বেছে নিন।</string>
+    <string name="settings_connections_environment_only">%2$s-এ এনভায়রনমেন্ট ভেরিয়েবল দিয়ে %1$s সেট আপ করা আছে। এই %3$s থেকে সংযোগ করার কিছু নেই।</string>
+    <string name="settings_connections_key_description">OpenCode-এ %1$s মডেল ব্যবহার করতে আপনার %1$s API কী লিখুন।</string>
+    <string name="settings_connections_key_label">%1$s API কী</string>
+    <string name="settings_connections_continue">চালিয়ে যান</string>
+    <string name="settings_connections_skip">এড়িয়ে যান</string>
+    <string name="settings_connections_cancel">বাতিল করুন</string>
+    <string name="settings_connections_copy">কপি</string>
+    <string name="settings_connections_form_yes">হ্যাঁ</string>
+    <string name="settings_connections_form_no">না</string>
+    <string name="settings_connections_form_other">অন্যান্য</string>
+    <string name="settings_connections_form_open_link">লিঙ্ক খুলুন</string>
+    <string name="settings_connections_form_finished">আমি শেষ করেছি</string>
+    <string name="settings_connections_form_number">একটি সংখ্যা প্রয়োজন</string>
+    <string name="settings_connections_connecting">সংযোগ করা হচ্ছে…</string>
+    <string name="settings_connections_browser_description">%1$s-এ সাইন ইন করার জন্য আপনার ব্রাউজার খুলবে। হয়ে গেলে এখানে ফিরে আসুন।</string>
+    <string name="settings_connections_code_description">%1$s-এ সাইন ইন করার জন্য আপনার ব্রাউজার খুলবে। সেখান থেকে পাওয়া অনুমোদন কোডটি নিচে পেস্ট করুন।</string>
+    <string name="settings_connections_waiting">অনুমোদনের জন্য অপেক্ষা করা হচ্ছে</string>
+    <string name="settings_connections_open_browser">ব্রাউজার খুলুন</string>
+    <string name="settings_connections_device_code">নিশ্চিতকরণ কোড</string>
+    <string name="settings_connections_paste_header">সাইন ইন করার পর পেজ লোড হয়নি? যে ঠিকানায় গিয়েছিল সেটি পেস্ট করুন।</string>
+    <string name="settings_connections_paste_label">রিডাইরেক্ট ঠিকানা</string>
+    <string name="settings_connections_external_note">এটি %1$s-এ ইতিমধ্যে থাকা লগইন ব্যবহার করে।</string>
+    <string name="settings_connections_connect">সংযোগ করুন</string>
+    <string name="settings_connections_run_on">%1$s-এ চালান</string>
+    <string name="settings_connections_command_note">সাইন ইন করতে %1$s এই কমান্ডটি চালায়।</string>
+    <string name="settings_connections_run_command">কমান্ড চালান</string>
+    <string name="settings_connections_command_waiting">কমান্ড শেষ হওয়ার জন্য অপেক্ষা করা হচ্ছে</string>
+    <string name="settings_connections_claude_description">আপনার Claude প্ল্যান বা অন্য কোনো Claude Code লগইন ব্যবহার করুন। প্রথমে %1$s-এ Claude Code ইনস্টল করুন এবং সেখানে সাইন ইন করুন।</string>
+    <string name="settings_connections_connected_title">%1$s সংযুক্ত</string>
+    <string name="settings_connections_loading_models">মডেল লোড হচ্ছে…</string>
+    <string name="settings_connections_choose_model">একটি মডেল নির্বাচন করুন</string>
+    <string name="settings_connections_available_models">উপলব্ধ মডেল</string>
+    <string name="settings_connections_models_note">এর মডেলগুলো এখন মডেল তালিকায় আছে।</string>
+    <string name="settings_connections_show_all_models">সব %1$dটি দেখান</string>
+    <string name="settings_connections_done">হয়ে গেছে</string>
+    <string name="settings_connections_accounts_header">অ্যাকাউন্ট</string>
+    <string name="settings_connections_add_account">অ্যাকাউন্ট যোগ করুন</string>
+    <string name="settings_connections_account_options">%1$s-এর বিকল্প</string>
+    <string name="settings_connections_rename">নাম পরিবর্তন করুন</string>
+    <string name="settings_connections_rename_label">অ্যাকাউন্টের নাম</string>
+    <string name="settings_connections_save">সংরক্ষণ করুন</string>
+    <string name="settings_connections_remove">সরান</string>
+    <string name="settings_connections_remove_title">%1$s সরাবেন?</string>
+    <string name="settings_connections_sign_out_title">সব জায়গা থেকে %1$s সাইন আউট করবেন?</string>
+    <string name="settings_connections_remove_description">%1$s আর %2$s-এ এই অ্যাকাউন্টটি ব্যবহার করবে না।</string>
+    <string name="settings_connections_needs_sign_in">সাইন ইন প্রয়োজন</string>
+    <!-- Shared values -->
+    <string name="settings_value_on">চালু</string>
+    <string name="settings_value_off">বন্ধ</string>
+
+    <!-- Sound Effects -->
+    <string name="settings_sound_effects_volume">ভলিউম</string>
+    <string name="settings_sound_effects_volume_description">শব্দ প্রভাবের ভলিউম</string>
+    <string name="settings_sound_effects_send_sound">পাঠানোর শব্দ</string>
+
+    <!-- Voice › Delegator -->
+    <string name="settings_delegator_title">ডেলিগেটর</string>
+    <string name="settings_delegator_other_server_note">“%1$s” অন্য সার্ভারে আছে। এই সার্ভার থেকে একটি বেছে নিন, অথবা সার্ভার বদলান।</string>
+    <string name="settings_delegator_mode_footer">বিল্ট-ইন কোনো সেশন ছাড়াই OpenAI-এ চলে। OpenCode সেশন আপনার সার্ভারের একটি সেশনে কাজ করে।</string>
+    <string name="settings_delegator_built_in">বিল্ট-ইন</string>
+    <string name="settings_delegator_opencode_session">OpenCode সেশন</string>
+    <string name="settings_delegator_target_header">লক্ষ্য সেশন</string>
+    <string name="settings_delegator_target_footer">স্বয়ংক্রিয় বেছে নিলে এই সার্ভারের “Voice” সেশন ব্যবহার হয়। স্ক্রিনের সেশন বেছে নিলে পর্দায় খোলা সেশন ব্যবহার হয়।</string>
+    <string name="settings_delegator_automatic">স্বয়ংক্রিয়</string>
+    <string name="settings_delegator_viewed_session">স্ক্রিনের সেশন</string>
+    <string name="settings_delegator_search_placeholder">অনুসন্ধান সেশন</string>
+    <string name="settings_delegator_sessions_header">একটি সেশন বেছে নিন</string>
+    <string name="settings_delegator_sessions_footer">বেছে নেওয়া সেশনের মডেল বদলাবে না।</string>
+    <string name="settings_delegator_no_sessions">এই সার্ভারে কোনো সেশন নেই</string>
+    <string name="settings_delegator_no_matching_sessions">মিলে যাওয়া কোনো সেশন নেই</string>
+    <string name="settings_delegator_new_session">নতুন সেশন</string>
+    <string name="settings_delegator_direct">সরাসরি</string>
+    <string name="settings_delegator_direct_session_unavailable">সরাসরি · সেশন উপলব্ধ নয়</string>
+    <string name="settings_delegator_another_server">%1$s · অন্য সার্ভার</string>
+
+    <!-- Voice › Key Editor -->
+    <string name="settings_voice_key_hide_description">কী লুকান</string>
+    <string name="settings_voice_key_show_description">কী দেখান</string>
+    <string name="settings_voice_key_verify">যাচাই করুন</string>
+
+    <!-- Voice › Voice Provider -->
+    <string name="settings_voice_provider_title">ভয়েস প্রদানকারী</string>
+    <string name="settings_voice_provider_place">%1$s-এ</string>
+    <string name="settings_voice_api_key_title">API কী</string>
+    <string name="settings_voice_provider_automatic_footer">%1$s প্রস্তুত না থাকলে কলে অন্য প্রস্তুত প্রদানকারী ব্যবহার হয়।</string>
+    <string name="settings_voice_provider_choose_automatically">স্বয়ংক্রিয়ভাবে বেছে নিন</string>
+    <string name="settings_voice_provider_others_header">অন্যান্য প্রদানকারী</string>
+    <string name="settings_voice_provider_use_description">%1$s ব্যবহার করুন</string>
+    <string name="settings_voice_provider_use">ব্যবহার করুন</string>
+    <string name="settings_voice_provider_set_up">সেট আপ করুন</string>
+    <plurals name="settings_voice_provider_not_available_count">
+        <item quantity="one">%dটি উপলব্ধ নয়</item>
+        <item quantity="other">%dটি উপলব্ধ নয়</item>
+    </plurals>
+
+    <!-- Voice › API Key -->
+    <string name="settings_voice_account_title">আপনার OpenAI অ্যাকাউন্ট</string>
+    <string name="settings_voice_account_place">এই ফোনে</string>
+    <string name="settings_voice_account_place_tablet">এই ট্যাবলেটে</string>
+    <string name="settings_voice_account_key_footer">কলে সার্ভারের বদলে আপনার OpenAI অ্যাকাউন্ট ব্যবহার হয়।</string>
+    <string name="settings_voice_account_use_for_calls">কলে ব্যবহার করুন</string>
+
+    <!-- Voice -->
+    <string name="settings_voice_title">ভয়েস</string>
+    <string name="settings_voice_call_setup_header">কল সেটআপ</string>
+    <string name="settings_voice_calls_header">কল</string>
+    <string name="settings_voice_raise_to_talk_hint">সেশনে থাকাকালীন ফোন কানে তুললে ইয়ারপিসে কল শুরু করা চালু বা বন্ধ করুন</string>
+    <string name="settings_voice_enable">ভয়েস সক্রিয় করুন</string>
+    <string name="settings_voice_model">মডেল</string>
+    <string name="settings_voice_model_description">ভয়েস মডেল</string>
+    <string name="settings_voice_call_voice">কণ্ঠস্বর</string>
+    <string name="settings_voice_raise_to_talk">কানে তুলে কথা বলুন</string>
+    <string name="settings_voice_call_sounds">কলের শব্দ</string>
+    <string name="settings_voice_call_history">কলের ইতিহাস</string>
+    <string name="settings_voice_edit_key_label">আপনার %1$s API কী সম্পাদনা করুন</string>
+    <string name="settings_voice_key_verified">যাচাই করা হয়েছে</string>
+    <string name="settings_voice_key_checking">পরীক্ষা করা হচ্ছে…</string>
+    <string name="settings_voice_key_saved">সেভ করা হয়েছে</string>
+    <string name="settings_voice_key_missing">দেওয়া নেই</string>
+    <string name="settings_voice_preview_disabled_hint">কণ্ঠস্বর শুনতে আপনার %1$s কী যোগ করুন</string>
+
+    <!-- Voice › Voice Picker -->
+    <string name="settings_voice_picker_add_key_footer">কণ্ঠস্বর শুনতে আপনার %1$s কী যোগ করুন।</string>
+    <string name="settings_voice_picker_unavailable_footer">%2$s-এ %1$s উপলব্ধ নয়, তাই কলে %3$s ব্যবহার হয়।</string>
+    <string name="settings_voice_stop_preview_description">%1$s-এর নমুনা বন্ধ করুন</string>
+    <string name="settings_voice_preview_description">%1$s-এর নমুনা শুনুন</string>
+    <string name="settings_voice_preview_playing">বাজছে</string>
+    <string name="settings_voice_call_voice_unavailable">%1$s · %2$s উপলব্ধ নয়</string>
+
+    <!-- Settings root -->
+    <string name="settings_whats_new_title">নতুন কী আছে</string>
+    <string name="settings_developer_title">ডেভেলপার</string>
+    <string name="settings_app_version">সংস্করণ %1$s (%2$s)</string>
+    <string name="settings_app_version_commit">সংস্করণ %1$s (%2$s) · %3$s</string>
+
+    <!-- Connection card -->
+    <string name="settings_connection_show_server_label">সার্ভারটি দেখান</string>
+    <string name="settings_connection_milliseconds">%1$d মিলিসেকেন্ড</string>
+    <string name="settings_connection_card_value_description">%1$s, %2$s, %3$s</string>
+    <string name="settings_connection_status_connected">সংযুক্ত</string>
+    <string name="settings_connection_status_slow">ধীর</string>
+    <string name="settings_connection_status_unstable">অস্থিতিশীল</string>
+    <string name="settings_connection_status_reconnecting">আবার সংযোগ করা হচ্ছে</string>
+    <string name="settings_connection_status_offline">অফলাইন</string>
+    <string name="settings_connection_status_sign_in_failed">সাইন-ইন ব্যর্থ হয়েছে</string>
+    <string name="settings_connection_status_switching">বদলানো হচ্ছে</string>
+    <string name="settings_connection_status_switching_to">%1$s-এ বদলানো হচ্ছে</string>
+    <string name="settings_connection_status_code">%1$s · %2$d</string>
+    <string name="settings_connection_status_http_description">%1$s, HTTP %2$d</string>
+    <plurals name="settings_connection_status_milliseconds_description">
+        <item quantity="one">%1$s, %2$d মিলিসেকেন্ড</item>
+        <item quantity="other">%1$s, %2$d মিলিসেকেন্ড</item>
+    </plurals>
+
+    <!-- Server page -->
+    <string name="settings_server_title">সার্ভার</string>
+    <string name="settings_server_address">ঠিকানা</string>
+    <string name="settings_server_connection">সংযোগ</string>
+    <string name="settings_server_version">সংস্করণ</string>
+    <string name="settings_server_edit_server">সার্ভার সম্পাদনা করুন…</string>
+    <string name="settings_server_rename_server_ellipsis">সার্ভারের নাম পরিবর্তন করুন…</string>
+    <string name="settings_server_rename_title">সার্ভারের নাম পরিবর্তন করুন</string>
+    <string name="settings_server_rename_message">নামটি শুধু এই %1$s-এ ব্যবহৃত হবে। “%2$s” ব্যবহার করতে ফাঁকা রাখুন।</string>
+    <string name="settings_server_status">অবস্থা</string>
+    <string name="settings_server_status_milliseconds">%1$s · %2$d মিলিসেকেন্ড</string>
+
+    <!-- Servers section -->
+    <string name="settings_servers_header">সার্ভার</string>
+    <string name="settings_servers_edit_server">%1$s সম্পাদনা করুন…</string>
+    <string name="settings_servers_rename_message">নামটি শুধু এই %1$s-এ ব্যবহৃত হবে। কম্পিউটারের নাম ব্যবহার করতে ফাঁকা রাখুন।</string>
+    <string name="settings_servers_remove_title">%1$s সরাবেন?</string>
+    <string name="settings_servers_remove_message">এতে এই %1$s থেকে ঠিকানা ও পাসওয়ার্ড মুছে যাবে। সার্ভারের সেশন অপরিবর্তিত থাকবে।</string>
+    <string name="settings_servers_remove_server">সার্ভার সরান</string>
+    <string name="settings_servers_current_server_state">বর্তমান সার্ভার, %1$s</string>
+    <string name="settings_servers_switch_label">এই সার্ভারে বদলান</string>
+    <string name="settings_servers_options_description">%1$s-এর বিকল্প</string>
+    <string name="settings_servers_rename_menu">নাম পরিবর্তন করুন…</string>
+    <string name="settings_servers_edit_menu">সম্পাদনা করুন…</string>
+    <string name="settings_servers_remove_menu">সরান…</string>
+    <string name="settings_servers_add_server">সার্ভার যোগ করুন</string>
+    <string name="settings_servers_scan_pairing_code">পেয়ারিং কোড স্ক্যান করুন</string>
+    <string name="settings_servers_enter_address">ঠিকানা লিখুন</string>
+
+    <!-- Pairing scanner -->
+    <string name="settings_pairing_paste">পেস্ট করুন</string>
+    <string name="settings_pairing_no_camera_title">কোনো ক্যামেরা নেই</string>
+    <string name="settings_pairing_no_camera_message">কম্পিউটারে `opencode pair` চালালে যে লিঙ্ক দেখায়, সেটি কপি করে এখানে পেস্ট করুন।</string>
+    <string name="settings_pairing_camera_off_title">ক্যামেরার অনুমতি বন্ধ</string>
+    <string name="settings_pairing_camera_off_message">QR কোড স্ক্যান করতে সেটিংসে ক্যামেরার অনুমতি দিন, অথবা `opencode pair` চালালে যে লিঙ্ক দেখায়, সেটি পেস্ট করুন।</string>
+    <string name="settings_pairing_nothing_to_paste_title">পেস্ট করার কিছু নেই</string>
+    <string name="settings_pairing_nothing_to_paste_message">ক্লিপবোর্ডে কোনো পেয়ারিং লিঙ্ক নেই। opencode pair চালালে যে লিঙ্ক দেখায়, সেটি কপি করে আবার চেষ্টা করুন।</string>
+    <string name="settings_pairing_point_camera">ক্যামেরা QR কোডের দিকে ধরুন</string>
+    <string name="settings_pairing_paste_link">পেয়ারিং লিঙ্ক পেস্ট করুন</string>
+    <string name="settings_pairing_computer_hint">কম্পিউটারে OpenCode-এর সেটিংস → পেয়ারিং খুলুন, অথবা টার্মিনালে %1$s চালান।</string>
+</resources>

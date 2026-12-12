@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Ask widget in the widget picker. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_home_preview_card"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="17dp"
+    android:paddingEnd="5dp">
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="@string/system_home_widget_ask_placeholder"
+        android:textColor="@color/system_home_widget_preview_secondary_text"
+        android:textSize="14sp" />
+
+    <ImageView
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:padding="12dp"
+        android:src="@drawable/ms_mic"
+        android:tint="@color/system_home_widget_preview_secondary_text" />
+
+    <FrameLayout
+        android:layout_width="48dp"
+        android:layout_height="48dp">
+
+        <ImageView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="center"
+            android:background="@drawable/widget_home_preview_primary"
+            android:padding="8dp"
+            android:src="@drawable/ms_arrow_upward"
+            android:tint="@color/system_home_widget_preview_on_primary" />
+    </FrameLayout>
+</LinearLayout>

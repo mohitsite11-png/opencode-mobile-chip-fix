@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The language this file is written in, as a language code: en, de, ja, pt-BR. Dates and
+         numbers are written in it, so they match the text around them. -->
+    <string name="core_language_tag">bg</string>
+
+    <!-- Alert text fields -->
+    <string name="core_alert_text_field_clear_description">Изчистване на текста</string>
+
+    <!-- Text field -->
+    <string name="core_text_field_invalid_input_description">Невалидни данни</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">Без</string>
+    <string name="core_session_list_grouping_date_title">Дата</string>
+    <string name="core_session_list_grouping_project_title">Проект</string>
+    <!-- Experimental features -->
+    <string name="core_experiment_agent_selection_title">Избор на агент</string>
+    <string name="core_experiment_hide_models_title">Скриване на неизползваните модели</string>
+    <string name="core_experiment_auto_accept_permissions_title">Автоматично приемане на разрешения</string>
+    <string name="core_experiment_background_call_intent_title">Пряк път за фоново обаждане</string>
+    <string name="core_experiment_voice_session_delegator_title">Възлагане на сесии в OpenCode</string>
+    <string name="core_experiment_share_screen_with_agents_title">Споделяне на екрана с агенти</string>
+    <string name="core_experiment_inbox_sidebar_title">Странична лента за входящи</string>
+    <string name="core_experiment_session_list_title">Опции за списъка със сесии</string>
+    <string name="core_experiment_session_live_activity_title">Актуализации на сесията на живо</string>
+    <string name="core_experiment_sound_effects_title">Звукови ефекти</string>
+    <string name="core_experiment_server_address_links_title">Отваряне на връзки по адрес на сървъра</string>
+    <string name="core_experiment_in_app_browser_title">Вграден браузър</string>
+    <string name="core_experiment_since_you_left_title">Докато ви нямаше</string>
+    <string name="core_experiment_session_switcher_title">Превключване между сесии</string>
+    <string name="core_experiment_server_title_switch_title">Превключване чрез заглавието</string>
+    <string name="core_experiment_group_composer_title">Редактор на съобщения</string>
+    <string name="core_experiment_group_calls_title">Обаждания</string>
+    <string name="core_experiment_group_transcript_title">Препис</string>
+    <string name="core_experiment_group_drawer_title">Странично меню</string>
+
+    <!-- Themes and appearance -->
+    <string name="core_theme_system_title">Система</string>
+    <string name="core_appearance_color_scheme_system_title">Система</string>
+    <string name="core_appearance_color_scheme_light_title">Светлина</string>
+    <string name="core_appearance_color_scheme_dark_title">Тъмно</string>
+
+    <!-- Attachment file types and sizes -->
+    <string name="core_attachment_file_label">Файл</string>
+    <!-- %1$s is the file type, such as "PDF"; %2$s is its size, such as "12 KB". -->
+    <string name="core_attachment_subtitle">%1$s · %2$s</string>
+    <string name="core_byte_count_zero">0 КБ</string>
+    <plurals name="core_byte_count_bytes">
+        <item quantity="one">%1$s байт</item>
+        <item quantity="other">%1$s байта</item>
+    </plurals>
+    <string name="core_byte_count_kilobytes">%1$s КБ</string>
+    <string name="core_byte_count_megabytes">%1$s МБ</string>
+    <string name="core_byte_count_gigabytes">%1$s ГБ</string>
+    <string name="core_byte_count_terabytes">%1$s ТБ</string>
+    <string name="core_byte_count_petabytes">%1$s ПБ</string>
+
+    <!-- Composer file staging -->
+    <string name="core_file_too_large">Файлът е твърде голям</string>
+    <string name="core_staging_folder_create_failed">Неуспешно създаване на временна папка</string>
+
+    <!-- Clipboard item labels -->
+    <string name="core_clipboard_url_label">URL</string>
+    <string name="core_clipboard_text_label">Текст</string>
+
+    <!-- This device, as it appears inside sentences: “this phone”, “your tablet”. -->
+    <string name="core_this_device_name_phone">телефон</string>
+    <string name="core_this_device_name_tablet">таблет</string>
+    <string name="core_this_device_casual_name_phone">телефон</string>
+    <string name="core_this_device_casual_name_tablet">таблет</string>
+</resources>

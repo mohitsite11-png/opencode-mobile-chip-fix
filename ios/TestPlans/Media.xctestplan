@@ -1,0 +1,45 @@
+{
+  "configurations": [
+    {
+      "id": "3A2EB85F-F530-5E33-BB43-DB5633DF01C8",
+      "name": "Default",
+      "options": {}
+    }
+  ],
+  "defaultOptions": {
+    "codeCoverage": false
+  },
+  "testTargets": [
+    {
+      "parallelizable": false,
+      "selectedTests": [
+        "BrowserLabTests",
+        "FileViewerWrapTests",
+        "GauntletTests/testAgentMarkdownImageOpensTheNativeViewer()",
+        "ImageDrawingLabTests",
+        "ImageLinkPreviewLabTests/testLightLargeTextAndKeyboard()",
+        "ImagePreviewLabTests/testAnImageNamedLaterJoinsBelowWithoutMovingTheFirst()",
+        "ImagePreviewLabTests/testBentoStills()",
+        "ImagePreviewLabTests/testImagesPreviewWithSlowMissingAndOutsideFiles()",
+        "ImagePreviewLabTests/testPreviewsWorkWithoutAnExperimentalSwitch()",
+        "ImagePreviewLabTests/testReduceMotionLandsABentoAtItsSize()",
+        "MediaDismissTests",
+        "OpenLinksInAppsLabTests",
+        "SessionLabTests/testAgentFilesOpenInNativeViewers()",
+        "SessionLabTests/testCaptureReviewGallery()",
+        "SessionLabTests/testLiveReadToolImageAppearsWithoutReopeningSession()",
+        "SessionLabTests/testOpenedFilesAndImagesCanBeSaved()",
+        "SessionLabTests/testReadToolImageAppearsInlineAndOpensNativeViewer()",
+        "SessionLabTests/testReadToolImageCollageOpensSwipeableGallery()",
+        "SessionLabTests/testTranscriptImagesCanBeSaved()",
+        "UnifiedMediaLabTests"
+      ],
+      "target": {
+        "containerPath": "container:OpenCode.xcodeproj",
+        "identifier": "88234FD14526C5086A803663",
+        "name": "OpenCodeUITests"
+      }
+    }
+  ],
+  "version": 1
+}

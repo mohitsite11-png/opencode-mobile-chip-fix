@@ -1,0 +1,15 @@
+{
+  "id": "composer-states",
+  "title": "Composer, Dictation & Voice Call Morphs",
+  "description": "Transitions the composer across typing, attachments, locked dictation, live voice call, and captions.",
+  "playground": "composer",
+  "seed": 1008,
+  "initialPreset": "empty",
+  "durationMs": 2200,
+  "steps": [
+    { "atMs": 150, "action": "composerState", "value": "typingOneLine" },
+    { "atMs": 550, "action": "composerState", "value": "attachments" },
+    { "atMs": 1000, "action": "composerState", "value": "dictationLocked" },
+    { "atMs": 1500, "action": "composerState", "value": "callCaptions" }
+  ]
+}

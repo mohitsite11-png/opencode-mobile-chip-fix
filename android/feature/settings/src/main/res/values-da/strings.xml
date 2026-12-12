@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Appearance -->
+    <string name="settings_appearance_title">Udseende</string>
+    <string name="settings_appearance_mode_header">Tilstand</string>
+    <string name="settings_appearance_theme">Tema</string>
+
+    <!-- Appearance › Themes -->
+    <string name="settings_themes_title">Temaer</string>
+    <string name="settings_themes_search_placeholder">Søg efter temaer</string>
+    <string name="settings_themes_no_matches">Ingen matchende temaer</string>
+    <string name="settings_themes_preview_description">Forhåndsvisning af transskription</string>
+    <string name="settings_themes_preview_user_message">Hjælp mig med at forbedre sessionsskærmen. Vis mig, hvad du finder, og forklar ændringerne.</string>
+    <string name="settings_themes_preview_reply">Jeg fandt layoutproblemet i %1$s. Transskriptionen og skrivefeltet deler den ledige højde, så tastaturet er en god stresstest.</string>
+
+    <!-- Language -->
+    <string name="settings_language_title">Sprog</string>
+    <string name="settings_language_system_default">Systemets standard</string>
+    <string name="settings_language_search_placeholder">Søg efter sprog</string>
+    <string name="settings_language_suggested_header">Foreslået</string>
+    <string name="settings_language_all_header">Alle sprog</string>
+    <string name="settings_language_no_matches">Ingen matchende sprog</string>
+
+    <!-- Experimental -->
+    <string name="settings_experimental_title">Eksperimentel</string>
+    <string name="settings_experimental_all_footer">Slår også nye til, undtagen dem, der ser din skærm eller lytter i baggrunden.</string>
+    <string name="settings_experimental_all">Alle eksperimenter</string>
+    <string name="settings_experimental_all_on">Alle slået til</string>
+    <plurals name="settings_experimental_on_count">
+        <item quantity="one">%d slået til</item>
+        <item quantity="other">%d slået til</item>
+    </plurals>
+
+    <!-- Models -->
+    <string name="settings_models_title">Modeller</string>
+    <string name="settings_models_mode_hide">Skjul</string>
+    <string name="settings_models_mode_only_show">Vis kun</string>
+    <string name="settings_models_mode_hide_footer">Slå de modeller fra, du ikke bruger.</string>
+    <string name="settings_models_mode_only_show_footer">Slå kun de modeller til, du bruger.</string>
+    <string name="settings_models_providers_header">Udbydere</string>
+    <string name="settings_models_stale_header">Tilbydes ikke længere</string>
+    <string name="settings_models_forget_unavailable">Glem utilgængelige modeller</string>
+    <string name="settings_models_show_every_model">Vis alle modeller</string>
+    <string name="settings_models_load_failed_title">Kunne ikke indlæse modeller</string>
+    <string name="settings_models_summary_hidden">Skjult</string>
+    <string name="settings_models_summary_all">Alle</string>
+    <string name="settings_models_summary_count">%1$d af %2$d</string>
+
+    <!-- Models › Provider -->
+    <string name="settings_models_search_placeholder">Søg modeller</string>
+    <string name="settings_models_show_provider">Vis %1$s</string>
+
+    <!-- Notifications -->
+    <string name="settings_notifications_title">Meddelelser</string>
+    <string name="settings_notifications_notify_about">Giv besked om</string>
+    <string name="settings_notifications_level_all">Alt</string>
+    <string name="settings_notifications_level_attention">Kun når der er brug for mig</string>
+    <string name="settings_notifications_off_footer">Få en meddelelse, når en session er færdig, stiller et spørgsmål eller kræver tilladelse.</string>
+    <string name="settings_notifications_blocked_footer">Meddelelser er slået fra for OpenCode i Android-indstillingerne.</string>
+    <string name="settings_notifications_unsupported_footer">Denne server understøtter ikke meddelelser. Opdater OpenCode på din computer.</string>
+    <string name="settings_notifications_open_android_settings">Åbn Android-indstillinger</string>
+
+    <!-- Sessions -->
+    <string name="settings_sessions_title">Sessioner</string>
+    <string name="settings_sessions_composer_header">Skrivefelt</string>
+    <string name="settings_sessions_return_key_sends">Send med Enter</string>
+    <string name="settings_sessions_dictation">Diktering</string>
+    <string name="settings_sessions_transcript_header">Transskription</string>
+    <string name="settings_sessions_verbosity">Detaljeniveau</string>
+    <string name="settings_sessions_verbosity_low">Lavt</string>
+    <string name="settings_sessions_verbosity_medium">Mellem</string>
+    <string name="settings_sessions_verbosity_high">Højt</string>
+    <string name="settings_sessions_verbosity_low_summary">Værktøjskald samles på én linje.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Hvert værktøjskald får sin egen linje.</string>
+    <string name="settings_sessions_verbosity_high_summary">Shell-kommandoer, redigeringer og tanker viser også detaljer.</string>
+    <string name="settings_sessions_show_thinking">Vis tænkning</string>
+    <string name="settings_sessions_new_sessions_header">Nye sessioner</string>
+    <string name="settings_sessions_server_default">Serverens standard</string>
+    <string name="settings_sessions_default_agent">Standardagent</string>
+    <string name="settings_sessions_list_header">Sessionsliste</string>
+    <string name="settings_sessions_group_by">Gruppér efter</string>
+    <string name="settings_sessions_open_sessions">Åbne sessioner</string>
+    <string name="settings_sessions_open_sessions_footer">Åbne sessioner holder de sessioner, du åbner, øverst på listen, indtil du lukker dem.</string>
+    <string name="settings_sessions_servers_header">Vis sessioner fra</string>
+    <string name="settings_sessions_servers_footer">Sessionslisten viser også sessioner fra dine andre servere. Når du åbner en, skifter du til dens server.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Vis %1$d server</item>
+        <item quantity="other">Vis alle %1$d servere</item>
+    </plurals>
+
+    <!-- Connections -->
+    <string name="settings_connections_title">Forbindelser</string>
+    <string name="settings_connections_connected_header">Forbundet</string>
+    <string name="settings_connections_none">Ingen udbydere forbundet endnu</string>
+    <string name="settings_connections_add_provider">Tilføj udbyder</string>
+    <string name="settings_connections_saved_footer">Nøgler og logins gemmes på %1$s.</string>
+    <string name="settings_connections_load_failed_title">Kunne ikke indlæse forbindelser</string>
+    <string name="settings_connections_search_placeholder">Søg udbydere</string>
+    <string name="settings_connections_popular_header">Populære</string>
+    <string name="settings_connections_all_header">Alle udbydere</string>
+    <string name="settings_connections_no_providers">Ingen udbydere</string>
+    <string name="settings_connections_no_results">Ingen resultater</string>
+    <plurals name="settings_connections_count">
+        <item quantity="one">%1$d konto</item>
+        <item quantity="other">%1$d konti</item>
+    </plurals>
+    <string name="settings_connections_method_sign_in">Login</string>
+    <string name="settings_connections_api_key">API-nøgle</string>
+    <string name="settings_connections_method_external">Ekstern</string>
+    <string name="settings_connections_method_environment">Miljø</string>
+    <string name="settings_connections_key_from">Nøgle fra %1$s</string>
+    <string name="settings_connections_status_connected">Forbundet</string>
+    <string name="settings_connections_account_default">Standard</string>
+    <string name="settings_connections_key_footer">Nøglen sendes til %1$s og gemmes der, ikke på denne %2$s.</string>
+    <string name="settings_connections_code_label">Godkendelseskode</string>
+    <string name="settings_connections_sign_in_expired">Login til %1$s udløb. Prøv igen.</string>
+    <string name="settings_connections_connect_failed">Kunne ikke forbinde %1$s</string>
+    <string name="settings_connections_code_failed">Kunne ikke fuldføre login for %1$s</string>
+    <string name="settings_connections_recommended">Anbefalet</string>
+    <string name="settings_connections_connect_title">Forbind %1$s</string>
+    <string name="settings_connections_methods_description">Vælg, hvordan du vil forbinde %1$s.</string>
+    <string name="settings_connections_environment_only">%1$s er opsat med miljøvariabler på %2$s. Der er intet at forbinde fra denne %3$s.</string>
+    <string name="settings_connections_key_description">Indtast din %1$s API-nøgle for at bruge %1$s-modeller i OpenCode.</string>
+    <string name="settings_connections_key_label">%1$s API-nøgle</string>
+    <string name="settings_connections_continue">Fortsæt</string>
+    <string name="settings_connections_skip">Spring over</string>
+    <string name="settings_connections_cancel">Annuller</string>
+    <string name="settings_connections_copy">Kopier</string>
+    <string name="settings_connections_form_yes">Ja</string>
+    <string name="settings_connections_form_no">Nej</string>
+    <string name="settings_connections_form_other">Andet</string>
+    <string name="settings_connections_form_open_link">Åbn link</string>
+    <string name="settings_connections_form_finished">Jeg er færdig</string>
+    <string name="settings_connections_form_number">Forventede et tal</string>
+    <string name="settings_connections_connecting">Opretter forbindelse…</string>
+    <string name="settings_connections_browser_description">Din browser åbner, så du kan logge ind på %1$s. Vend tilbage hertil, når du er færdig.</string>
+    <string name="settings_connections_code_description">Din browser åbner, så du kan logge ind på %1$s. Indsæt den godkendelseskode, du får, nedenfor.</string>
+    <string name="settings_connections_waiting">Venter på godkendelse</string>
+    <string name="settings_connections_open_browser">Åbn browser</string>
+    <string name="settings_connections_device_code">Bekræftelseskode</string>
+    <string name="settings_connections_paste_header">Indlæste siden ikke efter login? Indsæt adressen, den gik til.</string>
+    <string name="settings_connections_paste_label">Omdirigeringsadresse</string>
+    <string name="settings_connections_external_note">Dette bruger det login, der allerede er på %1$s.</string>
+    <string name="settings_connections_connect">Forbind</string>
+    <string name="settings_connections_run_on">Kør på %1$s</string>
+    <string name="settings_connections_command_note">%1$s kører denne kommando for at logge ind.</string>
+    <string name="settings_connections_run_command">Kør kommando</string>
+    <string name="settings_connections_command_waiting">Venter på, at kommandoen bliver færdig</string>
+    <string name="settings_connections_claude_description">Brug dit Claude-abonnement eller et andet Claude Code-login. Installer Claude Code på %1$s, og log ind der først.</string>
+    <string name="settings_connections_connected_title">%1$s forbundet</string>
+    <string name="settings_connections_loading_models">Indlæser modeller…</string>
+    <string name="settings_connections_choose_model">Vælg en model</string>
+    <string name="settings_connections_available_models">Tilgængelige modeller</string>
+    <string name="settings_connections_models_note">Modellerne er nu i modelvælgeren.</string>
+    <string name="settings_connections_show_all_models">Vis alle %1$d</string>
+    <string name="settings_connections_done">Færdig</string>
+    <string name="settings_connections_accounts_header">Konti</string>
+    <string name="settings_connections_add_account">Tilføj konto</string>
+    <string name="settings_connections_account_options">Muligheder for %1$s</string>
+    <string name="settings_connections_rename">Omdøb</string>
+    <string name="settings_connections_rename_label">Kontonavn</string>
+    <string name="settings_connections_save">Gem</string>
+    <string name="settings_connections_remove">Fjern</string>
+    <string name="settings_connections_remove_title">Fjern %1$s?</string>
+    <string name="settings_connections_sign_out_title">Log ud af %1$s overalt?</string>
+    <string name="settings_connections_remove_description">%1$s stopper med at bruge denne konto på %2$s.</string>
+    <string name="settings_connections_needs_sign_in">Kræver login</string>
+    <!-- Shared values -->
+    <string name="settings_value_on">Til</string>
+    <string name="settings_value_off">Fra</string>
+
+    <!-- Sound Effects -->
+    <string name="settings_sound_effects_volume">Lydstyrke</string>
+    <string name="settings_sound_effects_volume_description">Lydstyrke for lydeffekter</string>
+    <string name="settings_sound_effects_send_sound">Lyd ved afsendelse</string>
+
+    <!-- Voice › Delegator -->
+    <string name="settings_delegator_title">Delegator</string>
+    <string name="settings_delegator_other_server_note">“%1$s” er på en anden server. Vælg en på denne server, eller skift server.</string>
+    <string name="settings_delegator_mode_footer">Indbygget kører på OpenAI uden en session. OpenCode-session arbejder i en session på din server.</string>
+    <string name="settings_delegator_built_in">Indbygget</string>
+    <string name="settings_delegator_opencode_session">OpenCode-session</string>
+    <string name="settings_delegator_target_header">Målsession</string>
+    <string name="settings_delegator_target_footer">Automatisk bruger en “Voice”-session på denne server. Vist session bruger den på skærmen.</string>
+    <string name="settings_delegator_automatic">Automatisk</string>
+    <string name="settings_delegator_viewed_session">Vist session</string>
+    <string name="settings_delegator_search_placeholder">Søg i sessioner</string>
+    <string name="settings_delegator_sessions_header">Vælg en session</string>
+    <string name="settings_delegator_sessions_footer">En valgt session beholder sin model.</string>
+    <string name="settings_delegator_no_sessions">Ingen sessioner på denne server</string>
+    <string name="settings_delegator_no_matching_sessions">Ingen matchende sessioner</string>
+    <string name="settings_delegator_new_session">Ny session</string>
+    <string name="settings_delegator_direct">Direkte</string>
+    <string name="settings_delegator_direct_session_unavailable">Direkte · Session ikke tilgængelig</string>
+    <string name="settings_delegator_another_server">%1$s · En anden server</string>
+
+    <!-- Voice › Key Editor -->
+    <string name="settings_voice_key_hide_description">Skjul nøgle</string>
+    <string name="settings_voice_key_show_description">Vis nøgle</string>
+    <string name="settings_voice_key_verify">Kontrollér</string>
+
+    <!-- Voice › Voice Provider -->
+    <string name="settings_voice_provider_title">Taleudbyder</string>
+    <string name="settings_voice_provider_place">På %1$s</string>
+    <string name="settings_voice_api_key_title">API-nøgle</string>
+    <string name="settings_voice_provider_automatic_footer">Når %1$s ikke er klar, bruger opkald en udbyder, der er.</string>
+    <string name="settings_voice_provider_choose_automatically">Vælg automatisk</string>
+    <string name="settings_voice_provider_others_header">Andre udbydere</string>
+    <string name="settings_voice_provider_use_description">Brug %1$s</string>
+    <string name="settings_voice_provider_use">Brug</string>
+    <string name="settings_voice_provider_set_up">Opsæt</string>
+    <plurals name="settings_voice_provider_not_available_count">
+        <item quantity="one">%d ikke tilgængelig</item>
+        <item quantity="other">%d ikke tilgængelige</item>
+    </plurals>
+
+    <!-- Voice › API Key -->
+    <string name="settings_voice_account_title">Din OpenAI-konto</string>
+    <string name="settings_voice_account_place">På denne telefon</string>
+    <string name="settings_voice_account_place_tablet">På denne tablet</string>
+    <string name="settings_voice_account_key_footer">Opkald bruger din OpenAI-konto i stedet for en server.</string>
+    <string name="settings_voice_account_use_for_calls">Brug til opkald</string>
+
+    <!-- Voice -->
+    <string name="settings_voice_title">Tale</string>
+    <string name="settings_voice_call_setup_header">Opkaldsopsætning</string>
+    <string name="settings_voice_calls_header">Opkald</string>
+    <string name="settings_voice_raise_to_talk_hint">Slå til eller fra, om et opkald starter via ørehøjttaleren, når du løfter telefonen til øret i en session</string>
+    <string name="settings_voice_enable">Aktivér tale</string>
+    <string name="settings_voice_model">Model</string>
+    <string name="settings_voice_model_description">Talemodel</string>
+    <string name="settings_voice_call_voice">Stemme</string>
+    <string name="settings_voice_raise_to_talk">Løft for at tale</string>
+    <string name="settings_voice_call_sounds">Opkaldslyde</string>
+    <string name="settings_voice_call_history">Opkaldshistorik</string>
+    <string name="settings_voice_edit_key_label">Rediger din API-nøgle til %1$s</string>
+    <string name="settings_voice_key_verified">Bekræftet</string>
+    <string name="settings_voice_key_checking">Tjekker…</string>
+    <string name="settings_voice_key_saved">Gemt</string>
+    <string name="settings_voice_key_missing">Mangler</string>
+    <string name="settings_voice_preview_disabled_hint">Tilføj din nøgle til %1$s for at høre stemmer</string>
+
+    <!-- Voice › Voice Picker -->
+    <string name="settings_voice_picker_add_key_footer">Tilføj din nøgle til %1$s for at høre stemmer.</string>
+    <string name="settings_voice_picker_unavailable_footer">%1$s er ikke tilgængelig på %2$s, så opkald bruger %3$s.</string>
+    <string name="settings_voice_stop_preview_description">Stop stemmeprøven for %1$s</string>
+    <string name="settings_voice_preview_description">Lyt til %1$s</string>
+    <string name="settings_voice_preview_playing">Afspiller</string>
+    <string name="settings_voice_call_voice_unavailable">%1$s · %2$s ikke tilgængelig</string>
+
+    <!-- Settings root -->
+    <string name="settings_whats_new_title">Nyheder</string>
+    <string name="settings_developer_title">Udvikler</string>
+    <string name="settings_app_version">Version %1$s (%2$s)</string>
+    <string name="settings_app_version_commit">Version %1$s (%2$s) · %3$s</string>
+
+    <!-- Connection card -->
+    <string name="settings_connection_show_server_label">Vis serveren</string>
+    <string name="settings_connection_milliseconds">%1$d ms</string>
+    <string name="settings_connection_card_value_description">%1$s, %2$s, %3$s</string>
+    <string name="settings_connection_status_connected">Forbundet</string>
+    <string name="settings_connection_status_slow">Langsom</string>
+    <string name="settings_connection_status_unstable">Ustabil</string>
+    <string name="settings_connection_status_reconnecting">Genopretter forbindelse</string>
+    <string name="settings_connection_status_offline">Offline</string>
+    <string name="settings_connection_status_sign_in_failed">Login mislykkedes</string>
+    <string name="settings_connection_status_switching">Skifter</string>
+    <string name="settings_connection_status_switching_to">Skifter til %1$s</string>
+    <string name="settings_connection_status_code">%1$s · %2$d</string>
+    <string name="settings_connection_status_http_description">%1$s, HTTP %2$d</string>
+    <plurals name="settings_connection_status_milliseconds_description">
+        <item quantity="one">%1$s, %2$d millisekund</item>
+        <item quantity="other">%1$s, %2$d millisekunder</item>
+    </plurals>
+
+    <!-- Server page -->
+    <string name="settings_server_title">Server</string>
+    <string name="settings_server_address">Adresse</string>
+    <string name="settings_server_connection">Forbindelse</string>
+    <string name="settings_server_version">Version</string>
+    <string name="settings_server_edit_server">Rediger server…</string>
+    <string name="settings_server_rename_server_ellipsis">Omdøb server…</string>
+    <string name="settings_server_rename_title">Omdøb server</string>
+    <string name="settings_server_rename_message">Kun denne %1$s bruger navnet. Lad feltet stå tomt for at bruge ”%2$s”.</string>
+    <string name="settings_server_status">Status</string>
+    <string name="settings_server_status_milliseconds">%1$s · %2$d ms</string>
+
+    <!-- Servers section -->
+    <string name="settings_servers_header">Servere</string>
+    <string name="settings_servers_edit_server">Rediger %1$s…</string>
+    <string name="settings_servers_rename_message">Kun denne %1$s bruger navnet. Lad feltet stå tomt for at bruge computerens navn.</string>
+    <string name="settings_servers_remove_title">Fjern %1$s?</string>
+    <string name="settings_servers_remove_message">Dette fjerner adressen og adgangskoden fra denne %1$s. Sessioner på serveren påvirkes ikke.</string>
+    <string name="settings_servers_remove_server">Fjern server</string>
+    <string name="settings_servers_current_server_state">Aktuel server, %1$s</string>
+    <string name="settings_servers_switch_label">Skift til denne server</string>
+    <string name="settings_servers_options_description">Muligheder for %1$s</string>
+    <string name="settings_servers_rename_menu">Omdøb…</string>
+    <string name="settings_servers_edit_menu">Rediger…</string>
+    <string name="settings_servers_remove_menu">Fjern…</string>
+    <string name="settings_servers_add_server">Tilføj server</string>
+    <string name="settings_servers_scan_pairing_code">Scan parringskode</string>
+    <string name="settings_servers_enter_address">Indtast adresse</string>
+
+    <!-- Pairing scanner -->
+    <string name="settings_pairing_paste">Indsæt</string>
+    <string name="settings_pairing_no_camera_title">Intet kamera tilgængeligt</string>
+    <string name="settings_pairing_no_camera_message">Kopiér det link, som `opencode pair` viser på din computer, og indsæt det her.</string>
+    <string name="settings_pairing_camera_off_title">Kameraadgang er slået fra</string>
+    <string name="settings_pairing_camera_off_message">Tillad kameraadgang i Indstillinger for at scanne QR-koden, eller indsæt det link, som `opencode pair` viser.</string>
+    <string name="settings_pairing_nothing_to_paste_title">Intet at indsætte</string>
+    <string name="settings_pairing_nothing_to_paste_message">Der er intet parringslink i udklipsholderen. Kopiér det link, som opencode pair viser, og prøv igen.</string>
+    <string name="settings_pairing_point_camera">Ret kameraet mod QR-koden</string>
+    <string name="settings_pairing_paste_link">Indsæt parringslink</string>
+    <string name="settings_pairing_computer_hint">Åbn Indstillinger → Parring i OpenCode på din computer, eller kør %1$s i en terminal.</string>
+</resources>

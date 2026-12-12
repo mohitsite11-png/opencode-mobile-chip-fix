@@ -1,0 +1,433 @@
+#!/usr/bin/env python3
+"""Unified visual & motion proof command for OpenCode iOS.
+
+Usage:
+  scripts/proof <scenario or lab link> --feature OC-x [--review R-y]
+      [--before <ref>] [--after <ref>] [--slow 0.25] [--trim auto|sync|none]
+      [--appearance dark|light|both] [--light] [--jumps] [--motion-check]
+      [--role after|prototype] [--as <agent>] [--caption <text>]
+      [--name <slug>] [--out <dir>] [--env KEY=VALUE]... [--fresh-before]
+      [--single-side] [--no-upload]
+
+Examples:
+  scripts/proof drawer-search --feature OC-456 --before 75300a47 --slow 0.25 --trim auto
+  scripts/proof stream-text --feature OC-456 --slow 0.25 --jumps
+  scripts/proof LabCompareTests/testBackgroundWorkPanel --feature OC-456 --review R-12
+  scripts/proof "http://127.0.0.1:4110/?checkpoint=background-work" --feature OC-456
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import socket
+import subprocess
+import sys
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from scripts import proof_lib as pl
+from scripts import record_moment_lib as rml
+
+
+def build_parser() -> argparse.ArgumentParser:
+    p = argparse.ArgumentParser(
+        prog="scripts/proof",
+        description="Record, auto-trim, quality-check, and upload synced before/after and render-time slow-motion proof to the Problems board.",
+    )
+    p.add_argument("target", help="Scenario name, Class/method, checkpoint, or lab link (e.g. drawer-search, stream-text, lab://drawer-search)")
+    p.add_argument("--feature", help="Problems board feature ID (e.g. OC-456)")
+    p.add_argument("--review", help="Optional Problems board review ID to attach recordings to (e.g. R-12)")
+    p.add_argument("--before", default="anomaly/main", help="Base ref or worktree (default: anomaly/main)")
+    p.add_argument("--after", default=str(ROOT), help="Candidate ref or worktree (default: current checkout)")
+    p.add_argument("--slow", default=None, help="Render-time slow-motion scale via AnimationTimeScale (e.g. 0.25 or 0.1)")
+    p.add_argument("--trim", choices=["auto", "sync", "none"], default="auto", help="Trimming mode (default: auto)")
+    p.add_argument("--appearance", choices=["dark", "light", "both"], default="dark", help="Appearance to record (default: dark)")
+    p.add_argument("--light", action="store_true", help="Also record light appearance (shorthand for --appearance both)")
+    p.add_argument("--jumps", action="store_true", default=True, help="Run per-frame pixel jump analysis (scripts/find-jumps.py) on before/after clips (default: on)")
+    p.add_argument("--no-jumps", dest="jumps", action="store_false", help="Skip pixel jump analysis")
+    p.add_argument("--fail-on-jumps", action="store_true", default=os.environ.get("PROOF_FAIL_ON_JUMPS") == "1", help="Exit nonzero when after introduces new high-severity pixel jumps vs before")
+    p.add_argument("--motion-check", action="store_true", help="Run static motion audit (scripts/motion-check.ts --changed)")
+    p.add_argument("--role", choices=["after", "prototype"], default="after", help="Board attachment role for candidate deliverables (default: after)")
+    p.add_argument("--prototype", action="store_true", help="Upload all deliverables with role=prototype")
+    p.add_argument("--as", dest="as_agent", default=os.environ.get("OPENCODE_BOARD_AGENT"), help="Agent name on the Problems board")
+    p.add_argument("--reply", default=None, help="Reply to reviewer note when re-pushing a review in Changes state")
+    p.add_argument("--caption", default=None, help="Optional caption below the side-by-side video")
+    p.add_argument("--name", default=None, help="Output base name (default: <slug>)")
+    p.add_argument("--out", default=None, help="Output directory (default: .lab-output/proof/<name>)")
+    p.add_argument("--pre", type=float, default=0.35, help="Pre-roll seconds before first sync mark (default: 0.35)")
+    p.add_argument("--tail", type=float, default=0.45, help="Tail seconds after end mark (default: 0.45)")
+    p.add_argument("--env", action="append", default=[], help="Extra KEY=VALUE environment variable for lab-compare.sh")
+    p.add_argument("--fresh-before", action="store_true", help="Ignore cached before recording")
+    p.add_argument("--single-side", action="store_true", help="Record only the after side")
+    p.add_argument("--no-upload", action="store_true", help="Verify and write proof locally without uploading to the board")
+    return p
+
+
+def _ensure_not_macbook_pro() -> None:
+    host = socket.gethostname().split(".")[0]
+    if host == "Kits-Shiny-Computer" and os.environ.get("HIVEMIND_WORKER") is None and os.environ.get("LAB_COMPARE_FORCE_PRO") != "1":
+        raise SystemExit(
+            "proof: refusing to run compute on Kit's MacBook Pro (Kits-Shiny-Computer); route through ~/bin/hivemind run"
+        )
+
+
+def _run_lab_compare(
+    before: str,
+    after: str,
+    resolved: pl.ResolvedTarget,
+    appearance: str,
+    run_name: str,
+    out_dir: Path,
+    pre: float,
+    tail: float,
+    time_scale: float,
+    caption: str | None,
+    extra_env: list[str],
+    fresh_before: bool,
+    single_side: bool,
+) -> dict[str, Path]:
+    cmd: list[str] = [
+        str(ROOT / "scripts" / "lab-compare.sh"),
+        before,
+        after,
+        "--test",
+        resolved.test,
+        "--scenario",
+        resolved.scenario,
+        "--appearance",
+        appearance,
+        "--name",
+        run_name,
+        "--out",
+        str(out_dir),
+        "--pre",
+        str(pre),
+        "--tail",
+        str(tail),
+        "--no-sheet",
+    ]
+    if caption:
+        cmd.extend(["--caption", caption])
+    if fresh_before:
+        cmd.append("--fresh-before")
+    if single_side:
+        cmd.append("--single-side")
+
+    env_list = list(resolved.extra_env) + list(extra_env)
+    env_list.append("OPENCODE_LAB_VSYNC_HEARTBEAT=1")
+    env_list.append(f"LAB_COMPARE_TIME_SCALE={time_scale}")
+    for kv in env_list:
+        cmd.extend(["--env", kv])
+
+    scale_str = f"{pl.format_scale_label(time_scale)}x"
+    print(f"proof: recording {run_name} ({resolved.test}, {appearance}, {scale_str})...", file=sys.stderr)
+    proc = subprocess.run(cmd, cwd=str(ROOT), timeout=1800)
+    if proc.returncode != 0:
+        raise SystemExit(f"proof: lab-compare.sh failed for {run_name} (exit {proc.returncode})")
+
+    paths = {
+        "compare": out_dir / f"{run_name}.mp4",
+        "before": out_dir / f"{run_name}-before.mp4",
+        "after": out_dir / f"{run_name}-after.mp4",
+        "sync_json": out_dir / f"{run_name}-sync.json",
+        "sync_png": out_dir / f"{run_name}-sync.png",
+    }
+    for key, p in paths.items():
+        if not p.is_file():
+            raise SystemExit(f"proof: missing expected lab-compare output {key}: {p}")
+    return paths
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = build_parser()
+    args = parser.parse_args(argv)
+
+    _ensure_not_macbook_pro()
+
+    if not args.no_upload:
+        if not args.feature or not re.match(r"^OC-\d+$", args.feature, re.IGNORECASE):
+            parser.error("--feature OC-x is required unless --no-upload is passed")
+        if args.review and not args.as_agent:
+            parser.error("--as <agent> (or OPENCODE_BOARD_AGENT) is required when --review is given")
+    if args.review and not re.match(r"^R-\d+$", args.review, re.IGNORECASE):
+        parser.error(f"--review must be R-y, got {args.review}")
+
+    resolved = pl.resolve_target(args.target)
+    slow_scale = pl.normalize_slow_scale(args.slow)
+    appearances = ["dark", "light"] if (args.light or args.appearance == "both") else [args.appearance]
+    base_name = args.name or resolved.slug
+    out_dir = Path(args.out).resolve() if args.out else (ROOT / ".lab-output" / "proof" / base_name).resolve()
+    pl.check_safe_path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    candidate_role = "prototype" if (args.prototype or args.role == "prototype") else "after"
+    before_role = "prototype" if (args.prototype or args.role == "prototype") else "before"
+
+    passes_summary: list[dict[str, Any]] = []
+    upload_queue: list[tuple[Path, str, str, str]] = []  # (path, role, title, tag)
+
+    for app_style in appearances:
+        style_suffix = "" if (app_style == "dark" and len(appearances) == 1) else f"-{app_style}"
+
+        # 1. Record 1x pass
+        name_1x = f"{base_name}{style_suffix}"
+        paths_1x = _run_lab_compare(
+            before=args.before,
+            after=args.after,
+            resolved=resolved,
+            appearance=app_style,
+            run_name=name_1x,
+            out_dir=out_dir,
+            pre=args.pre,
+            tail=args.tail,
+            time_scale=1.0,
+            caption=args.caption,
+            extra_env=args.env,
+            fresh_before=args.fresh_before,
+            single_side=args.single_side,
+        )
+        trim_1x = pl.trim_and_polish_pair(
+            compare_mp4=paths_1x["compare"],
+            before_mp4=paths_1x["before"],
+            after_mp4=paths_1x["after"],
+            sync_json_path=paths_1x["sync_json"],
+            trim_mode=args.trim,
+            pre_sec=args.pre,
+        )
+        strip_1x = out_dir / f"{name_1x}-strip.png"
+        strip_1x_info = rml.render_frame_strip(paths_1x["compare"], strip_1x, cols=6, rows=2, tile_width=480)
+
+        q_compare_1x = pl.verify_clip_quality(paths_1x["compare"], is_side_by_side=True)
+        q_before_1x = pl.verify_clip_quality(paths_1x["before"], is_side_by_side=False)
+        q_after_1x = pl.verify_clip_quality(paths_1x["after"], is_side_by_side=False)
+
+        jumps_1x = None
+        if args.jumps or args.motion_check:
+            jumps_1x = pl.run_jump_check(
+                before_mp4=paths_1x["before"],
+                after_mp4=paths_1x["after"],
+                out_dir=out_dir,
+                name=name_1x,
+                run_motion_check=args.motion_check,
+            )
+            if jumps_1x.get("newHighCount", 0) > 0:
+                msg = f"proof: ⚠ JUMP REGRESSION in {name_1x}: {jumps_1x['summary']}"
+                print(msg, file=sys.stderr)
+                if args.fail_on_jumps:
+                    raise SystemExit(msg)
+
+        passes_summary.append(
+            {
+                "name": name_1x,
+                "appearance": app_style,
+                "speed": 1.0,
+                "trim": trim_1x,
+                "quality": {
+                    "compare": q_compare_1x,
+                    "before": q_before_1x,
+                    "after": q_after_1x,
+                    "strip": strip_1x_info,
+                },
+                "jumps": jumps_1x,
+                "files": {
+                    "compare": str(paths_1x["compare"]),
+                    "before": str(paths_1x["before"]),
+                    "after": str(paths_1x["after"]),
+                    "strip": str(strip_1x),
+                    "syncJson": str(paths_1x["sync_json"]),
+                    "syncPng": str(paths_1x["sync_png"]),
+                },
+            }
+        )
+
+        label_prefix = f"{resolved.slug} ({app_style})" if len(appearances) > 1 else resolved.slug
+        if not args.single_side:
+            upload_queue.append((paths_1x["before"], before_role, f"{label_prefix} · Before (1×)", f"before_1x_{app_style}"))
+        upload_queue.append((paths_1x["after"], candidate_role, f"{label_prefix} · After (1×)", f"after_1x_{app_style}"))
+        upload_queue.append((paths_1x["compare"], candidate_role, f"{label_prefix} · Before | After (1×)", f"split_1x_{app_style}"))
+        upload_queue.append((strip_1x, candidate_role, f"{label_prefix} · 6×2 frame strip (1×)", f"strip_1x_{app_style}"))
+
+        # 2. Record real render-time slow-motion pass when --slow is given
+        if slow_scale is not None:
+            slow_label = pl.format_scale_label(slow_scale)
+            name_slow = f"{base_name}{style_suffix}-slow{slow_label}x"
+            paths_slow = _run_lab_compare(
+                before=args.before,
+                after=args.after,
+                resolved=resolved,
+                appearance=app_style,
+                run_name=name_slow,
+                out_dir=out_dir,
+                pre=args.pre,
+                tail=max(args.tail, 0.65),
+                time_scale=slow_scale,
+                caption=args.caption or f"{slow_label}× render-time slow motion",
+                extra_env=args.env,
+                fresh_before=args.fresh_before,
+                single_side=args.single_side,
+            )
+            trim_slow = pl.trim_and_polish_pair(
+                compare_mp4=paths_slow["compare"],
+                before_mp4=paths_slow["before"],
+                after_mp4=paths_slow["after"],
+                sync_json_path=paths_slow["sync_json"],
+                trim_mode=args.trim,
+                pre_sec=args.pre,
+            )
+            strip_slow = out_dir / f"{name_slow}-strip.png"
+            strip_slow_info = rml.render_frame_strip(paths_slow["compare"], strip_slow, cols=6, rows=2, tile_width=480)
+
+            q_compare_slow = pl.verify_clip_quality(paths_slow["compare"], is_side_by_side=True, max_duration=120.0)
+            q_before_slow = pl.verify_clip_quality(paths_slow["before"], is_side_by_side=False, max_duration=120.0)
+            q_after_slow = pl.verify_clip_quality(paths_slow["after"], is_side_by_side=False, max_duration=120.0)
+
+            jumps_slow = None
+            if args.jumps:
+                jumps_slow = pl.run_jump_check(
+                    before_mp4=paths_slow["before"],
+                    after_mp4=paths_slow["after"],
+                    out_dir=out_dir,
+                    name=name_slow,
+                    run_motion_check=False,
+                )
+
+            passes_summary.append(
+                {
+                    "name": name_slow,
+                    "appearance": app_style,
+                    "speed": slow_scale,
+                    "trim": trim_slow,
+                    "quality": {
+                        "compare": q_compare_slow,
+                        "before": q_before_slow,
+                        "after": q_after_slow,
+                        "strip": strip_slow_info,
+                    },
+                    "jumps": jumps_slow,
+                    "files": {
+                        "compare": str(paths_slow["compare"]),
+                        "before": str(paths_slow["before"]),
+                        "after": str(paths_slow["after"]),
+                        "strip": str(strip_slow),
+                        "syncJson": str(paths_slow["sync_json"]),
+                        "syncPng": str(paths_slow["sync_png"]),
+                    },
+                }
+            )
+            upload_queue.append(
+                (
+                    paths_slow["compare"],
+                    candidate_role,
+                    f"{label_prefix} · Before | After ({slow_label}× slow)",
+                    f"split_slow_{app_style}",
+                )
+            )
+            upload_queue.append(
+                (
+                    strip_slow,
+                    candidate_role,
+                    f"{label_prefix} · 6×2 frame strip ({slow_label}× slow)",
+                    f"strip_slow_{app_style}",
+                )
+            )
+
+    uploads_by_tag: dict[str, dict[str, str]] = {}
+    feature_link: str | None = None
+    review_link: str | None = None
+
+    if not args.no_upload and args.feature:
+        feature_id = args.feature.upper()
+        for file_path, role, title, tag in upload_queue:
+            uploaded = pl.board_upload_file(
+                file_path=file_path,
+                feature=feature_id,
+                role=role,
+                title=title,
+                review=args.review,
+                as_agent=args.as_agent,
+            )
+            uploads_by_tag[tag] = uploaded
+
+        feature_link = pl.redact_login_param(pl.board_link(feature_id))
+        if args.review:
+            review_id = args.review.upper()
+            primary_style = appearances[0]
+            split_url = uploads_by_tag.get(f"split_1x_{primary_style}", {}).get("mediaUrl", "")
+            before_url = uploads_by_tag.get(f"before_1x_{primary_style}", {}).get("mediaUrl", "")
+            after_url = uploads_by_tag.get(f"after_1x_{primary_style}", {}).get("mediaUrl", "")
+            extras: list[dict[str, str]] = []
+            for tag, up in uploads_by_tag.items():
+                if tag in (f"split_1x_{primary_style}", f"before_1x_{primary_style}", f"after_1x_{primary_style}"):
+                    continue
+                extras.append({"title": up["title"][:60], "url": up["mediaUrl"]})
+            if split_url and after_url:
+                pl.board_attach_to_review(
+                    review_id=review_id,
+                    as_agent=args.as_agent,
+                    split_url=split_url,
+                    before_url=before_url or split_url,
+                    after_url=after_url,
+                    extras=extras,
+                    reply=args.reply,
+                )
+            review_link = pl.redact_login_param(pl.board_link(review_id))
+
+    redacted_uploads = {
+        k: {**v, "link": pl.redact_login_param(v["link"]) or v["mediaUrl"]}
+        for k, v in uploads_by_tag.items()
+    }
+    proof_manifest = {
+        "target": resolved.raw,
+        "test": resolved.test,
+        "scenario": resolved.scenario,
+        "slug": resolved.slug,
+        "before": args.before,
+        "after": args.after,
+        "feature": args.feature.upper() if args.feature else None,
+        "review": args.review.upper() if args.review else None,
+        "slowScale": slow_scale,
+        "trimMode": args.trim,
+        "passes": passes_summary,
+        "uploads": redacted_uploads,
+        "links": {
+            "feature": pl.redact_login_param(feature_link),
+            "review": pl.redact_login_param(review_link),
+            "media": {k: pl.redact_login_param(v["link"]) or v["mediaUrl"] for k, v in redacted_uploads.items()},
+        },
+    }
+    manifest_path = out_dir / f"{base_name}-proof.json"
+    manifest_path.write_text(json.dumps(proof_manifest, indent=2) + "\n", encoding="utf-8")
+
+    # Plain summary output at the end (never prints login= tokens)
+    print(f"proof: {resolved.slug} ({args.before} -> {Path(args.after).name if os.path.isdir(args.after) else args.after})")
+    for p in passes_summary:
+        q = p["quality"]["compare"]
+        spd = f"{pl.format_scale_label(p['speed'])}×"
+        tr = p["trim"]
+        line = (
+            f"  {spd} ({p['appearance']}): {q['durationSec']:.2f}s · {q['nbFrames']}f @ {q['fps']}fps CFR · "
+            f"{q['width']}x{q['height']} H.264 {q['profile']} ({q['bitrateKbps']} kbps) · "
+            f"trimmed {tr['originalFrames']}f -> {tr['keptFrames']}f · active {q['activeMotionFrames']}f"
+        )
+        print(line)
+        if p.get("jumps"):
+            print(f"  jumps ({spd}): {p['jumps']['summary']}")
+    if feature_link:
+        print(f"  feature ({args.feature.upper()}): {pl.redact_login_param(feature_link)}")
+    if review_link and args.review:
+        print(f"  review ({args.review.upper()}): {pl.redact_login_param(review_link)}")
+    for tag, up in redacted_uploads.items():
+        print(f"  [{up['role']}] {up['title']}: {pl.redact_login_param(up['link'])}")
+    print(f"  manifest: {manifest_path}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

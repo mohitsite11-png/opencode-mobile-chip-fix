@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Appearance -->
+    <string name="settings_appearance_title">外觀</string>
+    <string name="settings_appearance_mode_header">模式</string>
+    <string name="settings_appearance_theme">主題</string>
+
+    <!-- Appearance › Themes -->
+    <string name="settings_themes_title">主題</string>
+    <string name="settings_themes_search_placeholder">搜尋主題</string>
+    <string name="settings_themes_no_matches">沒有符合的主題</string>
+    <string name="settings_themes_preview_description">對話紀錄預覽</string>
+    <string name="settings_themes_preview_user_message">幫我改善工作階段畫面。告訴我你發現了什麼，並說明變更。</string>
+    <string name="settings_themes_preview_reply">我在 %1$s 找到了版面配置問題。對話紀錄和輸入區共用可用高度，因此可以用鍵盤來測試版面的極限。</string>
+
+    <!-- Language -->
+    <string name="settings_language_title">語言</string>
+    <string name="settings_language_system_default">系統預設</string>
+    <string name="settings_language_search_placeholder">搜尋語言</string>
+    <string name="settings_language_suggested_header">建議</string>
+    <string name="settings_language_all_header">所有語言</string>
+    <string name="settings_language_no_matches">沒有符合的語言</string>
+
+    <!-- Experimental -->
+    <string name="settings_experimental_title">實驗性</string>
+    <string name="settings_experimental_all_footer">也會開啟新加入的功能，但會讀取螢幕或在背景收音的功能除外。</string>
+    <string name="settings_experimental_all">所有實驗性功能</string>
+    <string name="settings_experimental_all_on">全部開啟</string>
+    <plurals name="settings_experimental_on_count">
+        <item quantity="other">已開啟 %d 項</item>
+    </plurals>
+
+    <!-- Models -->
+    <string name="settings_models_title">模型</string>
+    <string name="settings_models_mode_hide">隱藏</string>
+    <string name="settings_models_mode_only_show">僅顯示</string>
+    <string name="settings_models_mode_hide_footer">關閉你不使用的模型。</string>
+    <string name="settings_models_mode_only_show_footer">只開啟你使用的模型。</string>
+    <string name="settings_models_providers_header">提供者</string>
+    <string name="settings_models_stale_header">已停止提供</string>
+    <string name="settings_models_forget_unavailable">清除無法使用的模型</string>
+    <string name="settings_models_show_every_model">顯示所有模型</string>
+    <string name="settings_models_load_failed_title">無法載入模型</string>
+    <string name="settings_models_summary_hidden">已隱藏</string>
+    <string name="settings_models_summary_all">全部</string>
+    <string name="settings_models_summary_count">%1$d / %2$d</string>
+
+    <!-- Models › Provider -->
+    <string name="settings_models_search_placeholder">搜尋模型</string>
+    <string name="settings_models_show_provider">顯示 %1$s</string>
+
+    <!-- Notifications -->
+    <string name="settings_notifications_title">通知</string>
+    <string name="settings_notifications_notify_about">通知內容</string>
+    <string name="settings_notifications_level_all">一切</string>
+    <string name="settings_notifications_level_attention">僅在需要我處理時</string>
+    <string name="settings_notifications_off_footer">在工作階段完成、提出問題或需要權限時收到通知。</string>
+    <string name="settings_notifications_blocked_footer">已在 Android 設定中關閉 OpenCode 的通知。</string>
+    <string name="settings_notifications_unsupported_footer">此伺服器不支援通知。請更新電腦上的 OpenCode。</string>
+    <string name="settings_notifications_open_android_settings">開啟 Android 設定</string>
+
+    <!-- Sessions -->
+    <string name="settings_sessions_title">工作階段</string>
+    <string name="settings_sessions_composer_header">輸入區</string>
+    <string name="settings_sessions_return_key_sends">按換行鍵傳送</string>
+    <string name="settings_sessions_dictation">聽寫</string>
+    <string name="settings_sessions_transcript_header">對話紀錄</string>
+    <string name="settings_sessions_verbosity">詳細程度</string>
+    <string name="settings_sessions_verbosity_low">低</string>
+    <string name="settings_sessions_verbosity_medium">中</string>
+    <string name="settings_sessions_verbosity_high">高</string>
+    <string name="settings_sessions_verbosity_low_summary">工具呼叫會摺疊為一行。</string>
+    <string name="settings_sessions_verbosity_medium_summary">每個工具呼叫各佔一行。</string>
+    <string name="settings_sessions_verbosity_high_summary">Shell 命令、編輯與思考也會顯示詳細資訊。</string>
+    <string name="settings_sessions_show_thinking">顯示思考過程</string>
+    <string name="settings_sessions_new_sessions_header">新增工作階段</string>
+    <string name="settings_sessions_server_default">伺服器預設</string>
+    <string name="settings_sessions_default_agent">預設代理程式</string>
+    <string name="settings_sessions_list_header">工作階段清單</string>
+    <string name="settings_sessions_group_by">分組依據</string>
+    <string name="settings_sessions_open_sessions">已開啟的工作階段</string>
+    <string name="settings_sessions_open_sessions_footer">「已開啟的工作階段」會將你開啟的工作階段保留在清單頂端，直到你將其關閉。</string>
+    <string name="settings_sessions_servers_header">顯示工作階段來源</string>
+    <string name="settings_sessions_servers_footer">工作階段清單也會顯示你其他伺服器的工作階段。開啟其中一個就會切換到該伺服器。</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="other">顯示全部 %1$d 台伺服器</item>
+    </plurals>
+
+    <!-- Connections -->
+    <string name="settings_connections_title">連線</string>
+    <string name="settings_connections_connected_header">已連線</string>
+    <string name="settings_connections_none">尚未連線任何提供者</string>
+    <string name="settings_connections_add_provider">新增提供者</string>
+    <string name="settings_connections_saved_footer">金鑰與登入資訊會儲存在 %1$s 上。</string>
+    <string name="settings_connections_load_failed_title">無法載入連線</string>
+    <string name="settings_connections_search_placeholder">搜尋提供者</string>
+    <string name="settings_connections_popular_header">熱門</string>
+    <string name="settings_connections_all_header">所有提供者</string>
+    <string name="settings_connections_no_providers">沒有提供者</string>
+    <string name="settings_connections_no_results">無結果</string>
+    <plurals name="settings_connections_count">
+        <item quantity="other">%1$d 個帳戶</item>
+    </plurals>
+    <string name="settings_connections_method_sign_in">登入</string>
+    <string name="settings_connections_api_key">API 金鑰</string>
+    <string name="settings_connections_method_external">外部</string>
+    <string name="settings_connections_method_environment">環境</string>
+    <string name="settings_connections_key_from">來自 %1$s 的金鑰</string>
+    <string name="settings_connections_status_connected">已連線</string>
+    <string name="settings_connections_account_default">預設</string>
+    <string name="settings_connections_key_footer">金鑰會傳送至 %1$s 並儲存在那裡，不會儲存在這台%2$s上。</string>
+    <string name="settings_connections_code_label">授權碼</string>
+    <string name="settings_connections_sign_in_expired">%1$s 的登入已過期。請再試一次。</string>
+    <string name="settings_connections_connect_failed">無法連線 %1$s</string>
+    <string name="settings_connections_code_failed">無法完成 %1$s 的登入</string>
+    <string name="settings_connections_recommended">推薦</string>
+    <string name="settings_connections_connect_title">連線至 %1$s</string>
+    <string name="settings_connections_methods_description">選擇 %1$s 的連線方式。</string>
+    <string name="settings_connections_environment_only">%1$s 已在 %2$s 上透過環境變數設定，無需從這台%3$s連線。</string>
+    <string name="settings_connections_key_description">輸入你的 %1$s API 金鑰，即可在 OpenCode 中使用 %1$s 模型。</string>
+    <string name="settings_connections_key_label">%1$s API 金鑰</string>
+    <string name="settings_connections_continue">繼續</string>
+    <string name="settings_connections_skip">略過</string>
+    <string name="settings_connections_cancel">取消</string>
+    <string name="settings_connections_copy">複製</string>
+    <string name="settings_connections_form_yes">是</string>
+    <string name="settings_connections_form_no">否</string>
+    <string name="settings_connections_form_other">其他</string>
+    <string name="settings_connections_form_open_link">開啟連結</string>
+    <string name="settings_connections_form_finished">我已完成</string>
+    <string name="settings_connections_form_number">請輸入數字</string>
+    <string name="settings_connections_connecting">連線中…</string>
+    <string name="settings_connections_browser_description">瀏覽器將會開啟，讓你登入 %1$s。完成後請返回這裡。</string>
+    <string name="settings_connections_code_description">瀏覽器將會開啟，讓你登入 %1$s。請將取得的授權碼貼在下方。</string>
+    <string name="settings_connections_waiting">正在等待授權</string>
+    <string name="settings_connections_open_browser">開啟瀏覽器</string>
+    <string name="settings_connections_device_code">確認碼</string>
+    <string name="settings_connections_paste_header">登入後頁面沒有載入？請貼上跳轉後的網址。</string>
+    <string name="settings_connections_paste_label">重新導向網址</string>
+    <string name="settings_connections_external_note">這會使用 %1$s 上現有的登入資訊。</string>
+    <string name="settings_connections_connect">連線</string>
+    <string name="settings_connections_run_on">在 %1$s 上執行</string>
+    <string name="settings_connections_command_note">%1$s 會執行此命令以登入。</string>
+    <string name="settings_connections_run_command">執行命令</string>
+    <string name="settings_connections_command_waiting">正在等待命令完成</string>
+    <string name="settings_connections_claude_description">使用你的 Claude 方案或其他 Claude Code 登入帳戶。請先在 %1$s 上安裝 Claude Code 並登入。</string>
+    <string name="settings_connections_connected_title">%1$s 已連線</string>
+    <string name="settings_connections_loading_models">正在載入模型…</string>
+    <string name="settings_connections_choose_model">選擇模型</string>
+    <string name="settings_connections_available_models">可用模型</string>
+    <string name="settings_connections_models_note">其模型現已出現在模型選擇器中。</string>
+    <string name="settings_connections_show_all_models">顯示全部 %1$d 個</string>
+    <string name="settings_connections_done">完成</string>
+    <string name="settings_connections_accounts_header">帳戶</string>
+    <string name="settings_connections_add_account">新增帳戶</string>
+    <string name="settings_connections_account_options">%1$s 的選項</string>
+    <string name="settings_connections_rename">重新命名</string>
+    <string name="settings_connections_rename_label">帳戶名稱</string>
+    <string name="settings_connections_save">儲存</string>
+    <string name="settings_connections_remove">移除</string>
+    <string name="settings_connections_remove_title">移除 %1$s？</string>
+    <string name="settings_connections_sign_out_title">在所有裝置上登出 %1$s？</string>
+    <string name="settings_connections_remove_description">%1$s 將不再於 %2$s 上使用此帳戶。</string>
+    <string name="settings_connections_needs_sign_in">需要登入</string>
+    <!-- Shared values -->
+    <string name="settings_value_on">開啟</string>
+    <string name="settings_value_off">關閉</string>
+
+    <!-- Sound Effects -->
+    <string name="settings_sound_effects_volume">音量</string>
+    <string name="settings_sound_effects_volume_description">音效音量</string>
+    <string name="settings_sound_effects_send_sound">傳送音效</string>
+
+    <!-- Voice › Delegator -->
+    <string name="settings_delegator_title">委派者</string>
+    <string name="settings_delegator_other_server_note">「%1$s」位於其他伺服器。請選擇這台伺服器上的工作階段，或切換伺服器。</string>
+    <string name="settings_delegator_mode_footer">內建模式透過 OpenAI 執行，不使用工作階段。OpenCode 工作階段模式則在你伺服器上的工作階段中執行。</string>
+    <string name="settings_delegator_built_in">內建</string>
+    <string name="settings_delegator_opencode_session">OpenCode 工作階段</string>
+    <string name="settings_delegator_target_header">目標工作階段</string>
+    <string name="settings_delegator_target_footer">「自動」會使用此伺服器上的「語音」工作階段。「目前檢視的工作階段」則使用畫面上的工作階段。</string>
+    <string name="settings_delegator_automatic">自動</string>
+    <string name="settings_delegator_viewed_session">目前檢視的工作階段</string>
+    <string name="settings_delegator_search_placeholder">搜尋工作階段</string>
+    <string name="settings_delegator_sessions_header">選擇工作階段</string>
+    <string name="settings_delegator_sessions_footer">所選工作階段會沿用原本的模型。</string>
+    <string name="settings_delegator_no_sessions">此伺服器上沒有工作階段</string>
+    <string name="settings_delegator_no_matching_sessions">沒有符合的工作階段</string>
+    <string name="settings_delegator_new_session">新增工作階段</string>
+    <string name="settings_delegator_direct">直接</string>
+    <string name="settings_delegator_direct_session_unavailable">直接 · 工作階段無法使用</string>
+    <string name="settings_delegator_another_server">%1$s · 其他伺服器</string>
+
+    <!-- Voice › Key Editor -->
+    <string name="settings_voice_key_hide_description">隱藏金鑰</string>
+    <string name="settings_voice_key_show_description">顯示金鑰</string>
+    <string name="settings_voice_key_verify">驗證</string>
+
+    <!-- Voice › Voice Provider -->
+    <string name="settings_voice_provider_title">語音提供者</string>
+    <string name="settings_voice_provider_place">在 %1$s 上</string>
+    <string name="settings_voice_api_key_title">API 金鑰</string>
+    <string name="settings_voice_provider_automatic_footer">%1$s 尚未就緒時，通話會改用可用的提供者。</string>
+    <string name="settings_voice_provider_choose_automatically">自動選擇</string>
+    <string name="settings_voice_provider_others_header">其他提供者</string>
+    <string name="settings_voice_provider_use_description">使用 %1$s</string>
+    <string name="settings_voice_provider_use">使用</string>
+    <string name="settings_voice_provider_set_up">設定</string>
+    <plurals name="settings_voice_provider_not_available_count">
+        <item quantity="other">%d 個無法使用</item>
+    </plurals>
+
+    <!-- Voice › API Key -->
+    <string name="settings_voice_account_title">你的 OpenAI 帳號</string>
+    <string name="settings_voice_account_place">在這台手機上</string>
+    <string name="settings_voice_account_place_tablet">在這台平板上</string>
+    <string name="settings_voice_account_key_footer">通話會使用你的 OpenAI 帳號，而非伺服器。</string>
+    <string name="settings_voice_account_use_for_calls">用於通話</string>
+
+    <!-- Voice -->
+    <string name="settings_voice_title">語音</string>
+    <string name="settings_voice_call_setup_header">通話設定</string>
+    <string name="settings_voice_calls_header">通話</string>
+    <string name="settings_voice_raise_to_talk_hint">開啟或關閉在工作階段中將手機舉到耳邊時，透過聽筒開始通話的功能</string>
+    <string name="settings_voice_enable">啓用語音</string>
+    <string name="settings_voice_model">模型</string>
+    <string name="settings_voice_model_description">語音模型</string>
+    <string name="settings_voice_call_voice">音色</string>
+    <string name="settings_voice_raise_to_talk">舉起通話</string>
+    <string name="settings_voice_call_sounds">通話音效</string>
+    <string name="settings_voice_call_history">通話紀錄</string>
+    <string name="settings_voice_edit_key_label">編輯你的 %1$s API 金鑰</string>
+    <string name="settings_voice_key_verified">已驗證</string>
+    <string name="settings_voice_key_checking">檢查中…</string>
+    <string name="settings_voice_key_saved">已儲存</string>
+    <string name="settings_voice_key_missing">未提供</string>
+    <string name="settings_voice_preview_disabled_hint">新增你的 %1$s 金鑰即可試聽音色</string>
+
+    <!-- Voice › Voice Picker -->
+    <string name="settings_voice_picker_add_key_footer">新增你的 %1$s 金鑰即可試聽音色。</string>
+    <string name="settings_voice_picker_unavailable_footer">%1$s 在 %2$s 上無法使用，因此通話會使用 %3$s。</string>
+    <string name="settings_voice_stop_preview_description">停止試聽 %1$s</string>
+    <string name="settings_voice_preview_description">試聽 %1$s</string>
+    <string name="settings_voice_preview_playing">播放中</string>
+    <string name="settings_voice_call_voice_unavailable">%1$s · %2$s 無法使用</string>
+
+    <!-- Settings root -->
+    <string name="settings_whats_new_title">最新消息</string>
+    <string name="settings_developer_title">開發者</string>
+    <string name="settings_app_version">版本 %1$s (%2$s)</string>
+    <string name="settings_app_version_commit">版本 %1$s (%2$s) · %3$s</string>
+
+    <!-- Connection card -->
+    <string name="settings_connection_show_server_label">顯示伺服器</string>
+    <string name="settings_connection_milliseconds">%1$d 毫秒</string>
+    <string name="settings_connection_card_value_description">%1$s，%2$s，%3$s</string>
+    <string name="settings_connection_status_connected">已連線</string>
+    <string name="settings_connection_status_slow">緩慢</string>
+    <string name="settings_connection_status_unstable">不穩定</string>
+    <string name="settings_connection_status_reconnecting">重新連線中</string>
+    <string name="settings_connection_status_offline">離線</string>
+    <string name="settings_connection_status_sign_in_failed">登入失敗</string>
+    <string name="settings_connection_status_switching">切換中</string>
+    <string name="settings_connection_status_switching_to">正在切換至 %1$s</string>
+    <string name="settings_connection_status_code">%1$s · %2$d</string>
+    <string name="settings_connection_status_http_description">%1$s，HTTP %2$d</string>
+    <plurals name="settings_connection_status_milliseconds_description">
+        <item quantity="other">%1$s，%2$d 毫秒</item>
+    </plurals>
+
+    <!-- Server page -->
+    <string name="settings_server_title">伺服器</string>
+    <string name="settings_server_address">位址</string>
+    <string name="settings_server_connection">連線</string>
+    <string name="settings_server_version">版本</string>
+    <string name="settings_server_edit_server">編輯伺服器…</string>
+    <string name="settings_server_rename_server_ellipsis">重新命名伺服器…</string>
+    <string name="settings_server_rename_title">重新命名伺服器</string>
+    <string name="settings_server_rename_message">只有這台 %1$s 使用此名稱。留空則使用「%2$s」。</string>
+    <string name="settings_server_status">狀態</string>
+    <string name="settings_server_status_milliseconds">%1$s · %2$d 毫秒</string>
+
+    <!-- Servers section -->
+    <string name="settings_servers_header">伺服器</string>
+    <string name="settings_servers_edit_server">編輯 %1$s…</string>
+    <string name="settings_servers_rename_message">只有這台 %1$s 使用此名稱。留空則使用電腦的名稱。</string>
+    <string name="settings_servers_remove_title">移除 %1$s？</string>
+    <string name="settings_servers_remove_message">這會清除這台 %1$s 上儲存的位址和密碼，不影響伺服器上的工作階段。</string>
+    <string name="settings_servers_remove_server">移除伺服器</string>
+    <string name="settings_servers_current_server_state">目前的伺服器，%1$s</string>
+    <string name="settings_servers_switch_label">切換至此伺服器</string>
+    <string name="settings_servers_options_description">%1$s 的選項</string>
+    <string name="settings_servers_rename_menu">重新命名…</string>
+    <string name="settings_servers_edit_menu">編輯…</string>
+    <string name="settings_servers_remove_menu">移除…</string>
+    <string name="settings_servers_add_server">新增伺服器</string>
+    <string name="settings_servers_scan_pairing_code">掃描配對碼</string>
+    <string name="settings_servers_enter_address">輸入位址</string>
+
+    <!-- Pairing scanner -->
+    <string name="settings_pairing_paste">貼上</string>
+    <string name="settings_pairing_no_camera_title">無可用的相機</string>
+    <string name="settings_pairing_no_camera_message">複製電腦上 `opencode pair` 顯示的連結，再貼到這裡。</string>
+    <string name="settings_pairing_camera_off_title">相機權限已關閉</string>
+    <string name="settings_pairing_camera_off_message">在設定中允許存取相機以掃描 QR 碼，或貼上 `opencode pair` 顯示的連結。</string>
+    <string name="settings_pairing_nothing_to_paste_title">沒有可貼上的內容</string>
+    <string name="settings_pairing_nothing_to_paste_message">剪貼簿中沒有配對連結。請複製 opencode pair 顯示的連結，再試一次。</string>
+    <string name="settings_pairing_point_camera">將相機對準 QR 碼</string>
+    <string name="settings_pairing_paste_link">貼上配對連結</string>
+    <string name="settings_pairing_computer_hint">在電腦上開啟 OpenCode 的「設定 → 配對」，或在終端機執行 %1$s。</string>
+</resources>

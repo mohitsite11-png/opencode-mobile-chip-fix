@@ -1,0 +1,13 @@
+{
+  "id": "jump-to-latest",
+  "title": "Send Flight & Jump to Latest",
+  "description": "Sends a sample prompt from the composer into a bubble and glides to the bottom.",
+  "playground": "transcript",
+  "seed": 1005,
+  "initialPreset": "allRows",
+  "durationMs": 1500,
+  "steps": [
+    { "atMs": 120, "action": "send" },
+    { "atMs": 750, "action": "jump" }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "opencode-voice-logs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Developer mode: voice call logs uploaded from the app, replayed on the web",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261007.1",
+    "typescript": "7.0.2",
+    "wrangler": "4.148.0"
+  }
+}

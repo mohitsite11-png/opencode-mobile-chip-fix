@@ -1,0 +1,35 @@
+{
+  "configurations": [
+    {
+      "id": "44085080-E656-56D6-A8E0-8EBC5447CC3B",
+      "name": "Default",
+      "options": {}
+    }
+  ],
+  "defaultOptions": {
+    "codeCoverage": false
+  },
+  "testTargets": [
+    {
+      "parallelizable": false,
+      "selectedTests": [
+        "AccidentalCallTests",
+        "FloatingCallTests/testFloatingCallStills()",
+        "FloatingCallTests/testOrbDragNeverExpands()",
+        "SessionLabTests/testSteeringVoiceMessagePromotesInPlace()",
+        "SessionLabTests/testVoiceDelegationShowsAVoiceMessage()",
+        "VoiceCallAudioLabTests",
+        "VoiceCallTests",
+        "VoiceLiveActivityUITests",
+        "VoicePickerTests",
+        "VoiceResumeLabTests"
+      ],
+      "target": {
+        "containerPath": "container:OpenCode.xcodeproj",
+        "identifier": "88234FD14526C5086A803663",
+        "name": "OpenCodeUITests"
+      }
+    }
+  ],
+  "version": 1
+}

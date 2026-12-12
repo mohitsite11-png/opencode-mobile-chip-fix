@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Agent activity glyph -->
+    <string name="session_activity_running_description">Выполняется</string>
+    <!-- Background work panel -->
+    <string name="session_background_work_show_label">Показать работающие субагенты, скрипты и оболочки</string>
+    <string name="session_background_work_collapsed_description">Свёрнуто</string>
+    <string name="session_background_work_expanded_description">Развёрнуто</string>
+    <string name="session_background_work_open_subagent_label">Открыть сессию субагента</string>
+    <string name="session_background_work_show_shell_label">Показать вывод оболочки</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Показать цель</string>
+    <string name="session_goal_following">Работа над целью</string>
+    <string name="session_goal_paused">Цель на паузе</string>
+    <string name="session_goal_reached">Цель достигнута</string>
+    <string name="session_goal_pause">Пауза</string>
+    <string name="session_goal_resume">Продолжить</string>
+    <string name="session_goal_clear">Очистить</string>
+    <string name="session_goal_command_failed">Не удалось обновить цель</string>
+    <string name="session_btw_show_label">Показать попутные вопросы</string>
+    <string name="session_btw_summary">Попутные вопросы</string>
+    <string name="session_btw_summary_answering">Отвечает на попутный вопрос</string>
+    <string name="session_btw_summary_unread">Новый ответ на попутный вопрос</string>
+    <string name="session_btw_summary_failed">Не удалось ответить на попутный вопрос</string>
+    <string name="session_btw_show_answer">Показать ответ</string>
+    <string name="session_btw_answering">Отвечает</string>
+    <string name="session_btw_failed">Не удалось ответить на этот вопрос</string>
+    <string name="session_btw_empty">Модель ответила без текста.</string>
+    <string name="session_btw_copy">Копировать ответ</string>
+    <string name="session_btw_forget">Забыть этот вопрос</string>
+    <!-- The session's images and videos, paged in the full-screen viewer -->
+    <string name="session_visual_attached_image">Прикреплённое изображение</string>
+    <string name="session_visual_tool_image">Изображение инструмента</string>
+    <string name="session_visual_image">Изображение</string>
+    <!-- One image of several: the image's label, then its place, as “Attached image 2 of 3” -->
+    <string name="session_visual_image_page_label">%1$s %2$d из %3$d</string>
+    <!-- A diagram's label, read by TalkBack. %1$s is its kind, as “Diagram, Flowchart” -->
+    <string name="session_visual_diagram_label">Диаграмма, %1$s</string>
+    <!-- Jump to latest -->
+    <string name="session_scroll_to_latest_description">Перейти к последнему</string>
+    <!-- Dictation bar -->
+    <string name="session_dictation_finishing_description">Завершение диктовки</string>
+    <string name="session_dictation_stop_recording_description">Остановить запись</string>
+    <string name="session_dictation_stop_recording_hint">Добавить текст в сообщение</string>
+    <string name="session_sending_message_description">Отправка сообщения</string>
+    <string name="session_delivery_steer_label">Направить на следующем шаге</string>
+    <string name="session_delivery_queue_label">Поставить в очередь после этого ответа</string>
+    <string name="session_delivery_steer">Направить</string>
+    <string name="session_delivery_queue">Поставить в очередь</string>
+    <!-- Draft project picker -->
+    <string name="session_draft_project_choose_label">Выбрать, где начать сессию</string>
+    <string name="session_project_choose_folder">Выбрать папку…</string>
+    <string name="session_project_all_projects">Все проекты</string>
+    <string name="session_project_selected_description">Выбрано</string>
+    <string name="session_project_picker_title">Проект</string>
+    <!-- Folder browser -->
+    <string name="session_folder_select_description">Выбрать папку</string>
+    <string name="session_folder_path_description">Путь</string>
+    <string name="session_folder_title">Папка</string>
+    <string name="session_folder_select">Выбрать</string>
+    <string name="session_folder_open_failed_title">Не удалось открыть папку</string>
+    <string name="session_folder_empty_title">Нет папок</string>
+    <string name="session_folder_search_empty_title">Нет результатов для «%1$s»</string>
+    <string name="session_folder_search_empty_message">Проверьте написание или измените запрос.</string>
+    <!-- Server connection pill -->
+    <string name="session_server_edit">Редактировать сервер…</string>
+    <!-- Starter prompts -->
+    <string name="session_starter_prompts_title">Попробуйте спросить</string>
+    <string name="session_starter_prompt_pick_label">Вставить в сообщение</string>
+    <!-- Session sheet -->
+    <string name="session_sheet_rename_failed">Не удалось переименовать</string>
+    <string name="session_sheet_status_description">Статус</string>
+    <string name="session_rename_title">Переименовать сессию</string>
+    <string name="session_untitled_title">Сессия</string>
+    <string name="session_pin">Закрепить</string>
+    <string name="session_pinned">Закреплена</string>
+    <string name="session_unread">Непрочитанная</string>
+    <string name="session_mute">Отключить уведомления</string>
+    <string name="session_muted">Уведомления отключены</string>
+    <string name="session_compact">Сжать сессию</string>
+    <string name="session_fork">Создать ответвление</string>
+    <string name="session_toggle_on_description">Включено</string>
+    <string name="session_toggle_off_description">Выключено</string>
+    <string name="session_export">Экспортировать</string>
+    <string name="session_export_markdown">Markdown</string>
+    <string name="session_export_json">JSON</string>
+    <string name="session_sheet_model">Модель</string>
+    <string name="session_sheet_context">Контекст</string>
+    <string name="session_sheet_unknown_description">Неизвестно</string>
+    <string name="session_sheet_context_tokens">Токены: %1$s</string>
+    <string name="session_sheet_cost">Стоимость</string>
+    <string name="session_sheet_media">Медиа</string>
+    <string name="session_sheet_media_value">Файлы и ссылки</string>
+    <string name="session_delete_session">Удалить сессию</string>
+    <string name="session_rename_placeholder">Название</string>
+    <string name="session_auto_rename">Назвать автоматически</string>
+    <string name="session_delete_confirm_title">Удалить «%1$s»?</string>
+    <string name="session_delete_confirm_message">Сессия будет удалена с сервера для всех клиентов.</string>
+    <!-- Transcript -->
+    <string name="session_move_to_background">Перевести в фон</string>
+    <string name="session_move_to_background_hint">Продолжить работу в фоне, чтобы агент прочитал ваше следующее сообщение</string>
+    <!-- Attachments -->
+    <string name="session_attachment_add_image_failed_title">Не удалось добавить изображение</string>
+    <string name="session_attachment_upload">Загрузить</string>
+    <string name="session_attachment_remove_image_description">Удалить вложенное изображение %1$d</string>
+    <string name="session_attachment_remove_description">Удалить %1$s</string>
+    <string name="session_attachment_file_description">Вложенный файл %1$s</string>
+    <string name="session_attachment_cancel_upload_description">Отменить загрузку %1$s</string>
+    <string name="session_attachment_open_photo_label">Открыть фото на весь экран</string>
+    <string name="session_attachment_image_description">Вложенное изображение %1$d</string>
+    <string name="session_attachment_video_description">Вложенное видео %1$d</string>
+    <!-- Composer controls -->
+    <string name="session_answer_own_description">Свой ответ</string>
+    <string name="session_answer_own_type_label">Введите или продиктуйте свой ответ</string>
+    <string name="session_answer_own_clear_label">Отложить свой ответ</string>
+    <string name="session_answer_own_choose_label">Ответить своими словами</string>
+    <string name="session_answer_decline_with_words_label">Скажите агенту, что сделать вместо этого</string>
+    <string name="session_answer_required_description">Выберите ответ или введите свой</string>
+    <string name="session_dictate_message_description">Продиктовать сообщение</string>
+    <string name="session_dictate_message_hint">Продиктуйте текст сообщения или нажмите и удерживайте, чтобы записать и отправить</string>
+    <string name="session_send_waiting_for_uploads_description">Отправка после завершения загрузок</string>
+    <string name="session_steer_message_description">Направить сообщение</string>
+    <string name="session_stopping_description">Остановка</string>
+    <string name="session_start_voice_call">Начать голосовой звонок</string>
+    <string name="session_dictation_stop_description">Остановить диктовку</string>
+    <!-- Composer -->
+    <string name="session_requests_load_failed_title">Не удалось загрузить запросы</string>
+    <plurals name="session_queued_count">
+        <item quantity="one">%1$d в очереди</item>
+        <item quantity="few">%1$d в очереди</item>
+        <item quantity="many">%1$d в очереди</item>
+        <item quantity="other">%1$d в очереди</item>
+    </plurals>
+    <string name="session_queued_show_label">Показать сообщения, ожидающие завершения этого ответа</string>
+    <plurals name="session_queued_messages_description">
+        <item quantity="one">%1$d сообщение в очереди</item>
+        <item quantity="few">%1$d сообщения в очереди</item>
+        <item quantity="many">%1$d сообщений в очереди</item>
+        <item quantity="other">%1$d сообщения в очереди</item>
+    </plurals>
+    <string name="session_dictation_preparing">Подготовка к диктовке…</string>
+    <string name="session_message_placeholder">Сообщение</string>
+    <!-- Session header -->
+    <string name="session_back_to_main_description">Вернуться к основной сессии</string>
+    <string name="session_header_open_from_catch_up_label">Открыть сессию и выйти из обзора обновлений</string>
+    <string name="session_header_show_details_label">Показать сведения о сессии</string>
+    <string name="session_header_idle_description">Бездействует</string>
+    <string name="session_header_syncing_description">Синхронизация</string>
+    <string name="session_header_last_known_description">Последние известные данные</string>
+    <string name="session_menu_more_description">Ещё</string>
+    <string name="session_unpin">Открепить</string>
+    <string name="session_copy_session_id">Копировать идентификатор сеанса</string>
+    <string name="session_mark_as_read">Отметить прочитанной</string>
+    <string name="session_mark_as_unread">Отметить непрочитанной</string>
+    <string name="session_unmute">Включить уведомления</string>
+    <string name="session_menu_export_expanded_description">Развёрнуто</string>
+    <string name="session_menu_export_collapsed_description">Свёрнуто</string>
+    <string name="session_info">О сессии</string>
+    <!-- Session screen -->
+    <string name="session_load_failed_title">Не удалось загрузить сессию</string>
+    <string name="session_location_share_failed_title">Не удалось поделиться местоположением</string>
+    <!-- Shell output -->
+    <string name="session_shell_stop_confirm_title">Остановить эту оболочку?</string>
+    <string name="session_shell_stop_confirm_message">Выполнение команды прекратится. Вывод останется здесь, пока вы его не закроете.</string>
+    <string name="session_shell_stop">Остановить оболочку</string>
+    <string name="session_shell_copy_output">Копировать вывод</string>
+    <string name="session_shell_share_output">Поделиться выводом</string>
+    <string name="session_shell_earlier_output_hidden">Предыдущий вывод скрыт</string>
+    <string name="session_shell_showing_last_output">Показаны последние 4 МБ</string>
+    <string name="session_shell_load_earlier">Загрузить предыдущий вывод</string>
+    <string name="session_shell_output_unavailable_title">Вывод недоступен</string>
+    <string name="session_shell_output_unavailable_message">На сервере больше нет вывода этой оболочки.</string>
+    <string name="session_shell_no_output_yet_title">Вывода пока нет</string>
+    <string name="session_shell_no_output_title">Нет вывода</string>
+    <string name="session_shell_no_output_yet_message">Вывод команды появляется здесь по мере выполнения.</string>
+    <string name="session_shell_status_stopping">Остановка…</string>
+    <string name="session_shell_status_unavailable">Недоступно</string>
+    <string name="session_shell_status_interrupted">Прервано</string>
+    <string name="session_shell_status_timed_out">Время ожидания истекло</string>
+    <string name="session_shell_status_exited_with_code">Завершено с кодом %1$d</string>
+    <string name="session_shell_status_exited">Завершено</string>
+    <plurals name="session_shell_elapsed_hours">
+        <item quantity="one">%1$d час</item>
+        <item quantity="few">%1$d часа</item>
+        <item quantity="many">%1$d часов</item>
+        <item quantity="other">%1$d часа</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_minutes">
+        <item quantity="one">%1$d минута</item>
+        <item quantity="few">%1$d минуты</item>
+        <item quantity="many">%1$d минут</item>
+        <item quantity="other">%1$d минуты</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_seconds">
+        <item quantity="one">%1$d секунда</item>
+        <item quantity="few">%1$d секунды</item>
+        <item quantity="many">%1$d секунд</item>
+        <item quantity="other">%1$d секунды</item>
+    </plurals>
+
+    <!-- Agent activity (glyph labels and titles) -->
+    <string name="session_activity_idle">Бездействует</string>
+    <string name="session_activity_starting_up">Запуск</string>
+    <string name="session_activity_thinking">Размышление</string>
+    <string name="session_activity_long_work">Длительная работа</string>
+    <string name="session_activity_tool_burst">Серия вызовов инструментов</string>
+    <string name="session_activity_streaming_output">Потоковый вывод</string>
+    <string name="session_activity_waiting_for_input">Ожидание ввода</string>
+    <string name="session_activity_handing_off">Делегирование работы</string>
+    <string name="session_activity_done">Готово</string>
+    <string name="session_activity_failed">Ошибка</string>
+    <string name="session_working_stopping">Остановка…</string>
+    <string name="session_status_working">Работает</string>
+    <string name="session_status_needs_input">Нужен ваш ответ</string>
+    <string name="session_status_done">Готово</string>
+
+    <!-- Lists: joins two or three phrases -->
+    <string name="session_list_two">%1$s, %2$s</string>
+    <string name="session_list_three">%1$s, %2$s, %3$s</string>
+
+    <!-- Background work panel -->
+    <plurals name="session_background_work_subagent_count">
+        <item quantity="one">%1$d субагент</item>
+        <item quantity="few">%1$d субагента</item>
+        <item quantity="many">%1$d субагентов</item>
+        <item quantity="other">%1$d субагента</item>
+    </plurals>
+    <plurals name="session_background_work_shell_count">
+        <item quantity="one">%1$d оболочка</item>
+        <item quantity="few">%1$d оболочки</item>
+        <item quantity="many">%1$d оболочек</item>
+        <item quantity="other">%1$d оболочки</item>
+    </plurals>
+    <plurals name="session_background_work_script_count">
+        <item quantity="one">%1$d скрипт</item>
+        <item quantity="few">%1$d скрипта</item>
+        <item quantity="many">%1$d скриптов</item>
+        <item quantity="other">%1$d скрипта</item>
+    </plurals>
+    <string name="session_background_work_summary">%1$s · %2$s</string>
+    <string name="session_background_work_elapsed_seconds">%1$d с</string>
+    <string name="session_background_work_elapsed_minutes">%1$d мин %2$s с</string>
+    <string name="session_background_work_elapsed_hours">%1$d ч %2$s мин</string>
+    <string name="session_background_work_stop_script_label">Остановить скрипт</string>
+    <string name="session_background_work_stop_subagent_label">Остановить субагента</string>
+    <string name="session_background_work_stop_shell_label">Остановить оболочку</string>
+    <string name="session_background_work_stop_script_failed">Не удалось остановить скрипт</string>
+    <string name="session_background_work_stop_subagent_failed">Не удалось остановить субагента</string>
+
+    <!-- Composer buttons -->
+    <string name="session_send_message_description">Отправить сообщение</string>
+    <string name="session_stop_description">Остановить</string>
+    <string name="session_start_voice_call_description">Начать голосовой звонок</string>
+    <string name="session_model_level_default">По умолчанию</string>
+
+    <!-- Server connection pill -->
+    <string name="session_server_reconnecting">Повторное подключение к %1$s…</string>
+    <string name="session_server_connect_failed">Не удалось подключиться к %1$s</string>
+    <string name="session_server_sign_in_failed">Не удалось войти на %1$s</string>
+    <string name="session_server_pair_again">Создать пару снова</string>
+    <string name="session_server_try_again_click_label">попробовать снова</string>
+    <string name="session_server_pair_again_click_label">создать пару снова</string>
+
+    <!-- Export -->
+    <string name="session_export_folder_failed">Не удалось создать папку для экспорта</string>
+    <string name="session_export_save_failed">Не удалось сохранить экспорт</string>
+
+    <!-- Session errors -->
+    <string name="session_agent_fallback_name">Агент</string>
+    <string name="session_something_went_wrong">Что-то пошло не так</string>
+    <string name="session_something_went_wrong_sentence">Что-то пошло не так.</string>
+    <string name="session_load_earlier_failed">Не удалось загрузить предыдущие сообщения</string>
+    <string name="session_move_to_background_failed">Не удалось перевести в фоновый режим: %1$s</string>
+    <string name="session_move_failed_reason">Не удалось переместить сессию</string>
+    <string name="session_delivery_waiting_to_send">Ожидание отправки</string>
+    <string name="session_create_failed">Не удалось создать сессию.</string>
+    <string name="session_switch_agent_failed">Не удалось сменить агента: %1$s</string>
+    <string name="session_switch_model_failed">Не удалось сменить модель: %1$s</string>
+    <string name="session_pending_send_now_failed_details">Не удалось отправить ожидающее сообщение сейчас: %1$s</string>
+    <string name="session_pending_cancel_failed_details">Не удалось отменить ожидающее сообщение: %1$s</string>
+    <string name="session_pending_queue_failed_details">Не удалось поставить ожидающее сообщение в очередь: %1$s</string>
+    <string name="session_stopped_before_sent">Прервано до отправки</string>
+    <string name="session_stop_failed">Не удалось остановить сессию</string>
+    <string name="session_undo_message_failed">Не удалось отменить сообщение: %1$s</string>
+    <string name="session_revert_failed">Не удалось сбросить изменения</string>
+    <string name="session_revert_failed_details">Не удалось сбросить изменения: %1$s</string>
+
+    <!-- Session sheet errors -->
+    <string name="session_sheet_rename_failed_title">Не удалось переименовать сессию</string>
+    <string name="session_sheet_compact_failed_title">Не удалось сжать сессию</string>
+    <string name="session_sheet_fork_failed_title">Не удалось создать ответвление сессии</string>
+    <string name="session_sheet_save_export_failed">Не удалось сохранить экспорт</string>
+    <string name="session_sheet_export_failed_title">Не удалось экспортировать сессию</string>
+
+    <!-- Attachments -->
+    <string name="session_attachment_files_unsupported">Сервер не поддерживает файлы</string>
+    <string name="session_attachment_upload_failed">Не удалось загрузить файл</string>
+    <string name="session_attachment_file_fallback_name">Файл</string>
+    <string name="session_attachment_image_too_large">Выберите изображение размером меньше 20 МБ.</string>
+    <string name="session_attachment_image_load_failed">Не удалось загрузить это изображение. Попробуйте другое фото.</string>
+    <string name="session_attachment_file_add_failed">Не удалось добавить этот файл. Попробуйте другой.</string>
+    <plurals name="session_attachment_files_add_failed">
+        <item quantity="one">Не удалось добавить %1$d файл.</item>
+        <item quantity="few">Не удалось добавить %1$d файла.</item>
+        <item quantity="many">Не удалось добавить %1$d файлов.</item>
+        <item quantity="other">Не удалось добавить %1$d файла.</item>
+    </plurals>
+    <string name="session_large_upload_title">Загрузить %1$s?</string>
+    <string name="session_large_upload_message_one">«%1$s» — большой файл. Сообщение отправится после завершения загрузки на ваш сервер.</string>
+    <plurals name="session_large_upload_message_many">
+        <item quantity="one">%1$d большой файл. Сообщение отправится после завершения загрузки на ваш сервер.</item>
+        <item quantity="few">%1$d больших файла. Сообщение отправится после завершения загрузки на ваш сервер.</item>
+        <item quantity="many">%1$d больших файлов. Сообщение отправится после завершения загрузки на ваш сервер.</item>
+        <item quantity="other">%1$d больших файла. Сообщение отправится после завершения загрузки на ваш сервер.</item>
+    </plurals>
+
+    <!-- Header and screens -->
+    <string name="session_new_session_title">Новая сессия</string>
+    <string name="session_pasted_text_screen_title">Вставленный текст</string>
+    <string name="session_pasted_text_viewer_screen_title">Просмотр вставленного текста</string>
+    <string name="session_context_summary">%1$d%% из %2$s</string>
+    <string name="session_context_accessibility_value">Использовано %1$d%% из %2$s токенов</string>
+
+    <!-- Starter prompts (shown, then sent as the person’s message) -->
+    <string name="session_starter_project_purpose">Что делает этот проект?</string>
+    <string name="session_starter_code_tour">Кратко расскажи, как устроен код</string>
+    <string name="session_starter_recent_changes">Что здесь недавно изменилось?</string>
+
+    <!-- Shell output -->
+    <string name="session_shell_refresh_failed">Не удалось обновить вывод</string>
+    <string name="session_shell_load_earlier_failed">Не удалось загрузить предыдущий вывод</string>
+    <string name="session_shell_stop_failed">Не удалось остановить оболочку</string>
+    <string name="session_quote_remove_description">Удалить цитату</string>
+    <string name="session_quote_comment_placeholder">Добавьте комментарий (необязательно)…</string>
+    <string name="session_media_title">Медиа сессии</string>
+    <string name="session_media_filter_media">Медиа</string>
+    <string name="session_media_filter_files">Файлы</string>
+    <string name="session_media_filter_links">Ссылки</string>
+    <string name="session_media_layout_description">Макет медиа</string>
+    <string name="session_media_layout_tiles">Плитки</string>
+    <string name="session_media_layout_list">Список</string>
+    <string name="session_media_origin_user">Отправлено вами</string>
+    <string name="session_media_origin_agent">Отправлено агентом</string>
+    <string name="session_media_open_click_label">Открыть</string>
+    <string name="session_media_open_link_click_label">Открыть ссылку</string>
+    <string name="session_media_empty_media_title">Нет медиа</string>
+    <string name="session_media_empty_media_message">Здесь появятся изображения, видео и аудио, отправленные в этой сессии.</string>
+    <string name="session_media_empty_files_title">Нет файлов</string>
+    <string name="session_media_empty_files_message">Здесь появятся документы и вставленный текст из этой сессии.</string>
+    <string name="session_media_empty_links_title">Нет ссылок</string>
+    <string name="session_media_empty_links_message">Веб-ссылки из этой сессии появятся здесь.</string>
+    <string name="session_media_earlier_note">Предыдущие сообщения ещё не загружены.</string>
+    <string name="session_media_load_earlier">Загрузить предыдущие сообщения</string>
+    <string name="session_media_loading_earlier">Загрузка…</string>
+    <string name="session_media_earlier_failed">Не удалось загрузить предыдущий вывод. Проверьте подключение и попробуйте снова.</string>
+    <string name="session_media_earlier_nothing_new">В только что загруженном выводе ничего нового. Возможно, что-то есть в более раннем.</string>
+</resources>

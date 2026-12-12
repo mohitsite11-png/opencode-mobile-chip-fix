@@ -1,0 +1,3 @@
+nonisolated extension WhatsNewShipped {
+  static let sessionIdLinks: WhatsNewEntry = .feature(id: "session-id-links", day: "2026-10-21", title: "Session Links", symbol: "link", tint: .blue, summary: "A session ID in a reply shows as that session’s title. Tap it to open the session.", details: ["A subagent’s ID opens over the session you’re in, and Back returns.", "Hold one to copy its ID.", "An ID this server doesn’t know shows shortened."], example: "Ask the agent to name another session by its ID, then tap the title.", tryIt: .prompt("List my five most recent OpenCode sessions with their session IDs."))
+}

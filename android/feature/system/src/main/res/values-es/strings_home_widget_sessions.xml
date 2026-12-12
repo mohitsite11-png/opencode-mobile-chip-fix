@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_home_widget_sessions_title">Sesiones</string>
+    <string name="system_home_widget_sessions_description">Tus sesiones, con las que te necesitan primero</string>
+    <plurals name="system_home_widget_sessions_needs_you">
+        <item quantity="one">%d te necesita</item>
+        <item quantity="many">%d te necesitan</item>
+        <item quantity="other">%d te necesitan</item>
+    </plurals>
+    <plurals name="system_home_widget_sessions_working">
+        <item quantity="one">%d trabajando</item>
+        <item quantity="many">%d trabajando</item>
+        <item quantity="other">%d trabajando</item>
+    </plurals>
+    <!-- Joins "1 needs you" and "2 working" in the widget's header. -->
+    <string name="system_home_widget_sessions_summary">%1$s · %2$s</string>
+    <!-- %1$s is the clock time the list was last read from the computer. -->
+    <string name="system_home_widget_sessions_offline">Sin conexión · %1$s</string>
+    <string name="system_home_widget_sessions_offline_short">Sin conexión</string>
+    <string name="system_home_widget_sessions_refresh">Actualizar</string>
+    <string name="system_home_widget_sessions_empty">Aún no hay sesiones</string>
+    <string name="system_home_widget_sessions_needs_input">Necesita tu respuesta</string>
+    <string name="system_home_widget_sessions_working_now">Trabajando</string>
+    <string name="system_home_widget_sessions_last_seen_working">Último estado: trabajando</string>
+    <string name="system_home_widget_sessions_done">Listo</string>
+    <string name="system_home_widget_sessions_failed">Falló</string>
+    <plurals name="system_home_widget_sessions_more">
+        <item quantity="one">+%d más</item>
+        <item quantity="many">+%d más</item>
+        <item quantity="other">+%d más</item>
+    </plurals>
+    <!-- The number of other sessions, below the top one in the smallest widget. -->
+    <string name="system_home_widget_sessions_others">+%1$d</string>
+</resources>

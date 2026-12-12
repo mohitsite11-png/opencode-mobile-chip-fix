@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_new_session">Nová relácia</string>
+    <string name="system_start_call">Začať hovor</string>
+    <string name="system_open_session">Otvoriť reláciu</string>
+
+    <!-- Shared across screens -->
+    <string name="system_selected_description">Vybrané</string>
+    <string name="system_last_viewed_session">Naposledy zobrazená relácia</string>
+
+    <!-- Quick actions (launcher shortcuts) -->
+    <string name="system_quick_action_session_fallback">Relácia</string>
+    <!-- Long label: the session's title, then its project. -->
+    <string name="system_quick_action_long_label">%1$s · %2$s</string>
+
+    <!-- Shortcuts and Ask OpenCode -->
+    <string name="system_session_type_name">Relácia</string>
+    <string name="system_project_type_name">Projekt</string>
+    <string name="system_intent_open_session_description">Otvorí reláciu v OpenCode.</string>
+    <string name="system_intent_new_session_description">Spustí novú reláciu v OpenCode.</string>
+    <string name="system_intent_start_voice_call_title">Začať hlasový hovor</string>
+    <string name="system_intent_start_voice_call_description">Začne hlasový hovor s OpenCode v relácii. Ak reláciu nevyberiete, použije naposledy zobrazenú.</string>
+    <string name="system_intent_background_call_title">Začať hlasový hovor na pozadí</string>
+    <string name="system_intent_background_call_description">Začne hlasový hovor s OpenCode bez otvorenia aplikácie. Hovor sa zobrazí v stavovom riadku a na uzamknutej obrazovke.</string>
+    <string name="system_delivery_type_name">Doručenie</string>
+    <string name="system_delivery_steer">Usmerniť</string>
+    <string name="system_delivery_queue">Zaradiť do frontu</string>
+    <string name="system_ask_title">Opýtať sa OpenCode</string>
+    <string name="system_ask_description">Odošle správu do relácie OpenCode bez otvorenia aplikácie.</string>
+    <string name="system_ask_message_title">Správa</string>
+    <string name="system_ask_message_placeholder">Čo má OpenCode urobiť?</string>
+    <string name="system_ask_session_title">Relácia</string>
+    <string name="system_ask_started_new_session">Spustená nová relácia v %1$s</string>
+    <string name="system_ask_queued_for">Zaradené do fronty pre „%1$s“</string>
+    <string name="system_ask_sent_to">Odoslané do „%1$s“</string>
+    <string name="system_ask_your_session">vaša relácia</string>
+    <string name="system_ask_no_server">Najprv otvorte OpenCode a pripojte sa k serveru.</string>
+    <string name="system_ask_no_project">Najprv otvorte OpenCode a spustite reláciu.</string>
+    <string name="system_ask_empty_message">Nie je čo odoslať.</string>
+    <!-- The server's error message follows. -->
+    <string name="system_ask_send_failed">Nepodarilo sa odoslať do OpenCode. %1$s</string>
+
+    <!-- Live Updates: voice call -->
+    <string name="system_call_muted">Stlmené</string>
+    <string name="system_call_unmute">Zrušiť stlmenie</string>
+    <string name="system_call_mute">Stlmiť</string>
+    <string name="system_call_end">Ukončiť hovor</string>
+    <string name="system_call_connecting">Pripájanie…</string>
+    <string name="system_call_reconnecting">Opätovné pripájanie…</string>
+    <string name="system_call_ended">Hovor sa skončil</string>
+    <string name="system_call_end_title">Ukončiť hovor</string>
+    <string name="system_call_toggle_mute_title">Stlmiť hovor alebo zrušiť stlmenie</string>
+
+    <!-- Live Updates: hands-free recording -->
+    <string name="system_recording_active">Nahrávanie</string>
+    <string name="system_recording_stopped">Nahrávanie zastavené</string>
+    <string name="system_recording_stop">Zastaviť nahrávanie</string>
+    <string name="system_recording_stop_title">Zastaviť nahrávanie</string>
+    <string name="system_recording_new_session">Nová relácia</string>
+
+    <!-- Live Updates: session run -->
+    <string name="system_session_working">Pracuje</string>
+    <string name="system_session_last_seen_working">Posledný známy stav: pracuje</string>
+    <!-- Where the run is (Working), then its current step (a tool name, Thinking or Replying). -->
+    <string name="system_session_status_with_step">%1$s · %2$s</string>
+    <string name="system_session_step_thinking">Premýšľanie</string>
+    <string name="system_session_step_replying">Odpovedá</string>
+    <string name="system_session_needs_input">Čaká na váš vstup</string>
+    <string name="system_session_input">Vstup</string>
+    <string name="system_session_done">Hotovo</string>
+    <string name="system_session_failed">Zlyhalo</string>
+
+    <!-- Session notifications -->
+    <string name="system_notification_placeholder_body">Nová aktivita</string>
+
+    <!-- Notification channels -->
+    <string name="system_channel_voice_calls">Hlasové hovory</string>
+    <string name="system_channel_recording">Nahrávanie</string>
+    <string name="system_channel_session_runs">Spustenia relácií</string>
+    <string name="system_channel_session_updates">Aktualizácie relácií</string>
+    <string name="system_channel_shared_items">Zdieľané položky</string>
+    <string name="system_channel_push_attention">Potrebuje vás</string>
+    <string name="system_channel_push_finished">Dokončené</string>
+    <string name="system_channel_push_failed">Zlyhalo</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">Chce spustiť %1$d príkaz</item>
+        <item quantity="few">Chce spustiť %1$d príkazy</item>
+        <item quantity="many">Chce spustiť %1$d príkazu</item>
+        <item quantity="other">Chce spustiť %1$d príkazov</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">Chce upraviť %1$d súbor</item>
+        <item quantity="few">Chce upraviť %1$d súbory</item>
+        <item quantity="many">Chce upraviť %1$d súboru</item>
+        <item quantity="other">Chce upraviť %1$d súborov</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">Chce prečítať %1$d súbor</item>
+        <item quantity="few">Chce prečítať %1$d súbory</item>
+        <item quantity="many">Chce prečítať %1$d súboru</item>
+        <item quantity="other">Chce prečítať %1$d súborov</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">Chce načítať stránku</string>
+    <string name="system_push_permission_websearch">Chce hľadať na webe</string>
+    <string name="system_push_permission_external_directory">Chce použiť priečinok mimo projektu</string>
+    <string name="system_push_permission_other">Chce použiť %1$s</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">Ešte %1$d</item>
+        <item quantity="few">Ešte %1$d</item>
+        <item quantity="many">Ešte %1$d</item>
+        <item quantity="other">Ešte %1$d</item>
+    </plurals>
+    <string name="system_push_question_position">Otázka %1$d z %2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$d možnosť</item>
+        <item quantity="few">%1$d možnosti</item>
+        <item quantity="many">%1$d možnosti</item>
+        <item quantity="other">%1$d možností</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">Ešte %1$d možnosť</item>
+        <item quantity="few">Ešte %1$d možnosti</item>
+        <item quantity="many">Ešte %1$d možnosti</item>
+        <item quantity="other">Ešte %1$d možností</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">Na pozadí stále beží %1$d úloha</item>
+        <item quantity="few">Na pozadí stále bežia %1$d úlohy</item>
+        <item quantity="many">Na pozadí stále beží %1$d úlohy</item>
+        <item quantity="other">Na pozadí stále beží %1$d úloh</item>
+    </plurals>
+    <string name="system_push_finished">Dokončené</string>
+    <string name="system_push_failed">Zlyhalo</string>
+    <string name="system_push_failed_rate_limit">Prekročený limit požiadaviek</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">Prekročený limit požiadaviek. Skúste to znova o %1$d sekundu.</item>
+        <item quantity="few">Prekročený limit požiadaviek. Skúste to znova o %1$d sekundy.</item>
+        <item quantity="many">Prekročený limit požiadaviek. Skúste to znova o %1$d sekundy.</item>
+        <item quantity="other">Prekročený limit požiadaviek. Skúste to znova o %1$d sekúnd.</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">Prekročený limit požiadaviek. Skúste to znova o %1$d minútu.</item>
+        <item quantity="few">Prekročený limit požiadaviek. Skúste to znova o %1$d minúty.</item>
+        <item quantity="many">Prekročený limit požiadaviek. Skúste to znova o %1$d minúty.</item>
+        <item quantity="other">Prekročený limit požiadaviek. Skúste to znova o %1$d minút.</item>
+    </plurals>
+    <string name="system_push_failed_auth">Poskytovateľ neprijal prihlásenie</string>
+    <string name="system_push_public_permission">Vyžaduje povolenie</string>
+    <string name="system_push_public_question">Má otázku</string>
+    <string name="system_push_action_allow">Povoliť</string>
+    <string name="system_push_action_always_allow">Vždy povoliť</string>
+    <string name="system_push_action_deny">Odmietnuť</string>
+    <string name="system_push_action_reply">Odpovedať</string>
+    <string name="system_push_action_open">Otvoriť</string>
+    <string name="system_push_hint_answer">Napíšte vlastnú odpoveď</string>
+    <string name="system_push_hint_reply">Odpovedať OpenCode</string>
+    <string name="system_push_send_failed">Nepodarilo sa odoslať. Ťuknutím otvoríte reláciu.</string>
+
+    <!-- Share sheet: notifications -->
+    <string name="system_share_continue_notification_body">Ťuknutím pokračujte v OpenCode</string>
+
+    <!-- Share sheet -->
+    <string name="system_share_your_server">váš server</string>
+    <string name="system_share_new_session_in_project">Nová relácia · %1$s</string>
+    <string name="system_share_save_failed_message">Skúste znova. Ak sa to opakuje, uvoľnite miesto v úložisku zariadenia.</string>
+    <!-- The session's title, then its project. -->
+    <string name="system_share_session_chip_description">%1$s, %2$s</string>
+    <string name="system_share_problem_unreachable">Nepodarilo sa spojiť s %1$s</string>
+    <string name="system_share_problem_too_large">Také veľké súbory sa odtiaľto nepodarilo odoslať</string>
+    <string name="system_share_problem_uploads_unsupported">Nepodarilo sa nahrať súbory na %1$s</string>
+    <string name="system_share_problem_sign_in">Nepodarilo sa prihlásiť do %1$s</string>
+    <string name="system_share_problem_send">Nepodarilo sa odoslať do %1$s</string>
+    <string name="system_share_problem_no_credentials">Ak chcete odosielať odtiaľto, najprv otvorte OpenCode</string>
+    <plurals name="system_share_image_count">
+        <item quantity="one">%d obrázok</item>
+        <item quantity="few">%d obrázky</item>
+        <item quantity="many">%d obrázka</item>
+        <item quantity="other">%d obrázkov</item>
+    </plurals>
+    <plurals name="system_share_file_count">
+        <item quantity="one">%d súbor</item>
+        <item quantity="few">%d súbory</item>
+        <item quantity="many">%d súboru</item>
+        <item quantity="other">%d súborov</item>
+    </plurals>
+    <plurals name="system_share_images_skipped">
+        <item quantity="one">Nepodarilo sa pridať %d obrázok</item>
+        <item quantity="few">Nepodarilo sa pridať %d obrázky</item>
+        <item quantity="many">Nepodarilo sa pridať %d obrázka</item>
+        <item quantity="other">Nepodarilo sa pridať %d obrázkov</item>
+    </plurals>
+    <plurals name="system_share_files_skipped">
+        <item quantity="one">Nepodarilo sa pridať %d súbor</item>
+        <item quantity="few">Nepodarilo sa pridať %d súbory</item>
+        <item quantity="many">Nepodarilo sa pridať %d súboru</item>
+        <item quantity="other">Nepodarilo sa pridať %d súborov</item>
+    </plurals>
+    <string name="system_share_save_failed_title">Nepodarilo sa uložiť pre OpenCode</string>
+    <string name="system_share_continue_description">Pokračovať v OpenCode</string>
+    <string name="system_share_no_server_title">Najprv sa pripojte k serveru</string>
+    <string name="system_share_no_server_message">Otvorte OpenCode, pripojte sa k počítaču a skúste zdieľať znova.</string>
+    <string name="system_share_send_later">Odoslať neskôr</string>
+    <string name="system_share_saved_continue">Uložené. Pokračujte otvorením OpenCode</string>
+    <string name="system_share_loading_description">Načítavajú sa zdieľané položky</string>
+    <string name="system_share_image_description">Obrázok</string>
+    <string name="system_share_image_position_description">Obrázok %1$d z %2$d</string>
+    <string name="system_share_search_sessions_description">Hľadať relácie</string>
+    <string name="system_share_new_session_in_project_description">Nová relácia v %1$s</string>
+    <string name="system_share_choose_project_description">Vybrať projekt relácie</string>
+    <string name="system_share_message_placeholder">Správa</string>
+    <string name="system_share_sent_to">Odoslané do %1$s</string>
+    <string name="system_share_sending_description">Odosiela sa</string>
+    <string name="system_share_sent_description">Odoslané</string>
+    <string name="system_share_sessions_title">Relácie</string>
+    <string name="system_share_pinned_header">Pripnuté</string>
+    <string name="system_share_recents_header">Nedávne</string>
+
+    <!-- Widget configuration -->
+</resources>

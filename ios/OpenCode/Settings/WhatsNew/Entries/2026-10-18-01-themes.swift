@@ -1,0 +1,3 @@
+nonisolated extension WhatsNewShipped {
+  static let themes: WhatsNewEntry = .feature(id: "themes", day: "2026-10-18", title: "Themes", symbol: "paintpalette", tint: .purple, summary: "Give sessions a theme, like Tokyo Night, Catppuccin, Dracula, Rosé Pine or GitHub, with a live preview as you browse.", details: ["Themes colour the transcript, your messages, code, syntax, diffs and links.", "Mode in Appearance sets light, dark or system.", "Controls keep their native Liquid Glass look in every theme."], example: "Open Settings → Appearance → Theme and try Tokyo Night.", tryIt: .open(.themes))
+}

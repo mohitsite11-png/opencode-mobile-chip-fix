@@ -1,0 +1,12 @@
+{
+  "id": "tool-burst",
+  "title": "Tool Call Burst & Image Collage",
+  "description": "Emits three consecutive shell tool calls into a Used N group followed by a tool image read.",
+  "playground": "transcript",
+  "seed": 1003,
+  "initialPreset": "streaming",
+  "durationMs": 3200,
+  "steps": [
+    { "atMs": 100, "action": "tools" }
+  ]
+}

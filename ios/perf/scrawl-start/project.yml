@@ -1,0 +1,45 @@
+name: ScrawlStart
+options:
+  deploymentTarget:
+    iOS: '26.0'
+packages:
+  ScrawlKit:
+    path: ../../Vendor/ScrawlKit
+targets:
+  ScrawlStart:
+    type: application
+    platform: iOS
+    sources: [App.swift]
+    dependencies:
+      - package: ScrawlKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.kitlangton.ScrawlStart
+        SWIFT_VERSION: '5.0'
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: Startup benchmark records silence
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        CODE_SIGNING_ALLOWED: NO
+        TARGETED_DEVICE_FAMILY: '1'
+  ScrawlStartTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - ../../Vendor/ScrawlKit/Tests/ScrawlKitTests/StartupTests.swift
+      - ../../OpenCodeTests/ScrawlMicrophoneTests.swift
+    dependencies:
+      - target: ScrawlStart
+      - package: ScrawlKit
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: '5.0'
+        CODE_SIGNING_ALLOWED: NO
+schemes:
+  ScrawlStart:
+    build:
+      targets:
+        ScrawlStart: all
+    test:
+      targets: [ScrawlStartTests]

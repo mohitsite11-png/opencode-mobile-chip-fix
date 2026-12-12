@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_new_session">Naujas seansas</string>
+    <string name="system_start_call">Pradėti skambutį</string>
+    <string name="system_open_session">Atidaryti seansą</string>
+
+    <!-- Shared across screens -->
+    <string name="system_selected_description">Pasirinktas</string>
+    <string name="system_last_viewed_session">Paskiausiai peržiūrėtas seansas</string>
+
+    <!-- Quick actions (launcher shortcuts) -->
+    <string name="system_quick_action_session_fallback">Seansas</string>
+    <!-- Long label: the session's title, then its project. -->
+    <string name="system_quick_action_long_label">%1$s · %2$s</string>
+
+    <!-- Shortcuts and Ask OpenCode -->
+    <string name="system_session_type_name">Seansas</string>
+    <string name="system_project_type_name">Projektas</string>
+    <string name="system_intent_open_session_description">Atidaro seansą OpenCode programoje.</string>
+    <string name="system_intent_new_session_description">Pradeda naują seansą OpenCode programoje.</string>
+    <string name="system_intent_start_voice_call_title">Pradėti balso skambutį</string>
+    <string name="system_intent_start_voice_call_description">Pradeda balso skambutį su OpenCode seanse. Nepasirinkus seanso, skambutis pradedamas paskiausiai peržiūrėtame seanse.</string>
+    <string name="system_intent_background_call_title">Pradėti balso skambutį fone</string>
+    <string name="system_intent_background_call_description">Pradeda balso skambutį su OpenCode neatidarant programos. Skambutis rodomas būsenos juostoje ir užrakinimo ekrane.</string>
+    <string name="system_delivery_type_name">Siuntimo būdas</string>
+    <string name="system_delivery_steer">Nukreipti</string>
+    <string name="system_delivery_queue">Įtraukti į eilę</string>
+    <string name="system_ask_title">Klausti OpenCode</string>
+    <string name="system_ask_description">Siunčia žinutę į OpenCode seansą neatidarant programos.</string>
+    <string name="system_ask_message_title">Žinutė</string>
+    <string name="system_ask_message_placeholder">Ką OpenCode turėtų padaryti?</string>
+    <string name="system_ask_session_title">Seansas</string>
+    <string name="system_ask_started_new_session">Pradėtas naujas seansas projekte %1$s</string>
+    <string name="system_ask_queued_for">Įtraukta į eilę: „%1$s“</string>
+    <string name="system_ask_sent_to">Išsiųsta: „%1$s“</string>
+    <string name="system_ask_your_session">jūsų seansas</string>
+    <string name="system_ask_no_server">Pirmiausia atidarykite OpenCode ir prisijunkite prie serverio.</string>
+    <string name="system_ask_no_project">Pirmiausia atidarykite OpenCode ir pradėkite seansą.</string>
+    <string name="system_ask_empty_message">Nėra ką siųsti.</string>
+    <!-- The server's error message follows. -->
+    <string name="system_ask_send_failed">Nepavyko išsiųsti į OpenCode. %1$s</string>
+
+    <!-- Live Updates: voice call -->
+    <string name="system_call_muted">Nutildytas</string>
+    <string name="system_call_unmute">Įjungti garsą</string>
+    <string name="system_call_mute">Nutildyti</string>
+    <string name="system_call_end">Baigti skambutį</string>
+    <string name="system_call_connecting">Jungiamasi…</string>
+    <string name="system_call_reconnecting">Jungiamasi iš naujo…</string>
+    <string name="system_call_ended">Skambutis baigtas</string>
+    <string name="system_call_end_title">Baigti skambutį</string>
+    <string name="system_call_toggle_mute_title">Nutildyti skambutį arba įjungti garsą</string>
+
+    <!-- Live Updates: hands-free recording -->
+    <string name="system_recording_active">Įrašoma</string>
+    <string name="system_recording_stopped">Įrašymas sustabdytas</string>
+    <string name="system_recording_stop">Stabdyti įrašymą</string>
+    <string name="system_recording_stop_title">Stabdyti įrašymą</string>
+    <string name="system_recording_new_session">Naujas seansas</string>
+
+    <!-- Live Updates: session run -->
+    <string name="system_session_working">Darbas</string>
+    <string name="system_session_last_seen_working">Paskutinė žinoma būsena: darbas</string>
+    <!-- Where the run is (Working), then its current step (a tool name, Thinking or Replying). -->
+    <string name="system_session_status_with_step">%1$s · %2$s</string>
+    <string name="system_session_step_thinking">Mąstymas</string>
+    <string name="system_session_step_replying">Atsakoma</string>
+    <string name="system_session_needs_input">Reikia jūsų atsakymo</string>
+    <string name="system_session_input">Įvestis</string>
+    <string name="system_session_done">Atlikta</string>
+    <string name="system_session_failed">Nepavyko</string>
+
+    <!-- Session notifications -->
+    <string name="system_notification_placeholder_body">Nauja veikla</string>
+
+    <!-- Notification channels -->
+    <string name="system_channel_voice_calls">Balso skambučiai</string>
+    <string name="system_channel_recording">Įrašoma</string>
+    <string name="system_channel_session_runs">Seansų vykdymas</string>
+    <string name="system_channel_session_updates">Seansų atnaujinimai</string>
+    <string name="system_channel_shared_items">Bendrinami elementai</string>
+    <string name="system_channel_push_attention">Reikia jūsų</string>
+    <string name="system_channel_push_finished">Baigta</string>
+    <string name="system_channel_push_failed">Nepavyko</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">Nori vykdyti %1$d komandą</item>
+        <item quantity="few">Nori vykdyti %1$d komandas</item>
+        <item quantity="many">Nori vykdyti %1$d komandos</item>
+        <item quantity="other">Nori vykdyti %1$d komandų</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">Nori redaguoti %1$d failą</item>
+        <item quantity="few">Nori redaguoti %1$d failus</item>
+        <item quantity="many">Nori redaguoti %1$d failo</item>
+        <item quantity="other">Nori redaguoti %1$d failų</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">Nori skaityti %1$d failą</item>
+        <item quantity="few">Nori skaityti %1$d failus</item>
+        <item quantity="many">Nori skaityti %1$d failo</item>
+        <item quantity="other">Nori skaityti %1$d failų</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">Nori gauti puslapį</string>
+    <string name="system_push_permission_websearch">Nori ieškoti internete</string>
+    <string name="system_push_permission_external_directory">Nori naudoti aplanką už projekto ribų</string>
+    <string name="system_push_permission_other">Nori naudoti %1$s</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">Dar %1$d</item>
+        <item quantity="few">Dar %1$d</item>
+        <item quantity="many">Dar %1$d</item>
+        <item quantity="other">Dar %1$d</item>
+    </plurals>
+    <string name="system_push_question_position">Klausimas %1$d iš %2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$d parinktis</item>
+        <item quantity="few">%1$d parinktys</item>
+        <item quantity="many">%1$d parinkties</item>
+        <item quantity="other">%1$d parinkčių</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">Dar %1$d parinktis</item>
+        <item quantity="few">Dar %1$d parinktys</item>
+        <item quantity="many">Dar %1$d parinkties</item>
+        <item quantity="other">Dar %1$d parinkčių</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">Vis dar vykdoma %1$d foninė užduotis</item>
+        <item quantity="few">Vis dar vykdomos %1$d foninės užduotys</item>
+        <item quantity="many">Vis dar vykdoma %1$d foninės užduoties</item>
+        <item quantity="other">Vis dar vykdoma %1$d foninių užduočių</item>
+    </plurals>
+    <string name="system_push_finished">Baigta</string>
+    <string name="system_push_failed">Nepavyko</string>
+    <string name="system_push_failed_rate_limit">Pasiektas užklausų limitas</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">Pasiektas užklausų limitas. Bandykite dar kartą po %1$d sekundės.</item>
+        <item quantity="few">Pasiektas užklausų limitas. Bandykite dar kartą po %1$d sekundžių.</item>
+        <item quantity="many">Pasiektas užklausų limitas. Bandykite dar kartą po %1$d sekundės.</item>
+        <item quantity="other">Pasiektas užklausų limitas. Bandykite dar kartą po %1$d sekundžių.</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">Pasiektas užklausų limitas. Bandykite dar kartą po %1$d minutės.</item>
+        <item quantity="few">Pasiektas užklausų limitas. Bandykite dar kartą po %1$d minučių.</item>
+        <item quantity="many">Pasiektas užklausų limitas. Bandykite dar kartą po %1$d minutės.</item>
+        <item quantity="other">Pasiektas užklausų limitas. Bandykite dar kartą po %1$d minučių.</item>
+    </plurals>
+    <string name="system_push_failed_auth">Teikėjas nepriėmė prisijungimo</string>
+    <string name="system_push_public_permission">Reikia leidimo</string>
+    <string name="system_push_public_question">Turi klausimą</string>
+    <string name="system_push_action_allow">Leisti</string>
+    <string name="system_push_action_always_allow">Leiskite visada</string>
+    <string name="system_push_action_deny">Atmesti</string>
+    <string name="system_push_action_reply">Atsakyti</string>
+    <string name="system_push_action_open">Atidaryti</string>
+    <string name="system_push_hint_answer">Įveskite savo atsakymą</string>
+    <string name="system_push_hint_reply">Atsakyti OpenCode</string>
+    <string name="system_push_send_failed">Nepavyko išsiųsti. Palieskite, kad atidarytumėte seansą.</string>
+
+    <!-- Share sheet: notifications -->
+    <string name="system_share_continue_notification_body">Palieskite, kad tęstumėte OpenCode</string>
+
+    <!-- Share sheet -->
+    <string name="system_share_your_server">jūsų serveris</string>
+    <string name="system_share_new_session_in_project">Naujas seansas · %1$s</string>
+    <string name="system_share_save_failed_message">Bandykite dar kartą. Jei nepavyksta, atlaisvinkite vietos šiame įrenginyje.</string>
+    <!-- The session's title, then its project. -->
+    <string name="system_share_session_chip_description">%1$s, %2$s</string>
+    <string name="system_share_problem_unreachable">Nepavyko pasiekti %1$s</string>
+    <string name="system_share_problem_too_large">Iš čia nepavyko išsiųsti tokių didelių failų</string>
+    <string name="system_share_problem_uploads_unsupported">Nepavyko įkelti failų į %1$s</string>
+    <string name="system_share_problem_sign_in">Nepavyko prisijungti prie %1$s</string>
+    <string name="system_share_problem_send">Nepavyko išsiųsti į %1$s</string>
+    <string name="system_share_problem_no_credentials">Kad siųstumėte iš čia, pirmiausia atidarykite OpenCode</string>
+    <plurals name="system_share_image_count">
+        <item quantity="one">%d vaizdas</item>
+        <item quantity="few">%d vaizdai</item>
+        <item quantity="many">%d vaizdo</item>
+        <item quantity="other">%d vaizdų</item>
+    </plurals>
+    <plurals name="system_share_file_count">
+        <item quantity="one">%d failas</item>
+        <item quantity="few">%d failai</item>
+        <item quantity="many">%d failo</item>
+        <item quantity="other">%d failų</item>
+    </plurals>
+    <plurals name="system_share_images_skipped">
+        <item quantity="one">Nepavyko pridėti %d vaizdo</item>
+        <item quantity="few">Nepavyko pridėti %d vaizdų</item>
+        <item quantity="many">Nepavyko pridėti %d vaizdo</item>
+        <item quantity="other">Nepavyko pridėti %d vaizdų</item>
+    </plurals>
+    <plurals name="system_share_files_skipped">
+        <item quantity="one">Nepavyko pridėti %d failo</item>
+        <item quantity="few">Nepavyko pridėti %d failų</item>
+        <item quantity="many">Nepavyko pridėti %d failo</item>
+        <item quantity="other">Nepavyko pridėti %d failų</item>
+    </plurals>
+    <string name="system_share_save_failed_title">Nepavyko išsaugoti OpenCode</string>
+    <string name="system_share_continue_description">Tęsti OpenCode</string>
+    <string name="system_share_no_server_title">Pirmiausia prisijunkite prie serverio</string>
+    <string name="system_share_no_server_message">Atidarykite OpenCode ir prisijunkite prie savo kompiuterio, tada bendrinkite dar kartą.</string>
+    <string name="system_share_send_later">Siųsti vėliau</string>
+    <string name="system_share_saved_continue">Išsaugota. Norėdami tęsti, atidarykite OpenCode</string>
+    <string name="system_share_loading_description">Įkeliami bendrinami elementai</string>
+    <string name="system_share_image_description">Vaizdas</string>
+    <string name="system_share_image_position_description">Vaizdas %1$d iš %2$d</string>
+    <string name="system_share_search_sessions_description">Paieškos seansai</string>
+    <string name="system_share_new_session_in_project_description">Naujas seansas projekte %1$s</string>
+    <string name="system_share_choose_project_description">Pasirinkite jo projektą</string>
+    <string name="system_share_message_placeholder">Žinutė</string>
+    <string name="system_share_sent_to">Išsiųsta: %1$s</string>
+    <string name="system_share_sending_description">Siunčiama</string>
+    <string name="system_share_sent_description">Išsiųsta</string>
+    <string name="system_share_sessions_title">Sesijos</string>
+    <string name="system_share_pinned_header">Prisegti</string>
+    <string name="system_share_recents_header">Naujausi</string>
+
+    <!-- Widget configuration -->
+</resources>

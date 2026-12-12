@@ -1,0 +1,33 @@
+{
+  "configurations": [
+    {
+      "id": "F6C604CC-3ED7-58CA-94B7-FC2A5D475295",
+      "name": "Default",
+      "options": {}
+    }
+  ],
+  "defaultOptions": {
+    "codeCoverage": false
+  },
+  "testTargets": [
+    {
+      "parallelizable": false,
+      "selectedTests": [
+        "ApprovalFlowTests/testDenyingWithAReasonTellsTheAgentWhatToDoInstead()",
+        "BackSwipeTests/testFullWidthSwipeClosesSettingsFromItsRoot()",
+        "GauntletTests/testCatchUpRowMarksAllAsReadAndCardTitleOpensTheSession()",
+        "GauntletTests/testSendShowsBubbleImmediatelyAndReplyArrivesOnce()",
+        "SessionLabTests/testComposerCollapsesWhenUnfocusedAndExpandsForEditing()",
+        "SessionLabTests/testInlineWorkingAndRenderedQuote()",
+        "SessionLabTests/testSessionDrawerOpensAndHighlightsCurrentSession()",
+        "SessionLabTests/testToolBurstCountUpdatesInPlace()"
+      ],
+      "target": {
+        "containerPath": "container:OpenCode.xcodeproj",
+        "identifier": "88234FD14526C5086A803663",
+        "name": "OpenCodeUITests"
+      }
+    }
+  ],
+  "version": 1
+}

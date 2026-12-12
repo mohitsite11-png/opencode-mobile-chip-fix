@@ -1,0 +1,3 @@
+nonisolated extension WhatsNewShipped {
+  static let newMessagesDividerOn: WhatsNewEntry = .feature(id: "new-messages-divider-on", day: "2026-10-24", title: "New Messages Divider", symbol: "text.line.first.and.arrowtriangle.forward", tint: .blue, summary: "When a reply that arrived while you were away is longer than the screen, the session opens on a New divider at its start.", details: ["A reply that fits on screen opens at the end, with no divider.", "Replies that stream in while you watch are never marked.", "Reading down to the end clears the divider.", "Turn it off in Settings › Sessions."], example: "Ask for a long reply, switch to another app until it finishes, then come back.")
+}

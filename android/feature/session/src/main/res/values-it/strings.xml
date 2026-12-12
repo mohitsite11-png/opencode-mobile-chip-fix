@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Agent activity glyph -->
+    <string name="session_activity_running_description">In esecuzione</string>
+    <!-- Background work panel -->
+    <string name="session_background_work_show_label">Mostra subagenti, script e shell in esecuzione</string>
+    <string name="session_background_work_collapsed_description">Compresso</string>
+    <string name="session_background_work_expanded_description">Espanso</string>
+    <string name="session_background_work_open_subagent_label">Apri la sessione del subagente</string>
+    <string name="session_background_work_show_shell_label">Mostra l\'output della shell</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Mostra l\'obiettivo</string>
+    <string name="session_goal_following">Obiettivo in corso</string>
+    <string name="session_goal_paused">Obiettivo in pausa</string>
+    <string name="session_goal_reached">Obiettivo raggiunto</string>
+    <string name="session_goal_pause">Pausa</string>
+    <string name="session_goal_resume">Riprendi</string>
+    <string name="session_goal_clear">Cancella</string>
+    <string name="session_goal_command_failed">Impossibile aggiornare l\'obiettivo</string>
+    <string name="session_btw_show_label">Mostra domande a parte</string>
+    <string name="session_btw_summary">Domande a parte</string>
+    <string name="session_btw_summary_answering">Sta rispondendo a una domanda a parte</string>
+    <string name="session_btw_summary_unread">Nuova risposta a una domanda a parte</string>
+    <string name="session_btw_summary_failed">Impossibile rispondere a una domanda a parte</string>
+    <string name="session_btw_show_answer">Mostra la risposta</string>
+    <string name="session_btw_answering">Risposta in corso</string>
+    <string name="session_btw_failed">Impossibile rispondere a questa domanda</string>
+    <string name="session_btw_empty">Il modello ha risposto senza alcun testo.</string>
+    <string name="session_btw_copy">Copia la risposta</string>
+    <string name="session_btw_forget">Dimentica questa domanda</string>
+    <!-- The session's images and videos, paged in the full-screen viewer -->
+    <string name="session_visual_attached_image">Immagine allegata</string>
+    <string name="session_visual_tool_image">Immagine dello strumento</string>
+    <string name="session_visual_image">Immagine</string>
+    <!-- One image of several: the image's label, then its place, as “Attached image 2 of 3” -->
+    <string name="session_visual_image_page_label">%1$s %2$d di %3$d</string>
+    <!-- A diagram's label, read by TalkBack. %1$s is its kind, as “Diagram, Flowchart” -->
+    <string name="session_visual_diagram_label">Diagramma, %1$s</string>
+    <!-- Jump to latest -->
+    <string name="session_scroll_to_latest_description">Vai all\'ultimo</string>
+    <!-- Dictation bar -->
+    <string name="session_dictation_finishing_description">Completamento dettatura</string>
+    <string name="session_dictation_stop_recording_description">Interrompi registrazione</string>
+    <string name="session_dictation_stop_recording_hint">Inserisci il testo nel messaggio</string>
+    <string name="session_sending_message_description">Invio del messaggio</string>
+    <string name="session_delivery_steer_label">Guida al prossimo passaggio</string>
+    <string name="session_delivery_queue_label">Metti in coda dopo questa risposta</string>
+    <string name="session_delivery_steer">Guida</string>
+    <string name="session_delivery_queue">Metti in coda</string>
+    <!-- Draft project picker -->
+    <string name="session_draft_project_choose_label">Scegli dove avviare la sessione</string>
+    <string name="session_project_choose_folder">Scegli cartella…</string>
+    <string name="session_project_all_projects">Tutti i progetti</string>
+    <string name="session_project_selected_description">Selezionata</string>
+    <string name="session_project_picker_title">Progetto</string>
+    <!-- Folder browser -->
+    <string name="session_folder_select_description">Seleziona la cartella</string>
+    <string name="session_folder_path_description">Percorso</string>
+    <string name="session_folder_title">Cartella</string>
+    <string name="session_folder_select">Seleziona</string>
+    <string name="session_folder_open_failed_title">Impossibile aprire la cartella</string>
+    <string name="session_folder_empty_title">Nessuna cartella</string>
+    <string name="session_folder_search_empty_title">Nessun risultato per “%1$s”</string>
+    <string name="session_folder_search_empty_message">Controlla l\'ortografia o prova un\'altra ricerca.</string>
+    <!-- Server connection pill -->
+    <string name="session_server_edit">Modifica server…</string>
+    <!-- Starter prompts -->
+    <string name="session_starter_prompts_title">Prova a chiedere</string>
+    <string name="session_starter_prompt_pick_label">Inserisci nel messaggio</string>
+    <!-- Session sheet -->
+    <string name="session_sheet_rename_failed">Impossibile rinominare</string>
+    <string name="session_sheet_status_description">Stato</string>
+    <string name="session_rename_title">Rinomina sessione</string>
+    <string name="session_untitled_title">Sessione</string>
+    <string name="session_pin">Fissa in alto</string>
+    <string name="session_pinned">Fissata</string>
+    <string name="session_unread">Da leggere</string>
+    <string name="session_mute">Silenzia</string>
+    <string name="session_muted">Silenziata</string>
+    <string name="session_compact">Compatta</string>
+    <string name="session_fork">Crea una nuova sessione</string>
+    <string name="session_toggle_on_description">Attivato</string>
+    <string name="session_toggle_off_description">Disattivato</string>
+    <string name="session_export">Esporta</string>
+    <string name="session_export_markdown">Markdown</string>
+    <string name="session_export_json">JSON</string>
+    <string name="session_sheet_model">Modello</string>
+    <string name="session_sheet_context">Contesto</string>
+    <string name="session_sheet_unknown_description">Sconosciuto</string>
+    <string name="session_sheet_context_tokens">%1$s token</string>
+    <string name="session_sheet_cost">Costo</string>
+    <string name="session_sheet_media">Media</string>
+    <string name="session_sheet_media_value">File e link</string>
+    <string name="session_delete_session">Elimina sessione</string>
+    <string name="session_rename_placeholder">Titolo</string>
+    <string name="session_auto_rename">Rinomina automaticamente</string>
+    <string name="session_delete_confirm_title">Eliminare “%1$s”?</string>
+    <string name="session_delete_confirm_message">La sessione verrà rimossa dal server per tutti i client.</string>
+    <!-- Transcript -->
+    <string name="session_move_to_background">Sposta in background</string>
+    <string name="session_move_to_background_hint">Lascia proseguire il lavoro in background così l\'agente può leggere il tuo prossimo messaggio</string>
+    <!-- Attachments -->
+    <string name="session_attachment_add_image_failed_title">Impossibile aggiungere l\'immagine</string>
+    <string name="session_attachment_upload">Carica</string>
+    <string name="session_attachment_remove_image_description">Rimuovi immagine allegata %1$d</string>
+    <string name="session_attachment_remove_description">Rimuovi %1$s</string>
+    <string name="session_attachment_file_description">File allegato %1$s</string>
+    <string name="session_attachment_cancel_upload_description">Annulla caricamento di %1$s</string>
+    <string name="session_attachment_open_photo_label">Apri la foto a schermo intero</string>
+    <string name="session_attachment_image_description">Immagine allegata %1$d</string>
+    <string name="session_attachment_video_description">Video allegato %1$d</string>
+    <!-- Composer controls -->
+    <string name="session_answer_own_description">La tua risposta</string>
+    <string name="session_answer_own_type_label">Scrivi o detta la tua risposta</string>
+    <string name="session_answer_own_clear_label">Metti da parte la tua risposta</string>
+    <string name="session_answer_own_choose_label">Rispondi con parole tue</string>
+    <string name="session_answer_decline_with_words_label">Di\' all\'agente cosa fare invece</string>
+    <string name="session_answer_required_description">Scegli una risposta o scrivine una</string>
+    <string name="session_dictate_message_description">Detta messaggio</string>
+    <string name="session_dictate_message_hint">Detta il messaggio o tieni premuto per registrare e inviare</string>
+    <string name="session_send_waiting_for_uploads_description">Invio al termine dei caricamenti</string>
+    <string name="session_steer_message_description">Guida con il messaggio</string>
+    <string name="session_stopping_description">Interruzione in corso</string>
+    <string name="session_start_voice_call">Avvia chiamata vocale</string>
+    <string name="session_dictation_stop_description">Interrompi dettatura</string>
+    <!-- Composer -->
+    <string name="session_requests_load_failed_title">Impossibile caricare le richieste</string>
+    <plurals name="session_queued_count">
+        <item quantity="one">%1$d in coda</item>
+        <item quantity="many">%1$d in coda</item>
+        <item quantity="other">%1$d in coda</item>
+    </plurals>
+    <string name="session_queued_show_label">Mostra i messaggi in attesa che questa risposta finisca</string>
+    <plurals name="session_queued_messages_description">
+        <item quantity="one">%1$d messaggio in coda</item>
+        <item quantity="many">%1$d messaggi in coda</item>
+        <item quantity="other">%1$d messaggi in coda</item>
+    </plurals>
+    <string name="session_dictation_preparing">Preparazione dettatura…</string>
+    <string name="session_message_placeholder">Messaggio</string>
+    <!-- Session header -->
+    <string name="session_back_to_main_description">Torna alla sessione principale</string>
+    <string name="session_header_open_from_catch_up_label">Apri la sessione ed esci da Mettiti in pari</string>
+    <string name="session_header_show_details_label">Mostra dettagli della sessione</string>
+    <string name="session_header_idle_description">In attesa</string>
+    <string name="session_header_syncing_description">Sincronizzazione</string>
+    <string name="session_header_last_known_description">Ultimo stato noto</string>
+    <string name="session_menu_more_description">Altro</string>
+    <string name="session_unpin">Non fissare più</string>
+    <string name="session_copy_session_id">Copia ID sessione</string>
+    <string name="session_mark_as_read">Segna come letta</string>
+    <string name="session_mark_as_unread">Segna come da leggere</string>
+    <string name="session_unmute">Riattiva notifiche</string>
+    <string name="session_menu_export_expanded_description">Espanso</string>
+    <string name="session_menu_export_collapsed_description">Compresso</string>
+    <string name="session_info">Info sessione</string>
+    <!-- Session screen -->
+    <string name="session_load_failed_title">Impossibile caricare la sessione</string>
+    <string name="session_location_share_failed_title">Impossibile condividere la posizione</string>
+    <!-- Shell output -->
+    <string name="session_shell_stop_confirm_title">Interrompere questa shell?</string>
+    <string name="session_shell_stop_confirm_message">Il comando termina subito. L\'output resta visibile qui finché non chiudi la shell.</string>
+    <string name="session_shell_stop">Interrompi shell</string>
+    <string name="session_shell_copy_output">Copia output</string>
+    <string name="session_shell_share_output">Condividi output</string>
+    <string name="session_shell_earlier_output_hidden">Output precedente nascosto</string>
+    <string name="session_shell_showing_last_output">Ultimi 4 MB visualizzati</string>
+    <string name="session_shell_load_earlier">Carica precedenti</string>
+    <string name="session_shell_output_unavailable_title">Output non disponibile</string>
+    <string name="session_shell_output_unavailable_message">Il server non ha più l\'output di questa shell.</string>
+    <string name="session_shell_no_output_yet_title">Ancora nessun output</string>
+    <string name="session_shell_no_output_title">Nessun output</string>
+    <string name="session_shell_no_output_yet_message">L\'output appare qui man mano che il comando lo genera.</string>
+    <string name="session_shell_status_stopping">Interruzione in corso…</string>
+    <string name="session_shell_status_unavailable">Non disponibile</string>
+    <string name="session_shell_status_interrupted">Interrotto</string>
+    <string name="session_shell_status_timed_out">Tempo massimo scaduto</string>
+    <string name="session_shell_status_exited_with_code">Terminato con codice %1$d</string>
+    <string name="session_shell_status_exited">Terminato</string>
+    <plurals name="session_shell_elapsed_hours">
+        <item quantity="one">%1$d ora</item>
+        <item quantity="many">%1$d ore</item>
+        <item quantity="other">%1$d ore</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_minutes">
+        <item quantity="one">%1$d minuto</item>
+        <item quantity="many">%1$d minuti</item>
+        <item quantity="other">%1$d minuti</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_seconds">
+        <item quantity="one">%1$d secondo</item>
+        <item quantity="many">%1$d secondi</item>
+        <item quantity="other">%1$d secondi</item>
+    </plurals>
+
+    <!-- Agent activity (glyph labels and titles) -->
+    <string name="session_activity_idle">In attesa</string>
+    <string name="session_activity_starting_up">Avvio in corso</string>
+    <string name="session_activity_thinking">Ragionamento</string>
+    <string name="session_activity_long_work">Elaborazione prolungata</string>
+    <string name="session_activity_tool_burst">Uso intenso di strumenti</string>
+    <string name="session_activity_streaming_output">Output in corso</string>
+    <string name="session_activity_waiting_for_input">In attesa di input</string>
+    <string name="session_activity_handing_off">Delega in corso</string>
+    <string name="session_activity_done">Fatto</string>
+    <string name="session_activity_failed">Operazione non riuscita</string>
+    <string name="session_working_stopping">Interruzione in corso…</string>
+    <string name="session_status_working">In elaborazione</string>
+    <string name="session_status_needs_input">Serve il tuo intervento</string>
+    <string name="session_status_done">Fatto</string>
+
+    <!-- Lists: joins two or three phrases -->
+    <string name="session_list_two">%1$s, %2$s</string>
+    <string name="session_list_three">%1$s, %2$s, %3$s</string>
+
+    <!-- Background work panel -->
+    <plurals name="session_background_work_subagent_count">
+        <item quantity="one">%1$d subagente</item>
+        <item quantity="many">%1$d subagenti</item>
+        <item quantity="other">%1$d subagenti</item>
+    </plurals>
+    <plurals name="session_background_work_shell_count">
+        <item quantity="one">%1$d shell</item>
+        <item quantity="many">%1$d shell</item>
+        <item quantity="other">%1$d shell</item>
+    </plurals>
+    <plurals name="session_background_work_script_count">
+        <item quantity="one">%1$d script</item>
+        <item quantity="many">%1$d script</item>
+        <item quantity="other">%1$d script</item>
+    </plurals>
+    <string name="session_background_work_summary">%1$s · %2$s</string>
+    <string name="session_background_work_elapsed_seconds">%1$ds</string>
+    <string name="session_background_work_elapsed_minutes">%1$dm %2$ss</string>
+    <string name="session_background_work_elapsed_hours">%1$dh %2$sm</string>
+    <string name="session_background_work_stop_script_label">Interrompi script</string>
+    <string name="session_background_work_stop_subagent_label">Interrompi subagente</string>
+    <string name="session_background_work_stop_shell_label">Interrompi shell</string>
+    <string name="session_background_work_stop_script_failed">Impossibile interrompere lo script</string>
+    <string name="session_background_work_stop_subagent_failed">Impossibile interrompere il subagente</string>
+
+    <!-- Composer buttons -->
+    <string name="session_send_message_description">Invia messaggio</string>
+    <string name="session_stop_description">Interrompi</string>
+    <string name="session_start_voice_call_description">Avvia chiamata vocale</string>
+    <string name="session_model_level_default">Predefinito</string>
+
+    <!-- Server connection pill -->
+    <string name="session_server_reconnecting">Riconnessione a %1$s…</string>
+    <string name="session_server_connect_failed">Impossibile connettersi a %1$s</string>
+    <string name="session_server_sign_in_failed">Impossibile accedere a %1$s</string>
+    <string name="session_server_pair_again">Ripeti l\'associazione</string>
+    <string name="session_server_try_again_click_label">riprova</string>
+    <string name="session_server_pair_again_click_label">ripeti l\'associazione</string>
+
+    <!-- Export -->
+    <string name="session_export_folder_failed">Impossibile creare la cartella di esportazione</string>
+    <string name="session_export_save_failed">Impossibile salvare l\'esportazione</string>
+
+    <!-- Session errors -->
+    <string name="session_agent_fallback_name">Agente</string>
+    <string name="session_something_went_wrong">Qualcosa è andato storto</string>
+    <string name="session_something_went_wrong_sentence">Qualcosa è andato storto.</string>
+    <string name="session_load_earlier_failed">Impossibile caricare i messaggi precedenti</string>
+    <string name="session_move_to_background_failed">Impossibile spostare in background: %1$s</string>
+    <string name="session_move_failed_reason">Impossibile spostare la sessione</string>
+    <string name="session_delivery_waiting_to_send">In attesa di invio</string>
+    <string name="session_create_failed">Impossibile creare la sessione.</string>
+    <string name="session_switch_agent_failed">Impossibile cambiare agente: %1$s</string>
+    <string name="session_switch_model_failed">Impossibile cambiare modello: %1$s</string>
+    <string name="session_pending_send_now_failed_details">Impossibile inviare ora il messaggio in attesa: %1$s</string>
+    <string name="session_pending_cancel_failed_details">Impossibile annullare il messaggio in attesa: %1$s</string>
+    <string name="session_pending_queue_failed_details">Impossibile mettere in coda il messaggio in attesa: %1$s</string>
+    <string name="session_stopped_before_sent">Interrotto prima dell\'invio</string>
+    <string name="session_stop_failed">Impossibile interrompere la sessione</string>
+    <string name="session_undo_message_failed">Impossibile annullare il messaggio: %1$s</string>
+    <string name="session_revert_failed">Impossibile annullare le modifiche</string>
+    <string name="session_revert_failed_details">Impossibile annullare le modifiche: %1$s</string>
+
+    <!-- Session sheet errors -->
+    <string name="session_sheet_rename_failed_title">Impossibile rinominare la sessione</string>
+    <string name="session_sheet_compact_failed_title">Impossibile compattare la sessione</string>
+    <string name="session_sheet_fork_failed_title">Impossibile creare una nuova sessione</string>
+    <string name="session_sheet_save_export_failed">Impossibile salvare l\'esportazione</string>
+    <string name="session_sheet_export_failed_title">Impossibile esportare la sessione</string>
+
+    <!-- Attachments -->
+    <string name="session_attachment_files_unsupported">Il server non supporta i file</string>
+    <string name="session_attachment_upload_failed">Impossibile caricare</string>
+    <string name="session_attachment_file_fallback_name">File</string>
+    <string name="session_attachment_image_too_large">Scegli un\'immagine più piccola di 20 MB.</string>
+    <string name="session_attachment_image_load_failed">Impossibile caricare questa immagine. Prova un\'altra foto.</string>
+    <string name="session_attachment_file_add_failed">Impossibile aggiungere questo file. Prova un altro file.</string>
+    <plurals name="session_attachment_files_add_failed">
+        <item quantity="one">Impossibile aggiungere %1$d file.</item>
+        <item quantity="many">Impossibile aggiungere %1$d file.</item>
+        <item quantity="other">Impossibile aggiungere %1$d file.</item>
+    </plurals>
+    <string name="session_large_upload_title">Caricare %1$s?</string>
+    <string name="session_large_upload_message_one">“%1$s” è un file di grandi dimensioni. Il messaggio verrà inviato al termine del caricamento sul tuo server.</string>
+    <plurals name="session_large_upload_message_many">
+        <item quantity="one">%1$d file è di grandi dimensioni. Il messaggio verrà inviato al termine del caricamento sul tuo server.</item>
+        <item quantity="many">%1$d file sono di grandi dimensioni. Il messaggio verrà inviato al termine del caricamento sul tuo server.</item>
+        <item quantity="other">%1$d file sono di grandi dimensioni. Il messaggio verrà inviato al termine del caricamento sul tuo server.</item>
+    </plurals>
+
+    <!-- Header and screens -->
+    <string name="session_new_session_title">Nuova sessione</string>
+    <string name="session_pasted_text_screen_title">Testo incollato</string>
+    <string name="session_pasted_text_viewer_screen_title">Visualizzatore del testo incollato</string>
+    <string name="session_context_summary">%1$d%% di %2$s</string>
+    <string name="session_context_accessibility_value">%1$d%% di %2$s token utilizzato</string>
+
+    <!-- Starter prompts (shown, then sent as the person’s message) -->
+    <string name="session_starter_project_purpose">A cosa serve questo progetto?</string>
+    <string name="session_starter_code_tour">Fammi una breve panoramica del codice</string>
+    <string name="session_starter_recent_changes">Cosa è cambiato qui di recente?</string>
+
+    <!-- Shell output -->
+    <string name="session_shell_refresh_failed">Impossibile aggiornare l\'output</string>
+    <string name="session_shell_load_earlier_failed">Impossibile caricare l\'output precedente</string>
+    <string name="session_shell_stop_failed">Impossibile interrompere la shell</string>
+    <string name="session_quote_remove_description">Rimuovi citazione</string>
+    <string name="session_quote_comment_placeholder">Aggiungi un commento facoltativo…</string>
+    <string name="session_media_title">Contenuti della sessione</string>
+    <string name="session_media_filter_media">Media</string>
+    <string name="session_media_filter_files">File</string>
+    <string name="session_media_filter_links">Link</string>
+    <string name="session_media_layout_description">Layout dei contenuti multimediali</string>
+    <string name="session_media_layout_tiles">Riquadri</string>
+    <string name="session_media_layout_list">Elenco</string>
+    <string name="session_media_origin_user">Inviato da te</string>
+    <string name="session_media_origin_agent">Condiviso dall\'agente</string>
+    <string name="session_media_open_click_label">Apri</string>
+    <string name="session_media_open_link_click_label">Apri link</string>
+    <string name="session_media_empty_media_title">Nessun contenuto multimediale</string>
+    <string name="session_media_empty_media_message">Qui compaiono le immagini, i video e l\'audio condivisi in questa sessione.</string>
+    <string name="session_media_empty_files_title">Nessun file</string>
+    <string name="session_media_empty_files_message">Qui compaiono i documenti e il testo incollato di questa sessione.</string>
+    <string name="session_media_empty_links_title">Nessun link</string>
+    <string name="session_media_empty_links_message">I link web condivisi in questa sessione compaiono qui.</string>
+    <string name="session_media_earlier_note">I messaggi precedenti non sono ancora stati caricati.</string>
+    <string name="session_media_load_earlier">Carica messaggi precedenti</string>
+    <string name="session_media_loading_earlier">Caricamento…</string>
+    <string name="session_media_earlier_failed">Impossibile caricare i messaggi precedenti. Controlla la connessione e riprova.</string>
+    <string name="session_media_earlier_nothing_new">Nessuna novità nei messaggi appena caricati. Quelli precedenti potrebbero avere altro.</string>
+</resources>

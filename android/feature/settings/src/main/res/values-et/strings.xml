@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Appearance -->
+    <string name="settings_appearance_title">Välimus</string>
+    <string name="settings_appearance_mode_header">Režiim</string>
+    <string name="settings_appearance_theme">Teema</string>
+
+    <!-- Appearance › Themes -->
+    <string name="settings_themes_title">Teemad</string>
+    <string name="settings_themes_search_placeholder">Otsi teemasid</string>
+    <string name="settings_themes_no_matches">Sobivaid teemasid pole</string>
+    <string name="settings_themes_preview_description">Vestluse teksti eelvaade</string>
+    <string name="settings_themes_preview_user_message">Aita mul seansikuva paremaks teha. Näita, mida leiad, ja selgita muudatusi.</string>
+    <string name="settings_themes_preview_reply">Leidsin paigutusvea failis %1$s. Vestluse tekst ja sõnumiredaktor jagavad vaba kõrgust, nii et klaviatuuriga saab paigutust hästi proovile panna.</string>
+
+    <!-- Language -->
+    <string name="settings_language_title">Keel</string>
+    <string name="settings_language_system_default">Süsteemi vaikevalik</string>
+    <string name="settings_language_search_placeholder">Otsi keeli</string>
+    <string name="settings_language_suggested_header">Soovitatud</string>
+    <string name="settings_language_all_header">Kõik keeled</string>
+    <string name="settings_language_no_matches">Sobivaid keeli pole</string>
+
+    <!-- Experimental -->
+    <string name="settings_experimental_title">Eksperimentaalne</string>
+    <string name="settings_experimental_all_footer">Lülitab sisse ka uued katselised funktsioonid, välja arvatud need, mis näevad ekraani või kuulavad taustal.</string>
+    <string name="settings_experimental_all">Kõik katselised funktsioonid</string>
+    <string name="settings_experimental_all_on">Kõik sees</string>
+    <plurals name="settings_experimental_on_count">
+        <item quantity="one">%d sees</item>
+        <item quantity="other">%d sees</item>
+    </plurals>
+
+    <!-- Models -->
+    <string name="settings_models_title">Mudelid</string>
+    <string name="settings_models_mode_hide">Peida</string>
+    <string name="settings_models_mode_only_show">Näita ainult</string>
+    <string name="settings_models_mode_hide_footer">Lülita välja mudelid, mida sa ei kasuta.</string>
+    <string name="settings_models_mode_only_show_footer">Lülita sisse ainult mudelid, mida kasutad.</string>
+    <string name="settings_models_providers_header">Pakkujad</string>
+    <string name="settings_models_stale_header">Enam ei pakuta</string>
+    <string name="settings_models_forget_unavailable">Unusta kättesaamatud mudelid</string>
+    <string name="settings_models_show_every_model">Näita kõiki mudeleid</string>
+    <string name="settings_models_load_failed_title">Mudelite laadimine ebaõnnestus</string>
+    <string name="settings_models_summary_hidden">Peidetud</string>
+    <string name="settings_models_summary_all">Kõik</string>
+    <string name="settings_models_summary_count">%1$d / %2$d</string>
+
+    <!-- Models › Provider -->
+    <string name="settings_models_search_placeholder">Otsige mudeleid</string>
+    <string name="settings_models_show_provider">Näita %1$s</string>
+
+    <!-- Notifications -->
+    <string name="settings_notifications_title">Teavitused</string>
+    <string name="settings_notifications_notify_about">Millest teavitada</string>
+    <string name="settings_notifications_level_all">Kõik</string>
+    <string name="settings_notifications_level_attention">Ainult siis, kui mind on vaja</string>
+    <string name="settings_notifications_off_footer">Saad teavituse, kui seanss lõpeb, esitab küsimuse või vajab luba.</string>
+    <string name="settings_notifications_blocked_footer">OpenCode\'i teavitused on Androidi seadetes välja lülitatud.</string>
+    <string name="settings_notifications_unsupported_footer">See server ei toeta teavitusi. Uuenda OpenCode\'i oma arvutis.</string>
+    <string name="settings_notifications_open_android_settings">Ava Androidi seaded</string>
+
+    <!-- Sessions -->
+    <string name="settings_sessions_title">Seansid</string>
+    <string name="settings_sessions_composer_header">Sõnumiredaktor</string>
+    <string name="settings_sessions_return_key_sends">Enter saadab sõnumi</string>
+    <string name="settings_sessions_dictation">Dikteerimine</string>
+    <string name="settings_sessions_transcript_header">Vestluse tekst</string>
+    <string name="settings_sessions_verbosity">Detailsus</string>
+    <string name="settings_sessions_verbosity_low">Madal</string>
+    <string name="settings_sessions_verbosity_medium">Keskmine</string>
+    <string name="settings_sessions_verbosity_high">Kõrge</string>
+    <string name="settings_sessions_verbosity_low_summary">Tööriistakutsed koonduvad ühele reale.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Iga tööriistakutse saab oma rea.</string>
+    <string name="settings_sessions_verbosity_high_summary">Näidatakse ka shellikäskude, muudatuste ja mõtete üksikasju.</string>
+    <string name="settings_sessions_show_thinking">Näita mõtlemist</string>
+    <string name="settings_sessions_new_sessions_header">Uued seansid</string>
+    <string name="settings_sessions_server_default">Serveri vaikevalik</string>
+    <string name="settings_sessions_default_agent">Vaikeagent</string>
+    <string name="settings_sessions_list_header">Seansiloend</string>
+    <string name="settings_sessions_group_by">Rühmita</string>
+    <string name="settings_sessions_open_sessions">Avatud seansid</string>
+    <string name="settings_sessions_open_sessions_footer">„Avatud seansid“ hoiab seansid, mille avad, loendi ülaosas, kuni need sulged.</string>
+    <string name="settings_sessions_servers_header">Näita seansse serveritest</string>
+    <string name="settings_sessions_servers_footer">Seansiloend näitab ka sinu teiste serverite seansse. Seansi avamisel minnakse üle selle serverile.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Näita %1$d serverit</item>
+        <item quantity="other">Näita kõiki %1$d serverit</item>
+    </plurals>
+
+    <!-- Connections -->
+    <string name="settings_connections_title">Ühendused</string>
+    <string name="settings_connections_connected_header">Ühendatud</string>
+    <string name="settings_connections_none">Ühtegi pakkujat pole veel ühendatud</string>
+    <string name="settings_connections_add_provider">Lisa pakkuja</string>
+    <string name="settings_connections_saved_footer">Klahvid ja sisselogimised salvestatakse serverisse %1$s.</string>
+    <string name="settings_connections_load_failed_title">Ühenduste laadimine ebaõnnestus</string>
+    <string name="settings_connections_search_placeholder">Otsi pakkujaid</string>
+    <string name="settings_connections_popular_header">Populaarne</string>
+    <string name="settings_connections_all_header">Kõik pakkujad</string>
+    <string name="settings_connections_no_providers">Pakkujaid pole</string>
+    <string name="settings_connections_no_results">Tulemusi pole</string>
+    <plurals name="settings_connections_count">
+        <item quantity="one">%1$d konto</item>
+        <item quantity="other">%1$d kontot</item>
+    </plurals>
+    <string name="settings_connections_method_sign_in">Sisselogimine</string>
+    <string name="settings_connections_api_key">API klahv</string>
+    <string name="settings_connections_method_external">Väline</string>
+    <string name="settings_connections_method_environment">Keskkond</string>
+    <string name="settings_connections_key_from">Klahv allikast %1$s</string>
+    <string name="settings_connections_status_connected">Ühendatud</string>
+    <string name="settings_connections_account_default">Vaikimisi</string>
+    <string name="settings_connections_key_footer">Klahv saadetakse serverisse %1$s ja salvestatakse seal, mitte selles seadmes (%2$s).</string>
+    <string name="settings_connections_code_label">Autoriseerimiskood</string>
+    <string name="settings_connections_sign_in_expired">Sisselogimine teenusesse %1$s aegus. Proovi uuesti.</string>
+    <string name="settings_connections_connect_failed">Pakkuja %1$s ühendamine ebaõnnestus</string>
+    <string name="settings_connections_code_failed">Pakkuja %1$s sisselogimist ei saanud lõpetada</string>
+    <string name="settings_connections_recommended">Soovitatav</string>
+    <string name="settings_connections_connect_title">Ühenda %1$s</string>
+    <string name="settings_connections_methods_description">Vali, kuidas %1$s ühendada.</string>
+    <string name="settings_connections_environment_only">%1$s on keskkonnamuutujatega seadistatud (%2$s). Siin (%3$s) pole vaja midagi ühendada.</string>
+    <string name="settings_connections_key_description">Sisesta oma %1$s API klahv, et kasutada OpenCode\'is %1$s mudeleid.</string>
+    <string name="settings_connections_key_label">%1$s API klahv</string>
+    <string name="settings_connections_continue">Jätka</string>
+    <string name="settings_connections_skip">Jäta vahele</string>
+    <string name="settings_connections_cancel">Tühista</string>
+    <string name="settings_connections_copy">Kopeeri</string>
+    <string name="settings_connections_form_yes">Jah</string>
+    <string name="settings_connections_form_no">Ei</string>
+    <string name="settings_connections_form_other">Muu</string>
+    <string name="settings_connections_form_open_link">Ava link</string>
+    <string name="settings_connections_form_finished">Valmis</string>
+    <string name="settings_connections_form_number">Peab olema arv</string>
+    <string name="settings_connections_connecting">Ühendamine…</string>
+    <string name="settings_connections_browser_description">Avaneb brauser, et saaksid %1$s kontole sisse logida. Kui oled valmis, tule siia tagasi.</string>
+    <string name="settings_connections_code_description">Avaneb brauser, et saaksid %1$s kontole sisse logida. Kleebi saadud autoriseerimiskood siia alla.</string>
+    <string name="settings_connections_waiting">Oodatakse autoriseerimist</string>
+    <string name="settings_connections_open_browser">Ava brauser</string>
+    <string name="settings_connections_device_code">Kinnituskood</string>
+    <string name="settings_connections_paste_header">Kas leht ei laadinud pärast sisselogimist? Kleebi aadress, kuhu sind suunati.</string>
+    <string name="settings_connections_paste_label">Ümbersuunamise aadress</string>
+    <string name="settings_connections_external_note">See kasutab sisselogimist, mis on juba olemas (%1$s).</string>
+    <string name="settings_connections_connect">Ühenda</string>
+    <string name="settings_connections_run_on">Käivita: %1$s</string>
+    <string name="settings_connections_command_note">%1$s käivitab sisselogimiseks selle käsu.</string>
+    <string name="settings_connections_run_command">Käivita käsk</string>
+    <string name="settings_connections_command_waiting">Oodatakse käsu lõppemist</string>
+    <string name="settings_connections_claude_description">Kasuta oma Claude\'i paketti või muud Claude Code\'i sisselogimist. Paigalda esmalt Claude Code (%1$s) ja logi seal sisse.</string>
+    <string name="settings_connections_connected_title">%1$s ühendatud</string>
+    <string name="settings_connections_loading_models">Mudelite laadimine…</string>
+    <string name="settings_connections_choose_model">Vali mudel</string>
+    <string name="settings_connections_available_models">Saadaolevad mudelid</string>
+    <string name="settings_connections_models_note">Selle mudelid on nüüd mudelivalijas.</string>
+    <string name="settings_connections_show_all_models">Näita kõiki (%1$d)</string>
+    <string name="settings_connections_done">Valmis</string>
+    <string name="settings_connections_accounts_header">Kontod</string>
+    <string name="settings_connections_add_account">Lisa konto</string>
+    <string name="settings_connections_account_options">%1$s valikud</string>
+    <string name="settings_connections_rename">Nimeta ümber</string>
+    <string name="settings_connections_rename_label">Konto nimi</string>
+    <string name="settings_connections_save">Salvesta</string>
+    <string name="settings_connections_remove">Eemalda</string>
+    <string name="settings_connections_remove_title">Kas eemaldada %1$s?</string>
+    <string name="settings_connections_sign_out_title">Kas logida %1$s kontolt kõikjal välja?</string>
+    <string name="settings_connections_remove_description">%1$s ei kasuta enam seda kontot (%2$s).</string>
+    <string name="settings_connections_needs_sign_in">Vajab sisselogimist</string>
+    <!-- Shared values -->
+    <string name="settings_value_on">Sees</string>
+    <string name="settings_value_off">Väljas</string>
+
+    <!-- Sound Effects -->
+    <string name="settings_sound_effects_volume">Helitugevus</string>
+    <string name="settings_sound_effects_volume_description">Heliefektide helitugevus</string>
+    <string name="settings_sound_effects_send_sound">Saatmisheli</string>
+
+    <!-- Voice › Delegator -->
+    <string name="settings_delegator_title">Delegeerija</string>
+    <string name="settings_delegator_other_server_note">„%1$s” on teises serveris. Vali mõni sellest serverist või vaheta serverit.</string>
+    <string name="settings_delegator_mode_footer">Sisseehitatud variant kasutab OpenAI teenust ilma seansita. OpenCode\'i seanss töötab sinu serveris olevas seansis.</string>
+    <string name="settings_delegator_built_in">Sisseehitatud</string>
+    <string name="settings_delegator_opencode_session">OpenCode seanss</string>
+    <string name="settings_delegator_target_header">Sihtseanss</string>
+    <string name="settings_delegator_target_footer">Automaatne valik kasutab selle serveri seanssi „Voice“. Kuvatav seanss kasutab ekraanil olevat seanssi.</string>
+    <string name="settings_delegator_automatic">Automaatne</string>
+    <string name="settings_delegator_viewed_session">Kuvatav seanss</string>
+    <string name="settings_delegator_search_placeholder">Otsi seansse</string>
+    <string name="settings_delegator_sessions_header">Vali seanss</string>
+    <string name="settings_delegator_sessions_footer">Valitud seanss säilitab oma mudeli.</string>
+    <string name="settings_delegator_no_sessions">Selles serveris pole seansse</string>
+    <string name="settings_delegator_no_matching_sessions">Sobivaid seansse pole</string>
+    <string name="settings_delegator_new_session">Uus seanss</string>
+    <string name="settings_delegator_direct">Otse</string>
+    <string name="settings_delegator_direct_session_unavailable">Otse · Seanss pole saadaval</string>
+    <string name="settings_delegator_another_server">%1$s · Teine server</string>
+
+    <!-- Voice › Key Editor -->
+    <string name="settings_voice_key_hide_description">Peida klahv</string>
+    <string name="settings_voice_key_show_description">Näita klahvi</string>
+    <string name="settings_voice_key_verify">Kontrolli</string>
+
+    <!-- Voice › Voice Provider -->
+    <string name="settings_voice_provider_title">Hääleteenuse pakkuja</string>
+    <string name="settings_voice_provider_place">Serveris %1$s</string>
+    <string name="settings_voice_api_key_title">API klahv</string>
+    <string name="settings_voice_provider_automatic_footer">Kui %1$s pole valmis, kasutavad kõned mõnd teist, mis on.</string>
+    <string name="settings_voice_provider_choose_automatically">Vali automaatselt</string>
+    <string name="settings_voice_provider_others_header">Muud pakkujad</string>
+    <string name="settings_voice_provider_use_description">Kasuta %1$s</string>
+    <string name="settings_voice_provider_use">Kasuta</string>
+    <string name="settings_voice_provider_set_up">Seadista</string>
+    <plurals name="settings_voice_provider_not_available_count">
+        <item quantity="one">%d pole saadaval</item>
+        <item quantity="other">%d pole saadaval</item>
+    </plurals>
+
+    <!-- Voice › API Key -->
+    <string name="settings_voice_account_title">Sinu OpenAI konto</string>
+    <string name="settings_voice_account_place">Selles telefonis</string>
+    <string name="settings_voice_account_place_tablet">Selles tahvelarvutis</string>
+    <string name="settings_voice_account_key_footer">Kõned kasutavad serveri asemel sinu OpenAI kontot.</string>
+    <string name="settings_voice_account_use_for_calls">Kasuta kõnedeks</string>
+
+    <!-- Voice -->
+    <string name="settings_voice_title">Hääl</string>
+    <string name="settings_voice_call_setup_header">Kõne seadistus</string>
+    <string name="settings_voice_calls_header">Kõned</string>
+    <string name="settings_voice_raise_to_talk_hint">Lülita sisse või välja kõne alustamine kuulari kaudu, kui tõstad seansis telefoni kõrva äärde</string>
+    <string name="settings_voice_enable">Luba hääl</string>
+    <string name="settings_voice_model">Mudel</string>
+    <string name="settings_voice_model_description">Häälemudel</string>
+    <string name="settings_voice_call_voice">Hääl</string>
+    <string name="settings_voice_raise_to_talk">Tõsta rääkimiseks</string>
+    <string name="settings_voice_call_sounds">Kõnehelid</string>
+    <string name="settings_voice_call_history">Kõneajalugu</string>
+    <string name="settings_voice_edit_key_label">Muuda oma %1$s API klahvi</string>
+    <string name="settings_voice_key_verified">Kontrollitud</string>
+    <string name="settings_voice_key_checking">Kontrollimine…</string>
+    <string name="settings_voice_key_saved">Salvestatud</string>
+    <string name="settings_voice_key_missing">Puudub</string>
+    <string name="settings_voice_preview_disabled_hint">Häälte kuulamiseks lisa oma %1$s klahv</string>
+
+    <!-- Voice › Voice Picker -->
+    <string name="settings_voice_picker_add_key_footer">Häälte kuulamiseks lisa oma %1$s klahv.</string>
+    <string name="settings_voice_picker_unavailable_footer">%1$s pole serveris %2$s saadaval, seega kasutavad kõned valikut %3$s.</string>
+    <string name="settings_voice_stop_preview_description">Peata eelkuulamine: %1$s</string>
+    <string name="settings_voice_preview_description">Kuula: %1$s</string>
+    <string name="settings_voice_preview_playing">Esitamine</string>
+    <string name="settings_voice_call_voice_unavailable">%1$s · %2$s pole saadaval</string>
+
+    <!-- Settings root -->
+    <string name="settings_whats_new_title">Mis on uut</string>
+    <string name="settings_developer_title">Arendaja</string>
+    <string name="settings_app_version">Versioon %1$s (%2$s)</string>
+    <string name="settings_app_version_commit">Versioon %1$s (%2$s) · %3$s</string>
+
+    <!-- Connection card -->
+    <string name="settings_connection_show_server_label">Näita serverit</string>
+    <string name="settings_connection_milliseconds">%1$d ms</string>
+    <string name="settings_connection_card_value_description">%1$s, %2$s, %3$s</string>
+    <string name="settings_connection_status_connected">Ühendatud</string>
+    <string name="settings_connection_status_slow">Aeglane</string>
+    <string name="settings_connection_status_unstable">Ebastabiilne</string>
+    <string name="settings_connection_status_reconnecting">Taasühendamine</string>
+    <string name="settings_connection_status_offline">Võrguühenduseta</string>
+    <string name="settings_connection_status_sign_in_failed">Sisselogimine ebaõnnestus</string>
+    <string name="settings_connection_status_switching">Vahetamine</string>
+    <string name="settings_connection_status_switching_to">Serveri vahetamine: %1$s</string>
+    <string name="settings_connection_status_code">%1$s · %2$d</string>
+    <string name="settings_connection_status_http_description">%1$s, HTTP %2$d</string>
+    <plurals name="settings_connection_status_milliseconds_description">
+        <item quantity="one">%1$s, %2$d millisekund</item>
+        <item quantity="other">%1$s, %2$d millisekundit</item>
+    </plurals>
+
+    <!-- Server page -->
+    <string name="settings_server_title">Server</string>
+    <string name="settings_server_address">Aadress</string>
+    <string name="settings_server_connection">Ühendus</string>
+    <string name="settings_server_version">Versioon</string>
+    <string name="settings_server_edit_server">Muuda serverit…</string>
+    <string name="settings_server_rename_server_ellipsis">Nimeta server ümber…</string>
+    <string name="settings_server_rename_title">Nimeta server ümber</string>
+    <string name="settings_server_rename_message">Nime kasutab ainult see %1$s. Jäta tühjaks, et kasutada nime „%2$s“.</string>
+    <string name="settings_server_status">Olek</string>
+    <string name="settings_server_status_milliseconds">%1$s · %2$d ms</string>
+
+    <!-- Servers section -->
+    <string name="settings_servers_header">Serverid</string>
+    <string name="settings_servers_edit_server">Muuda %1$s…</string>
+    <string name="settings_servers_rename_message">Nime kasutab ainult see %1$s. Jäta tühjaks, et kasutada arvuti nime.</string>
+    <string name="settings_servers_remove_title">Kas eemaldada %1$s?</string>
+    <string name="settings_servers_remove_message">See %1$s unustab aadressi ja parooli. Serveris olevaid seansse see ei mõjuta.</string>
+    <string name="settings_servers_remove_server">Eemalda server</string>
+    <string name="settings_servers_current_server_state">Praegune server, %1$s</string>
+    <string name="settings_servers_switch_label">Lülitu sellele serverile</string>
+    <string name="settings_servers_options_description">%1$s valikud</string>
+    <string name="settings_servers_rename_menu">Nimeta ümber…</string>
+    <string name="settings_servers_edit_menu">Muuda…</string>
+    <string name="settings_servers_remove_menu">Eemalda…</string>
+    <string name="settings_servers_add_server">Lisa server</string>
+    <string name="settings_servers_scan_pairing_code">Skaneeri sidumiskood</string>
+    <string name="settings_servers_enter_address">Sisesta aadress</string>
+
+    <!-- Pairing scanner -->
+    <string name="settings_pairing_paste">Kleebi</string>
+    <string name="settings_pairing_no_camera_title">Kaamera pole saadaval</string>
+    <string name="settings_pairing_no_camera_message">Kopeeri link, mille `opencode pair` arvutis väljastab, ja kleebi see siia.</string>
+    <string name="settings_pairing_camera_off_title">Juurdepääs kaamerale on keelatud</string>
+    <string name="settings_pairing_camera_off_message">Luba seadetes juurdepääs kaamerale, et skaneerida QR-kood, või kleebi link, mille `opencode pair` väljastab.</string>
+    <string name="settings_pairing_nothing_to_paste_title">Pole midagi kleepida</string>
+    <string name="settings_pairing_nothing_to_paste_message">Lõikelaual pole sidumislinki. Kopeeri link, mille opencode pair väljastab, ja proovi uuesti.</string>
+    <string name="settings_pairing_point_camera">Suuna kaamera QR-koodile</string>
+    <string name="settings_pairing_paste_link">Kleebi sidumislink</string>
+    <string name="settings_pairing_computer_hint">Ava arvutis OpenCode’i Seaded → Sidumine või käivita terminalis %1$s.</string>
+</resources>

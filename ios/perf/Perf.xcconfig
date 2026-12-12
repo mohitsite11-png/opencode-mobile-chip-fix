@@ -1,0 +1,9 @@
+// scripts/perf-run.sh builds Release (packages and app optimized as shipped)
+// with this file, which adds PERF to the app target alone. PERF turns on only
+// the lab hooks the perf suites drive: the seeded server and home snapshot
+// (AppFeature), lab marks and network-task marks (LabMarks), What's New
+// marked seen, and no link-preview icon fetches. DEBUG stays off, so the
+// per-frame drawer accounting, transcript snapshot evidence, injection and
+// trace hooks are compiled out.
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(inherited) $(OPENCODE_PERF_CONDITIONS_$(TARGET_NAME))
+OPENCODE_PERF_CONDITIONS_OpenCode = PERF

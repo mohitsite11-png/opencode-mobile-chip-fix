@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_home_widget_sessions_title">Sessões</string>
+    <string name="system_home_widget_sessions_description">Suas sessões, com as que precisam de você primeiro</string>
+    <plurals name="system_home_widget_sessions_needs_you">
+        <item quantity="one">%d precisa de você</item>
+        <item quantity="many">%d precisam de você</item>
+        <item quantity="other">%d precisam de você</item>
+    </plurals>
+    <plurals name="system_home_widget_sessions_working">
+        <item quantity="one">%d trabalhando</item>
+        <item quantity="many">%d trabalhando</item>
+        <item quantity="other">%d trabalhando</item>
+    </plurals>
+    <!-- Joins "1 needs you" and "2 working" in the widget's header. -->
+    <string name="system_home_widget_sessions_summary">%1$s · %2$s</string>
+    <!-- %1$s is the clock time the list was last read from the computer. -->
+    <string name="system_home_widget_sessions_offline">Sem conexão · %1$s</string>
+    <string name="system_home_widget_sessions_offline_short">Sem conexão</string>
+    <string name="system_home_widget_sessions_refresh">Atualizar</string>
+    <string name="system_home_widget_sessions_empty">Nenhuma sessão ainda</string>
+    <string name="system_home_widget_sessions_needs_input">Precisa da sua resposta</string>
+    <string name="system_home_widget_sessions_working_now">Trabalhando</string>
+    <string name="system_home_widget_sessions_last_seen_working">Último estado: trabalhando</string>
+    <string name="system_home_widget_sessions_done">Concluído</string>
+    <string name="system_home_widget_sessions_failed">Falhou</string>
+    <plurals name="system_home_widget_sessions_more">
+        <item quantity="one">Mais %d</item>
+        <item quantity="many">Mais %d</item>
+        <item quantity="other">Mais %d</item>
+    </plurals>
+    <!-- The number of other sessions, below the top one in the smallest widget. -->
+    <string name="system_home_widget_sessions_others">+%1$d</string>
+</resources>

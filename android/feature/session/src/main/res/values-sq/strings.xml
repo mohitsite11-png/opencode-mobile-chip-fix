@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Agent activity glyph -->
+    <string name="session_activity_running_description">Në ekzekutim</string>
+    <!-- Background work panel -->
+    <string name="session_background_work_show_label">Trego nënagjentët, skriptet dhe guaskat në ekzekutim</string>
+    <string name="session_background_work_collapsed_description">E palosur</string>
+    <string name="session_background_work_expanded_description">E zgjeruar</string>
+    <string name="session_background_work_open_subagent_label">Hap sesionin e nënagjentit</string>
+    <string name="session_background_work_show_shell_label">Trego daljen e guaskës</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Trego objektivin</string>
+    <string name="session_goal_following">Duke ndjekur objektivin</string>
+    <string name="session_goal_paused">Objektivi në pauzë</string>
+    <string name="session_goal_reached">Objektivi u arrit</string>
+    <string name="session_goal_pause">Ndalo përkohësisht</string>
+    <string name="session_goal_resume">Vazhdo</string>
+    <string name="session_goal_clear">Pastro</string>
+    <string name="session_goal_command_failed">Nuk u përditësua dot objektivi</string>
+    <string name="session_btw_show_label">Trego pyetjet anësore</string>
+    <string name="session_btw_summary">Pyetje anësore</string>
+    <string name="session_btw_summary_answering">Duke iu përgjigjur një pyetjeje anësore</string>
+    <string name="session_btw_summary_unread">Përgjigje e re për një pyetje anësore</string>
+    <string name="session_btw_summary_failed">Nuk iu përgjigj dot një pyetjeje anësore</string>
+    <string name="session_btw_show_answer">Trego përgjigjen</string>
+    <string name="session_btw_answering">Duke u përgjigjur</string>
+    <string name="session_btw_failed">Nuk iu përgjigj dot asaj pyetjeje</string>
+    <string name="session_btw_empty">Modeli u përgjigj pa asnjë tekst.</string>
+    <string name="session_btw_copy">Kopjo përgjigjen</string>
+    <string name="session_btw_forget">Harroje këtë pyetje</string>
+    <!-- The session's images and videos, paged in the full-screen viewer -->
+    <string name="session_visual_attached_image">Imazh i bashkëngjitur</string>
+    <string name="session_visual_tool_image">Imazhi i mjetit</string>
+    <string name="session_visual_image">Imazhi</string>
+    <!-- One image of several: the image's label, then its place, as “Attached image 2 of 3” -->
+    <string name="session_visual_image_page_label">%1$s %2$d nga %3$d</string>
+    <!-- A diagram's label, read by TalkBack. %1$s is its kind, as “Diagram, Flowchart” -->
+    <string name="session_visual_diagram_label">Diagram, %1$s</string>
+    <!-- Jump to latest -->
+    <string name="session_scroll_to_latest_description">Kalo tek e fundit</string>
+    <!-- Dictation bar -->
+    <string name="session_dictation_finishing_description">Po përfundon diktimi</string>
+    <string name="session_dictation_stop_recording_description">Ndalo regjistrimin</string>
+    <string name="session_dictation_stop_recording_hint">Shto fjalët në mesazhin tënd</string>
+    <string name="session_sending_message_description">Po dërgohet mesazhi</string>
+    <string name="session_delivery_steer_label">Drejto në hapin tjetër</string>
+    <string name="session_delivery_queue_label">Vendos në radhë pas kësaj përgjigjeje</string>
+    <string name="session_delivery_steer">Drejto</string>
+    <string name="session_delivery_queue">Vendos në radhë</string>
+    <!-- Draft project picker -->
+    <string name="session_draft_project_choose_label">Zgjidh ku të nisë sesioni</string>
+    <string name="session_project_choose_folder">Zgjidhni dosjen…</string>
+    <string name="session_project_all_projects">Të gjitha projektet</string>
+    <string name="session_project_selected_description">I zgjedhur</string>
+    <string name="session_project_picker_title">Projekti</string>
+    <!-- Folder browser -->
+    <string name="session_folder_select_description">Zgjidhni dosjen</string>
+    <string name="session_folder_path_description">Shtegu</string>
+    <string name="session_folder_title">Dosja</string>
+    <string name="session_folder_select">Zgjidh</string>
+    <string name="session_folder_open_failed_title">Dosja nuk u hap dot</string>
+    <string name="session_folder_empty_title">Nuk ka dosje</string>
+    <string name="session_folder_search_empty_title">Nuk ka rezultate për “%1$s”</string>
+    <string name="session_folder_search_empty_message">Kontrollo drejtshkrimin ose provo një kërkim të ri.</string>
+    <!-- Server connection pill -->
+    <string name="session_server_edit">Redakto serverin…</string>
+    <!-- Starter prompts -->
+    <string name="session_starter_prompts_title">Provo të pyesësh</string>
+    <string name="session_starter_prompt_pick_label">Vendose në mesazh</string>
+    <!-- Session sheet -->
+    <string name="session_sheet_rename_failed">Nuk u riemërtua dot</string>
+    <string name="session_sheet_status_description">Statusi</string>
+    <string name="session_rename_title">Riemërto sesionin</string>
+    <string name="session_untitled_title">Sesioni</string>
+    <string name="session_pin">Fikso</string>
+    <string name="session_pinned">I fiksuar</string>
+    <string name="session_unread">I palexuar</string>
+    <string name="session_mute">Hesht</string>
+    <string name="session_muted">Pa zë</string>
+    <string name="session_compact">Kompakt</string>
+    <string name="session_fork">Degëzo</string>
+    <string name="session_toggle_on_description">Aktivizuar</string>
+    <string name="session_toggle_off_description">Çaktivizuar</string>
+    <string name="session_export">Eksporto</string>
+    <string name="session_export_markdown">Markdown</string>
+    <string name="session_export_json">JSON</string>
+    <string name="session_sheet_model">Modeli</string>
+    <string name="session_sheet_context">Konteksti</string>
+    <string name="session_sheet_unknown_description">I panjohur</string>
+    <string name="session_sheet_context_tokens">%1$s tokenë</string>
+    <string name="session_sheet_cost">Kostoja</string>
+    <string name="session_sheet_media">Media</string>
+    <string name="session_sheet_media_value">Skedarët dhe lidhjet</string>
+    <string name="session_delete_session">Fshi sesionin</string>
+    <string name="session_rename_placeholder">Titulli</string>
+    <string name="session_auto_rename">Riemërto automatikisht</string>
+    <string name="session_delete_confirm_title">Të fshihet “%1$s”?</string>
+    <string name="session_delete_confirm_message">Kjo e heq sesionin nga serveri për të gjithë klientët.</string>
+    <!-- Transcript -->
+    <string name="session_move_to_background">Kalo në sfond</string>
+    <string name="session_move_to_background_hint">Lëre punën të vazhdojë në sfond që agjenti të lexojë mesazhin tënd të radhës</string>
+    <!-- Attachments -->
+    <string name="session_attachment_add_image_failed_title">Imazhi nuk u shtua dot</string>
+    <string name="session_attachment_upload">Ngarko</string>
+    <string name="session_attachment_remove_image_description">Hiq imazhin e bashkëngjitur %1$d</string>
+    <string name="session_attachment_remove_description">Hiq %1$s</string>
+    <string name="session_attachment_file_description">Skedari i bashkëngjitur %1$s</string>
+    <string name="session_attachment_cancel_upload_description">Anulo ngarkimin e %1$s</string>
+    <string name="session_attachment_open_photo_label">Hap foton në ekran të plotë</string>
+    <string name="session_attachment_image_description">Imazhi i bashkëngjitur %1$d</string>
+    <string name="session_attachment_video_description">Videoja e bashkëngjitur %1$d</string>
+    <!-- Composer controls -->
+    <string name="session_answer_own_description">Përgjigjja jote</string>
+    <string name="session_answer_own_type_label">Shkruaj ose dikto përgjigjen tënde</string>
+    <string name="session_answer_own_clear_label">Lëre mënjanë përgjigjen tënde</string>
+    <string name="session_answer_own_choose_label">Përgjigju me fjalët e tua</string>
+    <string name="session_answer_decline_with_words_label">Thuaji agjentit çfarë të bëjë në vend të kësaj</string>
+    <string name="session_answer_required_description">Zgjidh një përgjigje ose shkruaj tënden</string>
+    <string name="session_dictate_message_description">Dikto mesazhin</string>
+    <string name="session_dictate_message_hint">Dikto mesazhin, ose prek e mbaj shtypur për ta regjistruar dhe dërguar</string>
+    <string name="session_send_waiting_for_uploads_description">Do të dërgohet pasi të mbarojnë ngarkimet</string>
+    <string name="session_steer_message_description">Drejto mesazhin</string>
+    <string name="session_stopping_description">Po ndalet</string>
+    <string name="session_start_voice_call">Nis thirrje zanore</string>
+    <string name="session_dictation_stop_description">Ndalo diktimin</string>
+    <!-- Composer -->
+    <string name="session_requests_load_failed_title">Kërkesat nuk u ngarkuan dot</string>
+    <plurals name="session_queued_count">
+        <item quantity="one">%1$d në radhë</item>
+        <item quantity="other">%1$d në radhë</item>
+    </plurals>
+    <string name="session_queued_show_label">Trego mesazhet që presin të përfundojë kjo përgjigje</string>
+    <plurals name="session_queued_messages_description">
+        <item quantity="one">%1$d mesazh në radhë</item>
+        <item quantity="other">%1$d mesazhe në radhë</item>
+    </plurals>
+    <string name="session_dictation_preparing">Po përgatitet diktimi…</string>
+    <string name="session_message_placeholder">Mesazh</string>
+    <!-- Session header -->
+    <string name="session_back_to_main_description">Kthehu në sesionin kryesor</string>
+    <string name="session_header_open_from_catch_up_label">Hap sesionin dhe dil nga shikimi i të rejave</string>
+    <string name="session_header_show_details_label">Trego detajet e sesionit</string>
+    <string name="session_header_idle_description">Në pritje</string>
+    <string name="session_header_syncing_description">Po sinkronizohet</string>
+    <string name="session_header_last_known_description">I fundit i njohur</string>
+    <string name="session_menu_more_description">Më shumë</string>
+    <string name="session_unpin">Hiq fiksimin</string>
+    <string name="session_copy_session_id">Kopjo ID-në e sesionit</string>
+    <string name="session_mark_as_read">Shëno si të lexuar</string>
+    <string name="session_mark_as_unread">Shëno si të palexuar</string>
+    <string name="session_unmute">Hiq heshtjen</string>
+    <string name="session_menu_export_expanded_description">E zgjeruar</string>
+    <string name="session_menu_export_collapsed_description">E palosur</string>
+    <string name="session_info">Informacion për sesionin</string>
+    <!-- Session screen -->
+    <string name="session_load_failed_title">Sesioni nuk u ngarkua dot</string>
+    <string name="session_location_share_failed_title">Vendndodhja nuk u nda dot</string>
+    <!-- Shell output -->
+    <string name="session_shell_stop_confirm_title">Të ndalet kjo guaskë?</string>
+    <string name="session_shell_stop_confirm_message">Komanda përfundon tani. Rezultati i shfaqur këtu mbetet derisa ta mbyllësh.</string>
+    <string name="session_shell_stop">Ndalo guaskën</string>
+    <string name="session_shell_copy_output">Kopjo rezultatin</string>
+    <string name="session_shell_share_output">Ndaj rezultatin</string>
+    <string name="session_shell_earlier_output_hidden">Rezultati i mëparshëm është fshehur</string>
+    <string name="session_shell_showing_last_output">Po shfaqen 4 MB e fundit</string>
+    <string name="session_shell_load_earlier">Ngarko të mëparshmet</string>
+    <string name="session_shell_output_unavailable_title">Rezultati nuk është i disponueshëm</string>
+    <string name="session_shell_output_unavailable_message">Serveri nuk e ka më rezultatin e kësaj guaske.</string>
+    <string name="session_shell_no_output_yet_title">Ende pa rezultat</string>
+    <string name="session_shell_no_output_title">Pa rezultat</string>
+    <string name="session_shell_no_output_yet_message">Rezultati shfaqet këtu ndërsa komanda e shkruan.</string>
+    <string name="session_shell_status_stopping">Po ndalet…</string>
+    <string name="session_shell_status_unavailable">Nuk disponohet</string>
+    <string name="session_shell_status_interrupted">E ndërprerë</string>
+    <string name="session_shell_status_timed_out">Koha mbaroi</string>
+    <string name="session_shell_status_exited_with_code">Përfundoi me kodin %1$d</string>
+    <string name="session_shell_status_exited">Përfundoi</string>
+    <plurals name="session_shell_elapsed_hours">
+        <item quantity="one">%1$d orë</item>
+        <item quantity="other">%1$d orë</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_minutes">
+        <item quantity="one">%1$d minutë</item>
+        <item quantity="other">%1$d minuta</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_seconds">
+        <item quantity="one">%1$d sekondë</item>
+        <item quantity="other">%1$d sekonda</item>
+    </plurals>
+
+    <!-- Agent activity (glyph labels and titles) -->
+    <string name="session_activity_idle">Në pritje</string>
+    <string name="session_activity_starting_up">Po niset</string>
+    <string name="session_activity_thinking">Duke menduar</string>
+    <string name="session_activity_long_work">Punë e gjatë</string>
+    <string name="session_activity_tool_burst">Thirrje të shpejta mjetesh</string>
+    <string name="session_activity_streaming_output">Rezultati në kohë reale</string>
+    <string name="session_activity_waiting_for_input">Në pritje të përgjigjes</string>
+    <string name="session_activity_handing_off">Po delegon</string>
+    <string name="session_activity_done">U krye</string>
+    <string name="session_activity_failed">Dështoi</string>
+    <string name="session_working_stopping">Po ndalet…</string>
+    <string name="session_status_working">Duke punuar</string>
+    <string name="session_status_needs_input">Kërkohet përgjigjja jote</string>
+    <string name="session_status_done">U krye</string>
+
+    <!-- Lists: joins two or three phrases -->
+    <string name="session_list_two">%1$s, %2$s</string>
+    <string name="session_list_three">%1$s, %2$s, %3$s</string>
+
+    <!-- Background work panel -->
+    <plurals name="session_background_work_subagent_count">
+        <item quantity="one">%1$d nënagjent</item>
+        <item quantity="other">%1$d nënagjentë</item>
+    </plurals>
+    <plurals name="session_background_work_shell_count">
+        <item quantity="one">%1$d guaskë</item>
+        <item quantity="other">%1$d guaska</item>
+    </plurals>
+    <plurals name="session_background_work_script_count">
+        <item quantity="one">%1$d skript</item>
+        <item quantity="other">%1$d skripte</item>
+    </plurals>
+    <string name="session_background_work_summary">%1$s · %2$s</string>
+    <string name="session_background_work_elapsed_seconds">%1$ds</string>
+    <string name="session_background_work_elapsed_minutes">%1$dm %2$ss</string>
+    <string name="session_background_work_elapsed_hours">%1$dh %2$sm</string>
+    <string name="session_background_work_stop_script_label">Ndalo skriptin</string>
+    <string name="session_background_work_stop_subagent_label">Ndalo nënagjentin</string>
+    <string name="session_background_work_stop_shell_label">Ndalo guaskën</string>
+    <string name="session_background_work_stop_script_failed">Skripti nuk u ndal dot</string>
+    <string name="session_background_work_stop_subagent_failed">Nënagjenti nuk u ndal dot</string>
+
+    <!-- Composer buttons -->
+    <string name="session_send_message_description">Dërgo mesazhin</string>
+    <string name="session_stop_description">Ndalo</string>
+    <string name="session_start_voice_call_description">Nis thirrje zanore</string>
+    <string name="session_model_level_default">E paracaktuar</string>
+
+    <!-- Server connection pill -->
+    <string name="session_server_reconnecting">Po rilidhet me %1$s…</string>
+    <string name="session_server_connect_failed">Nuk u lidh dot me %1$s</string>
+    <string name="session_server_sign_in_failed">Nuk u krye dot hyrja në %1$s</string>
+    <string name="session_server_pair_again">Çifto sërish</string>
+    <string name="session_server_try_again_click_label">provo sërish</string>
+    <string name="session_server_pair_again_click_label">çifto sërish</string>
+
+    <!-- Export -->
+    <string name="session_export_folder_failed">Nuk u krijua dot dosja e eksportit</string>
+    <string name="session_export_save_failed">Nuk u ruajt dot eksporti</string>
+
+    <!-- Session errors -->
+    <string name="session_agent_fallback_name">Agjenti</string>
+    <string name="session_something_went_wrong">Diçka shkoi keq</string>
+    <string name="session_something_went_wrong_sentence">Diçka shkoi keq.</string>
+    <string name="session_load_earlier_failed">Nuk u ngarkuan dot mesazhet e mëparshme</string>
+    <string name="session_move_to_background_failed">Nuk u zhvendos dot në sfond: %1$s</string>
+    <string name="session_move_failed_reason">Nuk u zhvendos dot sesioni</string>
+    <string name="session_delivery_waiting_to_send">Në pritje për t’u dërguar</string>
+    <string name="session_create_failed">Nuk u krijua dot sesioni.</string>
+    <string name="session_switch_agent_failed">Nuk u ndërrua dot agjenti: %1$s</string>
+    <string name="session_switch_model_failed">Nuk u ndërrua dot modeli: %1$s</string>
+    <string name="session_pending_send_now_failed_details">Nuk u dërgua dot tani mesazhi në pritje: %1$s</string>
+    <string name="session_pending_cancel_failed_details">Nuk u anulua dot mesazhi në pritje: %1$s</string>
+    <string name="session_pending_queue_failed_details">Nuk u vendos dot në radhë mesazhi në pritje: %1$s</string>
+    <string name="session_stopped_before_sent">U ndërpre para se të dërgohej</string>
+    <string name="session_stop_failed">Sesioni nuk u ndal dot</string>
+    <string name="session_undo_message_failed">Mesazhi nuk u zhbë dot: %1$s</string>
+    <string name="session_revert_failed">Nuk u rikthye dot</string>
+    <string name="session_revert_failed_details">Nuk u rikthye dot: %1$s</string>
+
+    <!-- Session sheet errors -->
+    <string name="session_sheet_rename_failed_title">Sesioni nuk u riemërtua dot</string>
+    <string name="session_sheet_compact_failed_title">Sesioni nuk u kompaktua dot</string>
+    <string name="session_sheet_fork_failed_title">Sesioni nuk u degëzua dot</string>
+    <string name="session_sheet_save_export_failed">Eksporti nuk u ruajt dot</string>
+    <string name="session_sheet_export_failed_title">Sesioni nuk u eksportua dot</string>
+
+    <!-- Attachments -->
+    <string name="session_attachment_files_unsupported">Serveri nuk mbështet skedarë</string>
+    <string name="session_attachment_upload_failed">Nuk u ngarkua dot</string>
+    <string name="session_attachment_file_fallback_name">Skedari</string>
+    <string name="session_attachment_image_too_large">Zgjidh një imazh më të vogël se 20 MB.</string>
+    <string name="session_attachment_image_load_failed">Ky imazh nuk u ngarkua dot. Provo një foto tjetër.</string>
+    <string name="session_attachment_file_add_failed">Ky skedar nuk u shtua dot. Provo një skedar tjetër.</string>
+    <plurals name="session_attachment_files_add_failed">
+        <item quantity="one">%1$d skedar nuk u shtua dot.</item>
+        <item quantity="other">%1$d skedarë nuk u shtuan dot.</item>
+    </plurals>
+    <string name="session_large_upload_title">Të ngarkohet %1$s?</string>
+    <string name="session_large_upload_message_one">“%1$s” është skedar i madh. Mesazhi dërgohet pasi të përfundojë ngarkimi në serverin tënd.</string>
+    <plurals name="session_large_upload_message_many">
+        <item quantity="one">%1$d skedar është i madh. Mesazhi dërgohet pasi të përfundojë ngarkimi në serverin tënd.</item>
+        <item quantity="other">%1$d skedarë janë të mëdhenj. Mesazhi dërgohet pasi të përfundojë ngarkimi në serverin tënd.</item>
+    </plurals>
+
+    <!-- Header and screens -->
+    <string name="session_new_session_title">Sesion i ri</string>
+    <string name="session_pasted_text_screen_title">Teksti i ngjitur</string>
+    <string name="session_pasted_text_viewer_screen_title">Shikuesi i tekstit të ngjitur</string>
+    <string name="session_context_summary">%1$d%% nga %2$s</string>
+    <string name="session_context_accessibility_value">%1$d%% të përdorur nga %2$s tokenë</string>
+
+    <!-- Starter prompts (shown, then sent as the person’s message) -->
+    <string name="session_starter_project_purpose">Çfarë bën ky projekt?</string>
+    <string name="session_starter_code_tour">Më shpjego shkurt kodin</string>
+    <string name="session_starter_recent_changes">Çfarë ka ndryshuar këtu së fundmi?</string>
+
+    <!-- Shell output -->
+    <string name="session_shell_refresh_failed">Rezultati nuk u rifreskua dot</string>
+    <string name="session_shell_load_earlier_failed">Rezultati i mëparshëm nuk u ngarkua dot</string>
+    <string name="session_shell_stop_failed">Guaska nuk u ndal dot</string>
+    <string name="session_quote_remove_description">Hiq citimin</string>
+    <string name="session_quote_comment_placeholder">Shto një koment opsional…</string>
+    <string name="session_media_title">Media e sesionit</string>
+    <string name="session_media_filter_media">Media</string>
+    <string name="session_media_filter_files">Skedarët</string>
+    <string name="session_media_filter_links">Lidhjet</string>
+    <string name="session_media_layout_description">Struktura e medias</string>
+    <string name="session_media_layout_tiles">Butona</string>
+    <string name="session_media_layout_list">Lista</string>
+    <string name="session_media_origin_user">Dërguar nga ti</string>
+    <string name="session_media_origin_agent">Ndarë nga agjenti</string>
+    <string name="session_media_open_click_label">Hap</string>
+    <string name="session_media_open_link_click_label">Hap lidhjen</string>
+    <string name="session_media_empty_media_title">Nuk ka media</string>
+    <string name="session_media_empty_media_message">Imazhet, videot dhe audiot e ndara në këtë sesion shfaqen këtu.</string>
+    <string name="session_media_empty_files_title">Nuk ka skedarë</string>
+    <string name="session_media_empty_files_message">Dokumentet dhe teksti i ngjitur nga ky sesion shfaqen këtu.</string>
+    <string name="session_media_empty_links_title">Nuk ka lidhje</string>
+    <string name="session_media_empty_links_message">Lidhjet e ueb-it të ndara në këtë sesion shfaqen këtu.</string>
+    <string name="session_media_earlier_note">Mesazhet e mëparshme nuk janë ngarkuar ende.</string>
+    <string name="session_media_load_earlier">Ngarko mesazhet e mëparshme</string>
+    <string name="session_media_loading_earlier">Po ngarkohet…</string>
+    <string name="session_media_earlier_failed">Mesazhet e mëparshme nuk u ngarkuan dot. Kontrollo lidhjen dhe provo sërish.</string>
+    <string name="session_media_earlier_nothing_new">Asgjë e re te mesazhet që sapo u ngarkuan. Të mëparshmet mund të kenë më shumë.</string>
+</resources>

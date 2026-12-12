@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "opencode-notify-relay",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-10-01",
+  "vars": {
+    "APNS_TOPIC": "ai.opencode.mobilecode",
+    "APNS_TEAM_ID": "5NZ4Q7NXJ4"
+  },
+  // Per-device limits, keyed on a SHA-256 of the limiter name and device token; counters are short-lived and
+  // kept by Cloudflare, never by the relay. namespace_id must be unique in the account.
+  "ratelimits": [
+    { "name": "REGISTER_LIMITER", "namespace_id": "4101", "simple": { "limit": 10, "period": 60 } },
+    { "name": "NOTIFY_LIMITER", "namespace_id": "4102", "simple": { "limit": 20, "period": 60 } }
+  ],
+  // Anonymous and stateless: no storage, no logs, no traces.
+  "observability": { "enabled": false, "logs": { "enabled": false }, "traces": { "enabled": false } }
+}

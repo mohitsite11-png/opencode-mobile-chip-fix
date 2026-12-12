@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Appearance -->
+    <string name="settings_appearance_title">Внешний вид</string>
+    <string name="settings_appearance_mode_header">Режим</string>
+    <string name="settings_appearance_theme">Тема</string>
+
+    <!-- Appearance › Themes -->
+    <string name="settings_themes_title">Темы</string>
+    <string name="settings_themes_search_placeholder">Поиск тем</string>
+    <string name="settings_themes_no_matches">Подходящих тем нет</string>
+    <string name="settings_themes_preview_description">Предпросмотр переписки</string>
+    <string name="settings_themes_preview_user_message">Помоги улучшить экран сессии. Покажи, что найдёшь, и объясни изменения.</string>
+    <string name="settings_themes_preview_reply">Проблема с вёрсткой нашлась в %1$s. Переписка и поле ввода делят доступную высоту, поэтому клавиатура помогает проверить вёрстку под нагрузкой.</string>
+
+    <!-- Language -->
+    <string name="settings_language_title">Язык</string>
+    <string name="settings_language_system_default">Системная</string>
+    <string name="settings_language_search_placeholder">Поиск языков</string>
+    <string name="settings_language_suggested_header">Предложено</string>
+    <string name="settings_language_all_header">Все языки</string>
+    <string name="settings_language_no_matches">Подходящих языков нет</string>
+
+    <!-- Experimental -->
+    <string name="settings_experimental_title">Экспериментальный</string>
+    <string name="settings_experimental_all_footer">Также включает новые функции, кроме тех, что видят экран или слушают в фоне.</string>
+    <string name="settings_experimental_all">Все эксперименты</string>
+    <string name="settings_experimental_all_on">Все включены</string>
+    <plurals name="settings_experimental_on_count">
+        <item quantity="one">Включён %d эксперимент</item>
+        <item quantity="few">Включены %d эксперимента</item>
+        <item quantity="many">Включено %d экспериментов</item>
+        <item quantity="other">Включено %d эксперимента</item>
+    </plurals>
+
+    <!-- Models -->
+    <string name="settings_models_title">Модели</string>
+    <string name="settings_models_mode_hide">Скрыть</string>
+    <string name="settings_models_mode_only_show">Показать только</string>
+    <string name="settings_models_mode_hide_footer">Выключите модели, которыми не пользуетесь.</string>
+    <string name="settings_models_mode_only_show_footer">Включите только те модели, которыми пользуетесь.</string>
+    <string name="settings_models_providers_header">Провайдеры</string>
+    <string name="settings_models_stale_header">Больше не доступны</string>
+    <string name="settings_models_forget_unavailable">Забыть недоступные модели</string>
+    <string name="settings_models_show_every_model">Показать все модели</string>
+    <string name="settings_models_load_failed_title">Не удалось загрузить модели</string>
+    <string name="settings_models_summary_hidden">Скрыты</string>
+    <string name="settings_models_summary_all">Все</string>
+    <string name="settings_models_summary_count">%1$d из %2$d</string>
+
+    <!-- Models › Provider -->
+    <string name="settings_models_search_placeholder">Поиск моделей</string>
+    <string name="settings_models_show_provider">Показать %1$s</string>
+
+    <!-- Notifications -->
+    <string name="settings_notifications_title">Уведомления</string>
+    <string name="settings_notifications_notify_about">О чём уведомлять</string>
+    <string name="settings_notifications_level_all">Всё</string>
+    <string name="settings_notifications_level_attention">Только когда требуется внимание</string>
+    <string name="settings_notifications_off_footer">Получайте уведомления, когда сессия завершится, задаст вопрос или запросит разрешение.</string>
+    <string name="settings_notifications_blocked_footer">Уведомления для OpenCode отключены в настройках Android.</string>
+    <string name="settings_notifications_unsupported_footer">Этот сервер не поддерживает уведомления. Обновите OpenCode на компьютере.</string>
+    <string name="settings_notifications_open_android_settings">Открыть настройки Android</string>
+
+    <!-- Sessions -->
+    <string name="settings_sessions_title">Сессии</string>
+    <string name="settings_sessions_composer_header">Поле ввода</string>
+    <string name="settings_sessions_return_key_sends">Отправка клавишей Enter</string>
+    <string name="settings_sessions_dictation">Диктовка</string>
+    <string name="settings_sessions_transcript_header">Переписка</string>
+    <string name="settings_sessions_verbosity">Подробность</string>
+    <string name="settings_sessions_verbosity_low">Низкая</string>
+    <string name="settings_sessions_verbosity_medium">Средняя</string>
+    <string name="settings_sessions_verbosity_high">Высокая</string>
+    <string name="settings_sessions_verbosity_low_summary">Вызовы инструментов сворачиваются в одну строку.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Каждый вызов инструмента занимает отдельную строку.</string>
+    <string name="settings_sessions_verbosity_high_summary">Для команд оболочки, правок и мыслей также показываются подробности.</string>
+    <string name="settings_sessions_show_thinking">Показывать размышление</string>
+    <string name="settings_sessions_new_sessions_header">Новые сессии</string>
+    <string name="settings_sessions_server_default">По умолчанию на сервере</string>
+    <string name="settings_sessions_default_agent">Агент по умолчанию</string>
+    <string name="settings_sessions_list_header">Список сессий</string>
+    <string name="settings_sessions_group_by">Группировка</string>
+    <string name="settings_sessions_open_sessions">Открытые сессии</string>
+    <string name="settings_sessions_open_sessions_footer">Параметр «Открытые сессии» оставляет сессии, которые вы открываете, вверху списка, пока вы их не закроете.</string>
+    <string name="settings_sessions_servers_header">Показывать сессии с серверов</string>
+    <string name="settings_sessions_servers_footer">В списке сессий также отображаются сессии с других ваших серверов. При открытии одной из них вы переключитесь на её сервер.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Показать все (%1$d сервер)</item>
+        <item quantity="few">Показать все %1$d сервера</item>
+        <item quantity="many">Показать все %1$d серверов</item>
+        <item quantity="other">Показать все %1$d серверов</item>
+    </plurals>
+
+    <!-- Connections -->
+    <string name="settings_connections_title">Подключения</string>
+    <string name="settings_connections_connected_header">Подключено</string>
+    <string name="settings_connections_none">Провайдеры пока не подключены</string>
+    <string name="settings_connections_add_provider">Добавить провайдера</string>
+    <string name="settings_connections_saved_footer">Ключи и данные входа сохраняются на %1$s.</string>
+    <string name="settings_connections_load_failed_title">Не удалось загрузить подключения</string>
+    <string name="settings_connections_search_placeholder">Поиск провайдеров</string>
+    <string name="settings_connections_popular_header">Популярные</string>
+    <string name="settings_connections_all_header">Все провайдеры</string>
+    <string name="settings_connections_no_providers">Нет провайдеров</string>
+    <string name="settings_connections_no_results">Нет результатов</string>
+    <plurals name="settings_connections_count">
+        <item quantity="one">%1$d аккаунт</item>
+        <item quantity="few">%1$d аккаунта</item>
+        <item quantity="many">%1$d аккаунтов</item>
+        <item quantity="other">%1$d аккаунтов</item>
+    </plurals>
+    <string name="settings_connections_method_sign_in">Вход</string>
+    <string name="settings_connections_api_key">Ключ API</string>
+    <string name="settings_connections_method_external">Внешнее</string>
+    <string name="settings_connections_method_environment">Среда</string>
+    <string name="settings_connections_key_from">Ключ из %1$s</string>
+    <string name="settings_connections_status_connected">Подключено</string>
+    <string name="settings_connections_account_default">По умолчанию</string>
+    <string name="settings_connections_key_footer">Ключ отправляется на %1$s и хранится там, без сохранения на %2$s.</string>
+    <string name="settings_connections_code_label">Код авторизации</string>
+    <string name="settings_connections_sign_in_expired">Время входа в %1$s истекло. Попробуйте снова.</string>
+    <string name="settings_connections_connect_failed">Не удалось подключить %1$s</string>
+    <string name="settings_connections_code_failed">Не удалось завершить вход в %1$s</string>
+    <string name="settings_connections_recommended">Рекомендуемые</string>
+    <string name="settings_connections_connect_title">Подключить %1$s</string>
+    <string name="settings_connections_methods_description">Выберите способ подключения %1$s.</string>
+    <string name="settings_connections_environment_only">%1$s настроен через переменные среды на %2$s. Ничего подключать через этот %3$s не нужно.</string>
+    <string name="settings_connections_key_description">Введите ключ API %1$s, чтобы использовать модели %1$s в OpenCode.</string>
+    <string name="settings_connections_key_label">Ключ API %1$s</string>
+    <string name="settings_connections_continue">Продолжить</string>
+    <string name="settings_connections_skip">Пропустить</string>
+    <string name="settings_connections_cancel">Отмена</string>
+    <string name="settings_connections_copy">Копировать</string>
+    <string name="settings_connections_form_yes">Да</string>
+    <string name="settings_connections_form_no">Нет</string>
+    <string name="settings_connections_form_other">Другое</string>
+    <string name="settings_connections_form_open_link">Открыть ссылку</string>
+    <string name="settings_connections_form_finished">Готово</string>
+    <string name="settings_connections_form_number">Введите число</string>
+    <string name="settings_connections_connecting">Подключение…</string>
+    <string name="settings_connections_browser_description">Откроется браузер для входа в %1$s. Когда закончите, вернитесь сюда.</string>
+    <string name="settings_connections_code_description">Откроется браузер для входа в %1$s. Вставьте полученный код авторизации ниже.</string>
+    <string name="settings_connections_waiting">Ожидание авторизации</string>
+    <string name="settings_connections_open_browser">Открыть браузер</string>
+    <string name="settings_connections_device_code">Код подтверждения</string>
+    <string name="settings_connections_paste_header">Страница не загрузилась после входа? Вставьте адрес, на который она перешла.</string>
+    <string name="settings_connections_paste_label">Адрес перенаправления</string>
+    <string name="settings_connections_external_note">Используется вход, который уже выполнен на %1$s.</string>
+    <string name="settings_connections_connect">Подключить</string>
+    <string name="settings_connections_run_on">Запустить на %1$s</string>
+    <string name="settings_connections_command_note">%1$s выполнит эту команду для входа.</string>
+    <string name="settings_connections_run_command">Выполнить команду</string>
+    <string name="settings_connections_command_waiting">Ожидание завершения команды</string>
+    <string name="settings_connections_claude_description">Используйте подписку Claude или другой аккаунт Claude Code. Сначала установите Claude Code на %1$s и войдите там.</string>
+    <string name="settings_connections_connected_title">%1$s подключён</string>
+    <string name="settings_connections_loading_models">Загрузка моделей…</string>
+    <string name="settings_connections_choose_model">Выберите модель</string>
+    <string name="settings_connections_available_models">Доступные модели</string>
+    <string name="settings_connections_models_note">Его модели теперь доступны в списке моделей.</string>
+    <string name="settings_connections_show_all_models">Показать все %1$d</string>
+    <string name="settings_connections_done">Готово</string>
+    <string name="settings_connections_accounts_header">Аккаунты</string>
+    <string name="settings_connections_add_account">Добавить аккаунт</string>
+    <string name="settings_connections_account_options">Параметры %1$s</string>
+    <string name="settings_connections_rename">Переименовать</string>
+    <string name="settings_connections_rename_label">Имя аккаунта</string>
+    <string name="settings_connections_save">Сохранить</string>
+    <string name="settings_connections_remove">Удалить</string>
+    <string name="settings_connections_remove_title">Удалить %1$s?</string>
+    <string name="settings_connections_sign_out_title">Выйти из %1$s везде?</string>
+    <string name="settings_connections_remove_description">%1$s перестанет использовать этот аккаунт на %2$s.</string>
+    <string name="settings_connections_needs_sign_in">Нужен вход</string>
+    <!-- Shared values -->
+    <string name="settings_value_on">Включено</string>
+    <string name="settings_value_off">Выключено</string>
+
+    <!-- Sound Effects -->
+    <string name="settings_sound_effects_volume">Громкость</string>
+    <string name="settings_sound_effects_volume_description">Громкость звуковых эффектов</string>
+    <string name="settings_sound_effects_send_sound">Звук отправки</string>
+
+    <!-- Voice › Delegator -->
+    <string name="settings_delegator_title">Делегатор</string>
+    <string name="settings_delegator_other_server_note">«%1$s» находится на другом сервере. Выберите вариант на этом сервере или смените сервер.</string>
+    <string name="settings_delegator_mode_footer">Встроенный режим работает через OpenAI без сессии. Режим «Сессия OpenCode» работает в сессии на вашем сервере.</string>
+    <string name="settings_delegator_built_in">Встроенный</string>
+    <string name="settings_delegator_opencode_session">Сессия OpenCode</string>
+    <string name="settings_delegator_target_header">Целевая сессия</string>
+    <string name="settings_delegator_target_footer">В режиме «Автоматически» используется сессия «Voice» на этом сервере. В режиме «Открытая сессия» — сессия на экране.</string>
+    <string name="settings_delegator_automatic">Автоматически</string>
+    <string name="settings_delegator_viewed_session">Открытая сессия</string>
+    <string name="settings_delegator_search_placeholder">Поиск сессий</string>
+    <string name="settings_delegator_sessions_header">Выберите сессию</string>
+    <string name="settings_delegator_sessions_footer">Выбранная сессия сохраняет свою модель.</string>
+    <string name="settings_delegator_no_sessions">На этом сервере нет сессий</string>
+    <string name="settings_delegator_no_matching_sessions">Подходящих сессий нет</string>
+    <string name="settings_delegator_new_session">Новая сессия</string>
+    <string name="settings_delegator_direct">Напрямую</string>
+    <string name="settings_delegator_direct_session_unavailable">Напрямую · Сессия недоступна</string>
+    <string name="settings_delegator_another_server">%1$s · Другой сервер</string>
+
+    <!-- Voice › Key Editor -->
+    <string name="settings_voice_key_hide_description">Скрыть ключ</string>
+    <string name="settings_voice_key_show_description">Показать ключ</string>
+    <string name="settings_voice_key_verify">Проверить</string>
+
+    <!-- Voice › Voice Provider -->
+    <string name="settings_voice_provider_title">Голосовой провайдер</string>
+    <string name="settings_voice_provider_place">На %1$s</string>
+    <string name="settings_voice_api_key_title">Ключ API</string>
+    <string name="settings_voice_provider_automatic_footer">Если %1$s недоступен, для звонков используется доступный провайдер.</string>
+    <string name="settings_voice_provider_choose_automatically">Выбирать автоматически</string>
+    <string name="settings_voice_provider_others_header">Другие провайдеры</string>
+    <string name="settings_voice_provider_use_description">Использовать %1$s</string>
+    <string name="settings_voice_provider_use">Использовать</string>
+    <string name="settings_voice_provider_set_up">Настроить</string>
+    <plurals name="settings_voice_provider_not_available_count">
+        <item quantity="one">%d недоступный провайдер</item>
+        <item quantity="few">%d недоступных провайдера</item>
+        <item quantity="many">%d недоступных провайдеров</item>
+        <item quantity="other">%d недоступного провайдера</item>
+    </plurals>
+
+    <!-- Voice › API Key -->
+    <string name="settings_voice_account_title">Ваш аккаунт OpenAI</string>
+    <string name="settings_voice_account_place">На этом телефоне</string>
+    <string name="settings_voice_account_place_tablet">На этом планшете</string>
+    <string name="settings_voice_account_key_footer">Для звонков используется ваш аккаунт OpenAI вместо сервера.</string>
+    <string name="settings_voice_account_use_for_calls">Использовать для звонков</string>
+
+    <!-- Voice -->
+    <string name="settings_voice_title">Голос</string>
+    <string name="settings_voice_call_setup_header">Настройка звонков</string>
+    <string name="settings_voice_calls_header">Звонки</string>
+    <string name="settings_voice_raise_to_talk_hint">Включить или отключить начало звонка через разговорный динамик, когда вы подносите телефон к уху в открытой сессии</string>
+    <string name="settings_voice_enable">Включить голосовой режим</string>
+    <string name="settings_voice_model">Модель</string>
+    <string name="settings_voice_model_description">Голосовая модель</string>
+    <string name="settings_voice_call_voice">Голос</string>
+    <string name="settings_voice_raise_to_talk">Поднести к уху для разговора</string>
+    <string name="settings_voice_call_sounds">Звуки звонков</string>
+    <string name="settings_voice_call_history">История звонков</string>
+    <string name="settings_voice_edit_key_label">Редактировать ключ API %1$s</string>
+    <string name="settings_voice_key_verified">Проверен</string>
+    <string name="settings_voice_key_checking">Проверка…</string>
+    <string name="settings_voice_key_saved">Сохранён</string>
+    <string name="settings_voice_key_missing">Не указан</string>
+    <string name="settings_voice_preview_disabled_hint">Добавьте ключ %1$s, чтобы прослушать голоса</string>
+
+    <!-- Voice › Voice Picker -->
+    <string name="settings_voice_picker_add_key_footer">Добавьте ключ %1$s, чтобы прослушать голоса.</string>
+    <string name="settings_voice_picker_unavailable_footer">%1$s недоступен на %2$s, поэтому для звонков используется %3$s.</string>
+    <string name="settings_voice_stop_preview_description">Остановить прослушивание %1$s</string>
+    <string name="settings_voice_preview_description">Прослушать %1$s</string>
+    <string name="settings_voice_preview_playing">Воспроизведение</string>
+    <string name="settings_voice_call_voice_unavailable">%1$s · %2$s недоступен</string>
+
+    <!-- Settings root -->
+    <string name="settings_whats_new_title">Что нового</string>
+    <string name="settings_developer_title">Для разработчиков</string>
+    <string name="settings_app_version">Версия %1$s (%2$s)</string>
+    <string name="settings_app_version_commit">Версия %1$s (%2$s) · %3$s</string>
+
+    <!-- Connection card -->
+    <string name="settings_connection_show_server_label">Показать сервер</string>
+    <string name="settings_connection_milliseconds">%1$d мс</string>
+    <string name="settings_connection_card_value_description">%1$s, %2$s, %3$s</string>
+    <string name="settings_connection_status_connected">Подключено</string>
+    <string name="settings_connection_status_slow">Медленное соединение</string>
+    <string name="settings_connection_status_unstable">Нестабильное соединение</string>
+    <string name="settings_connection_status_reconnecting">Повторное подключение</string>
+    <string name="settings_connection_status_offline">Не в сети</string>
+    <string name="settings_connection_status_sign_in_failed">Не удалось войти</string>
+    <string name="settings_connection_status_switching">Переключение</string>
+    <string name="settings_connection_status_switching_to">Переключение на %1$s</string>
+    <string name="settings_connection_status_code">%1$s · %2$d</string>
+    <string name="settings_connection_status_http_description">%1$s, HTTP %2$d</string>
+    <plurals name="settings_connection_status_milliseconds_description">
+        <item quantity="one">%1$s, %2$d миллисекунда</item>
+        <item quantity="few">%1$s, %2$d миллисекунды</item>
+        <item quantity="many">%1$s, %2$d миллисекунд</item>
+        <item quantity="other">%1$s, %2$d миллисекунды</item>
+    </plurals>
+
+    <!-- Server page -->
+    <string name="settings_server_title">Сервер</string>
+    <string name="settings_server_address">Адрес</string>
+    <string name="settings_server_connection">Подключение</string>
+    <string name="settings_server_version">Версия</string>
+    <string name="settings_server_edit_server">Редактировать сервер…</string>
+    <string name="settings_server_rename_server_ellipsis">Переименовать сервер…</string>
+    <string name="settings_server_rename_title">Переименовать сервер</string>
+    <string name="settings_server_rename_message">Имя используется только на этом устройстве: %1$s. Оставьте поле пустым, чтобы использовать «%2$s».</string>
+    <string name="settings_server_status">Статус</string>
+    <string name="settings_server_status_milliseconds">%1$s · %2$d мс</string>
+
+    <!-- Servers section -->
+    <string name="settings_servers_header">Серверы</string>
+    <string name="settings_servers_edit_server">Редактировать %1$s…</string>
+    <string name="settings_servers_rename_message">Имя используется только на этом устройстве: %1$s. Оставьте поле пустым, чтобы использовать имя компьютера.</string>
+    <string name="settings_servers_remove_title">Удалить %1$s?</string>
+    <string name="settings_servers_remove_message">Адрес и пароль будут удалены с этого устройства: %1$s. Сессии на сервере сохранятся.</string>
+    <string name="settings_servers_remove_server">Удалить сервер</string>
+    <string name="settings_servers_current_server_state">Текущий сервер, %1$s</string>
+    <string name="settings_servers_switch_label">Переключиться на этот сервер</string>
+    <string name="settings_servers_options_description">Параметры %1$s</string>
+    <string name="settings_servers_rename_menu">Переименовать…</string>
+    <string name="settings_servers_edit_menu">Редактировать…</string>
+    <string name="settings_servers_remove_menu">Удалить…</string>
+    <string name="settings_servers_add_server">Добавить сервер</string>
+    <string name="settings_servers_scan_pairing_code">Сканировать код сопряжения</string>
+    <string name="settings_servers_enter_address">Ввести адрес</string>
+
+    <!-- Pairing scanner -->
+    <string name="settings_pairing_paste">Вставить</string>
+    <string name="settings_pairing_no_camera_title">Камера недоступна</string>
+    <string name="settings_pairing_no_camera_message">Скопируйте ссылку, которую выводит `opencode pair` на компьютере, и вставьте её сюда.</string>
+    <string name="settings_pairing_camera_off_title">Нет доступа к камере</string>
+    <string name="settings_pairing_camera_off_message">Разрешите доступ к камере в настройках, чтобы отсканировать QR-код, или вставьте ссылку, которую выводит `opencode pair`.</string>
+    <string name="settings_pairing_nothing_to_paste_title">Нечего вставлять</string>
+    <string name="settings_pairing_nothing_to_paste_message">В буфере обмена нет ссылки для сопряжения. Скопируйте ссылку, которую выводит opencode pair, и попробуйте снова.</string>
+    <string name="settings_pairing_point_camera">Наведите камеру на QR-код</string>
+    <string name="settings_pairing_paste_link">Вставить ссылку сопряжения</string>
+    <string name="settings_pairing_computer_hint">На компьютере откройте настройки OpenCode → Сопряжение или выполните %1$s в терминале.</string>
+</resources>

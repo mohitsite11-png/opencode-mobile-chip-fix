@@ -1,0 +1,9 @@
+OpenCode diagnostics
+Events: 6
+
++0.000s [navigation] session_tap epoch=1
++0.012s [navigation] session_navigation_started epoch=1
++0.018s [requestStart] request_start epoch=1 GET /api/session/ses_example/message?limit=<redacted>
++0.121s [networkMetrics] network_metrics epoch=1 wire=96508 protocol=h2 reused=true
++0.128s [requestEnd] request_end epoch=1 GET /api/session/ses_example/message?limit=<redacted> 110ms status=200 decoded=324529 encoding=gzip
++0.151s [mark] fresh_content_laid_out epoch=1

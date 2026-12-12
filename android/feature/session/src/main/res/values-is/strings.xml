@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Agent activity glyph -->
+    <string name="session_activity_running_description">Í gangi</string>
+    <!-- Background work panel -->
+    <string name="session_background_work_show_label">Sýna virka undirfulltrúa, skriftur og skeljar</string>
+    <string name="session_background_work_collapsed_description">Samandregið</string>
+    <string name="session_background_work_expanded_description">Útvíkkað</string>
+    <string name="session_background_work_open_subagent_label">Opna setu undirfulltrúans</string>
+    <string name="session_background_work_show_shell_label">Sýna úttak skeljarinnar</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Sýna markmiðið</string>
+    <string name="session_goal_following">Fylgir markmiði</string>
+    <string name="session_goal_paused">Markmið í hléi</string>
+    <string name="session_goal_reached">Markmiði náð</string>
+    <string name="session_goal_pause">Gera hlé</string>
+    <string name="session_goal_resume">Halda áfram</string>
+    <string name="session_goal_clear">Hreinsa</string>
+    <string name="session_goal_command_failed">Ekki tókst að uppfæra markmiðið</string>
+    <string name="session_btw_show_label">Sýna hliðarspurningar</string>
+    <string name="session_btw_summary">Hliðarspurningar</string>
+    <string name="session_btw_summary_answering">Svarar hliðarspurningu</string>
+    <string name="session_btw_summary_unread">Nýtt svar við hliðarspurningu</string>
+    <string name="session_btw_summary_failed">Ekki tókst að svara hliðarspurningu</string>
+    <string name="session_btw_show_answer">Sýna svarið</string>
+    <string name="session_btw_answering">Svarar</string>
+    <string name="session_btw_failed">Ekki tókst að svara þeirri spurningu</string>
+    <string name="session_btw_empty">Líkanið svaraði án texta.</string>
+    <string name="session_btw_copy">Afrita svar</string>
+    <string name="session_btw_forget">Gleyma þessari spurningu</string>
+    <!-- The session's images and videos, paged in the full-screen viewer -->
+    <string name="session_visual_attached_image">Meðfylgjandi mynd</string>
+    <string name="session_visual_tool_image">Mynd úr verkfæri</string>
+    <string name="session_visual_image">Mynd</string>
+    <!-- One image of several: the image's label, then its place, as “Attached image 2 of 3” -->
+    <string name="session_visual_image_page_label">%1$s %2$d af %3$d</string>
+    <!-- A diagram's label, read by TalkBack. %1$s is its kind, as “Diagram, Flowchart” -->
+    <string name="session_visual_diagram_label">Skýringarmynd, %1$s</string>
+    <!-- Jump to latest -->
+    <string name="session_scroll_to_latest_description">Skruna að nýjasta</string>
+    <!-- Dictation bar -->
+    <string name="session_dictation_finishing_description">Lýk talinnslætti</string>
+    <string name="session_dictation_stop_recording_description">Stöðva upptöku</string>
+    <string name="session_dictation_stop_recording_hint">Setja textann í skilaboðin þín</string>
+    <string name="session_sending_message_description">Sendi skilaboð</string>
+    <string name="session_delivery_steer_label">Stýra í næsta skrefi</string>
+    <string name="session_delivery_queue_label">Setja í biðröð á eftir þessu svari</string>
+    <string name="session_delivery_steer">Stýra</string>
+    <string name="session_delivery_queue">Setja í biðröð</string>
+    <!-- Draft project picker -->
+    <string name="session_draft_project_choose_label">Veldu hvar setan hefst</string>
+    <string name="session_project_choose_folder">Veldu möppu…</string>
+    <string name="session_project_all_projects">Öll verkefni</string>
+    <string name="session_project_selected_description">Valið</string>
+    <string name="session_project_picker_title">Verkefni</string>
+    <!-- Folder browser -->
+    <string name="session_folder_select_description">Veldu möppu</string>
+    <string name="session_folder_path_description">Slóð</string>
+    <string name="session_folder_title">Mappa</string>
+    <string name="session_folder_select">Velja</string>
+    <string name="session_folder_open_failed_title">Ekki tókst að opna möppu</string>
+    <string name="session_folder_empty_title">Engar möppur</string>
+    <string name="session_folder_search_empty_title">Engar niðurstöður fyrir „%1$s“</string>
+    <string name="session_folder_search_empty_message">Athugaðu stafsetninguna eða reyndu aðra leit.</string>
+    <!-- Server connection pill -->
+    <string name="session_server_edit">Breyta miðlara…</string>
+    <!-- Starter prompts -->
+    <string name="session_starter_prompts_title">Prófaðu að spyrja</string>
+    <string name="session_starter_prompt_pick_label">Setja í skilaboðin</string>
+    <!-- Session sheet -->
+    <string name="session_sheet_rename_failed">Ekki tókst að endurnefna</string>
+    <string name="session_sheet_status_description">Staða</string>
+    <string name="session_rename_title">Endurnefna setu</string>
+    <string name="session_untitled_title">Seta</string>
+    <string name="session_pin">Festa</string>
+    <string name="session_pinned">Fest</string>
+    <string name="session_unread">Ólesið</string>
+    <string name="session_mute">Þagga</string>
+    <string name="session_muted">Þögguð</string>
+    <string name="session_compact">Þjappa</string>
+    <string name="session_fork">Kvísla</string>
+    <string name="session_toggle_on_description">Kveikt</string>
+    <string name="session_toggle_off_description">Slökkt</string>
+    <string name="session_export">Útflutningur</string>
+    <string name="session_export_markdown">Markdown</string>
+    <string name="session_export_json">JSON</string>
+    <string name="session_sheet_model">Líkan</string>
+    <string name="session_sheet_context">Samhengi</string>
+    <string name="session_sheet_unknown_description">Óþekkt</string>
+    <string name="session_sheet_context_tokens">%1$s tákn</string>
+    <string name="session_sheet_cost">Kostnaður</string>
+    <string name="session_sheet_media">Margmiðlun</string>
+    <string name="session_sheet_media_value">Skrár og tenglar</string>
+    <string name="session_delete_session">Eyða setu</string>
+    <string name="session_rename_placeholder">Titill</string>
+    <string name="session_auto_rename">Endurnefna sjálfvirkt</string>
+    <string name="session_delete_confirm_title">Eyða „%1$s“?</string>
+    <string name="session_delete_confirm_message">Þetta fjarlægir setuna af netþjóninum fyrir öll biðlaraforrit.</string>
+    <!-- Transcript -->
+    <string name="session_move_to_background">Færa í bakgrunn</string>
+    <string name="session_move_to_background_hint">Láttu vinnuna halda áfram í bakgrunni svo fulltrúinn lesi næstu skilaboð frá þér</string>
+    <!-- Attachments -->
+    <string name="session_attachment_add_image_failed_title">Ekki tókst að bæta við mynd</string>
+    <string name="session_attachment_upload">Hlaða upp</string>
+    <string name="session_attachment_remove_image_description">Fjarlægja myndviðhengi %1$d</string>
+    <string name="session_attachment_remove_description">Fjarlægja %1$s</string>
+    <string name="session_attachment_file_description">Skráarviðhengi %1$s</string>
+    <string name="session_attachment_cancel_upload_description">Hætta við upphleðslu á %1$s</string>
+    <string name="session_attachment_open_photo_label">Opna ljósmyndina á öllum skjánum</string>
+    <string name="session_attachment_image_description">Myndviðhengi %1$d</string>
+    <string name="session_attachment_video_description">Myndbandsviðhengi %1$d</string>
+    <!-- Composer controls -->
+    <string name="session_answer_own_description">Þitt eigið svar</string>
+    <string name="session_answer_own_type_label">Skrifaðu eða lestu inn þitt eigið svar</string>
+    <string name="session_answer_own_clear_label">Leggja eigið svar til hliðar</string>
+    <string name="session_answer_own_choose_label">Svara með eigin orðum</string>
+    <string name="session_answer_decline_with_words_label">Segðu fulltrúanum hvað á að gera í staðinn</string>
+    <string name="session_answer_required_description">Veldu svar eða skrifaðu þitt eigið</string>
+    <string name="session_dictate_message_description">Lesa inn skilaboð</string>
+    <string name="session_dictate_message_hint">Lestu inn skilaboð eða haltu inni til að taka upp og senda</string>
+    <string name="session_send_waiting_for_uploads_description">Sendir þegar upphleðslum lýkur</string>
+    <string name="session_steer_message_description">Stýra með skilaboðum</string>
+    <string name="session_stopping_description">Stöðvar</string>
+    <string name="session_start_voice_call">Hefja símtal</string>
+    <string name="session_dictation_stop_description">Stöðva raddinnslátt</string>
+    <!-- Composer -->
+    <string name="session_requests_load_failed_title">Ekki tókst að hlaða beiðnum</string>
+    <plurals name="session_queued_count">
+        <item quantity="one">%1$d í biðröð</item>
+        <item quantity="other">%1$d í biðröð</item>
+    </plurals>
+    <string name="session_queued_show_label">Sýna skilaboð sem bíða eftir að þessu svari ljúki</string>
+    <plurals name="session_queued_messages_description">
+        <item quantity="one">%1$d skilaboð í biðröð</item>
+        <item quantity="other">%1$d skilaboð í biðröð</item>
+    </plurals>
+    <string name="session_dictation_preparing">Undirbýr raddinnslátt…</string>
+    <string name="session_message_placeholder">Skilaboð</string>
+    <!-- Session header -->
+    <string name="session_back_to_main_description">Til baka í aðalsetu</string>
+    <string name="session_header_open_from_catch_up_label">Opna setuna og loka yfirferð</string>
+    <string name="session_header_show_details_label">Sýna upplýsingar um setu</string>
+    <string name="session_header_idle_description">Aðgerðalaus</string>
+    <string name="session_header_syncing_description">Samstillir</string>
+    <string name="session_header_last_known_description">Síðast þekkt</string>
+    <string name="session_menu_more_description">Meira</string>
+    <string name="session_unpin">Losa</string>
+    <string name="session_copy_session_id">Afrita auðkenni setu</string>
+    <string name="session_mark_as_read">Merkja sem lesna</string>
+    <string name="session_mark_as_unread">Merkja sem ólesna</string>
+    <string name="session_unmute">Hætta að þagga</string>
+    <string name="session_menu_export_expanded_description">Útvíkkað</string>
+    <string name="session_menu_export_collapsed_description">Samandregið</string>
+    <string name="session_info">Upplýsingar um setu</string>
+    <!-- Session screen -->
+    <string name="session_load_failed_title">Ekki tókst að hlaða setu</string>
+    <string name="session_location_share_failed_title">Ekki tókst að deila staðsetningu</string>
+    <!-- Shell output -->
+    <string name="session_shell_stop_confirm_title">Stöðva þessa skel?</string>
+    <string name="session_shell_stop_confirm_message">Skipuninni lýkur núna. Úttakið hér helst þar til þú lokar því.</string>
+    <string name="session_shell_stop">Stöðva skel</string>
+    <string name="session_shell_copy_output">Afrita úttak</string>
+    <string name="session_shell_share_output">Deila úttaki</string>
+    <string name="session_shell_earlier_output_hidden">Eldra úttak falið</string>
+    <string name="session_shell_showing_last_output">Sýni síðustu 4 MB</string>
+    <string name="session_shell_load_earlier">Hlaða eldra</string>
+    <string name="session_shell_output_unavailable_title">Úttak ekki tiltækt</string>
+    <string name="session_shell_output_unavailable_message">Úttak þessarar skeljar er ekki lengur á netþjóninum.</string>
+    <string name="session_shell_no_output_yet_title">Ekkert úttak enn</string>
+    <string name="session_shell_no_output_title">Ekkert úttak</string>
+    <string name="session_shell_no_output_yet_message">Úttak birtist hér þegar skipunin skrifar það.</string>
+    <string name="session_shell_status_stopping">Stöðvar…</string>
+    <string name="session_shell_status_unavailable">Ekki tiltækt</string>
+    <string name="session_shell_status_interrupted">Truflað</string>
+    <string name="session_shell_status_timed_out">Tíminn rann út</string>
+    <string name="session_shell_status_exited_with_code">Lauk með kóða %1$d</string>
+    <string name="session_shell_status_exited">Lokið</string>
+    <plurals name="session_shell_elapsed_hours">
+        <item quantity="one">%1$d klukkustund</item>
+        <item quantity="other">%1$d klukkustundir</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_minutes">
+        <item quantity="one">%1$d mínúta</item>
+        <item quantity="other">%1$d mínútur</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_seconds">
+        <item quantity="one">%1$d sekúnda</item>
+        <item quantity="other">%1$d sekúndur</item>
+    </plurals>
+
+    <!-- Agent activity (glyph labels and titles) -->
+    <string name="session_activity_idle">Aðgerðalaus</string>
+    <string name="session_activity_starting_up">Ræsir</string>
+    <string name="session_activity_thinking">Að hugsa</string>
+    <string name="session_activity_long_work">Langvinn vinna</string>
+    <string name="session_activity_tool_burst">Mikil verkfæranotkun</string>
+    <string name="session_activity_streaming_output">Streymir úttaki</string>
+    <string name="session_activity_waiting_for_input">Bíður eftir inntaki</string>
+    <string name="session_activity_handing_off">Framselur vinnu</string>
+    <string name="session_activity_done">Lokið</string>
+    <string name="session_activity_failed">Mistókst</string>
+    <string name="session_working_stopping">Stöðvar…</string>
+    <string name="session_status_working">Að vinna</string>
+    <string name="session_status_needs_input">Þarf svar frá þér</string>
+    <string name="session_status_done">Lokið</string>
+
+    <!-- Lists: joins two or three phrases -->
+    <string name="session_list_two">%1$s, %2$s</string>
+    <string name="session_list_three">%1$s, %2$s, %3$s</string>
+
+    <!-- Background work panel -->
+    <plurals name="session_background_work_subagent_count">
+        <item quantity="one">%1$d undirfulltrúi</item>
+        <item quantity="other">%1$d undirfulltrúar</item>
+    </plurals>
+    <plurals name="session_background_work_shell_count">
+        <item quantity="one">%1$d skel</item>
+        <item quantity="other">%1$d skeljar</item>
+    </plurals>
+    <plurals name="session_background_work_script_count">
+        <item quantity="one">%1$d skrifta</item>
+        <item quantity="other">%1$d skriftur</item>
+    </plurals>
+    <string name="session_background_work_summary">%1$s · %2$s</string>
+    <string name="session_background_work_elapsed_seconds">%1$d sek.</string>
+    <string name="session_background_work_elapsed_minutes">%1$d mín. %2$s sek.</string>
+    <string name="session_background_work_elapsed_hours">%1$d klst. %2$s mín.</string>
+    <string name="session_background_work_stop_script_label">Stöðva skriftu</string>
+    <string name="session_background_work_stop_subagent_label">Stöðva undirfulltrúa</string>
+    <string name="session_background_work_stop_shell_label">Stöðva skel</string>
+    <string name="session_background_work_stop_script_failed">Ekki tókst að stöðva skriftu</string>
+    <string name="session_background_work_stop_subagent_failed">Ekki tókst að stöðva undirfulltrúa</string>
+
+    <!-- Composer buttons -->
+    <string name="session_send_message_description">Senda skilaboð</string>
+    <string name="session_stop_description">Stöðva</string>
+    <string name="session_start_voice_call_description">Hefja símtal</string>
+    <string name="session_model_level_default">Sjálfgefið</string>
+
+    <!-- Server connection pill -->
+    <string name="session_server_reconnecting">Tengist aftur við %1$s…</string>
+    <string name="session_server_connect_failed">Ekki tókst að tengjast %1$s</string>
+    <string name="session_server_sign_in_failed">Ekki tókst að skrá sig inn á %1$s</string>
+    <string name="session_server_pair_again">Para aftur</string>
+    <string name="session_server_try_again_click_label">Reyndu aftur</string>
+    <string name="session_server_pair_again_click_label">Para aftur</string>
+
+    <!-- Export -->
+    <string name="session_export_folder_failed">Ekki tókst að búa til útflutningsmöppuna</string>
+    <string name="session_export_save_failed">Ekki tókst að vista útfluttu gögnin</string>
+
+    <!-- Session errors -->
+    <string name="session_agent_fallback_name">Fulltrúi</string>
+    <string name="session_something_went_wrong">Eitthvað fór úrskeiðis</string>
+    <string name="session_something_went_wrong_sentence">Eitthvað fór úrskeiðis.</string>
+    <string name="session_load_earlier_failed">Ekki tókst að hlaða eldri skilaboðum</string>
+    <string name="session_move_to_background_failed">Ekki tókst að færa í bakgrunn: %1$s</string>
+    <string name="session_move_failed_reason">Ekki tókst að færa setuna</string>
+    <string name="session_delivery_waiting_to_send">Bíður eftir sendingu</string>
+    <string name="session_create_failed">Ekki tókst að búa til setuna.</string>
+    <string name="session_switch_agent_failed">Ekki tókst að skipta um fulltrúa: %1$s</string>
+    <string name="session_switch_model_failed">Ekki tókst að skipta um líkan: %1$s</string>
+    <string name="session_pending_send_now_failed_details">Ekki tókst að senda skilaboðin í bið núna: %1$s</string>
+    <string name="session_pending_cancel_failed_details">Ekki tókst að hætta við skilaboðin í bið: %1$s</string>
+    <string name="session_pending_queue_failed_details">Ekki tókst að setja skilaboðin í biðröð: %1$s</string>
+    <string name="session_stopped_before_sent">Truflað áður en það var sent</string>
+    <string name="session_stop_failed">Ekki tókst að stöðva setu</string>
+    <string name="session_undo_message_failed">Ekki tókst að afturkalla skilaboðin: %1$s</string>
+    <string name="session_revert_failed">Ekki tókst að afturkalla</string>
+    <string name="session_revert_failed_details">Ekki tókst að afturkalla: %1$s</string>
+
+    <!-- Session sheet errors -->
+    <string name="session_sheet_rename_failed_title">Ekki tókst að endurnefna setu</string>
+    <string name="session_sheet_compact_failed_title">Ekki tókst að þjappa setu</string>
+    <string name="session_sheet_fork_failed_title">Ekki tókst að kvísla setu</string>
+    <string name="session_sheet_save_export_failed">Ekki tókst að vista útflutning</string>
+    <string name="session_sheet_export_failed_title">Ekki tókst að flytja út setu</string>
+
+    <!-- Attachments -->
+    <string name="session_attachment_files_unsupported">Netþjónn styður ekki skrár</string>
+    <string name="session_attachment_upload_failed">Ekki tókst að hlaða upp</string>
+    <string name="session_attachment_file_fallback_name">Skrá</string>
+    <string name="session_attachment_image_too_large">Veldu mynd sem er minni en 20 MB.</string>
+    <string name="session_attachment_image_load_failed">Ekki tókst að hlaða þessari mynd. Prófaðu aðra ljósmynd.</string>
+    <string name="session_attachment_file_add_failed">Ekki tókst að bæta þessari skrá við. Prófaðu aðra skrá.</string>
+    <plurals name="session_attachment_files_add_failed">
+        <item quantity="one">Ekki tókst að bæta við %1$d skrá.</item>
+        <item quantity="other">Ekki tókst að bæta við %1$d skrám.</item>
+    </plurals>
+    <string name="session_large_upload_title">Hlaða upp %1$s?</string>
+    <string name="session_large_upload_message_one">„%1$s“ er stór skrá. Skilaboðin verða send þegar upphleðslu á netþjóninn þinn lýkur.</string>
+    <plurals name="session_large_upload_message_many">
+        <item quantity="one">%1$d skrá er stór. Skilaboðin verða send þegar upphleðslu á netþjóninn þinn lýkur.</item>
+        <item quantity="other">%1$d skrár eru stórar. Skilaboðin verða send þegar upphleðslu á netþjóninn þinn lýkur.</item>
+    </plurals>
+
+    <!-- Header and screens -->
+    <string name="session_new_session_title">Ný seta</string>
+    <string name="session_pasted_text_screen_title">Innlímdur texti</string>
+    <string name="session_pasted_text_viewer_screen_title">Skoðari fyrir innlímdan texta</string>
+    <string name="session_context_summary">%1$d%% af %2$s</string>
+    <string name="session_context_accessibility_value">%1$d%% notuð af %2$s tókum</string>
+
+    <!-- Starter prompts (shown, then sent as the person’s message) -->
+    <string name="session_starter_project_purpose">Hvað gerir þetta verkefni?</string>
+    <string name="session_starter_code_tour">Farðu stuttlega yfir kóðann fyrir mig</string>
+    <string name="session_starter_recent_changes">Hvað hefur breyst hér nýlega?</string>
+
+    <!-- Shell output -->
+    <string name="session_shell_refresh_failed">Ekki tókst að endurhlaða úttak</string>
+    <string name="session_shell_load_earlier_failed">Ekki tókst að hlaða eldra úttaki</string>
+    <string name="session_shell_stop_failed">Ekki tókst að stöðva skel</string>
+    <string name="session_quote_remove_description">Fjarlægja tilvitnun</string>
+    <string name="session_quote_comment_placeholder">Bættu við athugasemd ef þú vilt…</string>
+    <string name="session_media_title">Margmiðlun setunnar</string>
+    <string name="session_media_filter_media">Margmiðlun</string>
+    <string name="session_media_filter_files">Skrár</string>
+    <string name="session_media_filter_links">Tenglar</string>
+    <string name="session_media_layout_description">Útlit margmiðlunar</string>
+    <string name="session_media_layout_tiles">Flýtihnappar</string>
+    <string name="session_media_layout_list">Listi</string>
+    <string name="session_media_origin_user">Sent af þér</string>
+    <string name="session_media_origin_agent">Deilt af fulltrúanum</string>
+    <string name="session_media_open_click_label">Opna</string>
+    <string name="session_media_open_link_click_label">Opna tengil</string>
+    <string name="session_media_empty_media_title">Engin margmiðlun</string>
+    <string name="session_media_empty_media_message">Myndir, myndbönd og hljóð sem er deilt í þessari setu birtast hér.</string>
+    <string name="session_media_empty_files_title">Engar skrár</string>
+    <string name="session_media_empty_files_message">Skjöl og innlímdur texti úr þessari setu birtast hér.</string>
+    <string name="session_media_empty_links_title">Engir tenglar</string>
+    <string name="session_media_empty_links_message">Vefslóðir sem deilt er í þessari setu birtast hér.</string>
+    <string name="session_media_earlier_note">Eldri skilaboð hafa ekki verið hlaðin enn.</string>
+    <string name="session_media_load_earlier">Hlaða eldri skilaboðum</string>
+    <string name="session_media_loading_earlier">Hleður…</string>
+    <string name="session_media_earlier_failed">Ekki tókst að hlaða eldri skilaboðum. Athugaðu tenginguna og reyndu aftur.</string>
+    <string name="session_media_earlier_nothing_new">Ekkert nýtt hér í skilaboðunum sem voru að hlaðast. Eldri skilaboð gætu haft meira.</string>
+</resources>

@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_new_session">Täze sessiýa</string>
+    <string name="system_start_call">Jaň başlat</string>
+    <string name="system_open_session">Sessiýany açyň</string>
+
+    <!-- Shared across screens -->
+    <string name="system_selected_description">Saýlanan</string>
+    <string name="system_last_viewed_session">Soňky görülen sessiýa</string>
+
+    <!-- Quick actions (launcher shortcuts) -->
+    <string name="system_quick_action_session_fallback">Sessiýa</string>
+    <!-- Long label: the session's title, then its project. -->
+    <string name="system_quick_action_long_label">%1$s · %2$s</string>
+
+    <!-- Shortcuts and Ask OpenCode -->
+    <string name="system_session_type_name">Sessiýa</string>
+    <string name="system_project_type_name">Taslama</string>
+    <string name="system_intent_open_session_description">OpenCode-da sessiýa açýar.</string>
+    <string name="system_intent_new_session_description">OpenCode-da täze sessiýa başladýar.</string>
+    <string name="system_intent_start_voice_call_title">Sesli jaň başlat</string>
+    <string name="system_intent_start_voice_call_description">Sessiýada OpenCode bilen sesli jaň başladýar. Sessiýa saýlanmasa, jaň soňky gören sessiýaňyzda başlanýar.</string>
+    <string name="system_intent_background_call_title">Fonda sesli jaň başlat</string>
+    <string name="system_intent_background_call_description">Programmany açman OpenCode bilen sesli jaň başladýar. Jaň ýagdaý setirinde we gulp ekranynda görkezilýär.</string>
+    <string name="system_delivery_type_name">Iberiş usuly</string>
+    <string name="system_delivery_steer">Ugrukdyr</string>
+    <string name="system_delivery_queue">Nobata goý</string>
+    <string name="system_ask_title">OpenCode-dan sora</string>
+    <string name="system_ask_description">Programmany açman OpenCode sessiýasyna habar iberýär.</string>
+    <string name="system_ask_message_title">Habar</string>
+    <string name="system_ask_message_placeholder">OpenCode näme etmeli?</string>
+    <string name="system_ask_session_title">Sessiýa</string>
+    <string name="system_ask_started_new_session">%1$s içinde täze sessiýa başlandy</string>
+    <string name="system_ask_queued_for">“%1$s” üçin nobata goýuldy</string>
+    <string name="system_ask_sent_to">“%1$s” üçin iberildi</string>
+    <string name="system_ask_your_session">sessiýaňyz</string>
+    <string name="system_ask_no_server">Ilki OpenCode-y açyň we serwere birikdiriň.</string>
+    <string name="system_ask_no_project">Ilki OpenCode-y açyň we sessiýa başladyň.</string>
+    <string name="system_ask_empty_message">Ibermäge zat ýok.</string>
+    <!-- The server's error message follows. -->
+    <string name="system_ask_send_failed">OpenCode-a iberip bolmady. %1$s</string>
+
+    <!-- Live Updates: voice call -->
+    <string name="system_call_muted">Sesi öçürilen</string>
+    <string name="system_call_unmute">Sesi aç</string>
+    <string name="system_call_mute">Sesi öçür</string>
+    <string name="system_call_end">Jaňy tamamla</string>
+    <string name="system_call_connecting">Birikdirilýär…</string>
+    <string name="system_call_reconnecting">Täzeden birikdirilýär…</string>
+    <string name="system_call_ended">Jaň tamamlandy</string>
+    <string name="system_call_end_title">Jaňy tamamla</string>
+    <string name="system_call_toggle_mute_title">Jaňyň sesini öçür ýa-da aç</string>
+
+    <!-- Live Updates: hands-free recording -->
+    <string name="system_recording_active">Ses ýazylýar</string>
+    <string name="system_recording_stopped">Ses ýazgysy duruzyldy</string>
+    <string name="system_recording_stop">Ses ýazgyny duruz</string>
+    <string name="system_recording_stop_title">Ses ýazgyny duruz</string>
+    <string name="system_recording_new_session">Täze sessiýa</string>
+
+    <!-- Live Updates: session run -->
+    <string name="system_session_working">Işleýär</string>
+    <string name="system_session_last_seen_working">Soňky belli ýagdaý: işleýär</string>
+    <!-- Where the run is (Working), then its current step (a tool name, Thinking or Replying). -->
+    <string name="system_session_status_with_step">%1$s · %2$s</string>
+    <string name="system_session_step_thinking">Pikir ýöretme</string>
+    <string name="system_session_step_replying">Jogap berýär</string>
+    <string name="system_session_needs_input">Jogabyňyz gerek</string>
+    <string name="system_session_input">Giriş</string>
+    <string name="system_session_done">Taýýar</string>
+    <string name="system_session_failed">Şowsuz</string>
+
+    <!-- Session notifications -->
+    <string name="system_notification_placeholder_body">Täze işjeňlik</string>
+
+    <!-- Notification channels -->
+    <string name="system_channel_voice_calls">Sesli jaňlar</string>
+    <string name="system_channel_recording">Ses ýazylýar</string>
+    <string name="system_channel_session_runs">Sessiýa işledilişleri</string>
+    <string name="system_channel_session_updates">Sessiýa täzelenmeleri</string>
+    <string name="system_channel_shared_items">Paýlaşylan zatlar</string>
+    <string name="system_channel_push_attention">Ünsüňiz gerek</string>
+    <string name="system_channel_push_finished">Tamamlandy</string>
+    <string name="system_channel_push_failed">Şowsuz</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">%1$d buýruk işletmek isleýär</item>
+        <item quantity="other">%1$d buýruk işletmek isleýär</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">%1$d faýl redaktirlemek isleýär</item>
+        <item quantity="other">%1$d faýl redaktirlemek isleýär</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">%1$d faýl okamak isleýär</item>
+        <item quantity="other">%1$d faýl okamak isleýär</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">Sahypa almak isleýär</string>
+    <string name="system_push_permission_websearch">Webde gözlemek isleýär</string>
+    <string name="system_push_permission_external_directory">Taslamadan daşardaky papkany ulanmak isleýär</string>
+    <string name="system_push_permission_other">%1$s ulanmak isleýär</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">Ýene %1$d</item>
+        <item quantity="other">Ýene %1$d</item>
+    </plurals>
+    <string name="system_push_question_position">Sorag %1$d/%2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$d wariant</item>
+        <item quantity="other">%1$d wariant</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">Ýene %1$d wariant</item>
+        <item quantity="other">Ýene %1$d wariant</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">%1$d fon işi henizem işleýär</item>
+        <item quantity="other">%1$d fon işi henizem işleýär</item>
+    </plurals>
+    <string name="system_push_finished">Tamamlandy</string>
+    <string name="system_push_failed">Şowsuz</string>
+    <string name="system_push_failed_rate_limit">Talap çägi doldy</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">Talap çägi doldy. %1$d sekuntdan täzeden synanyşyň.</item>
+        <item quantity="other">Talap çägi doldy. %1$d sekuntdan täzeden synanyşyň.</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">Talap çägi doldy. %1$d minutdan täzeden synanyşyň.</item>
+        <item quantity="other">Talap çägi doldy. %1$d minutdan täzeden synanyşyň.</item>
+    </plurals>
+    <string name="system_push_failed_auth">Üpjün ediji girişi kabul etmedi</string>
+    <string name="system_push_public_permission">Rugsat gerek</string>
+    <string name="system_push_public_question">Soragy bar</string>
+    <string name="system_push_action_allow">Rugsat beriň</string>
+    <string name="system_push_action_always_allow">Elmydama rugsat beriň</string>
+    <string name="system_push_action_deny">Inkär et</string>
+    <string name="system_push_action_reply">Jogap ber</string>
+    <string name="system_push_action_open">Açyň</string>
+    <string name="system_push_hint_answer">Öz jogabyňyzy ýazyň</string>
+    <string name="system_push_hint_reply">OpenCode-a jogap beriň</string>
+    <string name="system_push_send_failed">Iberip bolmady. Sessiýany açmak üçin basyň.</string>
+
+    <!-- Share sheet: notifications -->
+    <string name="system_share_continue_notification_body">OpenCode-da dowam etmek üçin basyň</string>
+
+    <!-- Share sheet -->
+    <string name="system_share_your_server">serweriňiz</string>
+    <string name="system_share_new_session_in_project">Täze sessiýa · %1$s</string>
+    <string name="system_share_save_failed_message">Täzeden synanyş. Gaýtalansa, bu enjamda biraz ýer boşadyň.</string>
+    <!-- The session's title, then its project. -->
+    <string name="system_share_session_chip_description">%1$s, %2$s</string>
+    <string name="system_share_problem_unreachable">%1$s bilen birigip bolmady</string>
+    <string name="system_share_problem_too_large">Bu ýerden şeýle uly faýllary iberip bolmady</string>
+    <string name="system_share_problem_uploads_unsupported">%1$s üçin faýllary ýükläp bolmady</string>
+    <string name="system_share_problem_sign_in">%1$s üçin girip bolmady</string>
+    <string name="system_share_problem_send">%1$s üçin iberip bolmady</string>
+    <string name="system_share_problem_no_credentials">Bu ýerden ibermek üçin OpenCode-y bir gezek açyň</string>
+    <plurals name="system_share_image_count">
+        <item quantity="one">%d surat</item>
+        <item quantity="other">%d surat</item>
+    </plurals>
+    <plurals name="system_share_file_count">
+        <item quantity="one">%d faýl</item>
+        <item quantity="other">%d faýl</item>
+    </plurals>
+    <plurals name="system_share_images_skipped">
+        <item quantity="one">%d suraty goşup bolmady</item>
+        <item quantity="other">%d suraty goşup bolmady</item>
+    </plurals>
+    <plurals name="system_share_files_skipped">
+        <item quantity="one">%d faýly goşup bolmady</item>
+        <item quantity="other">%d faýly goşup bolmady</item>
+    </plurals>
+    <string name="system_share_save_failed_title">OpenCode üçin saklap bolmady</string>
+    <string name="system_share_continue_description">OpenCode-da dowam et</string>
+    <string name="system_share_no_server_title">Ilki serwere birigiň</string>
+    <string name="system_share_no_server_message">OpenCode-y açyp, kompýuteriňize birigiň, soň täzeden paýlaşyň.</string>
+    <string name="system_share_send_later">Soň iber</string>
+    <string name="system_share_saved_continue">Ýatda saklandy. Dowam etmek üçin OpenCode-y açyň</string>
+    <string name="system_share_loading_description">Paýlaşylan zatlar ýüklenýär</string>
+    <string name="system_share_image_description">Surat</string>
+    <string name="system_share_image_position_description">Surat %1$d / %2$d</string>
+    <string name="system_share_search_sessions_description">Gözleg sessiýalary</string>
+    <string name="system_share_new_session_in_project_description">%1$s taslamasynda täze sessiýa</string>
+    <string name="system_share_choose_project_description">Taslamasyny saýlaň</string>
+    <string name="system_share_message_placeholder">Habar</string>
+    <string name="system_share_sent_to">%1$s üçin iberildi</string>
+    <string name="system_share_sending_description">Iberilýär</string>
+    <string name="system_share_sent_description">Iberildi</string>
+    <string name="system_share_sessions_title">Sessiýalar</string>
+    <string name="system_share_pinned_header">Berkidilen</string>
+    <string name="system_share_recents_header">Soňky</string>
+
+    <!-- Widget configuration -->
+</resources>

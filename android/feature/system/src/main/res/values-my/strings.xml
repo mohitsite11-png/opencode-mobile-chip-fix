@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_new_session">စက်ရှင်အသစ်</string>
+    <string name="system_start_call">ခေါ်ဆိုမှု စတင်ပါ</string>
+    <string name="system_open_session">စက်ရှင်ကို ဖွင့်ပါ</string>
+
+    <!-- Shared across screens -->
+    <string name="system_selected_description">ရွေးထားသည်</string>
+    <string name="system_last_viewed_session">နောက်ဆုံးကြည့်ခဲ့သော စက်ရှင်</string>
+
+    <!-- Quick actions (launcher shortcuts) -->
+    <string name="system_quick_action_session_fallback">စက်ရှင်</string>
+    <!-- Long label: the session's title, then its project. -->
+    <string name="system_quick_action_long_label">%1$s · %2$s</string>
+
+    <!-- Shortcuts and Ask OpenCode -->
+    <string name="system_session_type_name">စက်ရှင်</string>
+    <string name="system_project_type_name">ပရောဂျက်</string>
+    <string name="system_intent_open_session_description">OpenCode တွင် စက်ရှင်တစ်ခုကို ဖွင့်ပါမည်။</string>
+    <string name="system_intent_new_session_description">OpenCode တွင် စက်ရှင်အသစ် စတင်ပါမည်။</string>
+    <string name="system_intent_start_voice_call_title">အသံခေါ်ဆိုမှု စတင်ပါ</string>
+    <string name="system_intent_start_voice_call_description">စက်ရှင်တစ်ခုတွင် OpenCode နှင့် အသံခေါ်ဆိုမှု စတင်ပါမည်။ စက်ရှင် မရွေးထားလျှင် နောက်ဆုံးကြည့်ခဲ့သော စက်ရှင်တွင် စတင်ပါမည်။</string>
+    <string name="system_intent_background_call_title">နောက်ခံတွင် အသံခေါ်ဆိုမှု စတင်ပါ</string>
+    <string name="system_intent_background_call_description">အက်ပ်ကို မဖွင့်ဘဲ OpenCode နှင့် အသံခေါ်ဆိုမှု စတင်ပါမည်။ ခေါ်ဆိုမှုကို အခြေအနေပြဘားနှင့် လော့ခ်မျက်နှာပြင်တွင် ပြပါမည်။</string>
+    <string name="system_delivery_type_name">ပို့နည်း</string>
+    <string name="system_delivery_steer">လမ်းညွှန်ပါ</string>
+    <string name="system_delivery_queue">တန်းစီပါ</string>
+    <string name="system_ask_title">OpenCode ကို မေးပါ</string>
+    <string name="system_ask_description">အက်ပ်ကို မဖွင့်ဘဲ OpenCode စက်ရှင်သို့ မက်ဆေ့ဂျ် ပို့ပါမည်။</string>
+    <string name="system_ask_message_title">မက်ဆေ့ဂျ်</string>
+    <string name="system_ask_message_placeholder">OpenCode ကို ဘာလုပ်စေချင်ပါသလဲ။</string>
+    <string name="system_ask_session_title">စက်ရှင်</string>
+    <string name="system_ask_started_new_session">%1$s တွင် စက်ရှင်အသစ် စတင်ပြီးပါပြီ</string>
+    <string name="system_ask_queued_for">“%1$s” အတွက် တန်းစီထားသည်။</string>
+    <string name="system_ask_sent_to">“%1$s” သို့ ပို့ပြီးပါပြီ</string>
+    <string name="system_ask_your_session">သင့်စက်ရှင်</string>
+    <string name="system_ask_no_server">OpenCode ကို ဖွင့်ပြီး ဆာဗာတစ်ခုသို့ အရင်ချိတ်ဆက်ပါ။</string>
+    <string name="system_ask_no_project">OpenCode ကို ဖွင့်ပြီး စက်ရှင်တစ်ခု အရင်စတင်ပါ။</string>
+    <string name="system_ask_empty_message">ပို့စရာ မရှိပါ။</string>
+    <!-- The server's error message follows. -->
+    <string name="system_ask_send_failed">OpenCode သို့ မပို့နိုင်ပါ။ %1$s</string>
+
+    <!-- Live Updates: voice call -->
+    <string name="system_call_muted">အသံပိတ်ထားသည်</string>
+    <string name="system_call_unmute">အသံပြန်ဖွင့်ပါ</string>
+    <string name="system_call_mute">အသံပိတ်ပါ</string>
+    <string name="system_call_end">ဖုန်းချပါ</string>
+    <string name="system_call_connecting">ချိတ်ဆက်နေသည်…</string>
+    <string name="system_call_reconnecting">ပြန်ချိတ်ဆက်နေသည်…</string>
+    <string name="system_call_ended">ခေါ်ဆိုမှု ပြီးဆုံးပါပြီ</string>
+    <string name="system_call_end_title">ဖုန်းချပါ</string>
+    <string name="system_call_toggle_mute_title">ခေါ်ဆိုမှုအသံ ပိတ်ပါ သို့မဟုတ် ပြန်ဖွင့်ပါ</string>
+
+    <!-- Live Updates: hands-free recording -->
+    <string name="system_recording_active">အသံဖမ်းနေသည်</string>
+    <string name="system_recording_stopped">အသံဖမ်းခြင်း ရပ်ထားသည်</string>
+    <string name="system_recording_stop">အသံဖမ်းခြင်းကို ရပ်ပါ</string>
+    <string name="system_recording_stop_title">အသံဖမ်းခြင်းကို ရပ်ပါ</string>
+    <string name="system_recording_new_session">စက်ရှင်အသစ်</string>
+
+    <!-- Live Updates: session run -->
+    <string name="system_session_working">အလုပ်လုပ်တယ်။</string>
+    <string name="system_session_last_seen_working">နောက်ဆုံးတွေ့ချိန်တွင် အလုပ်လုပ်နေသည်</string>
+    <!-- Where the run is (Working), then its current step (a tool name, Thinking or Replying). -->
+    <string name="system_session_status_with_step">%1$s · %2$s</string>
+    <string name="system_session_step_thinking">စဉ်းစားနေသည်။</string>
+    <string name="system_session_step_replying">ပြန်ဖြေနေသည်</string>
+    <string name="system_session_needs_input">သင့်ထည့်သွင်းမှု လိုအပ်သည်</string>
+    <string name="system_session_input">ထည့်သွင်းမှု</string>
+    <string name="system_session_done">ပြီးပါပြီ</string>
+    <string name="system_session_failed">မအောင်မြင်ပါ။</string>
+
+    <!-- Session notifications -->
+    <string name="system_notification_placeholder_body">လုပ်ဆောင်ချက်အသစ်</string>
+
+    <!-- Notification channels -->
+    <string name="system_channel_voice_calls">အသံခေါ်ဆိုမှုများ</string>
+    <string name="system_channel_recording">အသံဖမ်းနေသည်</string>
+    <string name="system_channel_session_runs">စက်ရှင် လုပ်ဆောင်မှုများ</string>
+    <string name="system_channel_session_updates">စက်ရှင် အပ်ဒိတ်များ</string>
+    <string name="system_channel_shared_items">မျှဝေထားသော အရာများ</string>
+    <string name="system_channel_push_attention">သင့်ကို လိုအပ်သည်</string>
+    <string name="system_channel_push_finished">ပြီးဆုံးခဲ့သည်</string>
+    <string name="system_channel_push_failed">မအောင်မြင်ပါ</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="other">အမိန့် %1$d ခု လုပ်ဆောင်လိုသည်</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="other">ဖိုင် %1$d ခု တည်းဖြတ်လိုသည်</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="other">ဖိုင် %1$d ခု ဖတ်လိုသည်</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">စာမျက်နှာတစ်ခု ရယူလိုသည်</string>
+    <string name="system_push_permission_websearch">ဝဘ်တွင် ရှာဖွေလိုသည်</string>
+    <string name="system_push_permission_external_directory">ပရောဂျက်ပြင်ပရှိ ဖိုင်တွဲတစ်ခုကို သုံးလိုသည်</string>
+    <string name="system_push_permission_other">%1$s ကို သုံးလိုသည်</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="other">နောက်ထပ် %1$d ခု</item>
+    </plurals>
+    <string name="system_push_question_position">မေးခွန်း %1$d / %2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="other">ရွေးချယ်စရာ %1$d ခု</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="other">နောက်ထပ် ရွေးချယ်စရာ %1$d ခု</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="other">နောက်ကွယ်လုပ်ငန်း %1$d ခု လုပ်ဆောင်နေဆဲဖြစ်သည်</item>
+    </plurals>
+    <string name="system_push_finished">ပြီးဆုံးခဲ့သည်</string>
+    <string name="system_push_failed">မအောင်မြင်ပါ</string>
+    <string name="system_push_failed_rate_limit">တောင်းဆိုမှု ကန့်သတ်ခံရသည်</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="other">တောင်းဆိုမှု ကန့်သတ်ခံရသည်။ %1$d စက္ကန့်အကြာတွင် ပြန်ကြိုးစားပါ။</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="other">တောင်းဆိုမှု ကန့်သတ်ခံရသည်။ %1$d မိနစ်အကြာတွင် ပြန်ကြိုးစားပါ။</item>
+    </plurals>
+    <string name="system_push_failed_auth">ဝန်ဆောင်မှုပေးသူက အကောင့်ဝင်မှုကို လက်မခံပါ</string>
+    <string name="system_push_public_permission">ခွင့်ပြုချက် လိုအပ်သည်</string>
+    <string name="system_push_public_question">မေးခွန်းတစ်ခု ရှိသည်</string>
+    <string name="system_push_action_allow">ခွင့်ပြုပါ</string>
+    <string name="system_push_action_always_allow">အမြဲခွင့်ပြုပါ။</string>
+    <string name="system_push_action_deny">ငြင်းဆို</string>
+    <string name="system_push_action_reply">ပြန်ဖြေပါ</string>
+    <string name="system_push_action_open">ဖွင့်ပါ။</string>
+    <string name="system_push_hint_answer">ကိုယ်ပိုင်အဖြေ ရိုက်ထည့်ပါ</string>
+    <string name="system_push_hint_reply">OpenCode ကို ပြန်ဖြေပါ</string>
+    <string name="system_push_send_failed">မပို့နိုင်ပါ။ စက်ရှင်ကို ဖွင့်ရန် နှိပ်ပါ။</string>
+
+    <!-- Share sheet: notifications -->
+    <string name="system_share_continue_notification_body">OpenCode တွင် ဆက်လုပ်ရန် နှိပ်ပါ</string>
+
+    <!-- Share sheet -->
+    <string name="system_share_your_server">သင့်ဆာဗာ</string>
+    <string name="system_share_new_session_in_project">စက်ရှင်အသစ် · %1$s</string>
+    <string name="system_share_save_failed_message">ပြန်ကြိုးစားပါ။ ဆက်ဖြစ်နေပါက ဤစက်တွင် နေရာလွတ်အချို့ ရှင်းပေးပါ။</string>
+    <!-- The session's title, then its project. -->
+    <string name="system_share_session_chip_description">%1$s၊ %2$s</string>
+    <string name="system_share_problem_unreachable">%1$s ကို ချိတ်ဆက်မရပါ</string>
+    <string name="system_share_problem_too_large">ဤမျှကြီးသော ဖိုင်များကို ဤနေရာမှ မပို့နိုင်ပါ</string>
+    <string name="system_share_problem_uploads_unsupported">%1$s သို့ ဖိုင်များ အပ်လုဒ်မလုပ်နိုင်ပါ</string>
+    <string name="system_share_problem_sign_in">%1$s သို့ အကောင့်မဝင်နိုင်ပါ</string>
+    <string name="system_share_problem_send">%1$s သို့ မပို့နိုင်ပါ</string>
+    <string name="system_share_problem_no_credentials">ဤနေရာမှ ပို့ရန် OpenCode ကို တစ်ကြိမ်ဖွင့်ပါ</string>
+    <plurals name="system_share_image_count">
+        <item quantity="other">ပုံ %d ပုံ</item>
+    </plurals>
+    <plurals name="system_share_file_count">
+        <item quantity="other">ဖိုင် %d ဖိုင်</item>
+    </plurals>
+    <plurals name="system_share_images_skipped">
+        <item quantity="other">ပုံ %d ပုံကို မထည့်နိုင်ပါ</item>
+    </plurals>
+    <plurals name="system_share_files_skipped">
+        <item quantity="other">ဖိုင် %d ဖိုင်ကို မထည့်နိုင်ပါ</item>
+    </plurals>
+    <string name="system_share_save_failed_title">OpenCode အတွက် မသိမ်းနိုင်ပါ</string>
+    <string name="system_share_continue_description">OpenCode တွင် ဆက်လုပ်ပါ</string>
+    <string name="system_share_no_server_title">ဆာဗာကို အရင်ချိတ်ဆက်ပါ</string>
+    <string name="system_share_no_server_message">OpenCode ကိုဖွင့်ပြီး သင့်ကွန်ပျူတာနှင့် ချိတ်ဆက်ပါ။ ထို့နောက် ပြန်မျှဝေပါ။</string>
+    <string name="system_share_send_later">နောက်မှ ပို့ပါ</string>
+    <string name="system_share_saved_continue">သိမ်းပြီးပါပြီ။ ဆက်လုပ်ရန် OpenCode ကို ဖွင့်ပါ</string>
+    <string name="system_share_loading_description">မျှဝေထားသော အရာများကို တင်နေသည်</string>
+    <string name="system_share_image_description">ပုံ</string>
+    <string name="system_share_image_position_description">ပုံ %2$d ပုံအနက် %1$d ပုံမြောက်</string>
+    <string name="system_share_search_sessions_description">စက်ရှင်များကို ရှာပါ</string>
+    <string name="system_share_new_session_in_project_description">%1$s တွင် စက်ရှင်အသစ်</string>
+    <string name="system_share_choose_project_description">၎င်း၏ ပရောဂျက်ကို ရွေးပါ</string>
+    <string name="system_share_message_placeholder">မက်ဆေ့ဂျ်</string>
+    <string name="system_share_sent_to">%1$s သို့ ပို့ပြီးပါပြီ</string>
+    <string name="system_share_sending_description">ပို့နေသည်</string>
+    <string name="system_share_sent_description">ပို့ပြီးပါပြီ</string>
+    <string name="system_share_sessions_title">ဆက်ရှင်များ</string>
+    <string name="system_share_pinned_header">ထိပ်တွင် ချိတ်ထားသည်များ</string>
+    <string name="system_share_recents_header">လတ်တလော</string>
+
+    <!-- Widget configuration -->
+</resources>

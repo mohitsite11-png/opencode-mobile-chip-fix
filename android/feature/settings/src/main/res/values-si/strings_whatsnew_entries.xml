@@ -1,0 +1,924 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- What’s New entries, oldest first: one group per file in whatsnew/entries/. -->
+
+    <!-- 2026-10-06-01-voice-messages -->
+    <string name="settings_whatsnew_entry_voice_messages_title">හඬ පණිවිඩ</string>
+    <string name="settings_whatsnew_entry_voice_messages_summary">හඬ ඔබ වෙනුවෙන් සැසියකින් අසන දේ, තරංග සලකුණක් සහිත හඬ පණිවිඩයක් ලෙස පෙන්වයි.</string>
+
+    <!-- 2026-10-07-01-attachment-menu-hold -->
+    <string name="settings_whatsnew_entry_attachment_menu_hold_title">+ සමඟ අමුණන්න</string>
+    <string name="settings_whatsnew_entry_attachment_menu_hold_summary">කැමරාව, ඡායාරූප සහ ගොනු සහිත + මෙනුව පණිවිඩ කොටුවෙන් විහිදේ. එකවර තෝරාගන්න + ඔබාගෙන ඇඟිල්ල ලිස්සා යවන්න.</string>
+    <string name="settings_whatsnew_entry_attachment_menu_hold_detail_1">ඡායාරූප පණිවිඩ කොටුවට ඉහළින් විවෘත වේ; ඇමිණීමට ඡායාරූප මත තට්ටු කරන්න.</string>
+    <string name="settings_whatsnew_entry_attachment_menu_hold_detail_2">කැමරාවේ කාච බොත්තම්, විශාලනය කිරීමට පින්ච් කරන්න, තට්ටු කර නාභිගත කිරීම සහ ෆ්ලෑෂ් ඇත.</string>
+    <string name="settings_whatsnew_entry_attachment_menu_hold_example">+ ඔබාගෙන, ඡායාරූප වෙත ඉහළට ලිස්සා ගොස් අතහරින්න</string>
+
+    <!-- 2026-10-08-01-voice-webrtc-weak-connection -->
+    <string name="settings_whatsnew_entry_voice_webrtc_weak_connection_title">වඩා ස්ථාවර ඇමතුම්</string>
+    <string name="settings_whatsnew_entry_voice_webrtc_weak_connection_summary">සම්බන්ධතාවය දුර්වල වූ විට ඇමතුම තත්පර ගණනක් නිහඬ නොවී, කෙටි බාධාවක් පමණක් ඇති වේ.</string>
+
+    <!-- 2026-10-08-02-mute-sessions -->
+    <string name="settings_whatsnew_entry_mute_sessions_title">සැසි නිහඬ කරන්න</string>
+    <string name="settings_whatsnew_entry_mute_sessions_summary">නිහඬ කළ සැසි ලැයිස්තුවේ තිබුණත්, අලුත් දේ බලන්න වෙත එක් නොවන අතර නොකියවූ තිතක්ද නොපෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_mute_sessions_detail_1">සියල්ල කියවූ ලෙස සලකුණු කිරීමට අලුත් දේ බලන්න ඔබාගෙන සිටින්න. ඔබේ ප්‍රතිචාරය බලා සිටින සැසි ඉතිරි වේ.</string>
+    <string name="settings_whatsnew_entry_mute_sessions_example">පැති පැනලයේ සැසියක් ඔබාගෙන සිට නිහඬ කරන්න තට්ටු කරන්න</string>
+
+    <!-- 2026-10-08-03-pair-from-anywhere -->
+    <string name="settings_whatsnew_entry_pair_from_anywhere_title">ඕනෑම තැනක සිට යුගල කරන්න</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_summary">එකම Wi-Fi ජාලයක් හෝ Tailscale නැතිව ඕනෑම ජාලයකින් සම්බන්ධ වීමට පරිගණකයේ opencode pair --remote ධාවනය කරන්න.</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">පෙන්වන කේතය පරිලෝකනය කරන්න, නැතිනම් එහි ලැබෙන සබැඳිය අලවන්න.</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote ධාවනය කර, පසුව ඔබේ %1$s හි සේවාදායකය එක් කරන්න</string>
+
+    <!-- 2026-10-08-04-drawer-peek -->
+    <string name="settings_whatsnew_entry_drawer_peek_title">සැසි ක්‍රියාකාරී වූ වේලාව</string>
+    <string name="settings_whatsnew_entry_drawer_peek_summary">එක් එක් සැසිය අවසන් වරට ක්‍රියාකාරී වූ වේලාව බැලීමට සැසි ලැයිස්තුව සැසිය දෙසට අදින්න.</string>
+    <string name="settings_whatsnew_entry_drawer_peek_detail_1">ලැයිස්තුව මත වමට ස්වයිප් කළ විට එය වැසේ.</string>
+    <string name="settings_whatsnew_entry_drawer_peek_example">සැසි ලැයිස්තුව විවෘත කර දකුණට අදින්න</string>
+
+    <!-- 2026-10-08-05-dictation-keeps-going -->
+    <string name="settings_whatsnew_entry_dictation_keeps_going_title">කියා යවන්න</string>
+    <string name="settings_whatsnew_entry_dictation_keeps_going_summary">කියා ලියවීමට මයික් එක තට්ටු කරන්න. පටිගත කිරීමේ තීරුවෙන් කෙළින්ම යවන්න, නැතිනම් මුලින් පරීක්ෂා කිරීමට නවත්වන්න තට්ටු කරන්න.</string>
+    <string name="settings_whatsnew_entry_dictation_keeps_going_detail_1">කතා කිරීමට මයික් එක ඔබාගෙන සිටින්න. අගුලු දැමීමට ඉහළට හෝ අවලංගු කිරීමට වමට ලිස්සා යන්න.</string>
+    <string name="settings_whatsnew_entry_dictation_keeps_going_detail_2">යෙදුමෙන් ඉවත් වුවත් පටිගත කිරීම දිගටම සිදු වේ. එය නැවැත්වීමට Live Activity භාවිත කළ හැක.</string>
+    <string name="settings_whatsnew_entry_dictation_keeps_going_detail_3">පටිගත කරන අතරතුර සැසි මාරු කළොත්, යවන්න තට්ටු කළ විට තිරයේ ඇති සැසියට යැවේ.</string>
+    <string name="settings_whatsnew_entry_dictation_keeps_going_example">මයික් එක තට්ටු කර, වාක්‍යයක් කියා, යවන්න තට්ටු කරන්න</string>
+
+    <!-- 2026-10-08-06-siri-shortcuts-spotlight -->
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">යෙදුම් ක්‍රියා සහ කෙටිමං</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Google Assistant හි යෙදුම් ක්‍රියා, යෙදුම් කෙටිමං හෝ ඉක්මන් සැකසීම් හරහා ඇමතුමක් හෝ සැසියක් අරඹන්න, නැතිනම් පණිවිඩයක් යවන්න.</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">මෑත සැසි බැලීමට යෙදුමේ නිරූපකය ඔබාගෙන සිටින්න.</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">“Hey Google, start a voice call in OpenCode” කියන්න</string>
+
+    <!-- 2026-10-09-01-working-orb -->
+    <string name="settings_whatsnew_entry_working_orb_title">තත්ත්ව ගෝලය</string>
+    <string name="settings_whatsnew_entry_working_orb_summary">ක්‍රියා කරමින් අසල සහ උප නියෝජිත කාඩ්පත්වල ඇති ගෝලයක් නියෝජිතයා කරන දේ පෙන්වයි. වැඩ අවසන් වූ විට එය පිටපත් කිරීමේ බොත්තම වේ.</string>
+
+    <!-- 2026-10-09-02-shell-glyph -->
+    <string name="settings_whatsnew_entry_shell_glyph_title">ෂෙල් ක්‍රියාකාරකම්</string>
+    <string name="settings_whatsnew_entry_shell_glyph_summary">ක්‍රියාත්මක ෂෙල් එකක ප්‍රතිදානය ලැබෙන විට එහි &gt;_ ප්‍රොම්ප්ට් එක වටා චලනයක් දිස් වේ.</string>
+
+    <!-- 2026-10-09-03-math-and-diagrams -->
+    <string name="settings_whatsnew_entry_math_and_diagrams_title">ගණිතය සහ රූපසටහන්</string>
+    <string name="settings_whatsnew_entry_math_and_diagrams_summary">ප්‍රතිචාරවල ගණිත ප්‍රකාශන නිසි ලෙස පෙන්වන අතර Mermaid රූපසටහන්ද ඇඳේ.</string>
+    <string name="settings_whatsnew_entry_math_and_diagrams_detail_1">විශාල කිරීමට රූපසටහනක් තට්ටු කරන්න, නැතිනම් මූලාශ්‍රය බැලීමට එය ඔබාගෙන සිටින්න.</string>
+    <string name="settings_whatsnew_entry_math_and_diagrams_detail_2">ගණිත ප්‍රකාශන ඔබේ පෙළ ප්‍රමාණයට ගැළපේ.</string>
+    <string name="settings_whatsnew_entry_math_and_diagrams_example">පණිවිඩයක් යවන ආකාරය දැක්වෙන ගැලීම් සටහනක් ඉල්ලන්න</string>
+    <string name="settings_whatsnew_entry_math_and_diagrams_prompt">පණිවිඩයක් යවන ආකාරය දැක්වෙන ගැලීම් සටහනක් අඳින්න</string>
+
+    <!-- 2026-10-09-05-server-switcher -->
+    <string name="settings_whatsnew_entry_server_switcher_title">සේවාදායකයන් මාරු කරන්න</string>
+    <string name="settings_whatsnew_entry_server_switcher_summary">දැනට සම්බන්ධ සේවාදායකය පැති පැනලයේ මාතෘකාවයි. වෙනත් සේවාදායකයකට මාරු වීමට හෝ එකක් එක් කිරීමට එය තට්ටු කරන්න.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_1">සැකසීම් තුළ සම්බන්ධතාවය සජීවී ස්පන්දනයක් ලෙසත්, සේවාදායක නම අසල දත්ත ගොස් එන කාලයත් පෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">සේවාදායකයක් නැවත නම් කරන්න; එම නම භාවිත කරන්නේ මෙම %1$s පමණි.</string>
+    <string name="settings_whatsnew_entry_server_switcher_example">පැති පැනලය විවෘත කර, සේවාදායක නම තට්ටු කර, ඔබේ අනෙක් පරිගණකය එක් කරන්න</string>
+
+    <!-- 2026-10-10-01-share-opened-files -->
+    <string name="settings_whatsnew_entry_share_opened_files_title">ඡායාරූප මෙන් රූප</string>
+    <string name="settings_whatsnew_entry_share_opened_files_summary">රූප සැසිය තුළ සම්පූර්ණයෙන් පෙන්වන අතර ඡායාරූප මෙන් විවෘත වේ: විශාලනය කිරීමට පින්ච් කරන්න, මාරු වීමට ස්වයිප් කරන්න, වැසීමට පහළට අදින්න.</string>
+    <string name="settings_whatsnew_entry_share_opened_files_detail_1">නියෝජිතයා සඳහන් කරන සෑම ගොනුවක්ම යෙදුම තුළ විවෘත වේ.</string>
+    <string name="settings_whatsnew_entry_share_opened_files_detail_2">බෙදාගන්න හරහා වීඩියෝ සහ ශ්‍රව්‍ය ඇතුළු ඔබ විවෘත කරන ඕනෑම දෙයක් ඡායාරූප හෝ ගොනු වෙත සුරැකිය හැක.</string>
+    <string name="settings_whatsnew_entry_share_opened_files_example">තිර රූ කිහිපයක් කියවන්නැයි නියෝජිතයාගෙන් ඉල්ලන්න. ඉන්පසු එකක් තට්ටු කර පහළට අදින්න</string>
+
+    <!-- 2026-10-10-02-call-voice -->
+    <string name="settings_whatsnew_entry_call_voice_title">හඬ ඇමතුම්</string>
+    <string name="settings_whatsnew_entry_call_voice_summary">හිස් පණිවිඩ කොටුවේ තරංග සලකුණ තට්ටු කර කතා කරන්න. ඔබ කතා කරන අතරතුර හඬ ඔබේ සැසිවල වැඩ කර, අවසන් වූ විට ඔබට කියයි.</string>
+    <string name="settings_whatsnew_entry_call_voice_detail_1">ඕනෑම සැසියක් නමින් ඉල්ලන්න: හඬ එය විවෘත කර එහි වැඩ අරඹයි හෝ වැඩට මඟ පෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_call_voice_detail_2">එය කතා කරන අතරතුර කතා කර නවත්වන්න, නැතිනම් වැඩ කෙසේ යනවාදැයි අසන්න.</string>
+    <string name="settings_whatsnew_entry_call_voice_detail_3">සජීවී උපසිරැසි බලන්න ඇමතුම් තීරුව තට්ටු කරන්න.</string>
+    <string name="settings_whatsnew_entry_call_voice_detail_4">අගුළු තිරයේදීත් ඇමතුමේ දැනුම්දීමෙන් නිහඬ කරන්න හෝ ඇමතුම අවසන් කරන්න.</string>
+    <string name="settings_whatsnew_entry_call_voice_detail_5">නියෝජිතයා වැඩ කරන අතරතුර ඇමතීමට නවත්වන්න බොත්තම ඔබාගෙන සිටින්න.</string>
+    <string name="settings_whatsnew_entry_call_voice_detail_6">සැකසීම් → හඬ තුළින් හඬක් තෝරන්න.</string>
+    <string name="settings_whatsnew_entry_call_voice_example">ඇමතුමක් අරඹා “මගේ උඩුගත කිරීමේ නිවැරදි කිරීම් සැසිය විවෘත කරලා පරීක්ෂණ බලන්න” කියන්න</string>
+
+    <!-- 2026-10-10-03-drawer-one-edge -->
+    <string name="settings_whatsnew_entry_drawer_one_edge_title">වඩා පිළිවෙළ පැති පැනලයක්</string>
+    <string name="settings_whatsnew_entry_drawer_one_edge_summary">පේළි එකම දාරයකින් ඇරඹේ. තත්ත්ව තිත් එක් එක් පේළියේ අග ඇති අතර, සෙවුම් බොත්තම ඉහළින් ඇත.</string>
+
+    <!-- 2026-10-11-01-paste-as-a-card -->
+    <string name="settings_whatsnew_entry_paste_as_a_card_title">දිගු ඇලවීම් කාඩ්පත් ලෙස</string>
+    <string name="settings_whatsnew_entry_paste_as_a_card_summary">දිගු පෙළක් ඇලවූ විට එය රූප අසල ඇලවූ පෙළ කාඩ්පතක් ලෙස පෙනේ. නියෝජිතයා එහි සියල්ලම කියවයි.</string>
+    <string name="settings_whatsnew_entry_paste_as_a_card_detail_1">ඇලවූ මුළු පෙළම කියවීමට කාඩ්පත තට්ටු කරන්න. පිටපත් කරන්න සහ බෙදාගන්න විකල්පත් ඇත.</string>
+    <string name="settings_whatsnew_entry_paste_as_a_card_detail_2">දිගු පණිවිඩ පේළි කිහිපයකට හැකිළේ. ඉතිරියට තව පෙන්වන්න තට්ටු කරන්න.</string>
+    <string name="settings_whatsnew_entry_paste_as_a_card_example">දිගු ලොගයක් පිටපත් කර පණිවිඩ කොටුවට අලවා කාඩ්පත තට්ටු කරන්න</string>
+
+    <!-- 2026-10-11-02-ride-out-drops -->
+    <string name="settings_whatsnew_entry_ride_out_drops_title">දුර්වල සංඥාවකදීත් වැඩ කරයි</string>
+    <string name="settings_whatsnew_entry_ride_out_drops_summary">තත්පර කිහිපයක් සංඥා නැති වුණත් දැන් කිසිවක් අසාර්ථක නොවේ. පණිවිඩ යැවීම, සැසි සහ ඇමතුම් සම්බන්ධතාවය ලැබෙන තෙක් රැඳී සිට දිගටම ක්‍රියා කරයි.</string>
+    <string name="settings_whatsnew_entry_ride_out_drops_detail_1">යවන්න බොත්තම සැමවිටම සූදානම්. පණිවිඩ ඔබ යැවූ අනුපිළිවෙළට යැවේ.</string>
+    <string name="settings_whatsnew_entry_ride_out_drops_detail_2">යැවීමට නොහැකි වූ පණිවිඩය නැවත උත්සාහ කරන්න විකල්පය සමඟ එතැනම රැඳේ. නැවත උත්සාහ කළත් එය දෙවරක් යැවෙන්නේ නැත.</string>
+    <string name="settings_whatsnew_entry_ride_out_drops_detail_3">සේවාදායකය නොබැඳි විට පැති පැනලයේ එහි නම අඳුරු වේ. නැවත උත්සාහ කරන්න විකල්පය සඳහා එය තට්ටු කරන්න.</string>
+    <string name="settings_whatsnew_entry_ride_out_drops_example">දුම්රිය උමඟකට ඇතුළු වන අතරතුර සැසියක් විවෘත කරන්න</string>
+
+    <!-- 2026-10-11-03-new-session-recent-projects -->
+    <string name="settings_whatsnew_entry_new_session_recent_projects_title">ඕනෑම ව්‍යාපෘතියක අරඹන්න</string>
+    <string name="settings_whatsnew_entry_new_session_recent_projects_summary">නව සැසිය තුළ පණිවිඩ කොටුවට ඉහළින් මෑත ව්‍යාපෘති පෙන්වයි. සියලු ව්‍යාපෘති හරහා පරිගණකයේ ඕනෑම ෆෝල්ඩරයක් විවෘත කළ හැක.</string>
+    <string name="settings_whatsnew_entry_new_session_recent_projects_detail_1">ඔබ ටයිප් කරන අතරතුර තෝරාගත් ව්‍යාපෘතිය පණිවිඩ කොටුවට ඉහළින් පෙනේ.</string>
+    <string name="settings_whatsnew_entry_new_session_recent_projects_detail_2">නව සැසියකින් අරඹන ඇමතුමක් ඔබ තෝරාගත් ව්‍යාපෘතියේ වැඩ කරයි.</string>
+    <string name="settings_whatsnew_entry_new_session_recent_projects_example">නව සැසිය, ඉන්පසු සියලු ව්‍යාපෘති, ඉන්පසු ෆෝල්ඩරය තෝරන්න… තට්ටු කරන්න</string>
+
+    <!-- 2026-10-11-04-stop-runs-your-steer -->
+    <string name="settings_whatsnew_entry_stop_runs_your_steer_title">වැඩ කරන අතරතුර මඟ පෙන්වන්න</string>
+    <string name="settings_whatsnew_entry_stop_runs_your_steer_summary">නියෝජිතයා වැඩ කරන අතරතුර පණිවිඩයක් යවන්න. දිගු විධාන පළමුව පසුබිමට ගෙන ගොස් ඊළඟ පියවරේදී එය කියවයි.</string>
+    <string name="settings_whatsnew_entry_stop_runs_your_steer_detail_1">එක් පණිවිඩයක් සඳහා මඟ පෙන්වන්න හෝ පෝලිම්ගත කරන්න තේරීමට යවන්න බොත්තම ඔබාගෙන සිටින්න.</string>
+    <string name="settings_whatsnew_entry_stop_runs_your_steer_detail_2">රැඳී ඇති පණිවිඩයක් පෝලිමට ගෙන යාමට හෝ මැකීමට එය ඔබාගෙන සිටින්න.</string>
+    <string name="settings_whatsnew_entry_stop_runs_your_steer_detail_3">නවත්වන්න බොත්තම වහාම නවත්වමින්… ලෙස වෙනස් වේ. ඔබ යැවූ මඟ පෙන්වීමේ පණිවිඩය ඊළඟට ක්‍රියාත්මක වේ.</string>
+    <string name="settings_whatsnew_entry_stop_runs_your_steer_example">දිගු විධානයක් ක්‍රියාත්මක වන අතරතුර පණිවිඩයක් යවා විධානය පසුබිමට යන අයුරු බලන්න</string>
+
+    <!-- 2026-10-12-01-browser-push-in -->
+    <string name="settings_whatsnew_entry_browser_push_in_title">යෙදුම තුළ බ්‍රවුසර පිටු</string>
+    <string name="settings_whatsnew_entry_browser_push_in_summary">යෙදුම තුළ බ්‍රවුසරය පර්යේෂණාත්මක විකල්පය සක්‍රිය විට, සබැඳියක පිටුව සැසියට ඉහළින් විවෘත වේ. ආපසු යාමට දාරයේ සිට ස්වයිප් කරන්න.</string>
+
+    <!-- 2026-10-12-02-answer-from-the-bar -->
+    <string name="settings_whatsnew_entry_answer_from_the_bar_title">පණිවිඩ කොටුවෙන් පිළිතුරු දෙන්න</string>
+    <string name="settings_whatsnew_entry_answer_from_the_bar_summary">ප්රශ්න සහ අවසර ඉල්ලීම් පණිවිඩ කොටුවෙන් දිග හැරේ. එතැනම විකල්පයක් තට්ටු කර හෝ ඔබේ පිළිතුර ටයිප් කර හෝ හඬින් කියා පිළිතුරු දෙන්න.</string>
+    <string name="settings_whatsnew_entry_answer_from_the_bar_detail_1">අවසර දීමට පෙර අදාළ විධානය හෝ සංස්කරණය පෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_answer_from_the_bar_detail_2">ප්‍රතික්ෂේප කරන්න තේරූ විට, ඒ වෙනුවට කළ යුතු දේ ලෙස ඔබ ටයිප් කළ පෙළ ගෙන නියෝජිතයා දිගටම වැඩ කරයි.</string>
+    <string name="settings_whatsnew_entry_answer_from_the_bar_detail_3">පිළිතුරු දුන් පසු ඔබේ කෙටුම්පත නැවත පෙනේ.</string>
+    <string name="settings_whatsnew_entry_answer_from_the_bar_example">නියෝජිතයා ප්රශ්නයක් ඇසූ විට මයික්‍රෆෝනය ඔබාගෙන ඔබේ පිළිතුර කියන්න</string>
+
+    <!-- 2026-10-12-03-new-messages-divider -->
+    <string name="settings_whatsnew_entry_new_messages_divider_title">නැවැත්වූ තැනින් යළි අරඹන්න</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_summary">සැසියකට ආපසු එන විට එය පහළින් විවෘත වේ. ඔබ නැති අතර ලැබුණු පණිවිඩ එහි ඇත. දිගු පණිවිඩ පෙළක් අලුත් සලකුණු රේඛාවෙන් විවෘත කිරීමට, සැකසීම් › සැසි තුළ නව පණිවිඩ බෙදුම සක්‍රිය කරන්න.</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_detail_1">පැති පැනලය විවෘත වෙද්දී ඔබ විවෘත කිරීමට ඉඩ ඇති සැසි යාවත්කාලීන වේ. තට්ටු කරන විට ඒවා සූදානම්.</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_detail_2">ආපසු මාරු වන විට සැසිය යාවත්කාලීන වුවත් එහි පසුබිම් වැඩ සහ සන්දර්භ දර්ශකය දිගටම පෙනේ.</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_example">දිගු කාර්යයක් අරඹා වෙනත් සැසියකට මාරු වී පිළිතුර ලැබුණු පසු ආපසු එන්න</string>
+
+    <!-- 2026-10-12-04-model-list-and-level-meter -->
+    <string name="settings_whatsnew_entry_model_list_and_level_meter_title">නව ආකෘති තේරීම</string>
+    <string name="settings_whatsnew_entry_model_list_and_level_meter_summary">ආකෘතිය පැනලයෙන් ආකෘතියක් සහ එහි සිතීමේ මට්ටම තෝරන්න. ප්‍රියතමයන් ඉහළින් පෙනේ. පණිවිඩ කොටුවෙන් දිග හැරෙන ලැයිස්තුව අත්හදා බැලීමට, සැකසීම් → පර්යේෂණාත්මක තුළ නව ආකෘති තේරීම සක්‍රිය කරන්න.</string>
+    <string name="settings_whatsnew_entry_model_list_and_level_meter_detail_1">ආකෘතියට සිතීමේ මට්ටම් තිබේ නම්, ආකෘතිය පැනලයේ සිතීම මෙනුව භාවිත කරන්න.</string>
+    <string name="settings_whatsnew_entry_model_list_and_level_meter_detail_2">ආකෘතියක් ප්‍රියතමයන්ට එකතු කිරීමට එය ස්වයිප් කරන්න.</string>
+    <string name="settings_whatsnew_entry_model_list_and_level_meter_detail_3">ආකෘතිය හෝ මට්ටම මාරු කළ තැන සැසියේ සරල රේඛාවකින් සලකුණු වේ.</string>
+    <string name="settings_whatsnew_entry_model_list_and_level_meter_example">පණිවිඩ කොටුවේ ආකෘතිය තට්ටු කර සිතීමේ මට්ටමක් තෝරන්න</string>
+
+    <!-- 2026-10-12-05-run-error-line -->
+    <string name="settings_whatsnew_entry_run_error_line_title">ක්‍රියාත්මක වීම අසාර්ථක වූ විට</string>
+    <string name="settings_whatsnew_entry_run_error_line_summary">වැඩක් අතරමඟ නැවතුණොත් හේතුව සරලව පෙන්වයි. ඉදිරියට යාමට සංස්කරණය කරන්න, සංක්ෂිප්ත, ආකෘතිය මාරු කරන්න හෝ නැවත උත්සාහ කරන්න යන විකල්පවලින් එකක් ලැබේ.</string>
+    <string name="settings_whatsnew_entry_run_error_line_detail_1">සංස්කරණය කරන්න තේරූ විට ඔබේ පණිවිඩය අහෝසි කර, නැවත ලිවීමට පණිවිඩ කොටුවට ගෙන එයි.</string>
+    <string name="settings_whatsnew_entry_run_error_line_detail_2">සම්පූර්ණ දෝෂය බැලීමට සහ පිටපත් කිරීමට පේළිය ඔබාගෙන සිටින්න.</string>
+    <string name="settings_whatsnew_entry_run_error_line_detail_3">නියෝජිතයා ස්වයංක්‍රීයව නැවත උත්සාහ කරන විට, ක්‍රියා කරමින් යන තැන ඊළඟ උත්සාහයට ඉතිරි කාලය පෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_run_error_line_example">පිළිතුරක් අවහිර වූ විට සංස්කරණය කරන්න තට්ටු කර පණිවිඩය වෙනස් කර නැවත යවන්න</string>
+
+    <!-- 2026-10-12-06-transcript-keyboard-space -->
+    <string name="settings_whatsnew_entry_transcript_keyboard_space_title">යතුරුපුවරුව හිඩැස් නොතබා වැසේ</string>
+    <string name="settings_whatsnew_entry_transcript_keyboard_space_summary">යතුරුපුවරුව ඇද ඉවත් කළ විට දැන් අවසන් පණිවිඩයට යටින් හිඩැසක් ඉතිරි නොවේ.</string>
+
+    <!-- 2026-10-12-07-share-sheet-sends -->
+    <string name="settings_whatsnew_entry_share_sheet_sends_title">බෙදාගැනීමේ පැනලයෙන් යවන්න</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">ඕනෑම දෙයක් OpenCode වෙත බෙදාගෙන, සැසියක් තෝරා, පණිවිඩයක් එකතු කර යෙදුම විවෘත නොකරම යවන්න.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">ඔබේ මෑත සැසි බෙදාගැනීමේ පැනලයේ ඉහළ පේළියේ පෙනේ.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON ගොනු සහ අපනයන ඒවායේ නම් නොවෙනස්ව ගොනු ලෙස අමුණයි.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">“OpenCode තුළ දිගටම කරගෙන යන්න” තේරූ විට, ඔබ බෙදාගත් දේ පණිවිඩ කොටුවේ ඇතිව සැසිය විවෘත වේ.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">යැවීමට නොහැකි නම්, “පසුව යවන්න” මඟින් ඊළඟ වර යෙදුම විවෘත කරන විට එය යවයි.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">තිර රුවක් OpenCode වෙත බෙදාගෙන, ප්රශ්නයක් ලියා, “යවන්න” තට්ටු කරන්න</string>
+
+    <!-- 2026-10-12-09-drawer-keeps-keyboard -->
+    <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">පැති පැනලය සමඟ යතුරුපුවරුවත් ලිස්සා යයි</string>
+    <string name="settings_whatsnew_entry_drawer_keeps_keyboard_summary">ලියන අතර සැසි ලැයිස්තුව විවෘත කළත් පණිවිඩය ලිවීමට තෝරා තිබෙන ලෙසම පවතී. යතුරුපුවරුව සැසිය සමඟ පැත්තට ලිස්සා යයි.</string>
+
+    <!-- 2026-10-12-10-whats-new-page -->
+    <string name="settings_whatsnew_entry_whats_new_page_title">“අලුත් දේ” දැන් වඩා සරලයි</string>
+    <string name="settings_whatsnew_entry_whats_new_page_summary">“අලුත් දේ” දැන් සැකසීම් මෙන් පිටුවක් ලෙස විවෘත වේ. එක් එක් විශේෂාංගයට වෙනම පිටුවක් ඇති අතර නිවැරදි කිරීම් මෙහි එක් කර ඇත.</string>
+
+    <!-- 2026-10-12-11-catch-up-returns-to-drawer -->
+    <string name="settings_whatsnew_entry_catch_up_returns_to_drawer_title">“අලුත් දේ බලන්න” වෙතින් පැති පැනලයට</string>
+    <string name="settings_whatsnew_entry_catch_up_returns_to_drawer_summary">“අලුත් දේ බලන්න” වෙතින් පිටවූ විට සැසි ලැයිස්තුව ඔබ තැබූ තත්ත්වයෙන්ම නැවත පෙන්වයි.</string>
+
+    <!-- 2026-10-12-12-transcript-day-stamps -->
+    <string name="settings_whatsnew_entry_transcript_day_stamps_title">සංවාද පිටපතේ දින</string>
+    <string name="settings_whatsnew_entry_transcript_day_stamps_summary">දින කිහිපයක් පුරා යන සැසියක, එක් එක් දිනයේ පළමු පණිවිඩයට ඉහළින් “බදාදා පෙ.ව. 8:24” වැනි දිනයක් පෙන්වයි. පැයක විරාමයකින් පසු යැවූ පණිවිඩයකට ඉහළින් වේලාව පෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_transcript_day_stamps_detail_1">දිනය “අද”, “ඊයේ” හෝ සතිය තුළ නම් සතියේ දිනය ලෙසත්, නැතිනම් දින වකවානුව ලෙසත් පෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_transcript_day_stamps_detail_2">මඟ පෙන්වීමේ සහ පෝලිමේ ඇති පණිවිඩ රැඳී සිටින අතර දින හෝ වේලා සලකුණු නොපෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_transcript_day_stamps_example">සතියේ කලින් ඇරඹූ සැසියක් විවෘත කර ඉහළට අනුචලනය කරන්න</string>
+
+    <!-- 2026-10-12-13-rich-link-previews -->
+    <string name="settings_whatsnew_entry_rich_link_previews_title">සබැඳි පෙරදසුන්</string>
+    <string name="settings_whatsnew_entry_rich_link_previews_summary">ප්‍රතිචාරයට පහළින් ඇති සබැඳිවල අන්තර්ගතය පේළිය බැගින් පෙන්වයි: මාතෘකාව සහ තත්ත්වය සහිත පුල් ඉල්ලීමක් හෝ ගැටලුවක්, කමිට් එකක්, වීඩියෝවක් හෝ පිටුවක්.</string>
+    <string name="settings_whatsnew_entry_rich_link_previews_detail_1">GitHub පුල් ඉල්ලීම්, ගැටලු, කමිට් සහ ගබඩාවල මාතෘකාව පෙන්වයි. “විවෘතයි”, “ඒකාබද්ධ කර ඇත” හෝ “වසා ඇත” යන තත්ත්වය වර්ණයෙන් පෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_rich_link_previews_detail_2">X පළ කිරීම්වල පළ කළ අය සහ අන්තර්ගතයත්, YouTube සබැඳිවල මාතෘකාවත්, අනෙක් පිටුවල සබැඳියෙන් ලබාගත් නමත් පෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_rich_link_previews_detail_3">සබැඳි තුනක් පෙන්වයි. ඉතිරි ඒවා බැලීමට “පිටපත් කරන්න” අසල “තවත්” තට්ටු කරන්න. නැවත තට්ටු කළ විට ඒවා හැකිළේ.</string>
+    <string name="settings_whatsnew_entry_rich_link_previews_detail_4">විශාල පෙරදසුනක් සහ “සබැඳිය පිටපත් කරන්න”, “බෙදාගන්න” විකල්ප සඳහා සබැඳියක් ඔබාගෙන සිටින්න.</string>
+    <string name="settings_whatsnew_entry_rich_link_previews_example">මේ සතියේ ගබඩාවක වෙනස් වූ දේ නියෝජිතයාගෙන් අසන්න</string>
+    <string name="settings_whatsnew_entry_rich_link_previews_prompt">මම භාවිත කරන GitHub ගබඩාවක මේ සතියේ වෙනස් වුණේ මොනවාද? සබැඳිත් එක් කරන්න.</string>
+
+    <!-- 2026-10-13-01-rolling-numbers -->
+    <string name="settings_whatsnew_entry_rolling_numbers_title">පෙරළෙන ඉලක්කම්</string>
+    <string name="settings_whatsnew_entry_rolling_numbers_summary">පසුබිම් වැඩ දර්ශකයේ, සැසි පැනලයේ, “N භාවිත කළා” පේළිවල සහ “අලුත් දේ බලන්න” හි සජීවී ගණන් ඉලක්කමෙන් ඉලක්කම පෙරළෙයි.</string>
+
+    <!-- 2026-10-13-02-grouped-steering -->
+    <string name="settings_whatsnew_entry_grouped_steering_title">එකට ගොනු කළ පණිවිඩ</string>
+    <string name="settings_whatsnew_entry_grouped_steering_summary">ඔබ එක දිගට යවන පණිවිඩ එකම කොටසක් ලෙස පෙන්වයි. නියෝජිතයා වෙනුවෙන් රැඳී සිටින මඟ පෙන්වීමේ පණිවිඩවලට එකම “මඟ පෙන්වීම” ලේබලය පෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_grouped_steering_detail_1">එක දිගට ඇති පණිවිඩ බුබුළු ළඟින් පිහිටා, හමුවන තැන්වල කොන් එකට සම්බන්ධ වේ.</string>
+    <string name="settings_whatsnew_entry_grouped_steering_detail_2">කොටස තුළ ඡායාරූප සහ ගොනු තමන්ගේ වටකුරු හැඩය රඳවා ගනී.</string>
+    <string name="settings_whatsnew_entry_grouped_steering_detail_3">නියෝජිතයා එක් එක් පණිවිඩය භාරගන්නා විට එය එක් චලනයකින් ඉහළට ගොස් නියමිත තැනට පැමිණේ.</string>
+    <string name="settings_whatsnew_entry_grouped_steering_example">නියෝජිතයා වැඩ කරන අතර ඉක්මනින් පණිවිඩ තුනක් යවන්න. එකකට ඡායාරූපයක් එක් කරන්න</string>
+
+    <!-- 2026-10-13-03-inline-tool-rows -->
+    <string name="settings_whatsnew_entry_inline_tool_rows_title">සරල මෙවලම් සහ ප්රශ්න පේළි</string>
+    <string name="settings_whatsnew_entry_inline_tool_rows_summary">මෙවලම් කණ්ඩායම් සහ පිළිතුරු දුන් ප්රශ්න, කේත මෙන් සම්පූර්ණ පළල ඇති තීරුවක විවෘත වේ. එක දිගට කළ කියවීම් එකම පේළියකට එක් වේ.</string>
+    <string name="settings_whatsnew_entry_inline_tool_rows_detail_1">හැකිළූ කණ්ඩායම්වල “මෙවලම් N ක් භාවිත කළා” ලෙස පෙන්වන අතර අසාර්ථක මෙවලම් ඇමතුම් රතු පැහැයෙන් සලකුණු කරයි.</string>
+    <string name="settings_whatsnew_entry_inline_tool_rows_detail_2">“ක්‍රියාත්මක කරන්න” පේළිවල ස්ක්‍රිප්ට් එක ඇමතූ මෙවලම්වල නම්ද, “දක්ෂතාවය” පේළිවල දක්ෂතාවයේ නමද පෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_inline_tool_rows_detail_3">පිළිතුරු දුන් ප්රශ්නවල ප්‍රොම්ප්ට් එක සහ ලබා දුන් සියලු විකල්ප පෙන්වයි. ඔබ තේරූ විකල්පය සලකුණු කර ඇත.</string>
+    <string name="settings_whatsnew_entry_inline_tool_rows_example">සැසියක “මෙවලම් N ක් භාවිත කළා” පේළියක් තට්ටු කර එහි තීරුව විවෘත කරන්න</string>
+
+    <!-- 2026-10-13-04-mac-motion-playgrounds -->
+    <string name="settings_whatsnew_entry_mac_motion_playgrounds_title">Mac හි අත්හදා බැලීම් පාලක</string>
+    <string name="settings_whatsnew_entry_mac_motion_playgrounds_summary">සංවර්ධක ප්‍රකාරය සක්‍රිය කර, සුසර කිරීම සඳහා ඔබේ Mac සමඟ යුගල කරන්න. එවිට අත්හදා බැලීමේ සජීවීකරණ මන්දගාමීව නැවත ධාවනය කර ග්‍රහණය කළ රාමු පරීක්ෂා කළ හැක.</string>
+    <string name="settings_whatsnew_entry_mac_motion_playgrounds_detail_1">Mac හි පාලක පිටුවේ අත්හදා බැලීම් තේරීම, පෙර සැකසුම් සහ නැවත ධාවන පාලක ඇත. දුරකථනයේ පෙන්වන්නේ අත්හදා බැලීම පමණි.</string>
+    <string name="settings_whatsnew_entry_mac_motion_playgrounds_detail_2">කුඩා කාඩ්පත්වල තිරයේ ඇති පාලක පෙන්වයි. චලනය සහ පරතර සඳහා නම් කළ පෙර සැකසුම්ද, මුල් පෙනුමට යළි යාමට “පෙරනිමි” විකල්පයද ඇත. එක් පෙර සැකසුමක අගයන් සියල්ල එකවර යෙදේ.</string>
+    <string name="settings_whatsnew_entry_mac_motion_playgrounds_detail_3">Mac සම්බන්ධ වූ විට පාවෙන සුසර පැනලය සැඟවේ. සුසර අභිනයෙන් එය පෙන්වා, පිටවීමට “අත්හදා බැලීමෙන් පිටවන්න” තෝරන්න.</string>
+    <string name="settings_whatsnew_entry_mac_motion_playgrounds_detail_4">පෙර සැකසූ අවස්ථා එකම නියැදි සැසිය නැවත ධාවනය කරන නිසා යෙදුම් අනුවාද අතර චලනය සසඳා බැලිය හැක.</string>
+    <string name="settings_whatsnew_entry_mac_motion_playgrounds_detail_5">නැවත ධාවන අලුතින් ඇරඹෙන අතර මඟ පෙන්වීමේ සහ පෝලිමේ ඇති පණිවිඩ රඳවා නොගෙන භාර දෙයි.</string>
+    <string name="settings_whatsnew_entry_mac_motion_playgrounds_detail_6">Mac හි සමාලෝචන ධාවකයෙන් ග්‍රහණය කළ හැඩ හා පිහිටීම් පියවරෙන් පියවර පරීක්ෂා කිරීමටත්, රාමුවක් සලකුණු කිරීමටත්, සජීවීකරණ ගැන ප්‍රතිචාර යැවීමටත් හැක.</string>
+    <string name="settings_whatsnew_entry_mac_motion_playgrounds_example">සැකසීම් → සංවර්ධක විවෘත කර Mac සුසර පිටුව සමඟ යුගල කරන්න. ඉන්පසු සංවාද පිටපත → ප්‍රතිචාරය ගලා ඒම 0.25× වේගයෙන් අත්හදා බලන්න</string>
+
+    <!-- 2026-10-13-05-catch-up-flicks -->
+    <string name="settings_whatsnew_entry_catch_up_flicks_title">“අලුත් දේ බලන්න” හි පහසු ස්වයිප්</string>
+    <string name="settings_whatsnew_entry_catch_up_flicks_summary">“අලුත් දේ බලන්න” හි ඉක්මන් ස්වයිප් කිරීමකින් හෝ කෙටි ඇදීමකින් කාඩ්පත නැවත මුල් තැනට නොපැමිණ ඉවතට යයි.</string>
+
+    <!-- 2026-10-14-01-settings-grouped-by-purpose -->
+    <string name="settings_whatsnew_entry_settings_grouped_by_purpose_title">වඩා පැහැදිලි සැකසීම්</string>
+    <string name="settings_whatsnew_entry_settings_grouped_by_purpose_summary">පර්යේෂණාත්මක විශේෂාංග සහ සංවර්ධක මෙවලම් සැකසීම් → පර්යේෂණාත්මක තුළත්, යෙදුමේ දැනුම්දීම් “දැනුම්දීම්” තුළත්, ඇමතුම් ඉතිහාසය “හඬ” තුළත් සොයාගන්න.</string>
+
+    <!-- 2026-10-14-02-send-ats-recovery -->
+    <string name="settings_whatsnew_entry_send_ats_recovery_title">විශ්වාසයෙන් පණිවිඩ යවන්න</string>
+    <string name="settings_whatsnew_entry_send_ats_recovery_summary">දැනටමත් ක්‍රියා කරන සේවාදායක සම්බන්ධතාවයක් iOS විසින් තාවකාලිකව ප්‍රතික්ෂේප කළොත්, පණිවිඩ යැවීමට ස්වයංක්‍රීයව නැවත උත්සාහ කරයි.</string>
+
+    <!-- 2026-10-14-03-keyboard-menus-and-header -->
+    <string name="settings_whatsnew_entry_keyboard_menus_and_header_title">වඩා ස්ථාවර යතුරුපුවරුව සහ මෙනු</string>
+    <string name="settings_whatsnew_entry_keyboard_menus_and_header_summary">ලියන අතර + තට්ටු කර යතුරුපුවරුව පහත් නොකර හෝ පාලක නොසොල්වා ඇමුණුම් විවෘත කරන්න. යතුරුපුවරුව චලනය වන විටත් ශීර්ෂයේ බොඳ කිරීම එතැනම පවතී.</string>
+
+    <!-- 2026-10-14-04-open-links-in-apps -->
+    <string name="settings_whatsnew_entry_open_links_in_apps_title">සබැඳි අදාළ යෙදුම්වල විවෘත වේ</string>
+    <string name="settings_whatsnew_entry_open_links_in_apps_summary">සබැඳියක් GitHub හෝ YouTube වැනි එයට අදාළ යෙදුමේ විවෘත වේ. යෙදුම තුළ බ්‍රවුසරය අත්හදා බැලීම සක්‍රිය නම්, සබැඳියක් ඔබාගෙන සිට “යෙදුමේ බ්‍රවුසරයෙන් විවෘත කරන්න” තෝරන්න.</string>
+
+    <!-- 2026-10-14-05-session-list-quiet-hierarchy -->
+    <string name="settings_whatsnew_entry_session_list_quiet_hierarchy_title">බැලීමට පහසු සැසි ලැයිස්තුවක්</string>
+    <string name="settings_whatsnew_entry_session_list_quiet_hierarchy_summary">ඉහළ රඳවා ඇති සහ මෑත ශීර්ෂ කුඩා අළු අකුරින් පෙනේ. නොකියවූ සහ බලා සිටින සැසි තරමක් තද අකුරින් කැපී පෙනෙන අතර කියවූ සැසි මඳක් අඳුරු වේ.</string>
+
+    <!-- 2026-10-14-06-queued-messages-fitted-sheet -->
+    <string name="settings_whatsnew_entry_queued_messages_fitted_sheet_title">වඩා පිළිවෙළ පෝලිම් පණිවිඩ</string>
+    <string name="settings_whatsnew_entry_queued_messages_fitted_sheet_summary">පෝලිමේ ඇති පණිවිඩ පැනලයේ උස පෝලිමට ගැළපේ. අංක කළ පේළි සහ සරල බොත්තම් මඟින් පණිවිඩයක් දැන් යැවීමට හෝ අවලංගු කිරීමට හැකියි.</string>
+
+    <!-- 2026-10-14-07-control-center-sessions -->
+    <string name="settings_whatsnew_entry_control_center_sessions_title">සැසියකට ටයිල්</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_summary">එක් තට්ටු කිරීමකින් සැසියක් විවෘත කිරීමට හෝ එහි ඇමතුමක් ඇරඹීමට ඉක්මන් සැකසීම් ටයිල් එකක් එක් කරන්න.</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_detail_1">නව “සැසිය විවෘත කරන්න” ටයිල් එක ඔබ තෝරන සැසිය විවෘත කරයි.</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_detail_2">ඇමතුම අරඹන්න මඟින් තෝරාගත් සැසියකට හෝ නව සැසියකට ඇමතිය හැකියි. ඔබ එය වෙනස් නොකළොත්, අවසන් වරට බැලූ සැසියට අමතයි.</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_detail_3">ඉහළ රඳවා ඇති සහ මෑත සැසි අතරින් තෝරන්න. ටයිල් එකේ සැසියේ වත්මන් මාතෘකාව පෙනේ.</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_detail_4">ටයිල් යෙදුම විවෘත කරනවා පමණයි. ඔබ කතා කරන තුරු හෝ ටයිප් කරන තුරු කිසිවක් යවන්නේ නැත.</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">ඉක්මන් සැකසීම් විවෘත කර, සංස්කරණය කරන්න තට්ටු කර, OpenCode හි සැසිය විවෘත කරන්න ටයිල් එක අදාළ තැනට අදින්න</string>
+
+    <!-- 2026-10-15-01-settings-keyboard-down -->
+    <string name="settings_whatsnew_entry_settings_keyboard_down_title">සැකසීම් වසන යතුරුපුවරුවක් නැත</string>
+    <string name="settings_whatsnew_entry_settings_keyboard_down_summary">ටයිප් කරමින් සිටියදී පැති පැනලයෙන් සැකසීම් විවෘත කළ විට, යතුරුපුවරුව සැකසීම් වසා නොගෙන සැඟවේ.</string>
+
+    <!-- 2026-10-15-02-session-list-sidebar-grey -->
+    <string name="settings_whatsnew_entry_session_list_sidebar_grey_title">වැඩි ඉඩ ඇති සැසි ලැයිස්තුවක්</string>
+    <string name="settings_whatsnew_entry_session_list_sidebar_grey_summary">සැසි ලැයිස්තුවේ මාතෘකාවත්, අළු පැහැති ඉහළ රඳවා ඇති සහ මෑත ශීර්ෂත් දැන් විශාලයි. ශීර්ෂවලට ඉහළින් වැඩි ඉඩක් ඇත. පැති පැනලය විවෘත කර බලන්න.</string>
+
+    <!-- 2026-10-15-03-voice-varied-acknowledgements -->
+    <string name="settings_whatsnew_entry_voice_varied_acknowledgements_title">ඇමතුම්වල “බලනවා” කීම අඩුවෙන්</string>
+    <string name="settings_whatsnew_entry_voice_varied_acknowledgements_summary">ඇමතුමකදී සෑම ඉල්ලීමකටම “බලනවා” කියනවා වෙනුවට, හඬ ඔබ කී දෙයට ගැළපෙන ලෙස ප්‍රතිචාර දක්වයි. ඔබ දිගටම කතා කරන විට එකම ඉල්ලීම දෙවරක් යවන්නේත් නැත.</string>
+
+    <!-- 2026-10-15-04-smoother-streaming -->
+    <string name="settings_whatsnew_entry_smoother_streaming_title">වඩා සුමටව දිස්වන පිළිතුරු</string>
+    <string name="settings_whatsnew_entry_smoother_streaming_summary">ලැබෙමින් පවතින පිළිතුරේ අලුත්ම පේළිය අඳුරු වීමකින් හෝ දැල්වීමකින් තොරව ක්‍රමයෙන් දිස්වේ. පේළි පෙළ ඉක්මවා දිගහැරී යළි හැකිළෙන්නේ නැත. ලැයිස්තු අයිතම සහ ශීර්ෂ මුලින් තනි ඉරක් හෝ හෑෂ් ලකුණක් නොපෙන්වා නිසි හැඩයෙන් දිස්වේ.</string>
+
+    <!-- 2026-10-15-05-model-list-sheet -->
+    <string name="settings_whatsnew_entry_model_list_sheet_title">ආකෘති ලැයිස්තුව පැනලයක</string>
+    <string name="settings_whatsnew_entry_model_list_sheet_summary">නව ආකෘති තෝරනය අත්හදා බැලීම සක්‍රිය විට, යතුරුපුවරුව සැඟවී පණිවිඩ කොටුව එම තැන ආකෘති පැනලයක් බවට පත්වේ. කොතරම් වේගයෙන් විවෘත කර වැසුවත් එය සුමටව හැකිළේ.</string>
+
+    <!-- 2026-10-15-06-queued-pill-whole-title -->
+    <string name="settings_whatsnew_entry_queued_pill_whole_title_title">පෝලිමේ ගණන සම්පූර්ණයෙන්</string>
+    <string name="settings_whatsnew_entry_queued_pill_whole_title_summary">පණිවිඩ සකසනයට ඉහළින් ඇති පෝලිම් ලේබලය “2 පෝලි…” ලෙස නොකපා “2 පෝලිමේ” ලෙස සම්පූර්ණයෙන් පෙන්වයි. වෙනත් තැන්වල පෙරළෙමින් වෙනස් වන ගණන්වලත් සියලු අකුරු පෙනේ.</string>
+
+    <!-- 2026-10-16-01-plus-menu-photo-sheet -->
+    <string name="settings_whatsnew_entry_plus_menu_photo_sheet_title">යතුරුපුවරුව වෙනුවට ඡායාරූප</string>
+    <string name="settings_whatsnew_entry_plus_menu_photo_sheet_summary">නව ප්ලස් මෙනුව අත්හදා බැලීම සක්‍රිය විට, ඡායාරූප තේරීමෙන් + මෙනුව යතුරුපුවරුව තිබූ තැන ඡායාරූප පැනලයක් ලෙස විහිදේ. + ඔබාගෙන සිටිය විට අලුත්ම ඡායාරූප පෙනේ. එකක් වෙත ඇඟිල්ල ගෙන ගොස් අතහැර එය එකතු කරන්න.</string>
+
+    <!-- 2026-10-16-02-composer-large-text-targets -->
+    <string name="settings_whatsnew_entry_composer_large_text_targets_title">පණිවිඩ සකසනයේ පහසු තට්ටු කිරීම්</string>
+    <string name="settings_whatsnew_entry_composer_large_text_targets_summary">විශාල පෙළ ප්‍රමාණ භාවිත කරන විට පණිවිඩ සකසනයේ බොත්තම් තට්ටු කිරීම වඩා පහසුයි.</string>
+
+    <!-- 2026-10-16-03-project-pick-haptic -->
+    <string name="settings_whatsnew_entry_project_pick_haptic_title">නව ව්යාපෘතියකට මඳ කම්පනයක්</string>
+    <string name="settings_whatsnew_entry_project_pick_haptic_summary">නව සැසියකට පණිවිඩ කොටුවට ඉහළින් හෝ සියලු ව්‍යාපෘති තුළින් වෙනත් ව්යාපෘතියක් තෝරන විට මඳ කම්පනයක් දැනේ.</string>
+
+    <!-- 2026-10-16-04-fork-opens-copy -->
+    <string name="settings_whatsnew_entry_fork_opens_copy_title">ෆෝක් කළ විට පිටපත විවෘත වේ</string>
+    <string name="settings_whatsnew_entry_fork_opens_copy_summary">සැසි විස්තරවල ෆෝක් කරන්න තේරීමෙන් නැවතත් පිටපත විවෘත වේ.</string>
+
+    <!-- 2026-10-16-05-transcript-row-targets -->
+    <string name="settings_whatsnew_entry_transcript_row_targets_title">වඩා පහසු තට්ටු කිරීම්</string>
+    <string name="settings_whatsnew_entry_transcript_row_targets_summary">සැසි පැනලයේ මාතෘකාව තට්ටු කිරීම වඩා පහසුයි. ඔබ කතා කර පෙළ ඇතුළත් කරන විට සැඟවෙන පණිවිඩ සකසනයේ බොත්තම් වෙත VoiceOver සහ Voice Control තවදුරටත් පිවිසෙන්නේ නැත.</string>
+
+    <!-- 2026-10-16-06-image-previews -->
+    <string name="settings_whatsnew_entry_image_previews_title">රූප පෙරදසුන්</string>
+    <string name="settings_whatsnew_entry_image_previews_summary">නියෝජිතයා සඳහන් කරන රූප කොටු සැකැස්මක පෙරදසුන් ලෙස පෙනේ. ගොනු නැති නම් ඒ බව පෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_image_previews_detail_1">පෙරදසුන් ඒවා සඳහන් කරන ඡේදයට පහළින් පෙනේ.</string>
+    <string name="settings_whatsnew_entry_image_previews_detail_2">රූපයක් තට්ටු කර පූර්ණ තිරයෙන් විවෘත කරන්න. ස්වයිප් කර පිළිතුරේ අනෙක් රූප බලන්න.</string>
+    <string name="settings_whatsnew_entry_image_previews_detail_3">සැසියේ ෆෝල්ඩරයෙන් පිටත ඇති රූප පූරණය වන්නේ ඔබ තට්ටු කළ පසුවයි.</string>
+    <string name="settings_whatsnew_entry_image_previews_example">ඔබේ ව්යාපෘතියේ තිර රූ පෙන්වන්නැයි නියෝජිතයාගෙන් ඉල්ලන්න.</string>
+    <string name="settings_whatsnew_entry_image_previews_prompt">මේ ව්යාපෘතියේ තිර රූ මට පෙන්වන්න.</string>
+
+    <!-- 2026-10-16-07-connection-error-details -->
+    <string name="settings_whatsnew_entry_connection_error_details_title">සම්බන්ධතා දෝෂවල අසාර්ථක වූ දේ පෙන්වයි</string>
+    <string name="settings_whatsnew_entry_connection_error_details_summary">සම්බන්ධතා දෝෂවල දෝෂ කේතය, උත්සාහ කළ ලිපිනය සහ DNS ප්‍රතිඵලය පෙනේ. tailnet නමක් Tailscale වෙතින් පිටත ලිපිනයකට යොමු වන විට උදව්ද ලැබේ.</string>
+
+    <!-- 2026-10-16-08-outage-reconnect-delay -->
+    <string name="settings_whatsnew_entry_outage_reconnect_delay_title">වඩා ඉක්මනින් නැවත සම්බන්ධ වේ</string>
+    <string name="settings_whatsnew_entry_outage_reconnect_delay_summary">බිඳවැටීමකින් පසු සේවාදායකය යළි ක්‍රියාත්මක වූ විට සැසි වඩා ඉක්මනින් යාවත්කාලීන වේ.</string>
+
+    <!-- 2026-10-17-01-every-running-subagent -->
+    <string name="settings_whatsnew_entry_every_running_subagent_title">ක්‍රියාත්මක සියලු උප නියෝජිතයින්</string>
+    <string name="settings_whatsnew_entry_every_running_subagent_summary">පණිවිඩ සකසනයට ඉහළින් ඇති උප නියෝජිත ගණනට දැන් වෙනත් උප නියෝජිතයින් යටතේ සිටින අයත්, 100කට වඩා සිටින සැසිවල අයත් ඇතුළත් වේ. එය TUI සමඟ ගැළපේ.</string>
+
+    <!-- 2026-10-17-02-session-view-refined-standard -->
+    <string name="settings_whatsnew_entry_session_view_refined_standard_title">වඩා පැහැදිලි පිළිතුරු අකුරු</string>
+    <string name="settings_whatsnew_entry_session_view_refined_standard_summary">3 වන මට්ටමේ ශීර්ෂ තද පෙළට වඩා කැපී පෙනේ. තද පෙළ ඉස්මතු වීමට සාමාන්‍ය පෙළ මඳක් මෘදු කර ඇති අතර ඡේද සහ කේත කොටස් අතර ඉඩ මඳක් වැඩි කර ඇත.</string>
+
+    <!-- 2026-10-17-03-bottom-follow-on-load -->
+    <string name="settings_whatsnew_entry_bottom_follow_on_load_title">පහළින්ම රැඳෙන්න</string>
+    <string name="settings_whatsnew_entry_bottom_follow_on_load_summary">ප්‍රමාද වූ අන්තර්ගතය පූරණය වන අතරතුර සැසි දසුන පහළින්ම රැඳේ.</string>
+
+    <!-- 2026-10-17-04-drafts-stay-put -->
+    <string name="settings_whatsnew_entry_drafts_stay_put_title">කෙටුම්පත් එලෙසම පවතී</string>
+    <string name="settings_whatsnew_entry_drafts_stay_put_summary">යෙදුම පසුබිමේදී වැසුණත් කෙටුම්පත්, අමුණා ඇති ඡායාරූප සහ ස්ථාන, යැවීමට බලා සිටින පණිවිඩ එලෙසම පවතී.</string>
+
+    <!-- 2026-10-18-01-themes -->
+    <string name="settings_whatsnew_entry_themes_title">තේමා</string>
+    <string name="settings_whatsnew_entry_themes_summary">Tokyo Night, Catppuccin, Dracula, Rosé Pine හෝ GitHub වැනි තේමාවක් සැසිවලට යොදන්න. තෝරන අතරතුරම පෙරදසුන බලන්න.</string>
+    <string name="settings_whatsnew_entry_themes_detail_1">තේමා මඟින් සංවාද පිටපත, ඔබේ පණිවිඩ, කේතය, කේත රීති, වෙනස්කම් සහ සබැඳිවල වර්ණ වෙනස් වේ.</string>
+    <string name="settings_whatsnew_entry_themes_detail_2">පෙනුම යටතේ ප්‍රකාරයෙන් ආලෝකය, අඳුරු හෝ පද්ධතිය තෝරන්න.</string>
+    <string name="settings_whatsnew_entry_themes_detail_3">සෑම තේමාවකම පාලකවල සුපුරුදු Liquid Glass පෙනුම එලෙසම පවතී.</string>
+    <string name="settings_whatsnew_entry_themes_example">සැකසීම් → පෙනුම → තේමාව විවෘත කර Tokyo Night උත්සාහ කර බලන්න.</string>
+
+    <!-- 2026-10-18-02-return-key-sends -->
+    <string name="settings_whatsnew_entry_return_key_sends_title">Return යතුරු සැකසුම</string>
+    <string name="settings_whatsnew_entry_return_key_sends_summary">Return එබූ විට නව පේළියක් එක් කිරීමට අවශ්‍ය නම් සැකසීම් තුළ Return යතුරෙන් යැවීම අක්‍රිය කරන්න. නැතහොත් භෞතික යතුරුපුවරුවක Command-Return සහ Shift-Return භාවිත කරන්න.</string>
+
+    <!-- 2026-10-18-03-quote-replies -->
+    <string name="settings_whatsnew_entry_quote_replies_title">පිළිතුරු උපුටා දක්වන්න</string>
+    <string name="settings_whatsnew_entry_quote_replies_summary">සහායකයාගේ පිළිතුරක පෙළ තෝරා, එය උපුටාගැනීමේ කාඩ්පතක් ලෙස ඔබේ පණිවිඩයට එකතු කිරීමට උපුටා දක්වන්න තට්ටු කරන්න.</string>
+
+    <!-- 2026-10-18-04-launch-bloom -->
+    <string name="settings_whatsnew_entry_launch_bloom_title">විහිදී ඇරඹෙන දසුන</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">යෙදුම මුල සිට අරඹන විට OpenCode ලාංඡනය හැකිළී, ඉන්පසු විහිදෙමින් ඔබේ සැසිය විවෘත වේ.</string>
+
+    <!-- 2026-10-18-05-drag-to-pin -->
+    <string name="settings_whatsnew_entry_drag_to_pin_title">සැසිය ඇද ඉහළ රඳවන්න</string>
+    <string name="settings_whatsnew_entry_drag_to_pin_summary">සැසියක් ඔබාගෙන ඉහළ රඳවා ඇති කොටසට ඇද එම තැන රඳවන්න. එය ඉවත් කිරීමට මෑත කොටසට පහළට අදින්න.</string>
+
+    <!-- 2026-10-19-01-call-tray-colour-blend -->
+    <string name="settings_whatsnew_entry_call_tray_colour_blend_title">සුමට ඇමතුම් බොත්තම</string>
+    <string name="settings_whatsnew_entry_call_tray_colour_blend_summary">ඇමතුම් පැනල පර්යේෂණය සක්‍රිය විට, ඇමතුම ඇරඹෙද්දී ඇමතුම් බොත්තම පසුබිම හරහා දැල්වීම වෙනුවට කෙළින්ම රතු අවසන් කිරීමේ බොත්තමට මාරු වේ. ඇමතුම අවසන් කළ විට එය යළි පෙර තත්ත්වයට මාරු වේ.</string>
+
+    <!-- 2026-10-19-02-optical-insets -->
+    <string name="settings_whatsnew_entry_optical_insets_title">සමව පිහිටවූ පාලක</string>
+    <string name="settings_whatsnew_entry_optical_insets_summary">පණිවිඩ සකසනයේ + සහ මයික්‍රෆෝනය, පසුබිම් කාර්ය හා පෝලිමේ දර්ශකවල සලකුණු සහ පැති පැනලයේ නව සැසිය සලකුණ දැන් ඒවායේ වීදුරු හැඩැති පසුබිම්වල වටකුරු කෙළවරවල මැදට ගැළපේ. ෂෙල් සලකුණ දැන් උප නියෝජිත ගෝලය මෙන් රවුමක් වන අතර දැල්වෙන කර්සරය ඉවත් කර ඇත. දෙකම ක්‍රියාත්මක වන විට ඒවා එක ළඟ පෙන්වයි.</string>
+
+    <!-- 2026-10-19-03-smart-dictation-audio -->
+    <string name="settings_whatsnew_entry_smart_dictation_audio_title">සංගීතය සමඟ සුමට හඬ ටයිප් කිරීම</string>
+    <string name="settings_whatsnew_entry_smart_dictation_audio_summary">සංගීතය වාදනය වන අතර හඬින් ටයිප් කළත්, AirPods හි සංගීතය ස්ටීරියෝ ලෙසම පවතින අතර මිනිත්තුවකට පසු බිඳ වැටෙන්නේ නැත. දුරකථනය පමණක් භාවිත කරන විට එය කන් ස්පීකරයට නොගොස් ප්‍රධාන ස්පීකරයෙන්ම ඇසේ.</string>
+
+    <!-- 2026-10-19-04-interrupted-hand -->
+    <string name="settings_whatsnew_entry_interrupted_hand_title">බාධා වූ විට අත් සලකුණක්</string>
+    <string name="settings_whatsnew_entry_interrupted_hand_summary">බාධා වූ ධාවනයකට හෝ ෂෙල් එකකට දැන් එසවූ අතක් පෙන්වයි. ඔබ නවත්වන ෂෙල් එකක නැවැත්වූ බව වෙනුවට බාධා කළා යනුවෙන් පෙන්වයි.</string>
+
+    <!-- 2026-10-19-05-autocomplete-fast-scroll -->
+    <string name="settings_whatsnew_entry_autocomplete_fast_scroll_title">වේගවත් ස්වයං සම්පූර්ණ කිරීම</string>
+    <string name="settings_whatsnew_entry_autocomplete_fast_scroll_summary">පණිවිඩ සකසනයේ ස්වයං සම්පූර්ණ කිරීමේ පර්යේෂණය සක්‍රිය විට, ටයිප් කරන වේගයට යෝජනා පෙන්වයි. ලැයිස්තුව ඇද අනුචලනය කරන විට පේළියක් තේරෙන්නේ නැත.</string>
+
+    <!-- 2026-10-19-06-experimental-groups -->
+    <string name="settings_whatsnew_entry_experimental_groups_title">කණ්ඩායම් කළ පර්යේෂණ</string>
+    <string name="settings_whatsnew_entry_experimental_groups_summary">සැකසීම් → පර්යේෂණාත්මක තුළ පර්යේෂණ කණ්ඩායම් කර ඇත. ඇමතුම් සඳහා දැන් ඇමතුම් විලාසය තේරීමට එක් විකල්පයක් ඇත.</string>
+
+    <!-- 2026-10-19-07-model-picker-standard-sheet -->
+    <string name="settings_whatsnew_entry_model_picker_standard_sheet_title">සම්මත පැනලයක ආකෘති තේරීම</string>
+    <string name="settings_whatsnew_entry_model_picker_standard_sheet_summary">නව ආකෘති තේරීමේ පර්යේෂණය සක්‍රිය විට, පණිවිඩ කොටුවේ ආකෘතිය තට්ටු කිරීමෙන් සම්මත පැනලයක් විවෘත වේ. එහි සෑම ආකෘතියකටම සිතීමේ මට්ටම සඳහා වෙනම මෙනුවක් ඇත. පෙර තේරීම් පැනලය දැන් සැකසීම් › පර්යේෂණාත්මක තුළ අභිරුචි ආකෘති තේරීම ලෙස ඇත.</string>
+
+    <!-- 2026-10-19-08-problem-reports-reach-session -->
+    <string name="settings_whatsnew_entry_problem_reports_reach_session_title">වාර්තා සැසියටත් යැවේ</string>
+    <string name="settings_whatsnew_entry_problem_reports_reach_session_summary">ගැටලුවක් වාර්තා කරන්න දැන් ඔබේ සටහන එම සැසියටත් යවයි. නියෝජිතයාට කියවීමට සම්පූර්ණ වාර්තාවත් අමුණයි.</string>
+    <string name="settings_whatsnew_entry_problem_reports_reach_session_detail_1">පණිවිඩය මුලින් ගැටලු වාර්තා පේළියක්, ඔබේ සටහන, වාර්තා ID සහ උඩුගත කළ ධාවන සටහනට සබැඳියක් පෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_problem_reports_reach_session_detail_2">උපාංගය, යෙදුම් අනුවාදය, තිරය, කාලරේඛාව සහ යෙදුම් ලොගය පිළිබඳ තොරතුරු, ඔබම අමුණන ගොනුවක් මෙන් ඇමුණුමක් ලෙස ලැබේ.</string>
+    <string name="settings_whatsnew_entry_problem_reports_reach_session_detail_3">නිවස වෙතින් යැවූ විට එය ඔබේ මෑතම සැසියට යයි.</string>
+    <string name="settings_whatsnew_entry_problem_reports_reach_session_detail_4">උඩුගත කිරීම අසාර්ථක වුවත් සටහන සහ සාරාංශය යැවෙන අතර අසාර්ථක වූ බවත් සඳහන් වේ. ඉන්පසු නැවත උත්සාහ කරන්න මඟින් යවන්නේ ධාවන සටහනේ සබැඳිය පමණි.</string>
+    <string name="settings_whatsnew_entry_problem_reports_reach_session_detail_5">එය ලැබුණු විට “සැසියට යැවුවා” යන තහවුරු කිරීම පෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_problem_reports_reach_session_example">සැසියේ මෙනුව විවෘත කර, ගැටලුවක් වාර්තා කරන්න තෝරා, සටහනක් එක් කර යවන්න තට්ටු කරන්න</string>
+
+    <!-- 2026-10-19-09-team-scrawl-feedback -->
+    <string name="settings_whatsnew_entry_team_scrawl_feedback_title">කණ්ඩායමේ Scrawl ප්‍රතිචාර</string>
+    <string name="settings_whatsnew_entry_team_scrawl_feedback_summary">ඔබේ පෞද්ගලික සබැඳියෙන් කණ්ඩායම් ප්‍රතිචාර වෙත එක් වී, ඇඟිලි තුනෙන් අරඹන Scrawl පටිගත කිරීම් සහ සංවේදී තොරතුරු ඉවත් කළ දෝෂ විමසුම් දත්ත ගැටලු පුවරුවේ පොදු පෝලිමට යවන්න.</string>
+    <string name="settings_whatsnew_entry_team_scrawl_feedback_detail_1">ඔබේ opencode://team/join සබැඳිය විවෘත කර රැස් කරන දේ පරීක්ෂා කර එකඟ වන්න.</string>
+    <string name="settings_whatsnew_entry_team_scrawl_feedback_detail_2">පියවර තුනක අන්තර්ක්‍රියාකාරී පාඩමකින් ඇඟිලි තුනක් තබාගෙන සිටීම, කතා කිරීම හා ඇඳීම සහ අත්හදා බැලීමේ පටිගත කිරීමක් පරීක්ෂණ තීරුවට යැවීම පෙන්වා දෙයි.</string>
+    <string name="settings_whatsnew_entry_team_scrawl_feedback_detail_3">සෑම පටිගත කිරීමකටම, ගැටලුවක් වාර්තා කරන්න මෙන්ම සංවේදී තොරතුරු ඉවත් කළ කාලරේඛාව, යෙදුම් ලොගය සහ Motion Watch දෝෂ විමසුම් දත්ත අමුණයි.</string>
+    <string name="settings_whatsnew_entry_team_scrawl_feedback_detail_4">සැකසීම් › සංවර්ධක තුළින් ඕනෑම වේලාවක පාඩම නැවත බලන්න හෝ කණ්ඩායම් ප්‍රතිචාර වෙතින් ඉවත් වන්න.</string>
+    <string name="settings_whatsnew_entry_team_scrawl_feedback_example">ඔබේ කණ්ඩායම් ප්‍රතිචාර තත්ත්වය බැලීමට හෝ පාඩම නැවත බැලීමට සැකසීම් › සංවර්ධක විවෘත කරන්න.</string>
+
+    <!-- 2026-10-19-10-scrawl-faster-start -->
+    <string name="settings_whatsnew_entry_scrawl_faster_start_title">Scrawl ඉක්මනින් ඇරඹේ</string>
+    <string name="settings_whatsnew_entry_scrawl_faster_start_summary">මයික්‍රෆෝනය සහ පටිගතකරණය ඇරඹෙන අතරතුර Scrawl පාලක පෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_scrawl_faster_start_detail_1">පටිගතකරණය සූදානම් වන අතරතුර අඳින්න, යවන්න සහ ඉවත දමන්න වෙත කරන තට්ටු මතක තබා ගනී.</string>
+    <string name="settings_whatsnew_entry_scrawl_faster_start_detail_2">ඇඟිලි තුනක් තබාගෙන සිටින විට මයික්‍රෆෝනය කලින් අරඹන්නේ නැතිව උඩින් දිස්වන පැනලය සූදානම් කරයි.</string>
+    <string name="settings_whatsnew_entry_scrawl_faster_start_detail_3">හඬ මාර්ගය වෙනස් වන අතරතුර Scrawl මයික්‍රෆෝනය යළි ඇරඹෙද්දී යෙදුම බිඳ වැටීම නිවැරදි කර ඇත.</string>
+    <string name="settings_whatsnew_entry_scrawl_faster_start_example">යුගල කළ උපාංගයක පටිගත කිරීමක් ඇරඹීමට ඇඟිලි තුනක් තබාගෙන සිටින්න</string>
+
+    <!-- 2026-10-20-01-call-tray-docks-in-drawer -->
+    <string name="settings_whatsnew_entry_call_tray_docks_in_drawer_title">පැති පැනලයේ ඇමතුම් පැනලය</string>
+    <string name="settings_whatsnew_entry_call_tray_docks_in_drawer_summary">ඇමතුම් පැනල පර්යේෂණය සක්‍රිය විට, ඇමතුමක් අතරතුර පැති පැනලය විවෘත කළොත් හඬ මට්ටම, නිහඬ කරන්න සහ අවසන් කරන්න සහිත ඇමතුම් පැනලය නව සැසිය යටට ගෙන යයි. පැති පැනලය වැසූ විට එය ආපසු එයි.</string>
+
+    <!-- 2026-10-20-02-markdown-streams-smoothly -->
+    <string name="settings_whatsnew_entry_markdown_streams_smoothly_title">සුමටව ගලා එන පිළිතුරු</string>
+    <string name="settings_whatsnew_entry_markdown_streams_smoothly_summary">දිගු පිළිතුරු ගලා එන අතරතුරත් වේගය අඩු නොවේ. අඩක් ලියැවුණු තද අකුරු, කේත සහ සබැඳි අමු Markdown වෙනුවට හැඩගන්වා පෙන්වයි.</string>
+
+    <!-- 2026-10-20-04-return-newline-default -->
+    <string name="settings_whatsnew_entry_return_newline_default_title">Return නව පේළියක් එක් කරයි</string>
+    <string name="settings_whatsnew_entry_return_newline_default_summary">Return දැන් පෙරනිමියෙන් නව පේළියක් එක් කරයි. Return මඟින් යැවීමට සැකසීම් › සැසි තුළ Return යතුරෙන් යවන්න සක්‍රිය කරන්න. නැතහොත් භෞතික යතුරුපුවරුවක Ctrl+Enter භාවිත කරන්න.</string>
+
+    <!-- 2026-10-20-05-drawer-session-alignment -->
+    <string name="settings_whatsnew_entry_drawer_session_alignment_title">පෙළගැස්වූ පැති පැනල පාලක</string>
+    <string name="settings_whatsnew_entry_drawer_session_alignment_summary">දුරකථන හා ටැබ්ලට්වල සොයන්න, නව සැසිය සහ සැකසීම් දැන් සැසියේ ශීර්ෂයට සහ පණිවිඩ කොටුවට ගැළපෙන ලෙස පෙළගස්වා ඇත.</string>
+
+    <!-- 2026-10-20-06-call-tray-switch-continuity -->
+    <string name="settings_whatsnew_entry_call_tray_switch_continuity_title">වඩා ස්ථාවර ඇමතුම් පාලක</string>
+    <string name="settings_whatsnew_entry_call_tray_switch_continuity_summary">සැසි මාරු කළත් ඇමතුමේ හඬ තරංගය දිගටම චලනය වේ. සැසි ලැයිස්තුව විවෘත කරන විට පාලක එකම මට්ටමේ පවතී.</string>
+
+    <!-- 2026-10-20-07-voice-delegation-visible-on-admission -->
+    <string name="settings_whatsnew_entry_voice_delegation_visible_on_admission_title">හඬ පණිවිඩ වහාම දිස් වේ</string>
+    <string name="settings_whatsnew_entry_voice_delegation_visible_on_admission_summary">හඬ මඟින් සැසියට යවන පණිවිඩ, සැසි යාවත්කාලීන ප්‍රමාද වුවත් සේවාදායකය පිළිගත් වහාම දිස් වේ.</string>
+
+    <!-- 2026-10-20-08-inline-image-links -->
+    <string name="settings_whatsnew_entry_inline_image_links_title">රූප සබැඳි පෙරදසුන්</string>
+    <string name="settings_whatsnew_entry_inline_image_links_summary">පිළිතුරුවල සබැඳි රූප පෙරදසුන් බැලීමට සැකසීම් › පර්යේෂණාත්මක › සංවාද පිටපත තුළ රූප සබැඳි පෙරදසුන් සක්‍රිය කරන්න. සම්පූර්ණ තිරයෙන් විවෘත කර විශාල කිරීමට කුඩා රූපය තට්ටු කරන්න.</string>
+
+    <!-- 2026-10-20-09-smooth-link-preview-arrival -->
+    <string name="settings_whatsnew_entry_smooth_link_preview_arrival_title">සුමට සබැඳි පෙරදසුන්</string>
+    <string name="settings_whatsnew_entry_smooth_link_preview_arrival_summary">සබැඳි පෙරදසුන් පූරණය වන විට ක්‍රමයෙන් දිස් වේ. මාතෘකාවක උස වෙනස් වූ විට පහළ පේළි සුමටව චලනය වේ.</string>
+
+    <!-- 2026-10-20-10-subagent-capsule-press -->
+    <string name="settings_whatsnew_entry_subagent_capsule_press_title">වටකුරු ක්‍රියාකාරකම් දර්ශකය</string>
+    <string name="settings_whatsnew_entry_subagent_capsule_press_summary">උප නියෝජිත සහ ෂෙල් දර්ශකය ඔබන විටත් එහි වටකුරු කෙළවර එලෙසම පවතී.</string>
+
+    <!-- 2026-10-20-11-advanced-settings-open -->
+    <string name="settings_whatsnew_entry_advanced_settings_open_title">වඩා සරල උසස් සැකසීම්</string>
+    <string name="settings_whatsnew_entry_advanced_settings_open_summary">සැකසීම් › පර්යේෂණාත්මක යටතේ සියලු අත්හදා බැලීම් දිග හැරුණු කණ්ඩායම්වල ඇත. ආකෘති තෝරන ක්‍රම එකම ආකෘති තේරීම් විකල්පයක් යටතේ ඇත. විකල්පයක් වෙනස් කිරීමට එහි පේළියේ ඕනෑම තැනක තට්ටු කරන්න.</string>
+
+    <!-- 2026-10-20-12-revert-to-here -->
+    <string name="settings_whatsnew_entry_revert_to_here_title">පණිවිඩය ප්‍රතිවර්තනය කරන්න</string>
+    <string name="settings_whatsnew_entry_revert_to_here_summary">ඔබේ පණිවිඩයක් ඔබාගෙන සිට ‘පණිවිඩය ප්‍රතිවර්තනය කරන්න’ තෝරන්න. එම තැනට ආපසු ගොස් එය සංස්කරණය කළ හැක.</string>
+    <string name="settings_whatsnew_entry_revert_to_here_detail_1">පණිවිඩයේ පෙළ, ඡායාරූප සහ ගොනු නැවත පණිවිඩ කොටුවට පැමිණේ.</string>
+    <string name="settings_whatsnew_entry_revert_to_here_detail_2">ඔබ නව පණිවිඩයක් යවන තෙක්, ‘අහෝසි කරන්න’ මඟින් සංවාද වාර සහ ඒවායේ ගොනු වෙනස්කම් නැවත ගෙන ආ හැක.</string>
+    <string name="settings_whatsnew_entry_revert_to_here_detail_3">මෙය ඇත්තේ නියෝජිතයා ක්‍රියා නොකරන විටයි.</string>
+    <string name="settings_whatsnew_entry_revert_to_here_example">කලින් යැවූ පණිවිඩයක් ඔබාගෙන සිට ‘පණිවිඩය ප්‍රතිවර්තනය කරන්න’ තෝරන්න.</string>
+
+    <!-- 2026-10-20-13-drag-from-transcript -->
+    <string name="settings_whatsnew_entry_drag_from_transcript_title">සැසියෙන් ඇදගෙන යන්න</string>
+    <string name="settings_whatsnew_entry_drag_from_transcript_summary">කේත, රූප, ගොනු, සබැඳි සහ පණිවිඩ ඔබාගෙන සැසියෙන් වෙනත් යෙදුම්වලට ඇදගෙන යන්න.</string>
+    <string name="settings_whatsnew_entry_drag_from_transcript_detail_1">කේත කොටස් ඒවායේ භාෂාවද සමඟ පෙළ ලෙස ලැබේ.</string>
+    <string name="settings_whatsnew_entry_drag_from_transcript_detail_2">නියෝජිතයා සෑදූ රූප සහ ගොනු, ගොනු ලෙස ලැබේ.</string>
+    <string name="settings_whatsnew_entry_drag_from_transcript_detail_3">ඇමිණීමට හෝ ඇලවීමට ඒවා පණිවිඩ කොටුවට ඇද අතහරින්න.</string>
+    <string name="settings_whatsnew_entry_drag_from_transcript_detail_4">අනුචලනය, පෙළ තේරීම සහ මෙනු පෙර පරිදිම ක්‍රියා කරයි.</string>
+    <string name="settings_whatsnew_entry_drag_from_transcript_example">පිළිතුරක කේත පේළියක් තෝරා, තේරීම ඔබාගෙන කේත කොටස Notes වෙත ඇදගෙන යන්න.</string>
+    <string name="settings_whatsnew_entry_drag_from_transcript_prompt">අක්ෂර මාලාවක් ආපසු හරවන කෙටි Swift ශ්‍රිතයක් කේත කොටසක ලියන්න.</string>
+
+    <!-- 2026-10-20-14-tuning-glass-tap-targets -->
+    <string name="settings_whatsnew_entry_tuning_glass_tap_targets_title">වඩා පහසු සීරුමාරු පාලක</string>
+    <string name="settings_whatsnew_entry_tuning_glass_tap_targets_summary">හැකිළූ සීරුමාරු බොත්තමේ සහ දාරයේ ටැබයේ තට්ටු කළ හැකි ප්‍රදේශ දැන් විශාලයි.</string>
+    <string name="settings_whatsnew_entry_tuning_glass_tap_targets_detail_1">ඒවායේ වීදුරු වැනි මතුපිටවල ප්‍රමාණය වෙනස් නොවේ.</string>
+    <string name="settings_whatsnew_entry_tuning_glass_tap_targets_example">සීරුමාරු පැනලය හකුළා, එහි බොත්තමේ හෝ ටැබයේ දාරය අසල තට්ටු කරන්න</string>
+
+    <!-- 2026-10-20-15-new-session-project-continuity -->
+    <string name="settings_whatsnew_entry_new_session_project_continuity_title">වඩා ස්ථාවර ව්‍යාපෘති තේරීම</string>
+    <string name="settings_whatsnew_entry_new_session_project_continuity_summary">ව්‍යාපෘතියක් තෝරන විට මෑත ෆෝල්ඩර තිබූ තැන්වලම රැඳේ. ශීර්ෂයේ නම සුමටව වෙනස් වන අතර ව්‍යාපෘති පැනලයේ ෆෝල්ඩර මාර්ග වඩා පැහැදිලියි.</string>
+
+    <!-- 2026-10-20-16-simple-session-loading -->
+    <string name="settings_whatsnew_entry_simple_session_loading_title">සරල සැසි පූරණය</string>
+    <string name="settings_whatsnew_entry_simple_session_loading_summary">සැසියක් පූරණය වීමට මඳ වේලාවක් යන විට පමණක් කුඩා, නිශ්චල ලාංඡනයක් සෙමින් මතුවී, පසුව පණිවිඩ පෙන්වමින් මැකී යයි.</string>
+
+    <!-- 2026-10-20-17-voice-route-consistency -->
+    <string name="settings_whatsnew_entry_voice_route_consistency_title">හඬ සම්බන්ධතා නිවැරදි කිරීම්</string>
+    <string name="settings_whatsnew_entry_voice_route_consistency_summary">ඔබේ සේවාදායකය ඇමතුම් ක්‍රියාත්මක කරන විටත් Grok ඔබේ xAI යතුරම භාවිත කරයි. Gemini තමන්ව නිවැරදිව හඳුන්වා දෙයි.</string>
+
+    <!-- 2026-10-20-18-call-tray-edge-continuity -->
+    <string name="settings_whatsnew_entry_call_tray_edge_continuity_title">ඇමතුම් පැනලයේ චලනය</string>
+    <string name="settings_whatsnew_entry_call_tray_edge_continuity_summary">ඇමතුම් පැනලය විවෘත වන විටත් පැති පැනලයට ඇතුළු වන හෝ ඉන් පිටවන විටත්, එහි තරංග හැඩය වටකුරු දාරය දිගේ ගමන් කරයි.</string>
+
+    <!-- 2026-10-21-01-call-tray-keyboard-return -->
+    <string name="settings_whatsnew_entry_call_tray_keyboard_return_title">ඇමතුම් පැනලය නැවත පැමිණීම</string>
+    <string name="settings_whatsnew_entry_call_tray_keyboard_return_summary">පැති පැනලය වැසී යතුරුපුවරුව නැවත පැමිණෙන විටත් ඇමතුම් පැනලය දිගටම පෙනේ.</string>
+
+    <!-- 2026-10-21-02-drawer-title-fade -->
+    <string name="settings_whatsnew_entry_drawer_title_fade_title">වඩා සම්පූර්ණ සැසි මාතෘකා</string>
+    <string name="settings_whatsnew_entry_drawer_title_fade_summary">පැති පැනලයේ දිගු සැසි මාතෘකා දැන් තිත් තුනකින් කලින් අවසන් නොවී, දාරය දක්වා දිග හැරී සෙමින් මැකී යයි.</string>
+
+    <!-- 2026-10-21-03-call-sounds-from-the-tap -->
+    <string name="settings_whatsnew_entry_call_sounds_from_the_tap_title">ඉක්මන් ඇමතුම් ශබ්ද</string>
+    <string name="settings_whatsnew_entry_call_sounds_from_the_tap_summary">ඇමතුම සම්බන්ධ වන බව දන්වන ශබ්ද දැන් තට්ටු කර තත්පර කිහිපයකට පසුව නොව, පළමු දෘශ්‍ය චලනය සමඟම ඇරඹේ.</string>
+
+    <!-- 2026-10-21-04-calm-wireframe-launch -->
+    <string name="settings_whatsnew_entry_calm_wireframe_launch_title">වඩා සන්සුන් පූරණය</string>
+    <string name="settings_whatsnew_entry_calm_wireframe_launch_summary">තාවකාලිකව ගබඩා කළ සැසි වහාම විවෘත වේ. පූරණය වීමට මඳ වේලාවක් යන සැසියක ස්පන්දනය වන පණිවිඩ බුබුළු පෙනී, ඒවා මැකෙමින් ඔබේ පණිවිඩ මතුවේ.</string>
+
+    <!-- 2026-10-21-05-request-dictation-last-line -->
+    <string name="settings_whatsnew_entry_request_dictation_last_line_title">හඬින් ලියූ පෙළේ අවසානය පෙනේ</string>
+    <string name="settings_whatsnew_entry_request_dictation_last_line_summary">iOS 26 හි, පිළිතුරක් බලාපොරොත්තු වන ඉල්ලීමක පිළිතුරු කොටුවට දිගු පෙළක් හඬින් ලියා නතර කළ විට, මැද කොටසක් වෙනුවට අවසන් පේළි පෙනේ.</string>
+
+    <!-- 2026-10-21-06-first-run-pairing-fixes -->
+    <string name="settings_whatsnew_entry_first_run_pairing_fixes_title">වඩා පැහැදිලි පළමු යුගල කිරීම</string>
+    <string name="settings_whatsnew_entry_first_run_pairing_fixes_summary">පසුරු පුවරුව හිස්ව තිබියදී අලවන්න තට්ටු කළොත්, ඒ බව ‘අලවන්න’ අසල පෙන්වයි. සැකසුම දැන් මිනිත්තු භාගයකින් දුරස්ථ ප්‍රවේශය ලැබෙන බවට පොරොන්දු නොවේ.</string>
+
+    <!-- 2026-10-21-07-welcome-pairing-copy -->
+    <string name="settings_whatsnew_entry_welcome_pairing_copy_title">OpenCode යෙදුමෙන් යුගල කරන්න</string>
+    <string name="settings_whatsnew_entry_welcome_pairing_copy_summary">පිළිගැනීමේ තිරය ඔබේ පරිගණකයේ OpenCode හි සැකසීම් → යුගල කිරීම වෙත හෝ පර්යන්තයේ /pair වෙත මඟ පෙන්වයි. තවමත් OpenCode නැති අයට ස්ථාපන විධානයද පෙන්වයි.</string>
+
+    <!-- 2026-10-21-08-session-id-links -->
+    <string name="settings_whatsnew_entry_session_id_links_title">සැසි සබැඳි</string>
+    <string name="settings_whatsnew_entry_session_id_links_summary">පිළිතුරක ඇති සැසි ID එක එම සැසියේ මාතෘකාව ලෙස පෙනේ. සැසිය විවෘත කිරීමට එය තට්ටු කරන්න.</string>
+    <string name="settings_whatsnew_entry_session_id_links_detail_1">උප නියෝජිතයෙකුගේ ID එකෙන් එහි සැසිය වත්මන් සැසියට ඉහළින් විවෘත වේ. ‘ආපසු’ තට්ටු කළ විට පෙර සැසියට යයි.</string>
+    <string name="settings_whatsnew_entry_session_id_links_detail_2">ID එක පිටපත් කිරීමට එය ඔබාගෙන සිටින්න.</string>
+    <string name="settings_whatsnew_entry_session_id_links_detail_3">මෙම සේවාදායකය නොහඳුනන ID එකක් කෙටි කර පෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_session_id_links_example">වෙනත් සැසියක් එහි ID එකෙන් නම් කරන්නැයි නියෝජිතයාගෙන් ඉල්ලා, මාතෘකාව තට්ටු කරන්න.</string>
+    <string name="settings_whatsnew_entry_session_id_links_prompt">මගේ මෑතම OpenCode සැසි පහ ඒවායේ සැසි ID සමඟ ලැයිස්තුගත කරන්න.</string>
+
+    <!-- 2026-10-21-10-ipad-multiple-windows -->
+    <string name="settings_whatsnew_entry_ipad_multiple_windows_title">ටැබ්ලට්වල කවුළු කිහිපයක්</string>
+    <string name="settings_whatsnew_entry_ipad_multiple_windows_summary">ටැබ්ලටයක සැසි වෙන වෙනම කවුළුවල විවෘත කර, දෙකක් එක ළඟ තබාගන්න.</string>
+    <string name="settings_whatsnew_entry_ipad_multiple_windows_detail_1">පැති පැනලයේ සැසියක් ඔබාගෙන සිට ‘නව කවුළුවක විවෘත කරන්න’ තෝරන්න.</string>
+    <string name="settings_whatsnew_entry_ipad_multiple_windows_detail_2">සෑම කවුළුවකටම තමන්ගේම සැසියක්, පැති පැනලයක් සහ පණිවිඩ කොටුවක් ඇත.</string>
+    <string name="settings_whatsnew_entry_ipad_multiple_windows_detail_3">ඉහළ රැඳවූ සැසි, කියවූ සැසි සහ ඔබේ සේවාදායකයන් සෑම කවුළුවකම එක සමානයි.</string>
+    <string name="settings_whatsnew_entry_ipad_multiple_windows_detail_4">කවුළු නැවත විවෘත වන්නේ කලින් පෙන්වූ සැසිය සමඟයි.</string>
+    <string name="settings_whatsnew_entry_ipad_multiple_windows_example">පැති පැනලයේ සැසියක් ඔබාගෙන සිට ‘නව කවුළුවක විවෘත කරන්න’ තෝරා, එය පළමු කවුළුව අසල තබන්න.</string>
+
+    <!-- 2026-10-21-11-plain-launch -->
+    <string name="settings_whatsnew_entry_plain_launch_title">සරල ආරම්භයක්</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode සරල තිරයකින් විවෘත වී, සැසිය සූදානම් වූ වහාම එයට මාරු වේ. පූරණ සජීවීකරණයක් නැත.</string>
+
+    <!-- 2026-10-21-12-breath-ping-call-sounds -->
+    <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">මෘදු ඇමතුම් ශබ්ද</string>
+    <string name="settings_whatsnew_entry_breath_ping_call_sounds_summary">ඇමතුම් සම්බන්ධ වීමේදී, සංඥා දීමේදී සහ විසන්ධි වීමේදී සංවාදයට බාධා නොවන, හුස්මක් වැනි මෘදු ශබ්ද ඇසේ.</string>
+
+    <!-- 2026-10-21-13-smoother-session-list -->
+    <string name="settings_whatsnew_entry_smoother_session_list_title">වඩා සුමට සැසි ලැයිස්තුව</string>
+    <string name="settings_whatsnew_entry_smoother_session_list_summary">සැසි ක්‍රියාත්මක වන අතරතුරත් පැති පැනලයේ සැසි ලැයිස්තුව සුමටව අනුචලනය වේ. සැසියක් ඔබාගෙන සිටින විට පේළියේ ප්‍රමාණය වෙනස් නොවී එහි මෙනුව විවෘත වේ.</string>
+
+    <!-- 2026-10-22-01-whats-new-actions -->
+    <string name="settings_whatsnew_entry_whats_new_actions_title">අලුත් දේ වෙතින් විවෘත කර අත්හදා බලන්න</string>
+    <string name="settings_whatsnew_entry_whats_new_actions_summary">අලුත් දේ හි එක් එක් පිටුවේ බොත්තමකින් තේමා වැනි අදාළ සැකසුම විවෘත කළ හැකියි. නැතිනම් අත්හදා බැලීමට ප්‍රොම්ප්ට් එකක් ඇතුළත් කළ නව සැසියක් ඇරඹිය හැකියි.</string>
+
+    <!-- 2026-10-22-02-project-icons-current-discovery -->
+    <string name="settings_whatsnew_entry_project_icons_current_discovery_title">ව්‍යාපෘති නිරූපක නිවැරදි කිරීම්</string>
+    <string name="settings_whatsnew_entry_project_icons_current_discovery_summary">ව්‍යාපෘති නිරූපක සක්‍රිය විට, ඔබේ සේවාදායකයට Icon Composer එකතුවලින් හමුවන නිරූපකත් පැති පැනලයේ පෙන්වයි.</string>
+
+    <!-- 2026-10-22-03-new-divider-off-page -->
+    <string name="settings_whatsnew_entry_new_divider_off_page_title">අවශ්‍ය විට පමණක් අලුත් සලකුණ</string>
+    <string name="settings_whatsnew_entry_new_divider_off_page_summary">නව පණිවිඩ වෙන්කිරීමේ අත්හදා බැලීම සක්‍රිය විට, ලැබුණු දේ තිරයට වඩා දිගු නම් පමණක් අලුත් ලෙස සලකුණු වේ.</string>
+
+    <!-- 2026-10-22-04-catch-up-all-caught-up-row -->
+    <string name="settings_whatsnew_entry_catch_up_all_caught_up_row_title">අලුත් දේ සියල්ල බැලුවා</string>
+    <string name="settings_whatsnew_entry_catch_up_all_caught_up_row_summary">අලුත් දේ බලන්න හි අවසන් සැසිය කියවූ පසු කෙළින්ම පැති පැනලයට ආපසු යයි. එහි අලුත් දේ බලන්න වෙනුවට අලුත් දේ සියල්ල බැලුවා යනුවෙන් හරි ලකුණක් පෙන්වයි.</string>
+
+    <!-- 2026-10-23-01-session-mentions -->
+    <string name="settings_whatsnew_entry_session_mentions_title">සැසි සඳහන් කරන්න</string>
+    <string name="settings_whatsnew_entry_session_mentions_summary">පණිවිඩ සකසනයේ ස්වයං සම්පූර්ණ කිරීමේ අත්හදා බැලීම සක්‍රිය විට, ඩෙස්ක්ටොප් යෙදුමේ මෙන් @ ටයිප් කර වෙනත් සැසියක් එහි මාතෘකාවෙන් සඳහන් කරන්න.</string>
+
+    <!-- 2026-10-23-02-gpt-live-own-key -->
+    <string name="settings_whatsnew_entry_gpt_live_own_key_title">GPT-Live යතුරු</string>
+    <string name="settings_whatsnew_entry_gpt_live_own_key_summary">GPT-Live ඇමතුම් සඳහා ඔබේම OpenAI යතුර, සේවාදායකයේ OpenAI යතුර හෝ එහි OpenCode Console සම්බන්ධතාවය භාවිත කළ හැකියි.</string>
+
+    <!-- 2026-10-23-03-pair-opens-drawer -->
+    <string name="settings_whatsnew_entry_pair_opens_drawer_title">නැවැත්වූ තැනින් යළි අරඹන්න</string>
+    <string name="settings_whatsnew_entry_pair_opens_drawer_summary">අලුත් පරිගණකයක් යුගල කළ පසු හිස් සැසියක නතර නොවී, එහි මෑත සැසි සහිත පැති පැනලය විවෘත වේ. එතැනින් සැසියක් තෝරාගන්න.</string>
+
+    <!-- 2026-10-23-04-voice-server-picker -->
+    <string name="settings_whatsnew_entry_voice_server_picker_title">හඬ සේවාදායකයක් තෝරන්න</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">සැකසීම් › හඬ › හඬ සපයන්නා තුළ, ඔබේ ඇමතුම් යා යුතු සුරැකි සේවාදායකය හෝ මෙම %1$s හි ඇති ඔබේම OpenAI ගිණුම තෝරන්න.</string>
+
+    <!-- 2026-10-24-01-living-orb-floats -->
+    <string name="settings_whatsnew_entry_living_orb_floats_title">ජීවමාන ගෝලය හැම තිරයකම</string>
+    <string name="settings_whatsnew_entry_living_orb_floats_summary">ජීවමාන ගෝලය දැන් සැකසීම් › පර්යේෂණාත්මක › ඇමතුම් හි පාවෙන ඇමතුම් විලාසයයි. එය වඩා විශාලයි, සැකසීම් සහ හැම තිරයකටම ඉහළින් රැඳෙයි. හඬ දෙකටම අනුව චලනය වන අතර දෙදෙනා එකවර කතා කරන විට වෙන වෙනම පාට පෙන්වයි. කාඩ්පතක් ලෙස විශාල කිරීමට තට්ටු කරන්න. සම්පූර්ණ ඇමතුම සහ සංවාද පිටපත බැලීමට ඉහළට අදින්න. නැවත කුඩා කිරීමට පහළට අදින්න. ඇමතුම් විලාසය යටතේ ඇති ගෝලය මඟින් එහි පෙනුම වෙනස් කළ හැකියි.</string>
+
+    <!-- 2026-10-24-02-new-messages-divider-on -->
+    <string name="settings_whatsnew_entry_new_messages_divider_on_title">නව පණිවිඩ වෙන්කිරීම</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_on_summary">ඔබ ඉවත්ව සිටියදී ලැබුණු ප්‍රතිචාරයක් තිරයට වඩා දිගු නම්, සැසිය විවෘත වන්නේ එහි මුල ඇති අලුත් වෙන්කිරීම ළඟිනි.</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_on_detail_1">තිරයට ගැළපෙන ප්‍රතිචාරයක් වෙන්කිරීමක් නැතිව අවසානයෙන් විවෘත වේ.</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_on_detail_2">ඔබ බලා සිටියදී ලියැවෙන ප්‍රතිචාර කිසිවිටෙක සලකුණු නොවේ.</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_on_detail_3">අවසානය දක්වා කියවූ විට වෙන්කිරීම ඉවත් වේ.</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_on_detail_4">සැකසීම් › සැසි තුළින් එය අක්‍රිය කරන්න.</string>
+    <string name="settings_whatsnew_entry_new_messages_divider_on_example">දිගු ප්‍රතිචාරයක් ඉල්ලන්න. එය අවසන් වන තුරු වෙනත් යෙදුමකට ගොස් ආපසු එන්න.</string>
+
+    <!-- 2026-10-24-03-composer-keyboard-morph -->
+    <string name="settings_whatsnew_entry_composer_keyboard_morph_title">යතුරුපුවරුව සමඟ යන පණිවිඩ සකසනය</string>
+    <string name="settings_whatsnew_entry_composer_keyboard_morph_summary">පණිවිඩ සකසනයේ පාලක යතුරුපුවරුව සමඟ විවෘත වන අතර, එය ඉහළට හා පහළට ඇදීමේදී ඒ සමඟ ගමන් කරයි.</string>
+
+    <!-- 2026-10-24-04-composer-photo-viewer -->
+    <string name="settings_whatsnew_entry_composer_photo_viewer_title">සකසනයේ ඡායාරූප පූර්ණ තිරයෙන්</string>
+    <string name="settings_whatsnew_entry_composer_photo_viewer_summary">පණිවිඩ සකසනයේ ඡායාරූපයක් පූර්ණ තිරයෙන් බැලීමට තට්ටු කරන්න. ඡායාරූප අතරට ස්වයිප් කර, යැවීමට පෙර අවශ්‍ය නැති ඒවා ඉවත් කරන්න.</string>
+
+    <!-- 2026-10-24-05-plus-menu-photo-picker -->
+    <string name="settings_whatsnew_entry_plus_menu_photo_picker_title">නව ඡායාරූප තෝරනය</string>
+    <string name="settings_whatsnew_entry_plus_menu_photo_picker_summary">සැකසීම් › පර්යේෂණාත්මක › පණිවිඩ සකසනය තුළ නව + මෙනුව සක්‍රිය කරන්න. එවිට + මෙනුවෙන්ම මෑත ඡායාරූප 8ක් දක්වා තෝරාගන්න, සියලු ඡායාරූප බලන්න. ඒවා පණිවිඩ සකසනයටත් ඉන්පසු සැසියටත් පියාසර කරන අයුරු බලන්න.</string>
+
+    <!-- 2026-10-24-06-project-icons-lit -->
+    <string name="settings_whatsnew_entry_project_icons_lit_title">ආලෝකමත් ව්‍යාපෘති නිරූපක</string>
+    <string name="settings_whatsnew_entry_project_icons_lit_summary">ව්‍යාපෘති නිරූපක සක්‍රිය විට, පැති පැනලයේ නිරූපකවලට ඉහළින් මෘදු ආලෝකයක්, සිහින් වීදුරු දාරයක් සහ මඳ සෙවණැල්ලක් ලැබේ.</string>
+
+    <!-- 2026-10-24-07-session-live-activity -->
+    <string name="settings_whatsnew_entry_session_live_activity_title">සැසියේ සජීවී යාවත්කාලීන</string>
+    <string name="settings_whatsnew_entry_session_live_activity_summary">සැකසීම් › පර්යේෂණාත්මක › පැති පැනලය තුළ සැසියේ සජීවී යාවත්කාලීන සක්‍රිය කරන්න. ඔබ යැවූ කාර්යයක් අවසන් වන තුරු හෝ ඔබේ යෙදවුම අවශ්‍ය වන තුරු, අගුළු තිරයේත් පෙනෙන සජීවී දැනුම්දීමකින් එහි ප්‍රගතිය බලන්න.</string>
+
+    <!-- 2026-10-24-08-sign-in-failed-edit-server -->
+    <string name="settings_whatsnew_entry_sign_in_failed_edit_server_title">ප්‍රතික්ෂේප වූ පිවිසුම නිවැරදි කරන්න</string>
+    <string name="settings_whatsnew_entry_sign_in_failed_edit_server_summary">සේවාදායකයක් ඔබේ මුරපදය ප්‍රතික්ෂේප කළ විට, පැති පැනලයේ සේවාදායක මෙනුවේ ප්‍රයෝජනයක් නැති නැවත උත්සාහ කරන්න වෙනුවට සේවාදායකය සංස්කරණය කරන්න… පෙන්වයි. පිළිගැනීමේ තිරය දැන් පර්යන්තයේ opencode pair --remote භාවිත කිරීමට මඟ පෙන්වයි.</string>
+
+    <!-- 2026-10-25-01-voice-app-screenshot -->
+    <string name="settings_whatsnew_entry_voice_app_screenshot_title">හඬින් තිර රූ</string>
+    <string name="settings_whatsnew_entry_voice_app_screenshot_summary">හඬ ඇමතුමකදී “මේක බලන්න” කියන්න. යෙදුමේ තිර රුව ඔබේ අදහස් සමඟ සැසියකට යැවේ.</string>
+    <string name="settings_whatsnew_entry_voice_app_screenshot_detail_1">යවන්නේ යෙදුමේම තිර රුව පමණයි. එයට තිරයේ නමත් ඇමතුමේ සහ යෙදුමේ තත්ත්වයත් ඇතුළත් වේ.</string>
+    <string name="settings_whatsnew_entry_voice_app_screenshot_detail_2">ඒ සමඟ ඇමතුම් ලොගය හෝ මෑත යෙදුම් ලොග් යැවීමට ඉල්ලන්න. ලිපින සහ පිවිසුම් තොරතුරු සඟවනු ලැබේ.</string>
+    <string name="settings_whatsnew_entry_voice_app_screenshot_detail_3">පිවිසුම් තිරයක් හෝ මුරපද කොටුවක් පෙනෙන විට තිර රුවක් නොගනී.</string>
+    <string name="settings_whatsnew_entry_voice_app_screenshot_example">හඬ ඇමතුමකදී “තිර රුවක් ගන්න, මේ පේළිය හරියට පෙළගැහිලා නැහැ” කියන්න</string>
+
+    <!-- 2026-10-25-02-voice-background-results -->
+    <string name="settings_whatsnew_entry_voice_background_results_title">ඇමතුම් තුළ පසුබිම් ප්‍රතිඵල</string>
+    <string name="settings_whatsnew_entry_voice_background_results_summary">ඇමතුමකදී ඔබ වැඩක් පැවරූ සැසියක් පසුබිමේ වැඩ අරඹන විට, එය අවසන් වූ සැණින් සොයාගත් දේ ඇමතුමෙන් කියයි. ඔබ වෙනත් දේකට යොමු වී සිටියත් එය ඇසෙයි.</string>
+
+    <!-- 2026-10-25-03-sound-effects-experiment -->
+    <string name="settings_whatsnew_entry_sound_effects_experiment_title">ශබ්ද ප්රයෝග</string>
+    <string name="settings_whatsnew_entry_sound_effects_experiment_summary">ප්‍රතිචාර, ඉල්ලීම්, අලුත් දේ බලන්න සහ අසාර්ථක යැවීම් සඳහා කම්පන සමඟ මෘදු ශබ්ද වාදනය කරන අත්හදා බැලීමකි.</string>
+    <string name="settings_whatsnew_entry_sound_effects_experiment_detail_1">නිහඬ හා කම්පන ප්‍රකාරවලදී ඒවා නිහඬ වන අතර සංගීතය දිගටම වාදනය වේ.</string>
+    <string name="settings_whatsnew_entry_sound_effects_experiment_detail_2">ඇමතුමක්, හඬින් පෙළ ඇතුළත් කිරීමක් හෝ මාධ්‍ය වාදනයක් අතරතුරත්, යෙදුම පසුබිමේ ඇති විටත් ඒවා නිහඬයි.</string>
+    <string name="settings_whatsnew_entry_sound_effects_experiment_detail_3">ස්විචයට පහළින් ශබ්ද මට්ටම සහ කැමති නම් සක්‍රිය කළ හැකි යවන විට ශබ්දය ඇත.</string>
+    <string name="settings_whatsnew_entry_sound_effects_experiment_example">සැකසීම් › පර්යේෂණාත්මක තුළ ශබ්ද ප්රයෝග සක්‍රිය කර, වෙනත් සැසියක ප්‍රතිචාරයක් ලැබෙන තුරු රැඳී සිටින්න</string>
+
+    <!-- 2026-10-25-90-session-title-first-prompt -->
+    <string name="settings_whatsnew_entry_session_title_first_prompt_title">මුල් ප්‍රොම්ප්ට්වලින් මාතෘකා</string>
+    <string name="settings_whatsnew_entry_session_title_first_prompt_summary">මාතෘකාවක් නැති සැසිවලට සේවාදායකය නම් දෙන තුරු, දැන් ඒවායේ මුල් ප්‍රොම්ප්ට් එක තනි පේළියක පෙන්වයි.</string>
+
+    <!-- 2026-10-26-01-settings-sessions-page -->
+    <string name="settings_whatsnew_entry_settings_sessions_page_title">සැසි සැකසීම්</string>
+    <string name="settings_whatsnew_entry_settings_sessions_page_summary">සැකසීම් තුළ නව සැසි පිටුවක් ඇත. එහි Return යතුරෙන් යැවීමට ඉහළින් නව පණිවිඩ වෙන්කිරීම ඇත. උසස් කොටස දැන් පර්යේෂණාත්මක සහ සංවර්ධක ලෙස පේළි දෙකකි.</string>
+
+    <!-- 2026-10-26-02-project-icons-default -->
+    <string name="settings_whatsnew_entry_project_icons_default_title">ව්‍යාපෘති නිරූපක සක්‍රියයි</string>
+    <string name="settings_whatsnew_entry_project_icons_default_summary">සැසි මාතෘකා අසල දැන් ව්‍යාපෘති නිරූපක පෙන්වයි. සැකසීම් › පර්යේෂණාත්මක තුළින් ඒවා අක්‍රිය කරන්න.</string>
+
+    <!-- 2026-10-26-03-plus-menu-over-keyboard -->
+    <string name="settings_whatsnew_entry_plus_menu_over_keyboard_title">යතුරුපුවරුවට ඉහළින් ඡායාරූප</string>
+    <string name="settings_whatsnew_entry_plus_menu_over_keyboard_summary">නව + මෙනුව සක්‍රිය විට, + මෙනුව යතුරුපුවරුවට ඉහළින් විවෘත වේ. එහි ඡායාරූප තිරයේ දාර දක්වා විහිදෙන පැනලයක් ලෙස දිගහැරී, යතුරුපුවරුව සඟවන්නේ නැතිව නැවත හැකිළේ.</string>
+
+    <!-- 2026-10-26-04-living-orb-connect-motion -->
+    <string name="settings_whatsnew_entry_living_orb_connect_motion_title">ගෝලයේ සම්බන්ධ වීමේ චලනය</string>
+    <string name="settings_whatsnew_entry_living_orb_connect_motion_summary">සජීවී ගෝලය සක්‍රිය විට, ඇමතුම සම්බන්ධ වන අතරතුර ඇමතුම් බොත්තම ගෝලය තුළට නැඟී කැරකෙයි. ඇමතුම අවසන් වූ විට එය නැවත බොත්තමට පැමිණෙයි. වහාම නැවත ඇමතුවත් දැන් හිර නොවී අලුත් ඇමතුමක් ඇරඹෙයි.</string>
+
+    <!-- 2026-10-26-05-living-orb-presets -->
+    <string name="settings_whatsnew_entry_living_orb_presets_title">ගෝලයේ පෙර සැකසුම් සහ විචිත්‍ර පෙනුම</string>
+    <string name="settings_whatsnew_entry_living_orb_presets_summary">සැකසීම් › පර්යේෂණාත්මක › ඇමතුම් හි ඇමතුම් විලාසය යටතේ ඇති ගෝලය දැන් විචිත්‍ර පෙනුමෙන් විවෘත වෙයි. විශාල සජීවී පෙරදසුනක් සහ පෙර සැකසුම් පේළියක් ද ඇත. ඔබේම සැකසුම් සුරකින්න, නැවත නම් කරන්න, බෙදාගැනීමට පිටපත් කරන්න හෝ අලවන්න.</string>
+
+    <!-- 2026-10-26-06-send-after-a-pause -->
+    <string name="settings_whatsnew_entry_send_after_a_pause_title">විරාමයකින් පසු සුමටව යැවීම</string>
+    <string name="settings_whatsnew_entry_send_after_a_pause_summary">විරාමයකින් පසු යවන පණිවිඩයක් දැන් පණිවිඩ සකසනයෙන් කෙළින්ම එහි බුබුළට නැඟෙයි. කලින් මෙන් වේලා සටහන යටින් සකසනය දෙසට පහත් නොවෙයි.</string>
+
+    <!-- 2026-10-27-01-steadier-round-trip -->
+    <string name="settings_whatsnew_entry_steadier_round_trip_title">වඩා ස්ථාවර ප්‍රතිචාර කාලය</string>
+    <string name="settings_whatsnew_entry_steadier_round_trip_summary">සම්බන්ධතා කාඩ්පතේ ms අගය දැන් අවසන් පරීක්ෂණ කිහිපයේ සාමාන්‍යයයි. ඒ නිසා එක් මන්දගාමී ප්‍රතිචාරයකින් එය විශාල ලෙස නොව සුළු වශයෙන් වෙනස් වෙයි.</string>
+
+    <!-- 2026-10-27-02-drawer-drag-follows-finger -->
+    <string name="settings_whatsnew_entry_drawer_drag_follows_finger_title">පැති පැනලයේ ඇදීම ඇඟිල්ල අනුව යයි</string>
+    <string name="settings_whatsnew_entry_drawer_drag_follows_finger_summary">පැති පැනලයේ ඇදගෙන යන සැසිය දැන් ඔබේ ඇඟිල්ල යටම රැඳෙයි, ශීර්ෂයට ඉහළින් ගමන් කරයි, දාරවලදී ලැයිස්තුව අනුචලනය කරයි. අතහැරිය විට එය නියම තැනට පනියි.</string>
+
+    <!-- 2026-10-27-03-inbox-sidebar-experiment -->
+    <string name="settings_whatsnew_entry_inbox_sidebar_experiment_title">එන ලිපි පැති පැනලය</string>
+    <string name="settings_whatsnew_entry_inbox_sidebar_experiment_summary">සැසි එන ලිපි ලෙස බැලීමට සැකසීම් › පර්යේෂණාත්මක › පැති පැනලය හි එන ලිපි පැති පැනලය සක්‍රිය කරන්න. ඔබේ පිළිතුර අවශ්‍ය ඒවා මුලින්ද, නොකියවූ ඒවා ඊළඟටද, ඒවායේ ව්යාපෘතිය සහ නවතම පිළිතුර සමඟ පෙන්වයි. කියවූ ලෙස ලකුණු කිරීමට හෝ සංරක්ෂණය කිරීමට ස්වයිප් කරන්න.</string>
+
+    <!-- 2026-10-28-01-first-pairing-ready-session -->
+    <string name="settings_whatsnew_entry_first_pairing_ready_session_title">සූදානම් කළ පළමු සැසිය</string>
+    <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">පළමු පරිගණකය යුගල කළ විට දැන් එහි මෑතම ව්යාපෘතියේ නව සැසියක් විවෘත වෙයි. අසා බැලීමට ප්රශ්න කිහිපයක්ද ඇත. තට්ටු කිරීමකින් සම්බන්ධ වී ඇති බව තහවුරු වෙයි. අලුතින් ස්ථාපනය කළ විට අලුත් දේ දැනටමත් කියවූ ලෙස සලකයි.</string>
+
+    <!-- 2026-10-29-01-composer-text-selection -->
+    <string name="settings_whatsnew_entry_composer_text_selection_title">පණිවිඩ සකසනයේ පෙළ තෝරන්න</string>
+    <string name="settings_whatsnew_entry_composer_text_selection_summary">කෙටුම්පතක තෝරාගත් පෙළේ හැඬල හෝ විශාලන කාචය ඇදීමෙන් දැන් යතුරුපුවරුව සැඟවෙන්නේවත් පණිවිඩ සකසනය ඉහළට හෝ පහළට ඇදෙන්නේවත් නැත.</string>
+
+    <!-- 2026-10-30-01-voice-waits-for-you -->
+    <string name="settings_whatsnew_entry_voice_waits_for_you_title">ඔබ කතා කර අවසන් වන තුරු රැඳෙයි</string>
+    <string name="settings_whatsnew_entry_voice_waits_for_you_summary">හඬ නියෝජිතයා දැන් ඔබට බාධා කරමින් කතා නොකරයි. යාවත්කාලීන කියන්නේ ඔබ කතා කර අවසන් වූ පසුවයි. එය කතා කරන අතරතුර ඔබ කතා කළොත් එය නවතී.</string>
+
+    <!-- 2026-10-30-02-wisp-call-sounds -->
+    <string name="settings_whatsnew_entry_wisp_call_sounds_title">හඬ ඇමතුම්වලට Wisp ශබ්ද</string>
+    <string name="settings_whatsnew_entry_wisp_call_sounds_summary">ඇමතුම ඇරඹෙන්නේ මෘදු හුස්මක සහ සිහින් සම්බන්ධ වීමේ හඬකිනි. සම්බන්ධ වූ විට නාදයක්ද, නියෝජිතයා සොයන, විවෘත කරන හෝ ක්‍රියාත්මක කරන විට මෘදු ටික් හඬද, අවසන් වූ විට සුසුමක්ද ඇසෙයි. වෙනත් ශබ්ද කට්ටලයක් සැකසීම් › හඬ › ඇමතුම් ශබ්ද වෙතින් තෝරන්න.</string>
+
+    <!-- 2026-10-30-03-wisp-orb -->
+    <string name="settings_whatsnew_entry_wisp_orb_title">හඬ ගෝලය දැන් Wisp</string>
+    <string name="settings_whatsnew_entry_wisp_orb_summary">ඇමතුම් ගෝලයට දැන් Wisp පෙනුම ඇත: හඬ දෙකෙන්ම දැල්වෙන තිත් මත වීදුරු කාචයක්, සහ සම්බන්ධ වන, සවන් දෙන, වැඩ කරන, කතා කරන හා ඔබ වෙනුවෙන් රැඳෙන විට Wisp හි විවිධ හැසිරීම්. දැන් ඇති එකම ගෝල විලාසය මෙය නිසා පැරණි විලාස සහ ගෝල සැකසීම් ඉවත් කර ඇත.</string>
+
+    <!-- 2026-10-31-02-move-session-folder-gone -->
+    <string name="settings_whatsnew_entry_move_session_folder_gone_title">ෆෝල්ඩරය නැතත් සැසි පවතී</string>
+    <string name="settings_whatsnew_entry_move_session_folder_gone_summary">ඉවත් කළ වැඩබිමක් වැනි හේතුවක් නිසා සැසියේ ෆෝල්ඩරය නැති විට, යැවීම අසාර්ථක වුවහොත් එය ව්යාපෘතියේ ෆෝල්ඩරයට ගෙන ගොස් නැවත යැවීමට යෝජනා කරයි.</string>
+
+    <!-- 2026-11-01-01-call-card-takes-over -->
+    <string name="settings_whatsnew_entry_call_card_takes_over_title">ඇමතුම් කාඩ්පත තිරයේ පහළ පුරවයි</string>
+    <string name="settings_whatsnew_entry_call_card_takes_over_summary">සජීවී ගෝලයේ ඇමතුම් කාඩ්පත දැන් පණිවිඩ කොටුවට ඉහළින් තිරයේ පහළ පුරවයි. වටේටම සමාන ඉඩක් ඇති නිසා යතුරුපුවරුවෙන් එය තද නොවෙයි. ටයිප් කිරීමට එය නැවත ගෝලයට හකුළන්න.</string>
+
+    <!-- 2026-11-01-01-screenshot-shutter -->
+    <string name="settings_whatsnew_entry_screenshot_shutter_title">තිර රුවේ ෂටර් ප්‍රයෝගය</string>
+    <string name="settings_whatsnew_entry_screenshot_shutter_summary">සැසියක් සඳහා යෙදුම තමන්ගේම තිර රුවක් ගන්නා විට තිරය දැල්වී ෂටර් ක්ලික් හඬක් ඇසෙයි.</string>
+    <string name="settings_whatsnew_entry_screenshot_shutter_detail_1">ෆ්ලෑෂ් එක එන්නේ තිර රුව ගත් පසුව නිසා එය රූපයට ඇතුළත් නොවෙයි.</string>
+    <string name="settings_whatsnew_entry_screenshot_shutter_detail_2">චලනය අඩු කරන්න සක්‍රිය කළොත් තිරය මඳක් අඳුරු වේ. දැල්වෙන ආලෝක අඩු කරන්න සක්‍රිය කළොත් එය අක්‍රිය වේ.</string>
+    <string name="settings_whatsnew_entry_screenshot_shutter_detail_3">ඇමතුමකදී ක්ලික් හඬ ඇමතුම හරහා වාදනය වන නිසා නියෝජිතයාට එය නොඇසෙයි.</string>
+    <string name="settings_whatsnew_entry_screenshot_shutter_example">හඬ ඇමතුමකදී “මේක බලන්න” කියන්න</string>
+
+    <!-- 2026-11-01-01-voice-says-whats-running -->
+    <string name="settings_whatsnew_entry_voice_says_whats_running_title">තවම කරන දේ ඇමතුමේදී කියයි</string>
+    <string name="settings_whatsnew_entry_voice_says_whats_running_summary">ඔබේ ඉල්ලීමට කාලයක් ගත වන විට හඬ නියෝජිතයා නිහඬ නොවී තමන් කරමින් සිටින දේ කියයි.</string>
+
+    <!-- 2026-11-01-02-living-orb-default -->
+    <string name="settings_whatsnew_entry_living_orb_default_title">ඇමතුම් ගෝලයේ පාවෙයි</string>
+    <string name="settings_whatsnew_entry_living_orb_default_summary">හඬ ඇමතුම් දැන් සැමටම සජීවී ගෝලය තුළ සෑම තිරයකටම ඉහළින් පාවෙයි. පණිවිඩ කොටුව ඔබට දිගටම භාවිත කළ හැක.</string>
+    <string name="settings_whatsnew_entry_living_orb_default_detail_1">ඇමතුම් කාඩ්පතට විශාල කිරීමට ගෝලය තට්ටු කරන්න. සම්පූර්ණ ඇමතුම සහ එහි සංවාද පිටපත බැලීමට ඉහළට අදින්න.</string>
+    <string name="settings_whatsnew_entry_living_orb_default_detail_2">ගෝලය ඕනෑම තැනකට අදින්න. සැසි මාරු කළත් සැකසීම් විවෘත කළත් එය එතැනම රැඳෙයි.</string>
+    <string name="settings_whatsnew_entry_living_orb_default_detail_3">සැසි ලැයිස්තුවේ සැකසීම් අසල ඇති ඇමතුම් බොත්තමෙන්ද ඇමතුමක් අරඹන්න.</string>
+    <string name="settings_whatsnew_entry_living_orb_default_detail_4">තැටිය ඉවත් කර ඇත. එය භාවිත කළ අයගේ ඇමතුම්ද දැන් ගෝලයේ පාවෙයි.</string>
+    <string name="settings_whatsnew_entry_living_orb_default_detail_5">සැකසීම් › පර්යේෂණාත්මක › ඇමතුම් › සජීවී ගෝලය වෙතින් එය අක්‍රිය කරන්න.</string>
+    <string name="settings_whatsnew_entry_living_orb_default_example">ඇමතුමක් අරඹා සැසි ලැයිස්තුව විවෘත කරන්න: ගෝලයත් ඔබ සමඟ එයි</string>
+
+    <!-- 2026-11-01-02-quicker-send -->
+    <string name="settings_whatsnew_entry_quicker_send_title">වඩා ඉක්මනින් යවන්න</string>
+    <string name="settings_whatsnew_entry_quicker_send_summary">යවන පණිවිඩයක් දැන් පණිවිඩ සකසනය අසල රැඳී නොසිට, ලැයිස්තුව සමඟම එහි බුබුළට නැඟෙයි.</string>
+
+    <!-- 2026-11-01-02-share-screen-with-agents -->
+    <string name="settings_whatsnew_entry_share_screen_with_agents_title">නියෝජිතයන් සමඟ තිරය බෙදාගන්න</string>
+    <string name="settings_whatsnew_entry_share_screen_with_agents_summary">සැකසීම් › පර්යේෂණාත්මක › ඇමතුම් හි නියෝජිතයන් සමඟ තිරය බෙදාගන්න සක්‍රිය කරන්න. එවිට ඇමතුමකදී නියෝජිතයෙකුට යෙදුම බැලීමට ඉල්ලා සිටිය හැක. රූපයක් යැවීමට බෙදාගන්න තට්ටු කරන්න, නැත්නම් දැන් එපා තෝරන්න.</string>
+
+    <!-- 2026-11-01-03-audio-in-calls -->
+    <string name="settings_whatsnew_entry_audio_in_calls_title">ඇමතුම්වල ශ්රව්ය</string>
+    <string name="settings_whatsnew_entry_audio_in_calls_summary">සැකසීම් › පර්යේෂණාත්මක › ඇමතුම් හි ඇමතුම්වල ශ්රව්ය සක්‍රිය කරන්න. එවිට ඇමතුමකදී නියෝජිතයෙකුට ඔබ වෙනුවෙන් සංගීතය හෝ හඬ පටයක් වාදනය කළ හැක. ඔබ දෙදෙනාගෙන් කවුරුන් කතා කළත් එහි ශබ්දය අඩු වෙයි. පණිවිඩ සකසනයට ඉහළින් එය විරාම කරන්න හෝ නවත්වන්න.</string>
+
+    <!-- 2026-11-01-03-open-links-from-calls -->
+    <string name="settings_whatsnew_entry_open_links_from_calls_title">ඇමතුම්වලින් සබැඳි විවෘත කරන්න</string>
+    <string name="settings_whatsnew_entry_open_links_from_calls_summary">සැකසීම් › පර්යේෂණාත්මක › ඇමතුම් හි ඇමතුම්වලින් සබැඳි විවෘත කරන්න සක්‍රිය කරන්න. එවිට ඇමතුමකදී නියෝජිතයෙකුට Uber ගමනක් වැනි සබැඳියක් යෝජනා කළ හැක. අදාළ යෙදුමේ එය විවෘත කිරීමට විවෘත කරන්න තට්ටු කරන්න, නැත්නම් දැන් එපා තෝරන්න.</string>
+
+    <!-- 2026-11-02-01-fold-questions -->
+    <string name="settings_whatsnew_entry_fold_questions_title">ප්රශ්න හකුළා ඉඩ ලබාගන්න</string>
+    <string name="settings_whatsnew_entry_fold_questions_summary">ප්රශ්නයක් පණිවිඩ සකසනයට ඉහළින් කුඩා තීරුවකට හකුළන්න එය පහළට අදින්න. නැවත පෙන්වීමට එය තට්ටු කරන්න. පිළිතුර යැවීම අසාර්ථක නම් දැන් නැවත උත්සාහ කරන්න තට්ටු කරන තුරු රැඳෙයි.</string>
+
+    <!-- 2026-11-02-01-steadier-following -->
+    <string name="settings_whatsnew_entry_steadier_following_title">වඩා ස්ථාවරව පසුපස යයි</string>
+    <string name="settings_whatsnew_entry_steadier_following_summary">ලැබෙමින් පවතින පිළිතුර දැන් ක්‍රියා කරමින් දර්ශකය උඩ පහළ නොපැන පහළටම රැඳෙයි. පණිවිඩ සකසනයට ඉහළ ඕනෑම තැනකින් ලැයිස්තුව ස්වයිප් කළ හැක.</string>
+
+    <!-- 2026-11-02-40-model-display-names -->
+    <string name="settings_whatsnew_entry_model_display_names_title">ආකෘති නම්</string>
+    <string name="settings_whatsnew_entry_model_display_names_summary">ආකෘති ලැයිස්තුව පූරණය වන විට හෝ නැවත සම්බන්ධ වන විට පණිවිඩ සකසනය ආකෘති නම් මතක තබා ගනී.</string>
+
+    <!-- 2026-11-02-41-all-experiments -->
+    <string name="settings_whatsnew_entry_all_experiments_title">සියලු අත්හදා බැලීම්</string>
+    <string name="settings_whatsnew_entry_all_experiments_summary">සැකසීම් › පර්යේෂණාත්මක හි ඉහළ ඇති එක ස්විචයකින් සියලු අත්හදා බැලීම් සක්‍රිය වේ. අලුතින් එන ඒවාත් ඊට ඇතුළත්.</string>
+    <string name="settings_whatsnew_entry_all_experiments_detail_1">අත්හදා බැලීමක් මඟහැරීමට එය අක්‍රිය කරන්න; ඊළඟ වතාවේත් එය අක්‍රියව පවතී.</string>
+    <string name="settings_whatsnew_entry_all_experiments_detail_2">සියලු අත්හදා බැලීම් අක්‍රිය කළ විට ස්විච කලින් තිබූ තත්ත්වයට පත් වේ.</string>
+    <string name="settings_whatsnew_entry_all_experiments_detail_3">අවසර ඉල්ලන අත්හදා බැලීම් වෙන වෙනම තෝරාගත යුතුයි.</string>
+    <string name="settings_whatsnew_entry_all_experiments_detail_4">ස්වයංක්‍රීය සම්පූර්ණ කිරීම, එකතු කිරීමේ මෙනුවේ ඡායාරූප පැනලය, නව සේවාදායක මාරුව සහ ව්‍යාපෘති නිරූපක දැන් සැමට සක්‍රියයි.</string>
+    <string name="settings_whatsnew_entry_all_experiments_detail_5">එකම තේරීම් පැනලය සහ සජීවී ගෝලය දැන් සාමාන්‍ය ස්විච වන අතර ඇමතුම් පැනලය ඉවත් කර ඇත.</string>
+    <string name="settings_whatsnew_entry_all_experiments_example">සැකසීම් › පර්යේෂණාත්මක විවෘත කර සියලු අත්හදා බැලීම් සක්‍රිය කරන්න</string>
+
+    <!-- 2026-11-03-01-search-all-sessions -->
+    <string name="settings_whatsnew_entry_search_all_sessions_title">පැරණි සැසි සොයන්න</string>
+    <string name="settings_whatsnew_entry_search_all_sessions_summary">පැති පැනලයේ සෙවුම දැන් මෑත සැසි පමණක් නොව සියලු සැසි සොයයි. පහළටම අනුචලනය කළ විට පැරණි සැසි පූරණය වේ.</string>
+
+    <!-- 2026-11-03-01-voice-open-session -->
+    <string name="settings_whatsnew_entry_voice_open_session_title">හඬින් සැසි මාරු කරන්න</string>
+    <string name="settings_whatsnew_entry_voice_open_session_summary">සැසියක් විවෘත කරන්නැයි හඬ නියෝජිතයාගෙන් ඉල්ලූ විට දැන් පැති පැනලය වැසෙන අතර ඇමතුම දිගටම සම්බන්ධව පවතී.</string>
+
+    <!-- 2026-11-03-02-orb-divider-image-links -->
+    <string name="settings_whatsnew_entry_orb_divider_image_links_title">අත්හදා බැලීම් තුනක් නිකුත් වේ</string>
+    <string name="settings_whatsnew_entry_orb_divider_image_links_summary">සජීවී ගෝලය, අලුත් වෙන්කිරීමේ රේඛාව සහ රූප සබැඳි පෙරදසුන් දැන් ස්විචයක් නැතිව සැමට සක්‍රියයි.</string>
+    <string name="settings_whatsnew_entry_orb_divider_image_links_detail_1">සෑම ඇමතුමක්ම සජීවී ගෝලයේ පාවෙයි; පැරණි ඇමතුම් තීරුව ඉවත් කර ඇත.</string>
+    <string name="settings_whatsnew_entry_orb_divider_image_links_detail_2">සැසියකට ආපසු එන විට, ඔබ නොසිටි අතරතුර ලැබුණු දේ තිරයට නොගැළපේ නම් අලුත් වෙන්කිරීමේ රේඛාවකින් ඒවා සලකුණු කරයි.</string>
+    <string name="settings_whatsnew_entry_orb_divider_image_links_detail_3">රූපයකට සෘජුවම යොමු වන සබැඳිවල රූපය පණිවිඩයට පහළින් පෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_orb_divider_image_links_example">පණිවිඩ සකසනයෙන් ඇමතුමක් අරඹා එය ගෝලයේ පාවෙන හැටි බලන්න</string>
+
+    <!-- 2026-11-04-01-call-links-and-audio -->
+    <string name="settings_whatsnew_entry_call_links_and_audio_title">ඇමතුම්වල සබැඳි සහ ශ්‍රව්‍ය</string>
+    <string name="settings_whatsnew_entry_call_links_and_audio_summary">ඇමතුම්වලින් සබැඳි විවෘත කිරීම සහ ඇමතුම්වල ශ්‍රව්‍ය දැන් ස්විචයක් නැතිව සැමට සක්‍රියයි.</string>
+    <string name="settings_whatsnew_entry_call_links_and_audio_detail_1">ඇමතුමකදී නියෝජිතයාට Uber ගමනක් වැනි සබැඳියක් ලබා දිය හැක. අදාළ යෙදුමේ එය විවෘත කිරීමට විවෘත කරන්න තට්ටු කරන්න, නැතිනම් දැන් එපා තෝරන්න.</string>
+    <string name="settings_whatsnew_entry_call_links_and_audio_detail_2">නියෝජිතයාට ඇමතුමේදී සංගීතය හෝ ශ්‍රව්‍ය කොටසක් වාදනය කළ හැක. ඔබ දෙදෙනාගෙන් කෙනෙකු කතා කරන විට හඬ අඩු වේ; පණිවිඩ සකසනයට ඉහළින් එය විරාම කරන්න හෝ නවත්වන්න.</string>
+    <string name="settings_whatsnew_entry_call_links_and_audio_example">ඇමතුමකදී සංගීතය වාදනය කරන්නැයි නියෝජිතයාගෙන් ඉල්ලන්න</string>
+
+    <!-- 2026-11-04-01-composer-editing-caret -->
+    <string name="settings_whatsnew_entry_composer_editing_caret_title">කෙටුම්පත් සංස්කරණය</string>
+    <string name="settings_whatsnew_entry_composer_editing_caret_summary">කෙටුම්පතක් මැද වචනයක් සංස්කරණය කරන විට කර්සරය ඔබ ටයිප් කරන තැනම පවතී.</string>
+
+    <!-- 2026-11-04-01-loading-touch-recovery -->
+    <string name="settings_whatsnew_entry_loading_touch_recovery_title">පූරණයෙන් පසු අනුචලනය</string>
+    <string name="settings_whatsnew_entry_loading_touch_recovery_summary">පූරණ මාරුවක් අතරතුර යෙදුමට ආපසු පැමිණි විට සංවාද පිටපත වහාම යළි අනුචලනය කළ හැක.</string>
+
+    <!-- 2026-11-05-01-composer-keyboard-width -->
+    <string name="settings_whatsnew_entry_composer_keyboard_width_title">ටයිප් කරන විට පුළුල් පණිවිඩ සකසනයක්</string>
+    <string name="settings_whatsnew_entry_composer_keyboard_width_summary">යතුරුපුවරුව පෙන්වන විට පණිවිඩ සකසනය දෙපස කුඩා, සමාන ඉඩක් පමණක් තබා පුළුල් වේ. ඒ නිසා දිගු කෙටුම්පත් අඩු පේළි ගණනකට බෙදේ.</string>
+
+    <!-- 2026-11-05-02-plus-menu-touch-release -->
+    <string name="settings_whatsnew_entry_plus_menu_touch_release_title">ඇමුණුම් මෙනුව වැසීම</string>
+    <string name="settings_whatsnew_entry_plus_menu_touch_release_summary">පිරිසැලසුම වෙනස් වන අතරතුර පවා ඇමුණුම් මෙනුව වැසූ විට ඊට යටින් ඇති සැසිය නැවත භාවිත කළ හැක.</string>
+
+    <!-- 2026-11-05-02-quiet-reconnecting-pill -->
+    <string name="settings_whatsnew_entry_quiet_reconnecting_pill_title">වඩා ස්ථාවර ආරම්භයක්</string>
+    <string name="settings_whatsnew_entry_quiet_reconnecting_pill_summary">යෙදුම විවෘත කරන විට පණිවිඩ සකසනයට ඉහළින් “නැවත සම්බන්ධ වෙමින්…” ක්ෂණිකව දිස්වීම හෝ සැසිය මඳක් තල්ලු වීම දැන් සිදු නොවේ. දර්ශකය පෙනෙන්නේ නැවත සම්බන්ධ වීමට මඳ වේලාවක් යන විට පමණි.</string>
+
+    <!-- 2026-11-05-03-stuck-touch-recovery -->
+    <string name="settings_whatsnew_entry_stuck_touch_recovery_title">අනුචලනය ඉබේම යථා තත්ත්වයට</string>
+    <string name="settings_whatsnew_entry_stuck_touch_recovery_summary">නොපෙනෙන යමක් තත්පරයකට වඩා සැසියේ අනුචලනය අවහිර කළොත් යෙදුම එය ඉවත් කරයි.</string>
+
+    <!-- 2026-11-05-04-reply-text-selection -->
+    <string name="settings_whatsnew_entry_reply_text_selection_title">ප්‍රතිචාරය පුරා පෙළ තෝරන්න</string>
+    <string name="settings_whatsnew_entry_reply_text_selection_summary">ප්‍රතිචාරයක වචනයක් ඔබාගෙන සිටින්න හෝ දෙවරක් තට්ටු කරන්න. ඉන්පසු තේරීම් හසුරු ඡේද, ලැයිස්තු, කේත සහ වගු හරහා ඇදගෙන යන්න.</string>
+    <string name="settings_whatsnew_entry_reply_text_selection_detail_1">හසුරුවක් ශීර්ෂයට මඳක් පහළින් හෝ පණිවිඩ සකසනයට මඳක් ඉහළින් තබාගෙන සිටින විට ප්‍රතිචාරය අනුචලනය වේ. දාරයට ළං වන තරමට වේගය වැඩි වේ.</string>
+    <string name="settings_whatsnew_entry_reply_text_selection_detail_2">පිටපත් කිරීමේදී ලැයිස්තු ලකුණු හා අංකත් වගු පේළි හා තීරුත් රැකේ. උපුටා දැක්වීමෙන් තේරූ පෙළ පණිවිඩ සකසනයට එකතු වන අතර කේත කොටස් වෙන්ව පවතී.</string>
+    <string name="settings_whatsnew_entry_reply_text_selection_example">දිගු ප්‍රතිචාරයක මුල අසල වචනයක් ඔබාගෙන සිටින්න. ඉන්පසු අවසාන හසුරුව පණිවිඩ සකසනය දක්වා පහළට ඇද එතැන තබාගෙන සිටින්න</string>
+
+    <!-- 2026-11-06-01-scrolling-unsticks -->
+    <string name="settings_whatsnew_entry_scrolling_unsticks_title">අනුචලන හිරවීම ඉබේම ඉවත් වේ</string>
+    <string name="settings_whatsnew_entry_scrolling_unsticks_summary">වෙනත් සැසියකට මාරු වන තුරු සමහර විට අනුචලනය කළ නොහැකි වූ සැසිය දැන් ඉබේම නැවත අනුචලනය වේ.</string>
+
+    <!-- 2026-11-06-02-server-addresses -->
+    <string name="settings_whatsnew_entry_server_addresses_title">වඩා ස්ථාවර සේවාදායක සම්බන්ධතා</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode සේවාදායකයක සියලු ලිපින එකවර උත්සාහ කර මුලින්ම ප්‍රතිචාර දක්වන ලිපිනය භාවිත කරයි. ඒ නිසා නිවසින් පිටවූ විට VPN අක්‍රිය කර නැවත සක්‍රිය නොකරම යළි සම්බන්ධ වේ.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_1">නිවසේ ජාලයේ ක්‍රියා කළ ලිපිනය දැන් අනෙක් සෑම තැනකදීම මුලින් උත්සාහ නොකරයි.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">කෙටි බිඳවැටීමකදී, ඔබේ %1$s අගුළු අරින විට හෝ ඉක්මන් සැකසීම් පහළට අදින විට තවදුරටත් බැනරයක් පෙන්වන්නේ නැත. තත්පර කිහිපයකින් “නැවත සම්බන්ධ වෙමින්” දිස්වන අතර, තත්පර 12 කින් පමණ—ඔබේ %1$s හි ජාලයක් නොමැති විට තත්පර 4 කින්—“නොබැඳි” දිස්වේ.</string>
+    <string name="settings_whatsnew_entry_server_addresses_example">Tailscale සමඟ යුගල කළ සේවාදායකයක සැසියක් විවෘත කර Wi-Fi අක්‍රිය කර දිගටම වැඩ කරන්න</string>
+
+    <!-- 2026-11-07-01-server-voice -->
+    <string name="settings_whatsnew_entry_server_voice_title">සේවාදායකයේ යතුරුවලින් ඇමතුම්</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">සේවාදායක හඬ දැන් ස්විචයක් නොමැතිව සැමට සක්‍රියයි. ඇමතුම් සඳහා ඔබේ OpenCode සේවාදායකයේ යතුරු භාවිත කළ හැකි බැවින්, මෙම %1$s සඳහා වෙනම OpenAI යතුරක් අවශ්‍ය නොවේ.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">“ස්වයංක්‍රීයව තෝරන්න” සක්‍රිය විට, ඇමතුම් පළමුව ඔබ සිටින සේවාදායකයද, පසුව මෙම %1$s හි ඇති ඔබේ OpenAI යතුරද, ඉන්පසු සූදානම්ව ඇති වෙනත් සුරැකි සේවාදායකයක්ද භාවිත කරයි.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">මෙම %1$s හි සහ ඔබේ සේවාදායකයේ දෙකෙහිම OpenAI යතුරක් තිබේ නම්, දැන් ඇමතුම් සේවාදායකයේ යතුර භාවිත කරයි. ඔබේ යතුර දිගටම භාවිත කිරීමට, හඬ සපයන්නා තුළ “ඔබේ OpenAI ගිණුම” විවෘත කර “ඇමතුම් සඳහා භාවිත කරන්න” තට්ටු කරන්න.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini යතුරක් ඇති සේවාදායකවල දැන් Gemini Live ද සපයන්නෙකු ලෙස ඇත.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_4">ඇමතුමක් ආරම්භ කළ නොහැකි නම් හේතුවත් එය නිවැරදි කරන බොත්තමත් පෙන්වයි.</string>
+    <string name="settings_whatsnew_entry_server_voice_example">සැකසීම් › හඬ විවෘත කර හඬ සපයන්නා තට්ටු කරන්න</string>
+
+    <!-- 2026-11-07-02-rename-clear-button -->
+    <string name="settings_whatsnew_entry_rename_clear_button_title">එක තට්ටුවකින් මාතෘකාව හිස් කරන්න</string>
+    <string name="settings_whatsnew_entry_rename_clear_button_summary">සැසිය නැවත නම් කරන්න සහ සේවාදායකය නැවත නම් කරන්න තුළ දැන් හිස් කිරීමේ බොත්තමක් ඇත. ඒ නිසා පැරණි මාතෘකාව අකුරෙන් අකුර මකන්නේ නැතිව අලුත් එකක් ලියන්න පුළුවන්.</string>
+
+    <!-- 2026-11-07-03-one-picker -->
+    <string name="settings_whatsnew_entry_one_picker_title">නව ආකෘති තේරීම් පැනලය</string>
+    <string name="settings_whatsnew_entry_one_picker_summary">පණිවිඩ කොටුවේ ආකෘතිය තට්ටු කළ විට එයින් ලැයිස්තුව දිගහැරේ. ප්‍රියතමයන් සහ මෑත ඉහළින්ද සියලු සපයන්නන් පහළින්ද පෙනේ.</string>
+    <string name="settings_whatsnew_entry_one_picker_detail_1">ලැයිස්තුවෙන් ඉවත් නොවී සිතීමේ මට්ටම වෙනස් කිරීමට, ආකෘතියේ පේළියේ ඇති “ඉහළ” වැනි මට්ටමට තට්ටු කරන්න.</string>
+    <string name="settings_whatsnew_entry_one_picker_detail_2">ප්‍රියතමයන්ට එකතු කිරීමට හෝ එයින් ඉවත් කිරීමට පේළියක් ස්වයිප් කරන්න හෝ ඔබාගෙන සිටින්න.</string>
+    <string name="settings_whatsnew_entry_one_picker_detail_3">සෙවුම පහළින් ඇත. “opus high” වැනි නමකට පසු මට්ටමක් ටයිප් කර Return එබූ විට දෙකම තේරේ.</string>
+    <string name="settings_whatsnew_entry_one_picker_detail_4">ලැයිස්තුව උස කිරීමට හසුරුව ඉහළට අදින්න. වසන්න නම් පහළට අදින්න.</string>
+    <string name="settings_whatsnew_entry_one_picker_detail_5">පැරණි ආකෘති පැනලය වෙනුවට නව තේරීම් පැනලය ඇත. සැකසීම් › පර්යේෂණාත්මක යටතේ තිබූ එකම තේරීම් පැනලය සඳහා වූ ස්විචයත් ඉවත් කර ඇත.</string>
+    <string name="settings_whatsnew_entry_one_picker_example">පණිවිඩ කොටුවේ ආකෘතියට තට්ටු කර, පේළියක් ස්වයිප් කර ප්‍රියතමයන්ට එකතු කරන්න</string>
+
+    <!-- 2026-11-08-01-connecting-caption-glass -->
+    <string name="settings_whatsnew_entry_connecting_caption_glass_title">පැහැදිලිව කියවිය හැකි “හරහා සම්බන්ධ වෙමින්…”</string>
+    <string name="settings_whatsnew_entry_connecting_caption_glass_summary">සේවාදායකයක් හරහා ඇමතුමක් සම්බන්ධ වෙද්දී, “හරහා සම්බන්ධ වෙමින්…” පේළිය දැන් වීදුරු වැනි පසුබිමක පෙන්වයි. ඒ නිසා එය පිටුපස ඇති පණිවිඩ සමඟ මිශ්‍ර නොවේ.</string>
+
+    <!-- 2026-11-08-02-default-model -->
+    <string name="settings_whatsnew_entry_default_model_title">නව සැසි ඔබේ පෙරනිමි ආකෘතිය භාවිත කරයි</string>
+    <string name="settings_whatsnew_entry_default_model_summary">නව සැසි දැන් ඇරඹෙන්නේ අවසන් සැසියේ ආකෘතියෙන් නොව, OpenCode හි ඔබ පෙරනිමිය ලෙස සැකසූ ආකෘතියෙන් සහ ඒ සඳහා අවසන් වරට තේරූ සිතීමේ මට්ටමෙනි.</string>
+
+    <!-- 2026-11-11-01-streamed-reply-prefix -->
+    <string name="settings_whatsnew_entry_streamed_reply_prefix_title">ලැබෙමින් පවතින පිළිතුර විවෘත කරන්න</string>
+    <string name="settings_whatsnew_entry_streamed_reply_prefix_summary">පිළිතුරක් ලැබෙමින් තිබියදී සැසිය විවෘත කළොත්, ඉතිරිය ලැබෙන අතරතුර දැනට ලැබුණු කොටස කියවන්න පුළුවන්.</string>
+
+    <!-- 2026-11-13-01-draw-on-images -->
+    <string name="settings_whatsnew_entry_draw_on_images_title">රූප මත අඳින්න</string>
+    <string name="settings_whatsnew_entry_draw_on_images_summary">යමක් ගැන අහන්න කලින් එය සලකුණු කරන්න.</string>
+    <string name="settings_whatsnew_entry_draw_on_images_detail_1">රූපයක් සම්පූර්ණ තිරයේ විවෘත කර පෑන බොත්තම තට්ටු කරන්න. පාටක් තෝරා ඇඳීමෙන් පසු, සලකුණු කළ රූපය පණිවිඩයට ඇමිණීමට එකතු කරන්න තට්ටු කරන්න. මුල් රූපය වෙනස් නොවේ.</string>
+    <string name="settings_whatsnew_entry_draw_on_images_example">තිර රුවක ඔබට වෙනත් තැනකට ගෙන යාමට අවශ්‍ය පාලකය වටා රවුමක් ඇඳ, එය තැබිය යුතු තැන විස්තර කරන්න.</string>
+
+    <!-- 2026-11-14-01-fullscreen-viewer -->
+    <string name="settings_whatsnew_entry_fullscreen_viewer_title">ස්වයිප් කර ඡායාරූප හා වීඩියෝ බලන්න</string>
+    <string name="settings_whatsnew_entry_fullscreen_viewer_summary">සැසියක රූප හා වීඩියෝ එකම තැනක බලන්න.</string>
+    <string name="settings_whatsnew_entry_fullscreen_viewer_detail_1">වීඩියෝවකට ස්වයිප් කර, දැනට පෙනෙන රාමුවේ සලකුණු කිරීමට පෑන බොත්තම තට්ටු කරන්න. එකතු කරන්න තට්ටු කළ විට සලකුණු කළ රාමුව යැවීමකින් තොරව ඇමිණේ.</string>
+    <string name="settings_whatsnew_entry_fullscreen_viewer_example">වෙනස් කළ යුතු තිරය පෙන්වන තැනදී ආදර්ශ වීඩියෝව විරාම කර, අදාළ කොටස වටා රවුමක් ඇඳ ඔබේ කෙටුම්පතට එකතු කරන්න.</string>
+
+    <!-- 2026-11-15-01-pairing-link-name -->
+    <string name="settings_whatsnew_entry_pairing_link_name_title">OpenCode Console වෙතින් නම් කළ සේවාදායකයන්</string>
+    <string name="settings_whatsnew_entry_pairing_link_name_summary">OpenCode Console වෙතින් යුගල කරන සේවාදායකයක් “Anomaly Box” වැනි එහි නම සමඟම එකතු වේ.</string>
+
+    <!-- 2026-11-17-01-session-media -->
+    <string name="settings_whatsnew_entry_session_media_title">සැසි මාධ්‍ය</string>
+    <string name="settings_whatsnew_entry_session_media_summary">සැසියක රූප, වීඩියෝ, ශ්රව්ය, ගොනු සහ පොදු වෙබ් සබැඳි බලන්න.</string>
+    <string name="settings_whatsnew_entry_session_media_detail_1">සැසියේ ⋮ මෙනුවෙන් සැසි මාධ්‍ය තෝරන්න. මාධ්‍ය යටතේ රූප, වීඩියෝ හා ශ්රව්ය මාසය අනුව කාණ්ඩ කළ ටයිල් ලෙස හෝ ලැයිස්තුවක් ලෙස පෙන්වයි. ගොනු හා සබැඳි යටතේ ලේඛන, ඇලවූ පෙළ හා වෙබ් සබැඳි ලැයිස්තුගත කරයි.</string>
+    <string name="settings_whatsnew_entry_session_media_example">මුළු සැසියම ආපස්සට අනුචලනය නොකර අද උදෑසන ඔබ යැවූ තිර රුව සොයාගන්න.</string>
+
+    <!-- 2026-11-18-02-drawer-call-phone -->
+    <string name="settings_whatsnew_entry_drawer_call_phone_title">පැති පැනලයේ ඇමතුම් සඳහා දුරකථන නිරූපකයක්</string>
+    <string name="settings_whatsnew_entry_drawer_call_phone_summary">සැසි ලැයිස්තුවේ සැකසීම් අසල ඇති ඇමතුම් බොත්තමේ දැන් පණිවිඩ කොටුවේ මෙන් දුරකථන නිරූපකයක් පෙන්වයි.</string>
+
+    <!-- 2026-11-19-01-background-scripts -->
+    <string name="settings_whatsnew_entry_background_scripts_title">පසුබිම් කාර්යයන් තුළ ස්ක්‍රිප්ට්</string>
+    <string name="settings_whatsnew_entry_background_scripts_summary">නියෝජිතයා පසුබිමට යවන ස්ක්‍රිප්ට් උප නියෝජිතයින් හා ෂෙල් අසල පෙන්වයි. උප නියෝජිතයෙකුගේ රූප, වීඩියෝ හෝ ස්ක්‍රිප්ට් තවමත් ක්‍රියාත්මක නම් එය ලැයිස්තුවේ රැඳේ. දෙවර්ගයම ලැයිස්තුවෙන් නවත්වන්න පුළුවන්.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">නව යුගල කිරීමේ තිර</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">නව දුරකථනයක් සැකසීම දැන් “ඔබේ පරිගණකය සමඟ යුගල කරන්න” සමඟ ආරම්භ වේ: ඩෙස්ක්ටොප් යෙදුම හෝ CLI සඳහා පියවර, ඉන්පසු කේතය පරිලෝකනය කිරීම, සබැඳිය ඇලවීම හෝ සේවාදායකය අතින් එක් කිරීම, සියල්ල ඔබේ ඇඟිල්ලට ප්‍රතිචාර දක්වන ක්ෂේත්‍රයක් මතයි.</string>
+
+    <!-- 2026-12-10-01-connect-providers -->
+    <string name="settings_whatsnew_entry_connect_providers_title">සපයන්නන් සම්බන්ධ කරන්න</string>
+    <string name="settings_whatsnew_entry_connect_providers_summary">සැකසීම් › සම්බන්ධතා හරහා ඔබේ %1$s වෙතින් ඔබේ OpenCode සේවාදායකයේ ආකෘති සපයන්නන් සම්බන්ධ කළ හැකි අතර, පණිවිඩ සකසනයේ /connect මගින් එය විවෘත වේ.</string>
+    <string name="settings_whatsnew_entry_connect_providers_detail_1">සෙවිය හැකි ලැයිස්තුවකින් පියවරෙන් පියවර සපයන්නෙකු එකතු කරන්න.</string>
+    <string name="settings_whatsnew_entry_connect_providers_detail_2">ඔබේ බ්‍රවුසරයෙන් පුරනය වන්න, API යතුරක් සුරකින්න, නැතහොත් ඔබේ OpenCode සේවාදායකයේ දැනටමත් ඇති පිවිසුමක් භාවිත කරන්න.</string>
+    <string name="settings_whatsnew_entry_connect_providers_detail_3">සම්බන්ධ කළ වහාම නව ආකෘතිවලින් එකක් තෝරා ගැනීමට /connect වෙතින් අරඹන්න. ඕනෑම වේලාවක ගිණුම් මාරු කරන්න, නැවත නම් කරන්න හෝ ඉවත් කරන්න.</string>
+    <string name="settings_whatsnew_entry_connect_providers_example">පණිවිඩ සකසනයේ /connect ටයිප් කර සපයන්නෙකු තෝරන්න</string>
+</resources>

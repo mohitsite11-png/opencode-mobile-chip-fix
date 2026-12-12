@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_new_session">Нова сесія</string>
+    <string name="system_start_call">Почати дзвінок</string>
+    <string name="system_open_session">Відкрити сесію</string>
+
+    <!-- Shared across screens -->
+    <string name="system_selected_description">Вибрано</string>
+    <string name="system_last_viewed_session">Остання переглянута сесія</string>
+
+    <!-- Quick actions (launcher shortcuts) -->
+    <string name="system_quick_action_session_fallback">Сесія</string>
+    <!-- Long label: the session's title, then its project. -->
+    <string name="system_quick_action_long_label">%1$s · %2$s</string>
+
+    <!-- Shortcuts and Ask OpenCode -->
+    <string name="system_session_type_name">Сесія</string>
+    <string name="system_project_type_name">Проєкт</string>
+    <string name="system_intent_open_session_description">Відкриває сесію в OpenCode.</string>
+    <string name="system_intent_new_session_description">Починає нову сесію в OpenCode.</string>
+    <string name="system_intent_start_voice_call_title">Почати голосовий дзвінок</string>
+    <string name="system_intent_start_voice_call_description">Починає голосовий дзвінок з OpenCode у сесії. Якщо сесію не вказано, дзвінок почнеться в останній переглянутій.</string>
+    <string name="system_intent_background_call_title">Почати голосовий дзвінок у фоні</string>
+    <string name="system_intent_background_call_description">Починає голосовий дзвінок з OpenCode, не відкриваючи застосунок. Дзвінок відображається в рядку стану та на екрані блокування.</string>
+    <string name="system_delivery_type_name">Спосіб надсилання</string>
+    <string name="system_delivery_steer">Спрямувати</string>
+    <string name="system_delivery_queue">Поставити в чергу</string>
+    <string name="system_ask_title">Запитати OpenCode</string>
+    <string name="system_ask_description">Надсилає повідомлення в сесію OpenCode, не відкриваючи застосунок.</string>
+    <string name="system_ask_message_title">Повідомлення</string>
+    <string name="system_ask_message_placeholder">Що має зробити OpenCode?</string>
+    <string name="system_ask_session_title">Сесія</string>
+    <string name="system_ask_started_new_session">Розпочато нову сесію в %1$s</string>
+    <string name="system_ask_queued_for">Поставлено в чергу для «%1$s»</string>
+    <string name="system_ask_sent_to">Надіслано до «%1$s»</string>
+    <string name="system_ask_your_session">ваша сесія</string>
+    <string name="system_ask_no_server">Спершу відкрийте OpenCode і підключіться до сервера.</string>
+    <string name="system_ask_no_project">Спершу відкрийте OpenCode і почніть сесію.</string>
+    <string name="system_ask_empty_message">Немає що надсилати.</string>
+    <!-- The server's error message follows. -->
+    <string name="system_ask_send_failed">Не вдалося надіслати до OpenCode. %1$s</string>
+
+    <!-- Live Updates: voice call -->
+    <string name="system_call_muted">Мікрофон вимкнено</string>
+    <string name="system_call_unmute">Увімкнути мікрофон</string>
+    <string name="system_call_mute">Вимкнути мікрофон</string>
+    <string name="system_call_end">Завершити дзвінок</string>
+    <string name="system_call_connecting">Підключення…</string>
+    <string name="system_call_reconnecting">Повторне підключення…</string>
+    <string name="system_call_ended">Дзвінок завершено</string>
+    <string name="system_call_end_title">Завершити дзвінок</string>
+    <string name="system_call_toggle_mute_title">Вимкнути або ввімкнути мікрофон</string>
+
+    <!-- Live Updates: hands-free recording -->
+    <string name="system_recording_active">Запис</string>
+    <string name="system_recording_stopped">Запис зупинено</string>
+    <string name="system_recording_stop">Зупинити запис</string>
+    <string name="system_recording_stop_title">Зупинити запис</string>
+    <string name="system_recording_new_session">Нова сесія</string>
+
+    <!-- Live Updates: session run -->
+    <string name="system_session_working">Працює</string>
+    <string name="system_session_last_seen_working">Останній відомий стан: працює</string>
+    <!-- Where the run is (Working), then its current step (a tool name, Thinking or Replying). -->
+    <string name="system_session_status_with_step">%1$s · %2$s</string>
+    <string name="system_session_step_thinking">Міркування</string>
+    <string name="system_session_step_replying">Відповідає</string>
+    <string name="system_session_needs_input">Потрібна ваша відповідь</string>
+    <string name="system_session_input">Вхідні дані</string>
+    <string name="system_session_done">Готово</string>
+    <string name="system_session_failed">Помилка</string>
+
+    <!-- Session notifications -->
+    <string name="system_notification_placeholder_body">Нова активність</string>
+
+    <!-- Notification channels -->
+    <string name="system_channel_voice_calls">Голосові дзвінки</string>
+    <string name="system_channel_recording">Запис</string>
+    <string name="system_channel_session_runs">Запуски сесій</string>
+    <string name="system_channel_session_updates">Оновлення сесій</string>
+    <string name="system_channel_shared_items">Надіслані елементи</string>
+    <string name="system_channel_push_attention">Потрібна ваша увага</string>
+    <string name="system_channel_push_finished">Завершено</string>
+    <string name="system_channel_push_failed">Помилка</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">Хоче виконати %1$d команду</item>
+        <item quantity="few">Хоче виконати %1$d команди</item>
+        <item quantity="many">Хоче виконати %1$d команд</item>
+        <item quantity="other">Хоче виконати %1$d команд</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">Хоче відредагувати %1$d файл</item>
+        <item quantity="few">Хоче відредагувати %1$d файли</item>
+        <item quantity="many">Хоче відредагувати %1$d файлів</item>
+        <item quantity="other">Хоче відредагувати %1$d файлів</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">Хоче прочитати %1$d файл</item>
+        <item quantity="few">Хоче прочитати %1$d файли</item>
+        <item quantity="many">Хоче прочитати %1$d файлів</item>
+        <item quantity="other">Хоче прочитати %1$d файлів</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">Хоче завантажити сторінку</string>
+    <string name="system_push_permission_websearch">Хоче пошукати в інтернеті</string>
+    <string name="system_push_permission_external_directory">Хоче використати папку поза проєктом</string>
+    <string name="system_push_permission_other">Хоче використати %1$s</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">Ще %1$d</item>
+        <item quantity="few">Ще %1$d</item>
+        <item quantity="many">Ще %1$d</item>
+        <item quantity="other">Ще %1$d</item>
+    </plurals>
+    <string name="system_push_question_position">Запитання %1$d з %2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$d варіант</item>
+        <item quantity="few">%1$d варіанти</item>
+        <item quantity="many">%1$d варіантів</item>
+        <item quantity="other">%1$d варіантів</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">Ще %1$d варіант</item>
+        <item quantity="few">Ще %1$d варіанти</item>
+        <item quantity="many">Ще %1$d варіантів</item>
+        <item quantity="other">Ще %1$d варіантів</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">%1$d фонове завдання ще виконується</item>
+        <item quantity="few">%1$d фонові завдання ще виконуються</item>
+        <item quantity="many">%1$d фонових завдань ще виконуються</item>
+        <item quantity="other">%1$d фонових завдань ще виконуються</item>
+    </plurals>
+    <string name="system_push_finished">Завершено</string>
+    <string name="system_push_failed">Помилка</string>
+    <string name="system_push_failed_rate_limit">Перевищено ліміт запитів</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">Перевищено ліміт запитів. Спробуйте ще раз через %1$d секунду.</item>
+        <item quantity="few">Перевищено ліміт запитів. Спробуйте ще раз через %1$d секунди.</item>
+        <item quantity="many">Перевищено ліміт запитів. Спробуйте ще раз через %1$d секунд.</item>
+        <item quantity="other">Перевищено ліміт запитів. Спробуйте ще раз через %1$d секунд.</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">Перевищено ліміт запитів. Спробуйте ще раз через %1$d хвилину.</item>
+        <item quantity="few">Перевищено ліміт запитів. Спробуйте ще раз через %1$d хвилини.</item>
+        <item quantity="many">Перевищено ліміт запитів. Спробуйте ще раз через %1$d хвилин.</item>
+        <item quantity="other">Перевищено ліміт запитів. Спробуйте ще раз через %1$d хвилин.</item>
+    </plurals>
+    <string name="system_push_failed_auth">Провайдер відхилив вхід</string>
+    <string name="system_push_public_permission">Потрібен дозвіл</string>
+    <string name="system_push_public_question">Є запитання</string>
+    <string name="system_push_action_allow">Дозволити</string>
+    <string name="system_push_action_always_allow">Дозволяти завжди</string>
+    <string name="system_push_action_deny">Заборонити</string>
+    <string name="system_push_action_reply">Відповісти</string>
+    <string name="system_push_action_open">Відкрити</string>
+    <string name="system_push_hint_answer">Введіть свою відповідь</string>
+    <string name="system_push_hint_reply">Відповісти OpenCode</string>
+    <string name="system_push_send_failed">Не вдалося надіслати. Торкніться, щоб відкрити сесію.</string>
+
+    <!-- Share sheet: notifications -->
+    <string name="system_share_continue_notification_body">Торкніться, щоб продовжити в OpenCode</string>
+
+    <!-- Share sheet -->
+    <string name="system_share_your_server">ваш сервер</string>
+    <string name="system_share_new_session_in_project">Нова сесія · %1$s</string>
+    <string name="system_share_save_failed_message">Спробуйте ще раз. Якщо це повторюється, звільніть місце на пристрої.</string>
+    <!-- The session's title, then its project. -->
+    <string name="system_share_session_chip_description">%1$s, %2$s</string>
+    <string name="system_share_problem_unreachable">Не вдалося підключитися до %1$s</string>
+    <string name="system_share_problem_too_large">Не вдалося надіслати звідси такі великі файли</string>
+    <string name="system_share_problem_uploads_unsupported">Не вдалося завантажити файли на %1$s</string>
+    <string name="system_share_problem_sign_in">Не вдалося ввійти в %1$s</string>
+    <string name="system_share_problem_send">Не вдалося надіслати до %1$s</string>
+    <string name="system_share_problem_no_credentials">Відкрийте OpenCode один раз, щоб надсилати звідси</string>
+    <plurals name="system_share_image_count">
+        <item quantity="one">%d зображення</item>
+        <item quantity="few">%d зображення</item>
+        <item quantity="many">%d зображень</item>
+        <item quantity="other">%d зображення</item>
+    </plurals>
+    <plurals name="system_share_file_count">
+        <item quantity="one">%d файл</item>
+        <item quantity="few">%d файли</item>
+        <item quantity="many">%d файлів</item>
+        <item quantity="other">%d файла</item>
+    </plurals>
+    <plurals name="system_share_images_skipped">
+        <item quantity="one">Не вдалося додати %d зображення</item>
+        <item quantity="few">Не вдалося додати %d зображення</item>
+        <item quantity="many">Не вдалося додати %d зображень</item>
+        <item quantity="other">Не вдалося додати %d зображення</item>
+    </plurals>
+    <plurals name="system_share_files_skipped">
+        <item quantity="one">Не вдалося додати %d файл</item>
+        <item quantity="few">Не вдалося додати %d файли</item>
+        <item quantity="many">Не вдалося додати %d файлів</item>
+        <item quantity="other">Не вдалося додати %d файла</item>
+    </plurals>
+    <string name="system_share_save_failed_title">Не вдалося зберегти для OpenCode</string>
+    <string name="system_share_continue_description">Продовжити в OpenCode</string>
+    <string name="system_share_no_server_title">Спершу підключіться до сервера</string>
+    <string name="system_share_no_server_message">Відкрийте OpenCode й підключіться до свого комп’ютера, а потім поділіться ще раз.</string>
+    <string name="system_share_send_later">Надіслати пізніше</string>
+    <string name="system_share_saved_continue">Збережено. Відкрийте OpenCode, щоб продовжити</string>
+    <string name="system_share_loading_description">Завантаження надісланих елементів</string>
+    <string name="system_share_image_description">Зображення</string>
+    <string name="system_share_image_position_description">Зображення %1$d з %2$d</string>
+    <string name="system_share_search_sessions_description">Пошук сесій</string>
+    <string name="system_share_new_session_in_project_description">Нова сесія в %1$s</string>
+    <string name="system_share_choose_project_description">Вибрати проєкт для сесії</string>
+    <string name="system_share_message_placeholder">Повідомлення</string>
+    <string name="system_share_sent_to">Надіслано до %1$s</string>
+    <string name="system_share_sending_description">Надсилання</string>
+    <string name="system_share_sent_description">Надіслано</string>
+    <string name="system_share_sessions_title">Сесії</string>
+    <string name="system_share_pinned_header">Закріплені</string>
+    <string name="system_share_recents_header">Нещодавні</string>
+
+    <!-- Widget configuration -->
+</resources>

@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Agent activity glyph -->
+    <string name="session_activity_running_description">གཡོག་བཀོལ་དོ།</string>
+    <!-- Background work panel -->
+    <string name="session_background_work_show_label">གཡོག་བཀོལ་མི་ཡན་ལག་ལས་ཚབ་ཚུ་དང་ ཡིག་ཚུགས་ཚུ་ ཤལ་ཚུ་སྟོན།</string>
+    <string name="session_background_work_collapsed_description">བརྡིབས་ཡོདཔ།</string>
+    <string name="session_background_work_expanded_description">རྒྱ་བསྐྱེད་ཡོདཔ།</string>
+    <string name="session_background_work_open_subagent_label">ཡན་ལག་ལས་ཚབ་ཀྱི་ལཱ་ཡུན་ཁ་ཕྱེ།</string>
+    <string name="session_background_work_show_shell_label">ཤལ་གྱི་གྲུབ་འབྲས་སྟོན།</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">དམིགས་ཡུལ་སྟོན།</string>
+    <string name="session_goal_following">དམིགས་ཡུལ་རྗེས་འབྲང་འབད་དོ།</string>
+    <string name="session_goal_paused">དམིགས་ཡུལ་ཐེངས་ཅིག་བཀག་ཡོདཔ།</string>
+    <string name="session_goal_reached">དམིགས་ཡུལ་ལུ་ལྷོད་ཡོདཔ།</string>
+    <string name="session_goal_pause">ཐེངས་ཅིག་བཀག</string>
+    <string name="session_goal_resume">མུ་མཐུད།</string>
+    <string name="session_goal_clear">བསལ།</string>
+    <string name="session_goal_command_failed">དམིགས་ཡུལ་དུས་མཐུན་བཟོ་མ་ཚུགས།</string>
+    <string name="session_btw_show_label">ཟུར་ཁའི་དྲི་བ་ཚུ་སྟོན།</string>
+    <string name="session_btw_summary">ཟུར་ཁའི་དྲི་བ་ཚུ།</string>
+    <string name="session_btw_summary_answering">ཟུར་ཁའི་དྲི་བ་ཅིག་ལུ་ལན་རྐྱབ་དོ།</string>
+    <string name="session_btw_summary_unread">ཟུར་ཁའི་དྲི་བ་ཅིག་གི་ལན་གསརཔ།</string>
+    <string name="session_btw_summary_failed">ཟུར་ཁའི་དྲི་བ་ཅིག་ལུ་ལན་རྐྱབ་མ་ཚུགས།</string>
+    <string name="session_btw_show_answer">ལན་སྟོན།</string>
+    <string name="session_btw_answering">ལན་རྐྱབ་དོ།</string>
+    <string name="session_btw_failed">དྲི་བ་དེ་ལུ་ལན་རྐྱབ་མ་ཚུགས།</string>
+    <string name="session_btw_empty">དཔེ་ཚད་ཀྱིས་ཡིག་གུ་ག་ནི་ཡང་མེད་པར་ལན་རྐྱབ་ནུག།</string>
+    <string name="session_btw_copy">ལན་འདྲ་བཤུས།</string>
+    <string name="session_btw_forget">དྲི་བ་འདི་བརྗེད་གཏང་།</string>
+    <!-- The session's images and videos, paged in the full-screen viewer -->
+    <string name="session_visual_attached_image">མཉམ་སྦྲགས་པར།</string>
+    <string name="session_visual_tool_image">ལག་ཆའི་པར།</string>
+    <string name="session_visual_image">པར</string>
+    <!-- One image of several: the image's label, then its place, as “Attached image 2 of 3” -->
+    <string name="session_visual_image_page_label">%1$s %3$d ལས་ %2$d</string>
+    <!-- A diagram's label, read by TalkBack. %1$s is its kind, as “Diagram, Flowchart” -->
+    <string name="session_visual_diagram_label">རི་མོ་, %1$s</string>
+    <!-- Jump to latest -->
+    <string name="session_scroll_to_latest_description">གསར་ཤོས་ལུ་བཤུད།</string>
+    <!-- Dictation bar -->
+    <string name="session_dictation_finishing_description">སྐད་ལས་ཡིག་འབེབས་མཇུག་བསྡུ་དོ།</string>
+    <string name="session_dictation_stop_recording_description">སྐད་བཟུང་ནི་བཀག</string>
+    <string name="session_dictation_stop_recording_hint">ཚིག་ཚུ་ཁྱོད་ཀྱི་འཕྲིན་དོན་ནང་བཙུགས།</string>
+    <string name="session_sending_message_description">འཕྲིན་དོན་གཏང་དོ།</string>
+    <string name="session_delivery_steer_label">གོམ་པ་ཤུལ་མམ་ལུ་ཁ་སྒྱུར།</string>
+    <string name="session_delivery_queue_label">ལན་གསལ་འདིའི་ཤུལ་ལུ་བསྒུག་ཐོ་ནང་བཙུགས།</string>
+    <string name="session_delivery_steer">ཁ་སྒྱུར།</string>
+    <string name="session_delivery_queue">བསྒུག་ཐོ་ནང་བཙུགས།</string>
+    <!-- Draft project picker -->
+    <string name="session_draft_project_choose_label">ལཱ་ཡུན་ག་ཏེ་ལས་འགོ་བཙུགས་ནི་ཨིན་ན་གདམ།</string>
+    <string name="session_project_choose_folder">སྣོད་འཛིན་གདམ་ཁ་རྐྱབས…</string>
+    <string name="session_project_all_projects">ལས་གཞི་ཆ་མཉམ།</string>
+    <string name="session_project_selected_description">སེལ་འཐུ་འབད་ཡོདཔ།</string>
+    <string name="session_project_picker_title">ལས༌འགུལ</string>
+    <!-- Folder browser -->
+    <string name="session_folder_select_description">སྣོད་འཛིན་སེལ་འཐུ་འབད།</string>
+    <string name="session_folder_path_description">འགྲུལ་ལམ།</string>
+    <string name="session_folder_title">སྣོད་འཛིན།</string>
+    <string name="session_folder_select">སེལ་འཐུ་འབད།</string>
+    <string name="session_folder_open_failed_title">སྣོད་འཛིན་ཁ་ཕྱེ་མ་ཚུགས།</string>
+    <string name="session_folder_empty_title">སྣོད་འཛིན་མེད།</string>
+    <string name="session_folder_search_empty_title">“%1$s” གི་གྲུབ་འབྲས་མེད།</string>
+    <string name="session_folder_search_empty_message">ཡིག་སྡེབ་ཞིབ་དཔྱད་འབད་ ཡང་ན་གསརཔ་འཚོལ་ཞིབ་འབད།</string>
+    <!-- Server connection pill -->
+    <string name="session_server_edit">སར་བར་ཞུན་དག་འབད…</string>
+    <!-- Starter prompts -->
+    <string name="session_starter_prompts_title">དྲི་བ་འདྲི་སྟེ་བལྟ།</string>
+    <string name="session_starter_prompt_pick_label">འཕྲིན་དོན་ནང་ཡིག་དཔར་རྐྱབས།</string>
+    <!-- Session sheet -->
+    <string name="session_sheet_rename_failed">མིང་བསྒྱུར་མ་ཚུགས།</string>
+    <string name="session_sheet_status_description">གནས་སྟངས།</string>
+    <string name="session_rename_title">ལཱ་ཡུན་གྱི་མིང་བསྒྱུར།</string>
+    <string name="session_untitled_title">ལཱ་ཡུན།</string>
+    <string name="session_pin">གཏན་བཟུང་འབད།</string>
+    <string name="session_pinned">གཏན་བཟུང་འབད་ཡོདཔ།</string>
+    <string name="session_unread">མ་ལྷགཔ།</string>
+    <string name="session_mute">བརྡ་བསྐུལ་བཀག</string>
+    <string name="session_muted">བརྡ་བསྐུལ་བཀག་ཡོདཔ།</string>
+    <string name="session_compact">བསྡུ་སྒྲིག།</string>
+    <string name="session_fork">ཕོརཀ།</string>
+    <string name="session_toggle_on_description">ཨཱོན།</string>
+    <string name="session_toggle_off_description">ཨོཕ།</string>
+    <string name="session_export">ཕྱིར་བཙོང</string>
+    <string name="session_export_markdown">Markdown</string>
+    <string name="session_export_json">JSON</string>
+    <string name="session_sheet_model">དཔེ་ཚད།</string>
+    <string name="session_sheet_context">སྐབས་དོན།</string>
+    <string name="session_sheet_unknown_description">མ་ཤེསཔ་</string>
+    <string name="session_sheet_context_tokens">ཊོ་ཀེན་ %1$s</string>
+    <string name="session_sheet_cost">ཟད་འགྲོ།</string>
+    <string name="session_sheet_media">བརྡ་བརྒྱུད།</string>
+    <string name="session_sheet_media_value">ཡིག་སྣོད་དང་འབྲེལ་མཐུད་ཚུ།</string>
+    <string name="session_delete_session">ལཱ་ཡུན་བཏོན་གཏང་།</string>
+    <string name="session_rename_placeholder">མགོ་མིང་།</string>
+    <string name="session_auto_rename">རང་བཞིན་གྱིས་མིང་བསྒྱུར།</string>
+    <string name="session_delete_confirm_title">“%1$s” བཏོན་གཏང་ནི་ཨིན་ན?</string>
+    <string name="session_delete_confirm_message">འདི་གིས་སར་བར་ལས་ལཱ་ཡུན་བཏོན་གཏངམ་ལས་ ལག་ལེན་པ་ག་ར་གིས་ལག་ལེན་འཐབ་མི་ཚུགས།</string>
+    <!-- Transcript -->
+    <string name="session_move_to_background">རྒྱབ་ལུ་སྤོ།</string>
+    <string name="session_move_to_background_hint">ལས་ཚབ་ཀྱིས་ཁྱོད་ཀྱི་འཕྲིན་དོན་ཤུལ་མམ་ལྷག་ཚུགས་ནི་ལུ་ ལཱ་འདི་རྒྱབ་ལུ་འཕྲོ་མཐུད་འབད་བཅུག</string>
+    <!-- Attachments -->
+    <string name="session_attachment_add_image_failed_title">པར་ཁ་སྐོང་འབད་མ་ཚུགས།</string>
+    <string name="session_attachment_upload">སྐྱེལ་བཙུགས་འབད།</string>
+    <string name="session_attachment_remove_image_description">པར་མཉམ་སྦྲགས་ %1$d རྩ་བསྐྲད་གཏང་།</string>
+    <string name="session_attachment_remove_description">%1$s རྩ་བསྐྲད་གཏང་།</string>
+    <string name="session_attachment_file_description">ཡིག་སྣོད་མཉམ་སྦྲགས་ %1$s</string>
+    <string name="session_attachment_cancel_upload_description">%1$s སྐྱེལ་བཙུགས་ཆ་མེད་བཏང་།</string>
+    <string name="session_attachment_open_photo_label">པར་གསལ་གཞི་གངམ་སྦེ་ཁ་ཕྱེ།</string>
+    <string name="session_attachment_image_description">པར་མཉམ་སྦྲགས་ %1$d</string>
+    <string name="session_attachment_video_description">གློག་བརྙན་མཉམ་སྦྲགས་ %1$d</string>
+    <!-- Composer controls -->
+    <string name="session_answer_own_description">ཁྱོད་རང་གི་ལན།</string>
+    <string name="session_answer_own_type_label">རང་གི་ལན་ཡིག་གུ་བརྐྱབ་ཡང་ན་ཁ་ལས་སླབ།</string>
+    <string name="session_answer_own_clear_label">རང་གི་ལན་སྦོ་བཞག</string>
+    <string name="session_answer_own_choose_label">རང་གི་ཚིག་གིས་ལན་རྐྱབས།</string>
+    <string name="session_answer_decline_with_words_label">དེའི་ཚབ་ལུ་ག་ཅི་འབད་དགོཔ་ཨིན་ན་ ལས་ཚབ་ལུ་སླབ།</string>
+    <string name="session_answer_required_description">ལན་གདམ་ཁ་རྐྱབས་ ཡང་ན་རང་གི་ལན་བྲིས།</string>
+    <string name="session_dictate_message_description">འཕྲིན་དོན་ཁ་ལས་སླབ་སྟེ་འབྲི།</string>
+    <string name="session_dictate_message_hint">འཕྲིན་དོན་ཁ་ལས་སླབ་སྟེ་འབྲི་ ཡང་ན་སྐད་བཟུང་སྟེ་གཏང་ནི་ལུ་ཨེབ་སྟེ་བཞག</string>
+    <string name="session_send_waiting_for_uploads_description">སྐྱེལ་བཙུགས་ཚར་ཞིནམ་ལས་གཏང་ནི།</string>
+    <string name="session_steer_message_description">འཕྲིན་དོན་གྱིས་ཁ་སྒྱུར།</string>
+    <string name="session_stopping_description">བཀག་དོ།</string>
+    <string name="session_start_voice_call">སྐད་ཀྱི་བོད་བརྡ་འགོ་བཙུགས།</string>
+    <string name="session_dictation_stop_description">ཁ་ལས་སླབ་སྟེ་འབྲི་ནི་བཀག</string>
+    <!-- Composer -->
+    <string name="session_requests_load_failed_title">ཞུ་བ་ཚུ་མངོན་གསལ་འབད་མ་ཚུགས།</string>
+    <plurals name="session_queued_count">
+        <item quantity="other">%1$d གྱལ་བསྒྲིགས།</item>
+    </plurals>
+    <string name="session_queued_show_label">ལན་འདི་མཇུག་བསྡུ་ནི་བསྒུག་སྡོད་མི་འཕྲིན་དོན་ཚུ་སྟོན།</string>
+    <plurals name="session_queued_messages_description">
+        <item quantity="other">འཕྲིན་དོན་ %1$d གྱལ་བསྒྲིགས།</item>
+    </plurals>
+    <string name="session_dictation_preparing">ཁ་ལས་སླབ་སྟེ་འབྲི་ནིའི་གྲ་སྒྲིག་འབད་དོ…</string>
+    <string name="session_message_placeholder">འཕྲིན་དོན།</string>
+    <!-- Session header -->
+    <string name="session_back_to_main_description">ལཱ་ཡུན་ངོ་མ་ལུ་ལོག་འགྱོ།</string>
+    <string name="session_header_open_from_catch_up_label">ལཱ་ཡུན་ཁ་ཕྱེ་སྟེ་དུས་མཐུན་བལྟ་ནི་ལས་འཐོན།</string>
+    <string name="session_header_show_details_label">ལཱ་ཡུན་གྱི་ཁ་གསལ་སྟོན།</string>
+    <string name="session_header_idle_description">ལཱ་མེདཔ།</string>
+    <string name="session_header_syncing_description">མཉམ་མཐུན་འབད་དོ།</string>
+    <string name="session_header_last_known_description">མཇུག་ཤེས་ཡོདཔ།</string>
+    <string name="session_menu_more_description">མང་སུ།</string>
+    <string name="session_unpin">གཏན་བཟུང་བཤོལ།</string>
+    <string name="session_copy_session_id">ལཱ་ཡུན་གྱི་ཨའི་ཌི་འདྲ་བཤུས་འབད།</string>
+    <string name="session_mark_as_read">ལྷག་ཡོདཔ་སྦེ་རྟགས་བཀལ།</string>
+    <string name="session_mark_as_unread">མ་ལྷགཔ་སྦེ་རྟགས་བཀལ།</string>
+    <string name="session_unmute">བརྡ་བསྐུལ་ལོག་སྤྲོད།</string>
+    <string name="session_menu_export_expanded_description">རྒྱ་བསྐྱེད་ཡོདཔ།</string>
+    <string name="session_menu_export_collapsed_description">བརྡིབས་ཡོདཔ།</string>
+    <string name="session_info">ལཱ་ཡུན་གྱི་བརྡ་དོན།</string>
+    <!-- Session screen -->
+    <string name="session_load_failed_title">ལཱ་ཡུན་མངོན་གསལ་འབད་མ་ཚུགས།</string>
+    <string name="session_location_share_failed_title">ས་གནས་བགོ་བཤའ་རྐྱབ་མ་ཚུགས།</string>
+    <!-- Shell output -->
+    <string name="session_shell_stop_confirm_title">ཤལ་འདི་བཀག་ནི་ཨིན་ན?</string>
+    <string name="session_shell_stop_confirm_message">བརྡ་བཀོད་ད་ལྟོ་རང་མཇུག་བསྡུ་འོང་། ནཱ་སྟོན་ཡོད་མི་ཐོན་འབྲས་འདི་ ཁྱོད་ཀྱིས་ཁ་མ་བསྡམས་ཚུན་སྡོད་འོང་།</string>
+    <string name="session_shell_stop">ཤལ་བཀག</string>
+    <string name="session_shell_copy_output">ཐོན་འབྲས་འདྲ་བཤུས།</string>
+    <string name="session_shell_share_output">ཐོན་འབྲས་བགོ་བཤའ་རྐྱབས།</string>
+    <string name="session_shell_earlier_output_hidden">ཧེ་མའི་ཐོན་འབྲས་སྦ་ཡོདཔ།</string>
+    <string name="session_shell_showing_last_output">མཇུག་གི་ 4 MB སྟོན་དོ།</string>
+    <string name="session_shell_load_earlier">ཧེ་མའི་ཚུ་མངོན་གསལ་འབད།</string>
+    <string name="session_shell_output_unavailable_title">ཐོན་འབྲས་མི་འཐོབ་པས།</string>
+    <string name="session_shell_output_unavailable_message">སར་བར་ནང་ཤལ་འདིའི་ཐོན་འབྲས་ད་མེད།</string>
+    <string name="session_shell_no_output_yet_title">ད་ལྟོ་ཐོན་འབྲས་མེད།</string>
+    <string name="session_shell_no_output_title">ཐོན་འབྲས་མེད།</string>
+    <string name="session_shell_no_output_yet_message">བརྡ་བཀོད་ཀྱིས་ཐོན་འབྲས་འབྲིཝ་ད་ ནཱ་ལུ་འཆར་འོང་།</string>
+    <string name="session_shell_status_stopping">བཀག་དོ…</string>
+    <string name="session_shell_status_unavailable">འཐོབ་མི་ཚུགས།</string>
+    <string name="session_shell_status_interrupted">བར་ཆད་ཅན།</string>
+    <string name="session_shell_status_timed_out">དུས་ཚོད་རྫོགས་ཡོདཔ།</string>
+    <string name="session_shell_status_exited_with_code">ཨང་རྟགས་ %1$d དང་བཅས་ཕྱིར་ཐོན་ཡོདཔ།</string>
+    <string name="session_shell_status_exited">ཕྱིར་ཐོན་ཡོདཔ།</string>
+    <plurals name="session_shell_elapsed_hours">
+        <item quantity="other">ཆུ་ཚོད་ %1$d</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_minutes">
+        <item quantity="other">སྐར་མ་ %1$d</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_seconds">
+        <item quantity="other">སྐར་ཆ་ %1$d</item>
+    </plurals>
+
+    <!-- Agent activity (glyph labels and titles) -->
+    <string name="session_activity_idle">ལཱ་མེདཔ།</string>
+    <string name="session_activity_starting_up">འགོ་བཙུགས་དོ།</string>
+    <string name="session_activity_thinking">བསམ་ཤེས།</string>
+    <string name="session_activity_long_work">ཡུན་རིང་གི་ལཱ།</string>
+    <string name="session_activity_tool_burst">ལག་ཆ་ཚུ་མགྱོགས་པར་ལག་ལེན་འཐབ་དོ།</string>
+    <string name="session_activity_streaming_output">ཐོན་འབྲས་འཕྲོ་མཐུད་གཏང་དོ།</string>
+    <string name="session_activity_waiting_for_input">ལན་ལུ་བསྒུག་དོ།</string>
+    <string name="session_activity_handing_off">ལཱ་འགན་སྤྲོད་འབད་དོ།</string>
+    <string name="session_activity_done">འབད་ཚར།</string>
+    <string name="session_activity_failed">མཐར་མ་འཁྱོལ་བ</string>
+    <string name="session_working_stopping">བཀག་དོ…</string>
+    <string name="session_status_working">ལཱ་འབད་དོ།</string>
+    <string name="session_status_needs_input">ཁྱོད་ཀྱི་ལན་དགོཔ་ཨིན།</string>
+    <string name="session_status_done">འབད་ཚར།</string>
+
+    <!-- Lists: joins two or three phrases -->
+    <string name="session_list_two">%1$s, %2$s</string>
+    <string name="session_list_three">%1$s, %2$s, %3$s</string>
+
+    <!-- Background work panel -->
+    <plurals name="session_background_work_subagent_count">
+        <item quantity="other">ཡན་ལག་ལས་ཚབ་ %1$d</item>
+    </plurals>
+    <plurals name="session_background_work_shell_count">
+        <item quantity="other">ཤལ་ %1$d</item>
+    </plurals>
+    <plurals name="session_background_work_script_count">
+        <item quantity="other">ཡིག་ཚུགས་ %1$d</item>
+    </plurals>
+    <string name="session_background_work_summary">%1$s · %2$s</string>
+    <string name="session_background_work_elapsed_seconds">སྐར་ཆ་ %1$d</string>
+    <string name="session_background_work_elapsed_minutes">སྐར་མ་ %1$d སྐར་ཆ་ %2$s</string>
+    <string name="session_background_work_elapsed_hours">ཆུ་ཚོད་ %1$d སྐར་མ་ %2$s</string>
+    <string name="session_background_work_stop_script_label">ཡིག་ཚུགས་བཀག</string>
+    <string name="session_background_work_stop_subagent_label">ཡན་ལག་ལས་ཚབ་བཀག</string>
+    <string name="session_background_work_stop_shell_label">ཤལ་བཀག</string>
+    <string name="session_background_work_stop_script_failed">ཡིག་ཚུགས་བཀག་མ་ཚུགས།</string>
+    <string name="session_background_work_stop_subagent_failed">ཡན་ལག་ལས་ཚབ་བཀག་མ་ཚུགས།</string>
+
+    <!-- Composer buttons -->
+    <string name="session_send_message_description">འཕྲིན་དོན་གཏང་།</string>
+    <string name="session_stop_description">བཀག་པ</string>
+    <string name="session_start_voice_call_description">སྐད་ཀྱི་འབོད་བརྡ་འགོ་བཙུགས།</string>
+    <string name="session_model_level_default">འཐུས་ཤོར</string>
+
+    <!-- Server connection pill -->
+    <string name="session_server_reconnecting">%1$s ལུ་ལོག་མཐུད་དོ…</string>
+    <string name="session_server_connect_failed">%1$s ལུ་མཐུད་མ་ཚུགས།</string>
+    <string name="session_server_sign_in_failed">%1$s ནང་ནང་བསྐྱོད་འབད་མ་ཚུགས།</string>
+    <string name="session_server_pair_again">ལོག་ཆ་སྒྲིག་འབད།</string>
+    <string name="session_server_try_again_click_label">བསྐྱར་དུ་ཚོད་ལྟ་</string>
+    <string name="session_server_pair_again_click_label">ལོག་ཆ་སྒྲིག་འབད།</string>
+
+    <!-- Export -->
+    <string name="session_export_folder_failed">ཕྱིར་བཙོང་གི་སྣོད་འཛིན་བཟོ་མ་ཚུགས།</string>
+    <string name="session_export_save_failed">ཕྱིར་བཙོང་འདི་སྲུང་སྐྱོབས་འབད་མ་ཚུགས།</string>
+
+    <!-- Session errors -->
+    <string name="session_agent_fallback_name">ལས་ཚབ།</string>
+    <string name="session_something_went_wrong">ག་ཅི་ཅིག་འཛོལ་སོང་ནུག།</string>
+    <string name="session_something_went_wrong_sentence">ག་ཅི་ཅིག་འཛོལ་སོང་ནུག།</string>
+    <string name="session_load_earlier_failed">ཧེ་མའི་འཕྲིན་དོན་ཚུ་མངོན་གསལ་འབད་མ་ཚུགས།</string>
+    <string name="session_move_to_background_failed">རྒྱབ་ཁར་སྤོ་མ་ཚུགས། %1$s</string>
+    <string name="session_move_failed_reason">ལཱ་ཡུན་སྤོ་མ་ཚུགས།</string>
+    <string name="session_delivery_waiting_to_send">གཏང་ནི་ལུ་བསྒུག་དོ།</string>
+    <string name="session_create_failed">ལཱ་ཡུན་བཟོ་མ་ཚུགས།</string>
+    <string name="session_switch_agent_failed">ལས་ཚབ་སོར་མ་ཚུགས། %1$s</string>
+    <string name="session_switch_model_failed">དཔེ་ཚད་སོར་མ་ཚུགས། %1$s</string>
+    <string name="session_pending_send_now_failed_details">བསྒུག་ཡོད་པའི་འཕྲིན་དོན་ད་ལྟོ་གཏང་མ་ཚུགས། %1$s</string>
+    <string name="session_pending_cancel_failed_details">བསྒུག་ཡོད་པའི་འཕྲིན་དོན་ཆ་མེད་གཏང་མ་ཚུགས། %1$s</string>
+    <string name="session_pending_queue_failed_details">བསྒུག་ཡོད་པའི་འཕྲིན་དོན་བསྒུག་ཐོ་ནང་བཙུགས་མ་ཚུགས། %1$s</string>
+    <string name="session_stopped_before_sent">མ་གཏང་པའི་ཧེ་མ་བར་ཆད་བྱུང་ཡོདཔ།</string>
+    <string name="session_stop_failed">ལཱ་ཡུན་བཀག་མ་ཚུགས།</string>
+    <string name="session_undo_message_failed">འཕྲིན་དོན་འབད་བཤོལ་འབད་མ་ཚུགས་: %1$s</string>
+    <string name="session_revert_failed">ཕྱིར་ལོག་འབད་མ་ཚུགས།</string>
+    <string name="session_revert_failed_details">ཕྱིར་ལོག་འབད་མ་ཚུགས་: %1$s</string>
+
+    <!-- Session sheet errors -->
+    <string name="session_sheet_rename_failed_title">ལཱ་ཡུན་གྱི་མིང་བསྒྱུར་མ་ཚུགས།</string>
+    <string name="session_sheet_compact_failed_title">ལཱ་ཡུན་བསྡུ་སྒྲིག་འབད་མ་ཚུགས།</string>
+    <string name="session_sheet_fork_failed_title">ལཱ་ཡུན་ཕོརཀ་འབད་མ་ཚུགས།</string>
+    <string name="session_sheet_save_export_failed">ཕྱིར་འདྲེན་འབད་མི་སྲུང་སྐྱོབས་འབད་མ་ཚུགས།</string>
+    <string name="session_sheet_export_failed_title">ལཱ་ཡུན་ཕྱིར་འདྲེན་འབད་མ་ཚུགས།</string>
+
+    <!-- Attachments -->
+    <string name="session_attachment_files_unsupported">སར་བར་གྱིས་ཡིག་སྣོད་ཚུ་ལུ་རྒྱབ་སྐྱོར་མི་འབད།</string>
+    <string name="session_attachment_upload_failed">སྐྱེལ་བཙུགས་འབད་མ་ཚུགས།</string>
+    <string name="session_attachment_file_fallback_name">ཡིག༌སྣོད</string>
+    <string name="session_attachment_image_too_large">20 MB ལས་ཆུང་བའི་པར་ཅིག་གདམ་ཁ་རྐྱབས།</string>
+    <string name="session_attachment_image_load_failed">པར་འདི་མངོན་གསལ་འབད་མ་ཚུགས། པར་གཞན་ཅིག་བཙུགས་ཏེ་བལྟ།</string>
+    <string name="session_attachment_file_add_failed">ཡིག་སྣོད་འདི་ཁ་སྐོང་འབད་མ་ཚུགས། ཡིག་སྣོད་གཞན་ཅིག་བཙུགས་ཏེ་བལྟ།</string>
+    <plurals name="session_attachment_files_add_failed">
+        <item quantity="other">ཡིག་སྣོད་ %1$d ཁ་སྐོང་འབད་མ་ཚུགས།</item>
+    </plurals>
+    <string name="session_large_upload_title">%1$s སྐྱེལ་བཙུགས་འབད་ནི་ཨིན་ན?</string>
+    <string name="session_large_upload_message_one">“%1$s” འདི་ཡིག་སྣོད་སྦོམ་ཅིག་ཨིན། ཁྱོད་ཀྱི་སར་བར་ལུ་སྐྱེལ་བཙུགས་འབད་ཚརཝ་ད་ འཕྲིན་དོན་གཏང་འོང་།</string>
+    <plurals name="session_large_upload_message_many">
+        <item quantity="other">ཡིག་སྣོད་ %1$d སྦོམ་ཨིན། ཁྱོད་ཀྱི་སར་བར་ལུ་སྐྱེལ་བཙུགས་འབད་ཚརཝ་ད་ འཕྲིན་དོན་གཏང་འོང་།</item>
+    </plurals>
+
+    <!-- Header and screens -->
+    <string name="session_new_session_title">ལཱ་ཡུན་གསརཔ།</string>
+    <string name="session_pasted_text_screen_title">སྦྱར་ཡོད་པའི་ཡིག་གུ།</string>
+    <string name="session_pasted_text_viewer_screen_title">སྦྱར་ཡོད་པའི་ཡིག་གུ་ལྟ་ཆས།</string>
+    <string name="session_context_summary">%2$s གི་ %1$d%%</string>
+    <string name="session_context_accessibility_value">ཊོ་ཀེན་ %2$s གི་ %1$d%% ལག་ལེན་འཐབ་ཡོདཔ།</string>
+
+    <!-- Starter prompts (shown, then sent as the person’s message) -->
+    <string name="session_starter_project_purpose">ལས་འགུལ་འདི་གིས་ག་ཅི་འབདཝ་ཨིན་ན?</string>
+    <string name="session_starter_code_tour">ཨང་རྟགས་ཀྱི་ངོ་སྤྲོད་མདོར་བསྡུས་ཅིག་འབད་གནང་།</string>
+    <string name="session_starter_recent_changes">འཕྲལ་ཁམས་ཅིག་ཁར་ནཱ་ག་ཅི་བསྒྱུར་བཅོས་འབད་ཡི?</string>
+
+    <!-- Shell output -->
+    <string name="session_shell_refresh_failed">ཐོན་འབྲས་ཡང་བསྐྱར་མངོན་གསལ་འབད་མ་ཚུགས།</string>
+    <string name="session_shell_load_earlier_failed">ཧེ་མའི་ཐོན་འབྲས་མངོན་གསལ་འབད་མ་ཚུགས།</string>
+    <string name="session_shell_stop_failed">ཤལ་བཀག་མ་ཚུགས།</string>
+    <string name="session_quote_remove_description">ལུང་འདྲེན་རྩ་བསྐྲད་གཏང་།</string>
+    <string name="session_quote_comment_placeholder">བསམ་འཆར་ཡོད་པ་ཅིན་ ཁ་སྐོང་འབད…</string>
+    <string name="session_media_title">ལཱ་ཡུན་གྱི་བརྡ་བརྒྱུད།</string>
+    <string name="session_media_filter_media">བརྡ་བརྒྱུད།</string>
+    <string name="session_media_filter_files">ཡིག་སྣོད་ཚུ།</string>
+    <string name="session_media_filter_links">འབྲེལ་མཐུད་ཚུ།</string>
+    <string name="session_media_layout_description">བརྡ་བརྒྱུད་ཀྱི་སྒྲིག་བཀོད།</string>
+    <string name="session_media_layout_tiles">མགྱོགས་ཨེབ་ཚུ།</string>
+    <string name="session_media_layout_list">ཐོ</string>
+    <string name="session_media_origin_user">ཁྱོད་ཀྱིས་བཏང་ཡོདཔ།</string>
+    <string name="session_media_origin_agent">ལས་ཚབ་གྱིས་བགོ་བཤའ་རྐྱབ་ཡོདཔ།</string>
+    <string name="session_media_open_click_label">ཕྱེ།</string>
+    <string name="session_media_open_link_click_label">འབྲེལ་མཐུད་ཁ་ཕྱེ།</string>
+    <string name="session_media_empty_media_title">བརྡ་བརྒྱུད་མེད།</string>
+    <string name="session_media_empty_media_message">ལཱ་ཡུན་འདི་ནང་བགོ་བཤའ་རྐྱབ་ཡོད་པའི་པར་དང་ གློག་བརྙན་ སྒྲ་ཚུ་འདིར་སྟོནམ་ཨིན།</string>
+    <string name="session_media_empty_files_title">ཡིག་སྣོད་མེད།</string>
+    <string name="session_media_empty_files_message">ལཱ་ཡུན་འདི་ལས་ཡིག་ཆ་དང་སྦྱར་ཡོད་པའི་ཡིག་གུ་ཚུ་འདིར་སྟོནམ་ཨིན།</string>
+    <string name="session_media_empty_links_title">འབྲེལ་མཐུད་མེད།</string>
+    <string name="session_media_empty_links_message">ལཱ་ཡུན་འདི་ནང་བགོ་བཤའ་རྐྱབ་ཡོད་པའི་ཝེབ་འབྲེལ་མཐུད་ཚུ་འདིར་སྟོནམ་ཨིན།</string>
+    <string name="session_media_earlier_note">ཧེ་མའི་འཕྲིན་དོན་ཚུ་ད་རུང་མངོན་གསལ་མ་འབད་བས།</string>
+    <string name="session_media_load_earlier">ཧེ་མའི་འཕྲིན་དོན་ཚུ་མངོན་གསལ་འབད།</string>
+    <string name="session_media_loading_earlier">མངོན་གསལ་འབད་དོ།</string>
+    <string name="session_media_earlier_failed">ཧེ་མའི་འཕྲིན་དོན་ཚུ་མངོན་གསལ་འབད་མ་ཚུགས། ཁྱོད་ཀྱི་མཐུད་ལམ་ཞིབ་དཔྱད་འབད་དེ་བསྐྱར་དུ་ཚོད་ལྟ་འབད།</string>
+    <string name="session_media_earlier_nothing_new">ད་ལྟོ་མངོན་གསལ་འབད་ཡོད་པའི་འཕྲིན་དོན་ཚུ་ནང་གསརཔ་ག་ཅི་ཡང་མེད། ཧེ་མའི་ཚུ་ནང་མང་སུ་ཡོད་ཚུགས།</string>
+</resources>

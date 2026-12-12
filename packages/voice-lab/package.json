@@ -1,0 +1,27 @@
+{
+  "name": "opencode-voice-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser voice lab: the iOS app's voice call (GPT-Live + delegator, Realtime) against a real OpenCode V2 server, with prompts read live from the Swift sources",
+  "type": "module",
+  "scripts": {
+    "dev": "bun --hot server.ts",
+    "start": "bun server.ts",
+    "spec": "bun scripts/spec.ts",
+    "smoke": "bun scripts/smoke-delegator.ts",
+    "call-e2e": "bun scripts/call-e2e.ts",
+    "test": "bun test test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "19",
+    "react-dom": "19"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.3",
+    "@types/react": "19",
+    "@types/react-dom": "19",
+    "playwright-core": "1.64.0",
+    "typescript": "^7.0.2"
+  }
+}

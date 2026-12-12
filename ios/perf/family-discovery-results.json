@@ -1,0 +1,26 @@
+{
+  "date": "2026-09-05",
+  "environment": "Native iOS client, iPhone 17 Pro Max Simulator, iOS 26.5, loopback HTTP fixture",
+  "scope": "sessionFamily call only; setup, metrics reads, and UI presentation are excluded",
+  "beforeRef": "06d6b4e59b865374c76bba41208d5f71863aef5a",
+  "beforeClientBlob": "33f36123906ea30bea61187d9c9f05bbe85df43a",
+  "afterClientBlob": "73b542cb3f5c3e5ac45fe5a3e33e3f0a3cede18a",
+  "fixtureBlob": "0f1ca1e61ee4acf118159eefd4f667c93bfedff0",
+  "children": 30,
+  "membersPerTrial": 31,
+  "injectedResponseDelayMs": 200,
+  "requestsPerTrial": 32,
+  "before": {
+    "seconds": [6.671542333, 6.604099959, 6.644285583, 6.638347125, 6.662108125],
+    "medianSeconds": 6.644285583,
+    "observedMaxChildConcurrency": 1
+  },
+  "after": {
+    "seconds": [1.280440917, 1.273110291, 1.271468416, 1.279751625, 1.267110958],
+    "medianSeconds": 1.273110291,
+    "observedMaxChildConcurrency": 6
+  },
+  "medianWaitReductionPercent": 80.8390191075,
+  "medianSpeedup": 5.218939498,
+  "limitations": "Synthetic latency, not production performance. Fixed batches wait for their slowest member; deep single-child chains gain less. No cold-start, rendering, CPU, or memory speedup is claimed."
+}

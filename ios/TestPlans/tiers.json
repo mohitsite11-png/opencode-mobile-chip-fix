@@ -1,0 +1,51 @@
+{
+  "about": "Test tiers for OpenCode iOS. scripts/test-plans.py generates the .xctestplan files beside this from it and the fragments in tiers.d/ (merged on read: objects key by key, lists concatenated); scripts/test-tier.sh runs them. UI tests are OpenCodeUITests identifiers: a class, or Class/testMethod. Paths are git globs: a change touching them selects that area (read by `scripts/test-plans.py --changed`, and by any test-impact selector). See TestPlans/README.md.",
+  "smoke": [
+    "SessionLabTests/testSessionDrawerOpensAndHighlightsCurrentSession",
+    "GauntletTests/testSendShowsBubbleImmediatelyAndReplyArrivesOnce",
+    "SessionLabTests/testInlineWorkingAndRenderedQuote",
+    "SessionLabTests/testToolBurstCountUpdatesInPlace",
+    "SessionLabTests/testComposerCollapsesWhenUnfocusedAndExpandsForEditing",
+    "BackSwipeTests/testFullWidthSwipeClosesSettingsFromItsRoot",
+    "ApprovalFlowTests/testDenyingWithAReasonTellsTheAgentWhatToDoInstead",
+    "GauntletTests/testCatchUpRowMarksAllAsReadAndCardTitleOpensTheSession"
+  ],
+  "core": {
+    "about": "Shared plumbing: a change here can break any area, so it selects Full."
+  },
+  "areas": {
+    "transcript": {
+      "title": "Transcript",
+      "about": "The session screen's list: rows, Markdown, tools, Working, steering promotion, following and Jump to latest, background work, the header and Session sheet."
+    },
+    "composer": {
+      "title": "Composer",
+      "about": "The composer and what grows out of it: sending, steering and queueing, attachments, paste, dictation, the model picker, the keyboard, new-session drafts, and pending requests (the request dock)."
+    },
+    "drawer": {
+      "title": "Drawer and Catch Up",
+      "about": "The session drawer, its rows and indicators, Catch Up, session switching, back swipes, the drawer's gestures over the session card, and the app badge."
+    },
+    "voice": {
+      "title": "Voice",
+      "about": "Voice calls, captions and the dot scope, Voice messages in the transcript, the voice picker, and the call's Live Activity."
+    },
+    "media": {
+      "title": "Media and Files",
+      "about": "Images, the full-screen media viewer and its dismissal, agent files and their viewers, saving, and the in-app browser."
+    },
+    "settings": {
+      "title": "Settings and System",
+      "about": "Settings and its pages, the connection card and server switching, What's New, diagnostics, network resilience, Tuning and Playgrounds, system integrations (links, quick actions, Spotlight) and sharing."
+    }
+  },
+  "perf": {
+    "about": "Measurements: in Full, in no area plan. testMeasureHeavySessionOpen needs a second gauntlet fixture on port 4122 (test-tier.sh starts it when the port is free)."
+  },
+  "motion": {
+    "about": "Opt-in: run with `test-tier.sh motion` (scripts/motion-audit.sh), at ship time when the change touches these paths, or nightly."
+  },
+  "lab": {
+    "about": "Not in Full: recordings for scripts/lab-compare.sh, demos and tours, and tests that need a server the runner doesn't start (a tune server, a live server, a Drive demo) or a recording variable. Most skip themselves when run without it."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "areas": {
+    "media": {
+      "paths": [
+        "OpenCode/Media/**",
+        "OpenCode/Browser/**",
+        "OpenCodeUITests/MediaDismissTests.swift",
+        "OpenCodeUITests/FileViewerWrapTests.swift",
+        "OpenCodeUITests/BrowserLabTests.swift"
+      ],
+      "tests": [
+        "MediaDismissTests",
+        "FileViewerWrapTests",
+        "BrowserLabTests",
+        "OpenLinksInAppsLabTests",
+        "SessionLabTests/testReadToolImageAppearsInlineAndOpensNativeViewer",
+        "SessionLabTests/testReadToolImageCollageOpensSwipeableGallery",
+        "SessionLabTests/testLiveReadToolImageAppearsWithoutReopeningSession",
+        "SessionLabTests/testAgentFilesOpenInNativeViewers",
+        "SessionLabTests/testOpenedFilesAndImagesCanBeSaved",
+        "SessionLabTests/testTranscriptImagesCanBeSaved",
+        "SessionLabTests/testCaptureReviewGallery",
+        "GauntletTests/testAgentMarkdownImageOpensTheNativeViewer",
+        "ImagePreviewLabTests/testPreviewsWorkWithoutAnExperimentalSwitch",
+        "ImageLinkPreviewLabTests/testLightLargeTextAndKeyboard",
+        "ImagePreviewLabTests/testImagesPreviewWithSlowMissingAndOutsideFiles",
+        "ImagePreviewLabTests/testAnImageNamedLaterJoinsBelowWithoutMovingTheFirst",
+        "ImagePreviewLabTests/testBentoStills",
+        "ImagePreviewLabTests/testReduceMotionLandsABentoAtItsSize"
+      ]
+    }
+  }
+}

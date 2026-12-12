@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_new_session">Нова сесия</string>
+    <string name="system_start_call">Започване на обаждане</string>
+    <string name="system_open_session">Отворете сесията</string>
+
+    <!-- Shared across screens -->
+    <string name="system_selected_description">Избрана</string>
+    <string name="system_last_viewed_session">Последна прегледана сесия</string>
+
+    <!-- Quick actions (launcher shortcuts) -->
+    <string name="system_quick_action_session_fallback">Сесия</string>
+    <!-- Long label: the session's title, then its project. -->
+    <string name="system_quick_action_long_label">%1$s · %2$s</string>
+
+    <!-- Shortcuts and Ask OpenCode -->
+    <string name="system_session_type_name">Сесия</string>
+    <string name="system_project_type_name">Проект</string>
+    <string name="system_intent_open_session_description">Отваря сесия в OpenCode.</string>
+    <string name="system_intent_new_session_description">Започва нова сесия в OpenCode.</string>
+    <string name="system_intent_start_voice_call_title">Започване на гласово обаждане</string>
+    <string name="system_intent_start_voice_call_description">Започва гласово обаждане с OpenCode в сесия. Ако няма избрана сесия, използва последната прегледана.</string>
+    <string name="system_intent_background_call_title">Започване на гласово обаждане на заден план</string>
+    <string name="system_intent_background_call_description">Започва гласово обаждане с OpenCode, без да отваря приложението. Обаждането се показва в лентата на състоянието и на заключения екран.</string>
+    <string name="system_delivery_type_name">Изпращане</string>
+    <string name="system_delivery_steer">Насочи</string>
+    <string name="system_delivery_queue">Постави на опашка</string>
+    <string name="system_ask_title">Попитайте OpenCode</string>
+    <string name="system_ask_description">Изпраща съобщение до сесия в OpenCode, без да отваря приложението.</string>
+    <string name="system_ask_message_title">Съобщение</string>
+    <string name="system_ask_message_placeholder">Какво да направи OpenCode?</string>
+    <string name="system_ask_session_title">Сесия</string>
+    <string name="system_ask_started_new_session">Започната е нова сесия в %1$s</string>
+    <string name="system_ask_queued_for">На опашка за „%1$s“</string>
+    <string name="system_ask_sent_to">Изпратено до „%1$s“</string>
+    <string name="system_ask_your_session">вашата сесия</string>
+    <string name="system_ask_no_server">Първо отворете OpenCode и се свържете със сървър.</string>
+    <string name="system_ask_no_project">Първо отворете OpenCode и започнете сесия.</string>
+    <string name="system_ask_empty_message">Няма нищо за изпращане.</string>
+    <!-- The server's error message follows. -->
+    <string name="system_ask_send_failed">Неуспешно изпращане до OpenCode. %1$s</string>
+
+    <!-- Live Updates: voice call -->
+    <string name="system_call_muted">Заглушено</string>
+    <string name="system_call_unmute">Отмяна на заглушаването</string>
+    <string name="system_call_mute">Заглушаване</string>
+    <string name="system_call_end">Край на обаждането</string>
+    <string name="system_call_connecting">Свързване…</string>
+    <string name="system_call_reconnecting">Повторно свързване…</string>
+    <string name="system_call_ended">Обаждането приключи</string>
+    <string name="system_call_end_title">Край на обаждането</string>
+    <string name="system_call_toggle_mute_title">Заглушаване или отмяна на заглушаването</string>
+
+    <!-- Live Updates: hands-free recording -->
+    <string name="system_recording_active">Запис</string>
+    <string name="system_recording_stopped">Записът е спрян</string>
+    <string name="system_recording_stop">Спрете записа</string>
+    <string name="system_recording_stop_title">Спрете записа</string>
+    <string name="system_recording_new_session">Нова сесия</string>
+
+    <!-- Live Updates: session run -->
+    <string name="system_session_working">Работи</string>
+    <string name="system_session_last_seen_working">При последната проверка работеше</string>
+    <!-- Where the run is (Working), then its current step (a tool name, Thinking or Replying). -->
+    <string name="system_session_status_with_step">%1$s · %2$s</string>
+    <string name="system_session_step_thinking">Мислене</string>
+    <string name="system_session_step_replying">Отговаря</string>
+    <string name="system_session_needs_input">Нужен е вашият отговор</string>
+    <string name="system_session_input">Вход</string>
+    <string name="system_session_done">Готово</string>
+    <string name="system_session_failed">Неуспешно</string>
+
+    <!-- Session notifications -->
+    <string name="system_notification_placeholder_body">Нова активност</string>
+
+    <!-- Notification channels -->
+    <string name="system_channel_voice_calls">Гласови обаждания</string>
+    <string name="system_channel_recording">Запис</string>
+    <string name="system_channel_session_runs">Изпълнения на сесии</string>
+    <string name="system_channel_session_updates">Актуализации на сесии</string>
+    <string name="system_channel_shared_items">Споделени елементи</string>
+    <string name="system_channel_push_attention">Нуждае се от вас</string>
+    <string name="system_channel_push_finished">Завършено</string>
+    <string name="system_channel_push_failed">Неуспешно</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">Иска да изпълни %1$d команда</item>
+        <item quantity="other">Иска да изпълни %1$d команди</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">Иска да редактира %1$d файл</item>
+        <item quantity="other">Иска да редактира %1$d файла</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">Иска да прочете %1$d файл</item>
+        <item quantity="other">Иска да прочете %1$d файла</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">Иска да извлече страница</string>
+    <string name="system_push_permission_websearch">Иска да търси в мрежата</string>
+    <string name="system_push_permission_external_directory">Иска да използва папка извън проекта</string>
+    <string name="system_push_permission_other">Иска да използва %1$s</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">Още %1$d</item>
+        <item quantity="other">Още %1$d</item>
+    </plurals>
+    <string name="system_push_question_position">Въпрос %1$d от %2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$d опция</item>
+        <item quantity="other">%1$d опции</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">Още %1$d опция</item>
+        <item quantity="other">Още %1$d опции</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">%1$d фонова задача все още се изпълнява</item>
+        <item quantity="other">%1$d фонови задачи все още се изпълняват</item>
+    </plurals>
+    <string name="system_push_finished">Завършено</string>
+    <string name="system_push_failed">Неуспешно</string>
+    <string name="system_push_failed_rate_limit">Превишен лимит на заявките</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">Превишен лимит на заявките. Опитайте отново след %1$d секунда.</item>
+        <item quantity="other">Превишен лимит на заявките. Опитайте отново след %1$d секунди.</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">Превишен лимит на заявките. Опитайте отново след %1$d минута.</item>
+        <item quantity="other">Превишен лимит на заявките. Опитайте отново след %1$d минути.</item>
+    </plurals>
+    <string name="system_push_failed_auth">Доставчикът не прие входа</string>
+    <string name="system_push_public_permission">Изисква разрешение</string>
+    <string name="system_push_public_question">Има въпрос</string>
+    <string name="system_push_action_allow">Разрешете</string>
+    <string name="system_push_action_always_allow">Разрешавайте винаги</string>
+    <string name="system_push_action_deny">Откажи</string>
+    <string name="system_push_action_reply">Отговорете</string>
+    <string name="system_push_action_open">Отворете</string>
+    <string name="system_push_hint_answer">Напишете свой отговор</string>
+    <string name="system_push_hint_reply">Отговорете на OpenCode</string>
+    <string name="system_push_send_failed">Неуспешно изпращане. Докоснете, за да отворите сесията.</string>
+
+    <!-- Share sheet: notifications -->
+    <string name="system_share_continue_notification_body">Докоснете, за да продължите в OpenCode</string>
+
+    <!-- Share sheet -->
+    <string name="system_share_your_server">вашият сървър</string>
+    <string name="system_share_new_session_in_project">Нова сесия · %1$s</string>
+    <string name="system_share_save_failed_message">Опитайте отново. Ако проблемът продължава, освободете място на устройството.</string>
+    <!-- The session's title, then its project. -->
+    <string name="system_share_session_chip_description">%1$s, %2$s</string>
+    <string name="system_share_problem_unreachable">Няма връзка с %1$s</string>
+    <string name="system_share_problem_too_large">Оттук не могат да се изпращат толкова големи файлове</string>
+    <string name="system_share_problem_uploads_unsupported">Неуспешно качване на файлове в %1$s</string>
+    <string name="system_share_problem_sign_in">Неуспешно влизане в %1$s</string>
+    <string name="system_share_problem_send">Неуспешно изпращане до %1$s</string>
+    <string name="system_share_problem_no_credentials">Отворете OpenCode веднъж, за да изпращате оттук</string>
+    <plurals name="system_share_image_count">
+        <item quantity="one">%d изображение</item>
+        <item quantity="other">%d изображения</item>
+    </plurals>
+    <plurals name="system_share_file_count">
+        <item quantity="one">%d файл</item>
+        <item quantity="other">%d файла</item>
+    </plurals>
+    <plurals name="system_share_images_skipped">
+        <item quantity="one">%d изображение не беше добавено</item>
+        <item quantity="other">%d изображения не бяха добавени</item>
+    </plurals>
+    <plurals name="system_share_files_skipped">
+        <item quantity="one">%d файл не беше добавен</item>
+        <item quantity="other">%d файла не бяха добавени</item>
+    </plurals>
+    <string name="system_share_save_failed_title">Неуспешно запазване за OpenCode</string>
+    <string name="system_share_continue_description">Продължи в OpenCode</string>
+    <string name="system_share_no_server_title">Първо се свържете със сървър</string>
+    <string name="system_share_no_server_message">Отворете OpenCode и се свържете с компютъра си, след което споделете отново.</string>
+    <string name="system_share_send_later">Изпрати по-късно</string>
+    <string name="system_share_saved_continue">Запазено. Отворете OpenCode, за да продължите</string>
+    <string name="system_share_loading_description">Зареждане на споделените елементи</string>
+    <string name="system_share_image_description">Изображение</string>
+    <string name="system_share_image_position_description">Изображение %1$d от %2$d</string>
+    <string name="system_share_search_sessions_description">Сесии за търсене</string>
+    <string name="system_share_new_session_in_project_description">Нова сесия в %1$s</string>
+    <string name="system_share_choose_project_description">Изберете проект за сесията</string>
+    <string name="system_share_message_placeholder">Съобщение</string>
+    <string name="system_share_sent_to">Изпратено до %1$s</string>
+    <string name="system_share_sending_description">Изпращане</string>
+    <string name="system_share_sent_description">Изпратено</string>
+    <string name="system_share_sessions_title">Сесии</string>
+    <string name="system_share_pinned_header">Закачени</string>
+    <string name="system_share_recents_header">Последни</string>
+
+    <!-- Widget configuration -->
+</resources>

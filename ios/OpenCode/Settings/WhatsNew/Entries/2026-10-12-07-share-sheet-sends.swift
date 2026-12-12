@@ -1,0 +1,3 @@
+nonisolated extension WhatsNewShipped {
+  static let shareSheetSends: WhatsNewEntry = .feature(id: "share-sheet-sends", day: "2026-10-12", title: "Send From the Share Sheet", symbol: "square.and.arrow.up", tint: .blue, summary: "Share anything to OpenCode, pick a session, add a message, and send it without opening the app.", details: ["Your recent sessions appear in the share sheet’s top row.", "JSON files and exports attach as files with their names intact.", "Continue in OpenCode opens the session with what you shared in the message box.", "If it can’t send, Send Later sends it the next time you open the app.",], example: "Share a screenshot to OpenCode, type a question, and tap Send")
+}

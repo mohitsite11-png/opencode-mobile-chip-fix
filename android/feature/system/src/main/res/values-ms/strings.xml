@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_new_session">Sesi baharu</string>
+    <string name="system_start_call">Mulakan panggilan</string>
+    <string name="system_open_session">Buka sesi</string>
+
+    <!-- Shared across screens -->
+    <string name="system_selected_description">Dipilih</string>
+    <string name="system_last_viewed_session">Sesi terakhir dilihat</string>
+
+    <!-- Quick actions (launcher shortcuts) -->
+    <string name="system_quick_action_session_fallback">Sesi</string>
+    <!-- Long label: the session's title, then its project. -->
+    <string name="system_quick_action_long_label">%1$s · %2$s</string>
+
+    <!-- Shortcuts and Ask OpenCode -->
+    <string name="system_session_type_name">Sesi</string>
+    <string name="system_project_type_name">Projek</string>
+    <string name="system_intent_open_session_description">Membuka sesi dalam OpenCode.</string>
+    <string name="system_intent_new_session_description">Memulakan sesi baharu dalam OpenCode.</string>
+    <string name="system_intent_start_voice_call_title">Mulakan panggilan suara</string>
+    <string name="system_intent_start_voice_call_description">Memulakan panggilan suara dengan OpenCode dalam sesi. Jika tiada sesi dipilih, panggilan bermula dalam sesi terakhir yang anda lihat.</string>
+    <string name="system_intent_background_call_title">Mulakan panggilan suara di latar belakang</string>
+    <string name="system_intent_background_call_description">Memulakan panggilan suara dengan OpenCode tanpa membuka aplikasi. Panggilan dipaparkan pada bar status dan skrin kunci.</string>
+    <string name="system_delivery_type_name">Penghantaran</string>
+    <string name="system_delivery_steer">Halakan</string>
+    <string name="system_delivery_queue">Baris gilir</string>
+    <string name="system_ask_title">Tanya OpenCode</string>
+    <string name="system_ask_description">Menghantar mesej ke sesi OpenCode tanpa membuka aplikasi.</string>
+    <string name="system_ask_message_title">Mesej</string>
+    <string name="system_ask_message_placeholder">Apa yang patut OpenCode lakukan?</string>
+    <string name="system_ask_session_title">Sesi</string>
+    <string name="system_ask_started_new_session">Sesi baharu dimulakan dalam %1$s</string>
+    <string name="system_ask_queued_for">Dalam giliran untuk “%1$s”</string>
+    <string name="system_ask_sent_to">Dihantar ke “%1$s”</string>
+    <string name="system_ask_your_session">sesi anda</string>
+    <string name="system_ask_no_server">Buka OpenCode dan sambung ke pelayan dahulu.</string>
+    <string name="system_ask_no_project">Buka OpenCode dan mulakan sesi dahulu.</string>
+    <string name="system_ask_empty_message">Tiada apa-apa untuk dihantar.</string>
+    <!-- The server's error message follows. -->
+    <string name="system_ask_send_failed">Tidak dapat menghantar ke OpenCode. %1$s</string>
+
+    <!-- Live Updates: voice call -->
+    <string name="system_call_muted">Disenyapkan</string>
+    <string name="system_call_unmute">Nyahsenyap</string>
+    <string name="system_call_mute">Senyapkan</string>
+    <string name="system_call_end">Tamatkan panggilan</string>
+    <string name="system_call_connecting">Menyambung…</string>
+    <string name="system_call_reconnecting">Menyambung semula…</string>
+    <string name="system_call_ended">Panggilan tamat</string>
+    <string name="system_call_end_title">Tamatkan panggilan</string>
+    <string name="system_call_toggle_mute_title">Senyapkan atau nyahsenyap panggilan</string>
+
+    <!-- Live Updates: hands-free recording -->
+    <string name="system_recording_active">Merakam</string>
+    <string name="system_recording_stopped">Rakaman dihentikan</string>
+    <string name="system_recording_stop">Henti rakaman</string>
+    <string name="system_recording_stop_title">Henti rakaman</string>
+    <string name="system_recording_new_session">Sesi baharu</string>
+
+    <!-- Live Updates: session run -->
+    <string name="system_session_working">Sedang bekerja</string>
+    <string name="system_session_last_seen_working">Terakhir dilihat sedang bekerja</string>
+    <!-- Where the run is (Working), then its current step (a tool name, Thinking or Replying). -->
+    <string name="system_session_status_with_step">%1$s · %2$s</string>
+    <string name="system_session_step_thinking">Berfikir</string>
+    <string name="system_session_step_replying">Membalas</string>
+    <string name="system_session_needs_input">Perlukan input anda</string>
+    <string name="system_session_input">Input</string>
+    <string name="system_session_done">Selesai</string>
+    <string name="system_session_failed">Gagal</string>
+
+    <!-- Session notifications -->
+    <string name="system_notification_placeholder_body">Aktiviti baharu</string>
+
+    <!-- Notification channels -->
+    <string name="system_channel_voice_calls">Panggilan suara</string>
+    <string name="system_channel_recording">Rakaman</string>
+    <string name="system_channel_session_runs">Pelaksanaan sesi</string>
+    <string name="system_channel_session_updates">Kemas kini sesi</string>
+    <string name="system_channel_shared_items">Item dikongsi</string>
+    <string name="system_channel_push_attention">Perlukan anda</string>
+    <string name="system_channel_push_finished">Selesai</string>
+    <string name="system_channel_push_failed">Gagal</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="other">Ingin menjalankan %1$d arahan</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="other">Ingin menyunting %1$d fail</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="other">Ingin membaca %1$d fail</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">Ingin mengambil halaman</string>
+    <string name="system_push_permission_websearch">Ingin mencari di web</string>
+    <string name="system_push_permission_external_directory">Ingin menggunakan folder di luar projek</string>
+    <string name="system_push_permission_other">Ingin menggunakan %1$s</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="other">%1$d lagi</item>
+    </plurals>
+    <string name="system_push_question_position">Soalan %1$d daripada %2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="other">%1$d pilihan</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="other">%1$d pilihan lagi</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="other">%1$d tugas latar belakang masih berjalan</item>
+    </plurals>
+    <string name="system_push_finished">Selesai</string>
+    <string name="system_push_failed">Gagal</string>
+    <string name="system_push_failed_rate_limit">Had kadar dicapai</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="other">Had kadar dicapai. Cuba lagi dalam %1$d saat.</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="other">Had kadar dicapai. Cuba lagi dalam %1$d minit.</item>
+    </plurals>
+    <string name="system_push_failed_auth">Penyedia tidak menerima log masuk ini</string>
+    <string name="system_push_public_permission">Perlu kebenaran</string>
+    <string name="system_push_public_question">Ada soalan</string>
+    <string name="system_push_action_allow">Benarkan</string>
+    <string name="system_push_action_always_allow">Benarkan sentiasa</string>
+    <string name="system_push_action_deny">Tolak</string>
+    <string name="system_push_action_reply">Balas</string>
+    <string name="system_push_action_open">Buka</string>
+    <string name="system_push_hint_answer">Taip jawapan anda sendiri</string>
+    <string name="system_push_hint_reply">Balas kepada OpenCode</string>
+    <string name="system_push_send_failed">Tidak dapat menghantar. Ketik untuk membuka sesi.</string>
+
+    <!-- Share sheet: notifications -->
+    <string name="system_share_continue_notification_body">Ketik untuk teruskan dalam OpenCode</string>
+
+    <!-- Share sheet -->
+    <string name="system_share_your_server">pelayan anda</string>
+    <string name="system_share_new_session_in_project">Sesi baharu · %1$s</string>
+    <string name="system_share_save_failed_message">Cuba lagi. Jika masih berlaku, kosongkan sedikit ruang storan pada peranti ini.</string>
+    <!-- The session's title, then its project. -->
+    <string name="system_share_session_chip_description">%1$s, %2$s</string>
+    <string name="system_share_problem_unreachable">Tidak dapat menghubungi %1$s</string>
+    <string name="system_share_problem_too_large">Tidak dapat menghantar fail sebesar ini dari sini</string>
+    <string name="system_share_problem_uploads_unsupported">Tidak dapat memuat naik fail ke %1$s</string>
+    <string name="system_share_problem_sign_in">Tidak dapat log masuk ke %1$s</string>
+    <string name="system_share_problem_send">Tidak dapat menghantar ke %1$s</string>
+    <string name="system_share_problem_no_credentials">Buka OpenCode sekali untuk menghantar dari sini</string>
+    <plurals name="system_share_image_count">
+        <item quantity="other">%d imej</item>
+    </plurals>
+    <plurals name="system_share_file_count">
+        <item quantity="other">%d fail</item>
+    </plurals>
+    <plurals name="system_share_images_skipped">
+        <item quantity="other">%d imej tidak dapat ditambah</item>
+    </plurals>
+    <plurals name="system_share_files_skipped">
+        <item quantity="other">%d fail tidak dapat ditambah</item>
+    </plurals>
+    <string name="system_share_save_failed_title">Tidak dapat menyimpan untuk OpenCode</string>
+    <string name="system_share_continue_description">Teruskan dalam OpenCode</string>
+    <string name="system_share_no_server_title">Sambung ke pelayan dahulu</string>
+    <string name="system_share_no_server_message">Buka OpenCode dan sambung ke komputer anda, kemudian kongsi semula.</string>
+    <string name="system_share_send_later">Hantar kemudian</string>
+    <string name="system_share_saved_continue">Disimpan. Buka OpenCode untuk teruskan</string>
+    <string name="system_share_loading_description">Memuatkan item dikongsi</string>
+    <string name="system_share_image_description">Imej</string>
+    <string name="system_share_image_position_description">Imej %1$d daripada %2$d</string>
+    <string name="system_share_search_sessions_description">Cari sesi</string>
+    <string name="system_share_new_session_in_project_description">Sesi baharu dalam %1$s</string>
+    <string name="system_share_choose_project_description">Pilih projeknya</string>
+    <string name="system_share_message_placeholder">Mesej</string>
+    <string name="system_share_sent_to">Dihantar ke %1$s</string>
+    <string name="system_share_sending_description">Menghantar</string>
+    <string name="system_share_sent_description">Dihantar</string>
+    <string name="system_share_sessions_title">Sesi</string>
+    <string name="system_share_pinned_header">Disematkan</string>
+    <string name="system_share_recents_header">Terkini</string>
+
+    <!-- Widget configuration -->
+</resources>

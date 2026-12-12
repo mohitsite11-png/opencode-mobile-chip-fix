@@ -1,0 +1,175 @@
+#!/bin/zsh
+# Build, run, hot-reload, test and record the app on the shared app devbox,
+# from this checkout. Quick start: docs/devbox.md.
+#
+#   scripts/lane acquire          lease a lane (remembered per worktree)
+#   scripts/lane up               sync this checkout, build, launch with hot reload
+#   scripts/lane reload           after edits: sync; hot-reload Swift changes, else rebuild
+#   scripts/lane test [-- args]   sync and run xcodebuild test on the lane's simulator
+#   scripts/lane shot [file.png]  screenshot to this machine
+#   scripts/lane record start | stop [file.mp4]
+#   scripts/lane tap X Y | type TEXT | sim <serve-sim command>   drive the simulator
+#   scripts/lane stream           live view + control in your browser
+#   scripts/lane logs | status | release
+#   scripts/lane --ipad <command>  the same on an iPad lane (held separately, so a
+#                                  worktree can have an iPhone and an iPad lane)
+#
+# LANE_HOST (default ios-devbox) is the devbox's ssh destination; LANE=N picks
+# a lane explicitly. On the devbox itself it runs the devbox's `lane` directly.
+emulate -R zsh
+setopt pipe_fail
+
+die() { print -u2 "lane: $*"; exit 1 }
+say() { print -u2 "lane: $*" }
+
+top=$(git rev-parse --show-toplevel 2>/dev/null) || die "run from an opencode-ios checkout"
+state=$(git rev-parse --path-format=absolute --git-dir)/devbox-lane
+IPAD=()
+if [[ ${1:-} == --ipad ]]; then
+  IPAD=(--ipad); state=$state-ipad; shift
+fi
+HOST=${LANE_HOST:-ios-devbox}
+WHO=${LANE_WHO:-$(whoami)@$(hostname -s):${top:t}}
+SSH=(ssh -o ControlMaster=auto -o "ControlPath=$HOME/.ssh/lane-%C" -o ControlPersist=15m -o ServerAliveInterval=30)
+
+if [[ -f $HOME/lanes/config ]] && command -v lane >/dev/null; then
+  LOCAL=1
+  remote() { lane "$@" }
+  DEST=$HOME/lanes
+else
+  LOCAL=0
+  remote() { $SSH $HOST lane ${(q)@} }
+  DEST=lanes
+fi
+
+lane_number() {
+  local n=${LANE:-}
+  [[ -z $n && -f $state ]] && n=$(<$state)
+  [[ -n $n ]] || die "no lane yet; run: scripts/lane ${IPAD:+--ipad }acquire"
+  print $n
+}
+
+fetch() { # devbox path, local destination
+  if (( LOCAL )); then
+    [[ $1 == $2 ]] || cp $1 $2
+  else
+    scp -q -o "ControlPath=$HOME/.ssh/lane-%C" $HOST:$1 $2 || die "couldn't copy $1"
+  fi
+  print -r -- $2
+}
+
+# Sync this checkout's tracked and untracked (not ignored) files into the lane.
+# rsync keeps modification times, so unchanged files stay unchanged and builds
+# stay incremental. (No --inplace: openrsync corrupts files with it.) Sets CHANGED to the paths that changed or were deleted.
+sync_lane() {
+  local n=$1 f
+  local -a list
+  cd $top
+  [[ -x scripts/ensure-project.sh ]] && ./scripts/ensure-project.sh >/dev/null
+  for f in ${(0)"$(git ls-files -z -co --exclude-standard)"}; do
+    [[ -e $f && $f != */node_modules/* && $f != */.build/* && $f != */dist/* ]] && list+=($f)
+  done
+  for f in OpenCode.xcodeproj/**/*(.N); do
+    [[ $f != */xcuserdata/* ]] && list+=($f)
+  done
+  list=(${(u)list})
+  local dest=$DEST/$n/src/
+  (( LOCAL )) || dest=$HOST:$dest
+  local -a rsh=()
+  (( LOCAL )) || rsh=(-e "${(j: :)SSH}")
+  local out
+  out=$(print -rn -- "${(pj:\0:)list}"$'\0' | rsync -a --from0 --files-from=- --out-format='%n' $rsh ./ $dest) \
+    || die "sync failed"
+  CHANGED=(${${(f)out}:#*/})
+  local deleted
+  deleted=$(print -rn -- "${(pj:\0:)list}"$'\0' | remote prune $n) || die "prune failed"
+  CHANGED+=(${${(f)deleted}#deleted })
+  CHANGED=(${CHANGED:#})
+  if (( $#CHANGED )); then
+    say "synced ${#CHANGED} changed file(s) to lane $n"
+  else
+    say "lane $n is up to date"
+  fi
+}
+
+# What the changes need, in KIND: "rebuild", "hot" (only app Swift files, in HOT_FILES) or "none".
+classify() {
+  local f
+  KIND=none
+  HOT_FILES=()
+  for f in $CHANGED; do
+    case $f in
+      OpenCode/*.swift)
+        if [[ -e $top/$f ]]; then HOT_FILES+=($f); [[ $KIND == none ]] && KIND=hot
+        else KIND=rebuild; fi;;
+      # Everything else the app build reads; tests, docs and tools don't touch the running app.
+      OpenCode/*|OpenCodeShare/*|OpenCodeNotifications/*|OpenCodeWidgets/*|Vendor/*|AppIcon.icon/*|Project.swift|Package.resolved)
+        KIND=rebuild;;
+    esac
+  done
+}
+
+cmd=${1:-help}; (( $# )) && shift
+case $cmd in
+  acquire)
+    prefer=()
+    [[ -f $state ]] && prefer=(--prefer $(<$state))
+    n=$(remote acquire $IPAD --who $WHO $prefer "$@") || exit 1
+    print $n > $state
+    say "${IPAD:+iPad }lane $n is yours (expires after 2 h idle; any lane command extends it)"
+    print $n;;
+  release)
+    n=$(lane_number); remote release $n; rm -f $state;;
+  status) remote status;;
+  sync) n=$(lane_number); sync_lane $n; print -l $CHANGED;;
+  up)
+    n=$(lane_number); sync_lane $n; remote up $n "$@";;
+  reload)
+    n=$(lane_number)
+    from=$(remote logsize $n) || exit 1
+    sync_lane $n
+    classify
+    case $KIND in
+      none) say "no app changes to load";;
+      hot) remote reload $n --from $from $HOT_FILES;;
+      rebuild) say "non-Swift or target changes: rebuilding"; remote up $n "$@";;
+    esac;;
+  build) n=$(lane_number); sync_lane $n; remote build $n "$@";;
+  launch) n=$(lane_number); remote launch $n "$@";;
+  test) n=$(lane_number); sync_lane $n; remote test $n "$@";;
+  shot)
+    n=$(lane_number)
+    p=$(remote shot $n) || exit 1
+    out=${1:-${TMPDIR:-/tmp}/lane-$n-${p:t}}
+    fetch $p $out;;
+  record)
+    n=$(lane_number)
+    case ${1:-} in
+      start) remote record $n start;;
+      stop)
+        p=$(remote record $n stop) || exit 1
+        out=${2:-${TMPDIR:-/tmp}/lane-$n-${p:t}}
+        fetch $p $out;;
+      *) die "record start | stop [file.mp4]";;
+    esac;;
+  tap) n=$(lane_number); remote sim $n tap "$@";;
+  type) n=$(lane_number); remote sim $n type "$*";;
+  sim) n=$(lane_number); remote sim $n "$@";;
+  stream)
+    n=$(lane_number)
+    url=$(remote stream $n) || exit 1
+    port=${url##*:}
+    if (( ! LOCAL )); then
+      # Forward through the shared connection (kept open while the page streams).
+      if ! curl -s -o /dev/null --max-time 2 http://localhost:$port/; then
+        $SSH $HOST true
+        $SSH -O forward -L ${port}:localhost:${port} $HOST 2>/dev/null || say "couldn't forward port $port (in use here?)"
+      fi
+    fi
+    print $url;;
+  logs) n=$(lane_number); remote logs $n "$@";;
+  exec) n=$(lane_number); if (( LOCAL )); then (cd $HOME/lanes/$n/src && eval "$*"); else $SSH $HOST "cd lanes/$n/src && $*"; fi;;
+  udid|path) n=$(lane_number); remote $cmd $n;;
+  help|-h|--help) sed -n '2,20p' $0 | sed 's/^# \{0,1\}//';;
+  *) die "unknown command '$cmd' (scripts/lane help)";;
+esac

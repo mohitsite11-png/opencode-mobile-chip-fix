@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Appearance -->
+    <string name="settings_appearance_title">Útlit</string>
+    <string name="settings_appearance_mode_header">Hamur</string>
+    <string name="settings_appearance_theme">Þema</string>
+
+    <!-- Appearance › Themes -->
+    <string name="settings_themes_title">Þemu</string>
+    <string name="settings_themes_search_placeholder">Leita að þemum</string>
+    <string name="settings_themes_no_matches">Engin samsvarandi þemu</string>
+    <string name="settings_themes_preview_description">Forskoðun samtalsskrár</string>
+    <string name="settings_themes_preview_user_message">Hjálpaðu mér að bæta setuskjáinn. Sýndu mér hvað þú finnur og útskýrðu breytingarnar.</string>
+    <string name="settings_themes_preview_reply">Ég fann vandann í uppsetningunni í %1$s. Samtalsskráin og innslátturinn deila tiltækri hæð, svo lyklaborðið er góð leið til að reyna á uppsetninguna.</string>
+
+    <!-- Language -->
+    <string name="settings_language_title">Tungumál</string>
+    <string name="settings_language_system_default">Sjálfgefið í kerfi</string>
+    <string name="settings_language_search_placeholder">Leita að tungumálum</string>
+    <string name="settings_language_suggested_header">Tillögur</string>
+    <string name="settings_language_all_header">Öll tungumál</string>
+    <string name="settings_language_no_matches">Engin samsvarandi tungumál</string>
+
+    <!-- Experimental -->
+    <string name="settings_experimental_title">Tilraunakennt</string>
+    <string name="settings_experimental_all_footer">Kveikir líka á nýjum tilraunum, nema þeim sem sjá skjáinn þinn eða hlusta í bakgrunni.</string>
+    <string name="settings_experimental_all">Allar tilraunir</string>
+    <string name="settings_experimental_all_on">Allar virkar</string>
+    <plurals name="settings_experimental_on_count">
+        <item quantity="one">%d virk</item>
+        <item quantity="other">%d virkar</item>
+    </plurals>
+
+    <!-- Models -->
+    <string name="settings_models_title">Fyrirmyndir</string>
+    <string name="settings_models_mode_hide">Fela</string>
+    <string name="settings_models_mode_only_show">Sýna aðeins</string>
+    <string name="settings_models_mode_hide_footer">Slökktu á fyrirmyndum sem þú notar ekki.</string>
+    <string name="settings_models_mode_only_show_footer">Kveiktu aðeins á fyrirmyndum sem þú notar.</string>
+    <string name="settings_models_providers_header">Veitendur</string>
+    <string name="settings_models_stale_header">Ekki lengur í boði</string>
+    <string name="settings_models_forget_unavailable">Gleyma ótiltækum fyrirmyndum</string>
+    <string name="settings_models_show_every_model">Sýna allar fyrirmyndir</string>
+    <string name="settings_models_load_failed_title">Ekki tókst að hlaða fyrirmyndum</string>
+    <string name="settings_models_summary_hidden">Faldar</string>
+    <string name="settings_models_summary_all">Allar</string>
+    <string name="settings_models_summary_count">%1$d af %2$d</string>
+
+    <!-- Models › Provider -->
+    <string name="settings_models_search_placeholder">Leitaðu að gerðum</string>
+    <string name="settings_models_show_provider">Sýna %1$s</string>
+
+    <!-- Notifications -->
+    <string name="settings_notifications_title">Tilkynningar</string>
+    <string name="settings_notifications_notify_about">Tilkynna um</string>
+    <string name="settings_notifications_level_all">Allt</string>
+    <string name="settings_notifications_level_attention">Aðeins þegar mín er þörf</string>
+    <string name="settings_notifications_off_footer">Fáðu tilkynningu þegar setu lýkur, hún spyr spurningar eða þarf heimild.</string>
+    <string name="settings_notifications_blocked_footer">Slökkt er á tilkynningum fyrir OpenCode í stillingum Android.</string>
+    <string name="settings_notifications_unsupported_footer">Þessi netþjónn styður ekki tilkynningar. Uppfærðu OpenCode á tölvunni þinni.</string>
+    <string name="settings_notifications_open_android_settings">Opna Android-stillingar</string>
+
+    <!-- Sessions -->
+    <string name="settings_sessions_title">Fundir</string>
+    <string name="settings_sessions_composer_header">Innsláttur</string>
+    <string name="settings_sessions_return_key_sends">Enter-takki sendir</string>
+    <string name="settings_sessions_dictation">Raddinnsláttur</string>
+    <string name="settings_sessions_transcript_header">Samtalsskrá</string>
+    <string name="settings_sessions_verbosity">Ítarleiki</string>
+    <string name="settings_sessions_verbosity_low">Lítill</string>
+    <string name="settings_sessions_verbosity_medium">Miðlungs</string>
+    <string name="settings_sessions_verbosity_high">Mikill</string>
+    <string name="settings_sessions_verbosity_low_summary">Verkfæraköll dragast saman í eina línu.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Hvert verkfærakall fær sína eigin línu.</string>
+    <string name="settings_sessions_verbosity_high_summary">Skeljarskipanir, breytingar og hugleiðingar sýna einnig nánari upplýsingar.</string>
+    <string name="settings_sessions_show_thinking">Sýna hugsun</string>
+    <string name="settings_sessions_new_sessions_header">Nýjar setur</string>
+    <string name="settings_sessions_server_default">Sjálfgefið á netþjóni</string>
+    <string name="settings_sessions_default_agent">Sjálfgefinn fulltrúi</string>
+    <string name="settings_sessions_list_header">Setulisti</string>
+    <string name="settings_sessions_group_by">Flokka eftir</string>
+    <string name="settings_sessions_open_sessions">Opnar setur</string>
+    <string name="settings_sessions_open_sessions_footer">„Opnar setur“ heldur setunum sem þú opnar efst á listanum þar til þú lokar þeim.</string>
+    <string name="settings_sessions_servers_header">Sýna setur frá</string>
+    <string name="settings_sessions_servers_footer">Setulistinn sýnir líka setur frá öðrum netþjónum þínum. Ef þú opnar eina er skipt yfir á netþjón hennar.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Sýna %1$d netþjón</item>
+        <item quantity="other">Sýna alla %1$d netþjónana</item>
+    </plurals>
+
+    <!-- Connections -->
+    <string name="settings_connections_title">Tengingar</string>
+    <string name="settings_connections_connected_header">Tengt</string>
+    <string name="settings_connections_none">Engir veitendur tengdir enn</string>
+    <string name="settings_connections_add_provider">Bæta við þjónustuveitu</string>
+    <string name="settings_connections_saved_footer">Lyklar og innskráningar eru vistuð á %1$s.</string>
+    <string name="settings_connections_load_failed_title">Ekki tókst að hlaða tengingum</string>
+    <string name="settings_connections_search_placeholder">Leita að veitendum</string>
+    <string name="settings_connections_popular_header">Vinsælt</string>
+    <string name="settings_connections_all_header">Allir veitendur</string>
+    <string name="settings_connections_no_providers">Engir veitendur</string>
+    <string name="settings_connections_no_results">Engar niðurstöður</string>
+    <plurals name="settings_connections_count">
+        <item quantity="one">%1$d reikningur</item>
+        <item quantity="other">%1$d reikningar</item>
+    </plurals>
+    <string name="settings_connections_method_sign_in">Innskráning</string>
+    <string name="settings_connections_api_key">API lykill</string>
+    <string name="settings_connections_method_external">Ytri</string>
+    <string name="settings_connections_method_environment">Umhverfi</string>
+    <string name="settings_connections_key_from">Lykill frá %1$s</string>
+    <string name="settings_connections_status_connected">Tengt</string>
+    <string name="settings_connections_account_default">Sjálfgefið</string>
+    <string name="settings_connections_key_footer">Lykillinn er sendur til %1$s og vistaður þar, ekki hér (%2$s).</string>
+    <string name="settings_connections_code_label">Heimildarkóði</string>
+    <string name="settings_connections_sign_in_expired">Innskráningin hjá %1$s rann út. Reyndu aftur.</string>
+    <string name="settings_connections_connect_failed">Ekki tókst að tengja %1$s</string>
+    <string name="settings_connections_code_failed">Ekki tókst að ljúka innskráningu fyrir %1$s</string>
+    <string name="settings_connections_recommended">Mælt er með</string>
+    <string name="settings_connections_connect_title">Tengja %1$s</string>
+    <string name="settings_connections_methods_description">Veldu hvernig á að tengja %1$s.</string>
+    <string name="settings_connections_environment_only">%1$s er sett upp með umhverfisbreytum á %2$s. Þessi %3$s þarf enga tengingu.</string>
+    <string name="settings_connections_key_description">Sláðu inn %1$s API lykilinn þinn til að nota %1$s líkön í OpenCode.</string>
+    <string name="settings_connections_key_label">%1$s API lykill</string>
+    <string name="settings_connections_continue">Halda áfram</string>
+    <string name="settings_connections_skip">Sleppa</string>
+    <string name="settings_connections_cancel">Hætta við</string>
+    <string name="settings_connections_copy">Afrita</string>
+    <string name="settings_connections_form_yes">Já</string>
+    <string name="settings_connections_form_no">Nei</string>
+    <string name="settings_connections_form_other">Annað</string>
+    <string name="settings_connections_form_open_link">Opna tengil</string>
+    <string name="settings_connections_form_finished">Ég hef lokið þessu</string>
+    <string name="settings_connections_form_number">Þarf að vera tala</string>
+    <string name="settings_connections_connecting">Tengist…</string>
+    <string name="settings_connections_browser_description">Vafrinn opnast svo þú getir skráð þig inn á %1$s. Komdu aftur hingað þegar því er lokið.</string>
+    <string name="settings_connections_code_description">Vafrinn opnast svo þú getir skráð þig inn á %1$s. Límdu auðkenningarkóðann sem þú færð hér að neðan.</string>
+    <string name="settings_connections_waiting">Bíður eftir auðkenningu</string>
+    <string name="settings_connections_open_browser">Opna vafra</string>
+    <string name="settings_connections_device_code">Staðfestingarkóði</string>
+    <string name="settings_connections_paste_header">Hlóðst síðan ekki eftir innskráningu? Límdu slóðina sem hún fór á.</string>
+    <string name="settings_connections_paste_label">Tilvísunarslóð</string>
+    <string name="settings_connections_external_note">Þetta notar innskráninguna sem þegar er á %1$s.</string>
+    <string name="settings_connections_connect">Tengdu</string>
+    <string name="settings_connections_run_on">Keyra á %1$s</string>
+    <string name="settings_connections_command_note">%1$s keyrir þessa skipun til að skrá inn.</string>
+    <string name="settings_connections_run_command">Keyra skipun</string>
+    <string name="settings_connections_command_waiting">Bíður eftir að skipunin klárist</string>
+    <string name="settings_connections_claude_description">Notaðu Claude áskriftina þína eða aðra Claude Code innskráningu. Settu upp Claude Code á %1$s og skráðu þig inn þar fyrst.</string>
+    <string name="settings_connections_connected_title">%1$s tengt</string>
+    <string name="settings_connections_loading_models">Hleður líkönum…</string>
+    <string name="settings_connections_choose_model">Veldu líkan</string>
+    <string name="settings_connections_available_models">Tiltæk líkön</string>
+    <string name="settings_connections_models_note">Líkön þess eru nú í líkanavalinu.</string>
+    <string name="settings_connections_show_all_models">Sýna öll %1$d</string>
+    <string name="settings_connections_done">Lokið</string>
+    <string name="settings_connections_accounts_header">Reikningar</string>
+    <string name="settings_connections_add_account">Bæta við reikningi</string>
+    <string name="settings_connections_account_options">Valkostir fyrir %1$s</string>
+    <string name="settings_connections_rename">Endurnefna</string>
+    <string name="settings_connections_rename_label">Heiti reiknings</string>
+    <string name="settings_connections_save">Vista</string>
+    <string name="settings_connections_remove">Fjarlægja</string>
+    <string name="settings_connections_remove_title">Fjarlægja %1$s?</string>
+    <string name="settings_connections_sign_out_title">Skrá út af %1$s alls staðar?</string>
+    <string name="settings_connections_remove_description">%1$s hættir að nota þennan reikning á %2$s.</string>
+    <string name="settings_connections_needs_sign_in">Þarf innskráningu</string>
+    <!-- Shared values -->
+    <string name="settings_value_on">Kveikt</string>
+    <string name="settings_value_off">Slökkt</string>
+
+    <!-- Sound Effects -->
+    <string name="settings_sound_effects_volume">Hljóðstyrkur</string>
+    <string name="settings_sound_effects_volume_description">Hljóðstyrkur hljóðbrellna</string>
+    <string name="settings_sound_effects_send_sound">Sendingarhljóð</string>
+
+    <!-- Voice › Delegator -->
+    <string name="settings_delegator_title">Verkúthlutari</string>
+    <string name="settings_delegator_other_server_note">„%1$s“ er á öðrum netþjóni. Veldu úr þessum netþjóni eða skiptu um netþjón.</string>
+    <string name="settings_delegator_mode_footer">Innbyggði valkosturinn notar OpenAI án setu. OpenCode-seta vinnur í setu á netþjóninum þínum.</string>
+    <string name="settings_delegator_built_in">Innbyggt</string>
+    <string name="settings_delegator_opencode_session">OpenCode-seta</string>
+    <string name="settings_delegator_target_header">Markseta</string>
+    <string name="settings_delegator_target_footer">Sjálfvirkt notar „Voice“-setu á þessum netþjóni. Seta á skjánum notar setuna sem þú ert að skoða.</string>
+    <string name="settings_delegator_automatic">Sjálfvirkt</string>
+    <string name="settings_delegator_viewed_session">Seta á skjánum</string>
+    <string name="settings_delegator_search_placeholder">Leitarlotur</string>
+    <string name="settings_delegator_sessions_header">Veldu setu</string>
+    <string name="settings_delegator_sessions_footer">Valin seta heldur sínu líkani.</string>
+    <string name="settings_delegator_no_sessions">Engar setur á þessum netþjóni</string>
+    <string name="settings_delegator_no_matching_sessions">Engar samsvarandi setur</string>
+    <string name="settings_delegator_new_session">Ný seta</string>
+    <string name="settings_delegator_direct">Beint</string>
+    <string name="settings_delegator_direct_session_unavailable">Beint · Seta ekki tiltæk</string>
+    <string name="settings_delegator_another_server">%1$s · Annar netþjónn</string>
+
+    <!-- Voice › Key Editor -->
+    <string name="settings_voice_key_hide_description">Fela lykil</string>
+    <string name="settings_voice_key_show_description">Sýna lykil</string>
+    <string name="settings_voice_key_verify">Staðfesta</string>
+
+    <!-- Voice › Voice Provider -->
+    <string name="settings_voice_provider_title">Raddþjónustuveita</string>
+    <string name="settings_voice_provider_place">Á %1$s</string>
+    <string name="settings_voice_api_key_title">API lykill</string>
+    <string name="settings_voice_provider_automatic_footer">Þegar %1$s er ekki tilbúið nota símtöl aðra tiltæka þjónustu.</string>
+    <string name="settings_voice_provider_choose_automatically">Velja sjálfkrafa</string>
+    <string name="settings_voice_provider_others_header">Aðrir veitendur</string>
+    <string name="settings_voice_provider_use_description">Nota %1$s</string>
+    <string name="settings_voice_provider_use">Nota</string>
+    <string name="settings_voice_provider_set_up">Setja upp</string>
+    <plurals name="settings_voice_provider_not_available_count">
+        <item quantity="one">%d ekki tiltækur</item>
+        <item quantity="other">%d ekki tiltækir</item>
+    </plurals>
+
+    <!-- Voice › API Key -->
+    <string name="settings_voice_account_title">OpenAI-reikningurinn þinn</string>
+    <string name="settings_voice_account_place">Á þessum síma</string>
+    <string name="settings_voice_account_place_tablet">Á þessari spjaldtölvu</string>
+    <string name="settings_voice_account_key_footer">Símtöl nota OpenAI-reikninginn þinn í stað netþjóns.</string>
+    <string name="settings_voice_account_use_for_calls">Nota fyrir símtöl</string>
+
+    <!-- Voice -->
+    <string name="settings_voice_title">Raddsamtöl</string>
+    <string name="settings_voice_call_setup_header">Uppsetning símtala</string>
+    <string name="settings_voice_calls_header">Símtöl</string>
+    <string name="settings_voice_raise_to_talk_hint">Veldu hvort símtal hefjist í hlustinni þegar þú lyftir símanum að eyranu í setu</string>
+    <string name="settings_voice_enable">Virkja raddsamtöl</string>
+    <string name="settings_voice_model">Líkan</string>
+    <string name="settings_voice_model_description">Raddlíkan</string>
+    <string name="settings_voice_call_voice">Rödd</string>
+    <string name="settings_voice_raise_to_talk">Lyfta til að tala</string>
+    <string name="settings_voice_call_sounds">Símtalshljóð</string>
+    <string name="settings_voice_call_history">Símtalaferill</string>
+    <string name="settings_voice_edit_key_label">Breyta API lyklinum þínum fyrir %1$s</string>
+    <string name="settings_voice_key_verified">Staðfestur</string>
+    <string name="settings_voice_key_checking">Athugar…</string>
+    <string name="settings_voice_key_saved">Vistaður</string>
+    <string name="settings_voice_key_missing">Vantar</string>
+    <string name="settings_voice_preview_disabled_hint">Bættu við %1$s-lyklinum þínum til að prófa raddir</string>
+
+    <!-- Voice › Voice Picker -->
+    <string name="settings_voice_picker_add_key_footer">Bættu við %1$s-lyklinum þínum til að prófa raddir.</string>
+    <string name="settings_voice_picker_unavailable_footer">%1$s er ekki tiltækt á %2$s, svo símtöl nota %3$s.</string>
+    <string name="settings_voice_stop_preview_description">Stöðva prufu af %1$s</string>
+    <string name="settings_voice_preview_description">Prófa %1$s</string>
+    <string name="settings_voice_preview_playing">Spilar</string>
+    <string name="settings_voice_call_voice_unavailable">%1$s · %2$s ekki tiltækt</string>
+
+    <!-- Settings root -->
+    <string name="settings_whats_new_title">Hvað er nýtt</string>
+    <string name="settings_developer_title">Þróun</string>
+    <string name="settings_app_version">Útgáfa %1$s (%2$s)</string>
+    <string name="settings_app_version_commit">Útgáfa %1$s (%2$s) · %3$s</string>
+
+    <!-- Connection card -->
+    <string name="settings_connection_show_server_label">Sýna netþjóninn</string>
+    <string name="settings_connection_milliseconds">%1$d ms</string>
+    <string name="settings_connection_card_value_description">%1$s, %2$s, %3$s</string>
+    <string name="settings_connection_status_connected">Tengt</string>
+    <string name="settings_connection_status_slow">Hæg</string>
+    <string name="settings_connection_status_unstable">Óstöðug</string>
+    <string name="settings_connection_status_reconnecting">Tengist aftur</string>
+    <string name="settings_connection_status_offline">Ótengdur</string>
+    <string name="settings_connection_status_sign_in_failed">Innskráning mistókst</string>
+    <string name="settings_connection_status_switching">Skiptir yfir</string>
+    <string name="settings_connection_status_switching_to">Skiptir yfir í %1$s</string>
+    <string name="settings_connection_status_code">%1$s · %2$d</string>
+    <string name="settings_connection_status_http_description">%1$s, HTTP %2$d</string>
+    <plurals name="settings_connection_status_milliseconds_description">
+        <item quantity="one">%1$s, %2$d millisekúnda</item>
+        <item quantity="other">%1$s, %2$d millisekúndur</item>
+    </plurals>
+
+    <!-- Server page -->
+    <string name="settings_server_title">Netþjónn</string>
+    <string name="settings_server_address">Heimilisfang</string>
+    <string name="settings_server_connection">Tenging</string>
+    <string name="settings_server_version">Útgáfa</string>
+    <string name="settings_server_edit_server">Breyta miðlara…</string>
+    <string name="settings_server_rename_server_ellipsis">Endurnefna netþjón…</string>
+    <string name="settings_server_rename_title">Endurnefna netþjón</string>
+    <string name="settings_server_rename_message">Aðeins þetta %1$s notar nafnið. Hafðu reitinn auðan til að nota „%2$s“.</string>
+    <string name="settings_server_status">Staða</string>
+    <string name="settings_server_status_milliseconds">%1$s · %2$d ms</string>
+
+    <!-- Servers section -->
+    <string name="settings_servers_header">Netþjónar</string>
+    <string name="settings_servers_edit_server">Breyta %1$s…</string>
+    <string name="settings_servers_rename_message">Aðeins þetta %1$s notar nafnið. Hafðu reitinn auðan til að nota nafn tölvunnar.</string>
+    <string name="settings_servers_remove_title">Fjarlægja %1$s?</string>
+    <string name="settings_servers_remove_message">Þetta eyðir vistuðu heimilisfangi og lykilorði á þessu %1$s. Setur á netþjóninum verða óbreyttar.</string>
+    <string name="settings_servers_remove_server">Fjarlægja netþjón</string>
+    <string name="settings_servers_current_server_state">Núverandi netþjónn, %1$s</string>
+    <string name="settings_servers_switch_label">Skipta yfir á þennan netþjón</string>
+    <string name="settings_servers_options_description">Valkostir fyrir %1$s</string>
+    <string name="settings_servers_rename_menu">Endurnefna…</string>
+    <string name="settings_servers_edit_menu">Breyta…</string>
+    <string name="settings_servers_remove_menu">Fjarlægja…</string>
+    <string name="settings_servers_add_server">Bæta við netþjóni</string>
+    <string name="settings_servers_scan_pairing_code">Skanna pörunarkóða</string>
+    <string name="settings_servers_enter_address">Slá inn heimilisfang</string>
+
+    <!-- Pairing scanner -->
+    <string name="settings_pairing_paste">Líma</string>
+    <string name="settings_pairing_no_camera_title">Engin myndavél tiltæk</string>
+    <string name="settings_pairing_no_camera_message">Afritaðu tengilinn sem `opencode pair` birtir á tölvunni þinni og límdu hann hér.</string>
+    <string name="settings_pairing_camera_off_title">Aðgangur að myndavél óvirkur</string>
+    <string name="settings_pairing_camera_off_message">Leyfðu aðgang að myndavél í stillingum til að skanna QR kóðann eða límdu tengilinn sem `opencode pair` birtir.</string>
+    <string name="settings_pairing_nothing_to_paste_title">Ekkert til að líma</string>
+    <string name="settings_pairing_nothing_to_paste_message">Enginn pörunartengill er á klemmuspjaldinu. Afritaðu tengilinn sem opencode pair birtir og reyndu aftur.</string>
+    <string name="settings_pairing_point_camera">Beindu myndavélinni að QR kóðanum</string>
+    <string name="settings_pairing_paste_link">Líma pörunartengil</string>
+    <string name="settings_pairing_computer_hint">Opnaðu Stillingar → Pörun í OpenCode á tölvunni þinni eða keyrðu %1$s í skel.</string>
+</resources>

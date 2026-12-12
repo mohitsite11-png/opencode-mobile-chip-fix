@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Appearance -->
+    <string name="settings_appearance_title">Εμφάνιση</string>
+    <string name="settings_appearance_mode_header">Λειτουργία</string>
+    <string name="settings_appearance_theme">Θέμα</string>
+
+    <!-- Appearance › Themes -->
+    <string name="settings_themes_title">Θέματα</string>
+    <string name="settings_themes_search_placeholder">Αναζήτηση θεμάτων</string>
+    <string name="settings_themes_no_matches">Δεν βρέθηκαν αντίστοιχα θέματα</string>
+    <string name="settings_themes_preview_description">Προεπισκόπηση καταγραφής συνομιλίας</string>
+    <string name="settings_themes_preview_user_message">Βοήθησέ με να βελτιώσω την οθόνη της συνεδρίας. Δείξε μου τι βρίσκεις και εξήγησε τις αλλαγές.</string>
+    <string name="settings_themes_preview_reply">Βρήκα το πρόβλημα διάταξης στο %1$s. Η καταγραφή συνομιλίας και η σύνταξη μοιράζονται το διαθέσιμο ύψος, οπότε το πληκτρολόγιο είναι μια καλή δοκιμή αντοχής.</string>
+
+    <!-- Language -->
+    <string name="settings_language_title">Γλώσσα</string>
+    <string name="settings_language_system_default">Προεπιλογή συστήματος</string>
+    <string name="settings_language_search_placeholder">Αναζήτηση γλωσσών</string>
+    <string name="settings_language_suggested_header">Προτεινόμενο</string>
+    <string name="settings_language_all_header">Όλες οι γλώσσες</string>
+    <string name="settings_language_no_matches">Δεν βρέθηκαν αντίστοιχες γλώσσες</string>
+
+    <!-- Experimental -->
+    <string name="settings_experimental_title">Πειραματικό</string>
+    <string name="settings_experimental_all_footer">Ενεργοποιεί και τις νέες λειτουργίες, εκτός από όσες βλέπουν την οθόνη σας ή ακούν στο παρασκήνιο.</string>
+    <string name="settings_experimental_all">Όλες οι πειραματικές λειτουργίες</string>
+    <string name="settings_experimental_all_on">Όλες ενεργές</string>
+    <plurals name="settings_experimental_on_count">
+        <item quantity="one">%d ενεργή</item>
+        <item quantity="other">%d ενεργές</item>
+    </plurals>
+
+    <!-- Models -->
+    <string name="settings_models_title">Μοντέλα</string>
+    <string name="settings_models_mode_hide">Απόκρυψη</string>
+    <string name="settings_models_mode_only_show">Εμφάνιση μόνο</string>
+    <string name="settings_models_mode_hide_footer">Απενεργοποιήστε τα μοντέλα που δεν χρησιμοποιείτε.</string>
+    <string name="settings_models_mode_only_show_footer">Ενεργοποιήστε μόνο τα μοντέλα που χρησιμοποιείτε.</string>
+    <string name="settings_models_providers_header">Παρόχοι</string>
+    <string name="settings_models_stale_header">Δεν διατίθενται πλέον</string>
+    <string name="settings_models_forget_unavailable">Διαγραφή μη διαθέσιμων μοντέλων</string>
+    <string name="settings_models_show_every_model">Εμφάνιση όλων των μοντέλων</string>
+    <string name="settings_models_load_failed_title">Αδυναμία φόρτωσης μοντέλων</string>
+    <string name="settings_models_summary_hidden">Κρυφά</string>
+    <string name="settings_models_summary_all">Όλα</string>
+    <string name="settings_models_summary_count">%1$d από %2$d</string>
+
+    <!-- Models › Provider -->
+    <string name="settings_models_search_placeholder">Αναζήτηση μοντέλων</string>
+    <string name="settings_models_show_provider">Εμφάνιση %1$s</string>
+
+    <!-- Notifications -->
+    <string name="settings_notifications_title">Ειδοποιήσεις</string>
+    <string name="settings_notifications_notify_about">Ειδοποίηση για</string>
+    <string name="settings_notifications_level_all">Τα πάντα</string>
+    <string name="settings_notifications_level_attention">Μόνο όταν με χρειάζεται</string>
+    <string name="settings_notifications_off_footer">Λάβετε ειδοποίηση όταν μια συνεδρία ολοκληρωθεί, κάνει μια ερώτηση ή χρειαστεί άδεια.</string>
+    <string name="settings_notifications_blocked_footer">Οι ειδοποιήσεις για το OpenCode είναι απενεργοποιημένες στις ρυθμίσεις του Android.</string>
+    <string name="settings_notifications_unsupported_footer">Αυτός ο διακομιστής δεν υποστηρίζει ειδοποιήσεις. Ενημερώστε το OpenCode στον υπολογιστή σας.</string>
+    <string name="settings_notifications_open_android_settings">Άνοιγμα ρυθμίσεων Android</string>
+
+    <!-- Sessions -->
+    <string name="settings_sessions_title">Συνεδρίες</string>
+    <string name="settings_sessions_composer_header">Σύνταξη</string>
+    <string name="settings_sessions_return_key_sends">Αποστολή με Enter</string>
+    <string name="settings_sessions_dictation">Υπαγόρευση</string>
+    <string name="settings_sessions_transcript_header">Καταγραφή συνομιλίας</string>
+    <string name="settings_sessions_verbosity">Επίπεδο λεπτομέρειας</string>
+    <string name="settings_sessions_verbosity_low">Χαμηλό</string>
+    <string name="settings_sessions_verbosity_medium">Μεσαίο</string>
+    <string name="settings_sessions_verbosity_high">Υψηλό</string>
+    <string name="settings_sessions_verbosity_low_summary">Οι κλήσεις εργαλείων συμπτύσσονται σε μία γραμμή.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Κάθε κλήση εργαλείου έχει τη δική της γραμμή.</string>
+    <string name="settings_sessions_verbosity_high_summary">Εμφανίζονται επίσης λεπτομέρειες για εντολές κελύφους, επεξεργασίες και σκέψεις.</string>
+    <string name="settings_sessions_show_thinking">Εμφάνιση σκέψης</string>
+    <string name="settings_sessions_new_sessions_header">Νέες συνεδρίες</string>
+    <string name="settings_sessions_server_default">Προεπιλογή διακομιστή</string>
+    <string name="settings_sessions_default_agent">Προεπιλεγμένος πράκτορας</string>
+    <string name="settings_sessions_list_header">Λίστα συνεδριών</string>
+    <string name="settings_sessions_group_by">Ομαδοποίηση κατά</string>
+    <string name="settings_sessions_open_sessions">Ανοιχτές συνεδρίες</string>
+    <string name="settings_sessions_open_sessions_footer">Η επιλογή «Ανοιχτές συνεδρίες» διατηρεί τις συνεδρίες που ανοίγετε στην κορυφή της λίστας μέχρι να τις κλείσετε.</string>
+    <string name="settings_sessions_servers_header">Εμφάνιση συνεδριών από</string>
+    <string name="settings_sessions_servers_footer">Η λίστα συνεδριών εμφανίζει επίσης συνεδρίες από τους άλλους διακομιστές σας. Αν ανοίξετε μία, γίνεται εναλλαγή στον διακομιστή της.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Εμφάνιση του %1$d διακομιστή</item>
+        <item quantity="other">Εμφάνιση όλων των %1$d διακομιστών</item>
+    </plurals>
+
+    <!-- Connections -->
+    <string name="settings_connections_title">Συνδέσεις</string>
+    <string name="settings_connections_connected_header">Συνδεδεμένοι</string>
+    <string name="settings_connections_none">Δεν υπάρχουν συνδεδεμένοι πάροχοι ακόμα</string>
+    <string name="settings_connections_add_provider">Προσθήκη παρόχου</string>
+    <string name="settings_connections_saved_footer">Τα κλειδιά και οι συνδέσεις αποθηκεύονται στο %1$s.</string>
+    <string name="settings_connections_load_failed_title">Αδυναμία φόρτωσης συνδέσεων</string>
+    <string name="settings_connections_search_placeholder">Αναζήτηση παρόχων</string>
+    <string name="settings_connections_popular_header">Δημοφιλή</string>
+    <string name="settings_connections_all_header">Όλοι οι πάροχοι</string>
+    <string name="settings_connections_no_providers">Δεν υπάρχουν πάροχοι</string>
+    <string name="settings_connections_no_results">Δεν υπάρχουν αποτελέσματα</string>
+    <plurals name="settings_connections_count">
+        <item quantity="one">%1$d λογαριασμός</item>
+        <item quantity="other">%1$d λογαριασμοί</item>
+    </plurals>
+    <string name="settings_connections_method_sign_in">Σύνδεση</string>
+    <string name="settings_connections_api_key">API κλειδί</string>
+    <string name="settings_connections_method_external">Εξωτερική</string>
+    <string name="settings_connections_method_environment">Περιβάλλον</string>
+    <string name="settings_connections_key_from">Κλειδί από %1$s</string>
+    <string name="settings_connections_status_connected">Συνδεδεμένο</string>
+    <string name="settings_connections_account_default">Προεπιλογή</string>
+    <string name="settings_connections_key_footer">Το κλειδί στέλνεται σε %1$s και αποθηκεύεται εκεί, όχι σε αυτό το %2$s.</string>
+    <string name="settings_connections_code_label">Κωδικός εξουσιοδότησης</string>
+    <string name="settings_connections_sign_in_expired">Η σύνδεση με %1$s έληξε. Δοκιμάστε ξανά.</string>
+    <string name="settings_connections_connect_failed">Αδυναμία σύνδεσης με %1$s</string>
+    <string name="settings_connections_code_failed">Αδυναμία ολοκλήρωσης σύνδεσης για %1$s</string>
+    <string name="settings_connections_recommended">Συνιστάται</string>
+    <string name="settings_connections_connect_title">Σύνδεση με %1$s</string>
+    <string name="settings_connections_methods_description">Επιλέξτε τρόπο σύνδεσης με %1$s.</string>
+    <string name="settings_connections_environment_only">Το %1$s έχει ρυθμιστεί με μεταβλητές περιβάλλοντος στο %2$s. Δεν χρειάζεται σύνδεση από αυτό το %3$s.</string>
+    <string name="settings_connections_key_description">Εισαγάγετε το API κλειδί %1$s για να χρησιμοποιείτε μοντέλα %1$s στο OpenCode.</string>
+    <string name="settings_connections_key_label">API κλειδί %1$s</string>
+    <string name="settings_connections_continue">Συνέχεια</string>
+    <string name="settings_connections_skip">Παράλειψη</string>
+    <string name="settings_connections_cancel">Ακύρωση</string>
+    <string name="settings_connections_copy">Αντιγραφή</string>
+    <string name="settings_connections_form_yes">Ναι</string>
+    <string name="settings_connections_form_no">Όχι</string>
+    <string name="settings_connections_form_other">Άλλο</string>
+    <string name="settings_connections_form_open_link">Άνοιγμα συνδέσμου</string>
+    <string name="settings_connections_form_finished">Ολοκλήρωσα</string>
+    <string name="settings_connections_form_number">Απαιτείται αριθμός</string>
+    <string name="settings_connections_connecting">Σύνδεση…</string>
+    <string name="settings_connections_browser_description">Θα ανοίξει το πρόγραμμα περιήγησης για να συνδεθείτε στο %1$s. Επιστρέψτε εδώ όταν τελειώσετε.</string>
+    <string name="settings_connections_code_description">Θα ανοίξει το πρόγραμμα περιήγησης για να συνδεθείτε στο %1$s. Επικολλήστε παρακάτω τον κωδικό εξουσιοδότησης που θα λάβετε.</string>
+    <string name="settings_connections_waiting">Αναμονή για εξουσιοδότηση</string>
+    <string name="settings_connections_open_browser">Άνοιγμα προγράμματος περιήγησης</string>
+    <string name="settings_connections_device_code">Κωδικός επιβεβαίωσης</string>
+    <string name="settings_connections_paste_header">Δεν φόρτωσε η σελίδα μετά τη σύνδεση; Επικολλήστε τη διεύθυνση που άνοιξε.</string>
+    <string name="settings_connections_paste_label">Διεύθυνση ανακατεύθυνσης</string>
+    <string name="settings_connections_external_note">Χρησιμοποιεί τα στοιχεία σύνδεσης που υπάρχουν ήδη στο %1$s.</string>
+    <string name="settings_connections_connect">Σύνδεση</string>
+    <string name="settings_connections_run_on">Εκτέλεση σε %1$s</string>
+    <string name="settings_connections_command_note">Αυτή η εντολή εκτελείται στο %1$s για τη σύνδεση.</string>
+    <string name="settings_connections_run_command">Εκτέλεση εντολής</string>
+    <string name="settings_connections_command_waiting">Αναμονή για ολοκλήρωση της εντολής</string>
+    <string name="settings_connections_claude_description">Χρησιμοποιήστε το πρόγραμμά σας στο Claude ή άλλη σύνδεση του Claude Code. Εγκαταστήστε πρώτα το Claude Code στο %1$s και συνδεθείτε εκεί.</string>
+    <string name="settings_connections_connected_title">Το %1$s συνδέθηκε</string>
+    <string name="settings_connections_loading_models">Φόρτωση μοντέλων…</string>
+    <string name="settings_connections_choose_model">Επιλέξτε μοντέλο</string>
+    <string name="settings_connections_available_models">Διαθέσιμα μοντέλα</string>
+    <string name="settings_connections_models_note">Τα μοντέλα του βρίσκονται πλέον στον επιλογέα μοντέλων.</string>
+    <string name="settings_connections_show_all_models">Εμφάνιση όλων (%1$d)</string>
+    <string name="settings_connections_done">Ολοκληρώθηκε</string>
+    <string name="settings_connections_accounts_header">Λογαριασμοί</string>
+    <string name="settings_connections_add_account">Προσθήκη λογαριασμού</string>
+    <string name="settings_connections_account_options">Επιλογές %1$s</string>
+    <string name="settings_connections_rename">Μετονομασία</string>
+    <string name="settings_connections_rename_label">Όνομα λογαριασμού</string>
+    <string name="settings_connections_save">Αποθήκευση</string>
+    <string name="settings_connections_remove">Αφαίρεση</string>
+    <string name="settings_connections_remove_title">Αφαίρεση %1$s;</string>
+    <string name="settings_connections_sign_out_title">Αποσύνδεση από το %1$s παντού;</string>
+    <string name="settings_connections_remove_description">Το %1$s θα σταματήσει να χρησιμοποιεί αυτόν τον λογαριασμό στο %2$s.</string>
+    <string name="settings_connections_needs_sign_in">Χρειάζεται σύνδεση</string>
+    <!-- Shared values -->
+    <string name="settings_value_on">Ενεργό</string>
+    <string name="settings_value_off">Ανενεργό</string>
+
+    <!-- Sound Effects -->
+    <string name="settings_sound_effects_volume">Ένταση</string>
+    <string name="settings_sound_effects_volume_description">Ένταση ηχητικών εφέ</string>
+    <string name="settings_sound_effects_send_sound">Ήχος αποστολής</string>
+
+    <!-- Voice › Delegator -->
+    <string name="settings_delegator_title">Αναθέτης</string>
+    <string name="settings_delegator_other_server_note">Το «%1$s» βρίσκεται σε άλλον διακομιστή. Επιλέξτε ένα σε αυτόν τον διακομιστή ή αλλάξτε διακομιστή.</string>
+    <string name="settings_delegator_mode_footer">Η ενσωματωμένη λειτουργία εκτελείται στο OpenAI, χωρίς συνεδρία. Η συνεδρία OpenCode λειτουργεί σε μια συνεδρία στον διακομιστή σας.</string>
+    <string name="settings_delegator_built_in">Ενσωματωμένο</string>
+    <string name="settings_delegator_opencode_session">Συνεδρία OpenCode</string>
+    <string name="settings_delegator_target_header">Συνεδρία προορισμού</string>
+    <string name="settings_delegator_target_footer">Η αυτόματη επιλογή χρησιμοποιεί μια συνεδρία «Φωνή» σε αυτόν τον διακομιστή. Η προβαλλόμενη συνεδρία είναι αυτή που βλέπετε στην οθόνη.</string>
+    <string name="settings_delegator_automatic">Αυτόματα</string>
+    <string name="settings_delegator_viewed_session">Προβαλλόμενη συνεδρία</string>
+    <string name="settings_delegator_search_placeholder">Συνεδρίες αναζήτησης</string>
+    <string name="settings_delegator_sessions_header">Επιλογή συνεδρίας</string>
+    <string name="settings_delegator_sessions_footer">Η επιλεγμένη συνεδρία διατηρεί το μοντέλο της.</string>
+    <string name="settings_delegator_no_sessions">Δεν υπάρχουν συνεδρίες σε αυτόν τον διακομιστή</string>
+    <string name="settings_delegator_no_matching_sessions">Δεν βρέθηκαν αντίστοιχες συνεδρίες</string>
+    <string name="settings_delegator_new_session">Νέα συνεδρία</string>
+    <string name="settings_delegator_direct">Άμεση</string>
+    <string name="settings_delegator_direct_session_unavailable">Άμεση · Μη διαθέσιμη συνεδρία</string>
+    <string name="settings_delegator_another_server">%1$s · Άλλος διακομιστής</string>
+
+    <!-- Voice › Key Editor -->
+    <string name="settings_voice_key_hide_description">Απόκρυψη κλειδιού</string>
+    <string name="settings_voice_key_show_description">Εμφάνιση κλειδιού</string>
+    <string name="settings_voice_key_verify">Επαλήθευση</string>
+
+    <!-- Voice › Voice Provider -->
+    <string name="settings_voice_provider_title">Πάροχος φωνής</string>
+    <string name="settings_voice_provider_place">Σε %1$s</string>
+    <string name="settings_voice_api_key_title">API κλειδί</string>
+    <string name="settings_voice_provider_automatic_footer">Όταν ο %1$s δεν είναι έτοιμος, οι κλήσεις χρησιμοποιούν άλλον διαθέσιμο πάροχο.</string>
+    <string name="settings_voice_provider_choose_automatically">Αυτόματη επιλογή</string>
+    <string name="settings_voice_provider_others_header">Άλλοι πάροχοι</string>
+    <string name="settings_voice_provider_use_description">Χρήση %1$s</string>
+    <string name="settings_voice_provider_use">Χρήση</string>
+    <string name="settings_voice_provider_set_up">Ρύθμιση</string>
+    <plurals name="settings_voice_provider_not_available_count">
+        <item quantity="one">%d μη διαθέσιμος</item>
+        <item quantity="other">%d μη διαθέσιμοι</item>
+    </plurals>
+
+    <!-- Voice › API Key -->
+    <string name="settings_voice_account_title">Ο λογαριασμός σας OpenAI</string>
+    <string name="settings_voice_account_place">Σε αυτό το κινητό</string>
+    <string name="settings_voice_account_place_tablet">Σε αυτό το τάμπλετ</string>
+    <string name="settings_voice_account_key_footer">Οι κλήσεις χρησιμοποιούν τον λογαριασμό σας OpenAI αντί για διακομιστή.</string>
+    <string name="settings_voice_account_use_for_calls">Χρήση για κλήσεις</string>
+
+    <!-- Voice -->
+    <string name="settings_voice_title">Φωνή</string>
+    <string name="settings_voice_call_setup_header">Ρύθμιση κλήσεων</string>
+    <string name="settings_voice_calls_header">Κλήσεις</string>
+    <string name="settings_voice_raise_to_talk_hint">Ενεργοποίηση ή απενεργοποίηση έναρξης κλήσης μέσω του ακουστικού όταν σηκώνετε το κινητό στο αυτί μέσα σε μια συνεδρία</string>
+    <string name="settings_voice_enable">Ενεργοποίηση φωνής</string>
+    <string name="settings_voice_model">Μοντέλο</string>
+    <string name="settings_voice_model_description">Μοντέλο φωνής</string>
+    <string name="settings_voice_call_voice">Φωνή</string>
+    <string name="settings_voice_raise_to_talk">Σηκώστε για ομιλία</string>
+    <string name="settings_voice_call_sounds">Ήχοι κλήσεων</string>
+    <string name="settings_voice_call_history">Ιστορικό κλήσεων</string>
+    <string name="settings_voice_edit_key_label">Επεξεργασία του API κλειδιού σας για %1$s</string>
+    <string name="settings_voice_key_verified">Επαληθεύτηκε</string>
+    <string name="settings_voice_key_checking">Έλεγχος…</string>
+    <string name="settings_voice_key_saved">Αποθηκεύτηκε</string>
+    <string name="settings_voice_key_missing">Λείπει</string>
+    <string name="settings_voice_preview_disabled_hint">Προσθέστε το κλειδί σας για %1$s για να ακούσετε δείγματα φωνών</string>
+
+    <!-- Voice › Voice Picker -->
+    <string name="settings_voice_picker_add_key_footer">Προσθέστε το κλειδί σας για %1$s για να ακούσετε δείγματα φωνών.</string>
+    <string name="settings_voice_picker_unavailable_footer">Το %1$s δεν είναι διαθέσιμο στο %2$s, οπότε οι κλήσεις χρησιμοποιούν το %3$s.</string>
+    <string name="settings_voice_stop_preview_description">Διακοπή προεπισκόπησης %1$s</string>
+    <string name="settings_voice_preview_description">Προεπισκόπηση %1$s</string>
+    <string name="settings_voice_preview_playing">Αναπαραγωγή</string>
+    <string name="settings_voice_call_voice_unavailable">%1$s · Μη διαθέσιμο: %2$s</string>
+
+    <!-- Settings root -->
+    <string name="settings_whats_new_title">Τι νέο υπάρχει</string>
+    <string name="settings_developer_title">Προγραμματιστής</string>
+    <string name="settings_app_version">Έκδοση %1$s (%2$s)</string>
+    <string name="settings_app_version_commit">Έκδοση %1$s (%2$s) · %3$s</string>
+
+    <!-- Connection card -->
+    <string name="settings_connection_show_server_label">Εμφάνιση διακομιστή</string>
+    <string name="settings_connection_milliseconds">%1$d ms</string>
+    <string name="settings_connection_card_value_description">%1$s, %2$s, %3$s</string>
+    <string name="settings_connection_status_connected">Σε σύνδεση</string>
+    <string name="settings_connection_status_slow">Αργή</string>
+    <string name="settings_connection_status_unstable">Ασταθής</string>
+    <string name="settings_connection_status_reconnecting">Επανασύνδεση</string>
+    <string name="settings_connection_status_offline">Εκτός σύνδεσης</string>
+    <string name="settings_connection_status_sign_in_failed">Η είσοδος απέτυχε</string>
+    <string name="settings_connection_status_switching">Αλλαγή</string>
+    <string name="settings_connection_status_switching_to">Αλλαγή σε %1$s</string>
+    <string name="settings_connection_status_code">%1$s · %2$d</string>
+    <string name="settings_connection_status_http_description">%1$s, HTTP %2$d</string>
+    <plurals name="settings_connection_status_milliseconds_description">
+        <item quantity="one">%1$s, %2$d χιλιοστό του δευτερολέπτου</item>
+        <item quantity="other">%1$s, %2$d χιλιοστά του δευτερολέπτου</item>
+    </plurals>
+
+    <!-- Server page -->
+    <string name="settings_server_title">Διακομιστής</string>
+    <string name="settings_server_address">Διεύθυνση</string>
+    <string name="settings_server_connection">Σύνδεση</string>
+    <string name="settings_server_version">Έκδοση</string>
+    <string name="settings_server_edit_server">Επεξεργασία διακομιστή…</string>
+    <string name="settings_server_rename_server_ellipsis">Μετονομασία διακομιστή…</string>
+    <string name="settings_server_rename_title">Μετονομασία διακομιστή</string>
+    <string name="settings_server_rename_message">Το όνομα χρησιμοποιείται μόνο σε αυτό το %1$s. Αφήστε το κενό για «%2$s».</string>
+    <string name="settings_server_status">Κατάσταση</string>
+    <string name="settings_server_status_milliseconds">%1$s · %2$d ms</string>
+
+    <!-- Servers section -->
+    <string name="settings_servers_header">Διακομιστές</string>
+    <string name="settings_servers_edit_server">Επεξεργασία %1$s…</string>
+    <string name="settings_servers_rename_message">Το όνομα χρησιμοποιείται μόνο σε αυτό το %1$s. Αφήστε το κενό για το όνομα του υπολογιστή.</string>
+    <string name="settings_servers_remove_title">Αφαίρεση %1$s;</string>
+    <string name="settings_servers_remove_message">Η διεύθυνση και ο κωδικός πρόσβασης διαγράφονται από αυτό το %1$s. Οι συνεδρίες στον διακομιστή δεν επηρεάζονται.</string>
+    <string name="settings_servers_remove_server">Αφαίρεση διακομιστή</string>
+    <string name="settings_servers_current_server_state">Τρέχων διακομιστής, %1$s</string>
+    <string name="settings_servers_switch_label">Αλλαγή σε αυτόν τον διακομιστή</string>
+    <string name="settings_servers_options_description">Επιλογές %1$s</string>
+    <string name="settings_servers_rename_menu">Μετονομασία…</string>
+    <string name="settings_servers_edit_menu">Επεξεργασία…</string>
+    <string name="settings_servers_remove_menu">Αφαίρεση…</string>
+    <string name="settings_servers_add_server">Προσθήκη διακομιστή</string>
+    <string name="settings_servers_scan_pairing_code">Σάρωση κωδικού ζευγοποίησης</string>
+    <string name="settings_servers_enter_address">Εισαγωγή διεύθυνσης</string>
+
+    <!-- Pairing scanner -->
+    <string name="settings_pairing_paste">Επικόλληση</string>
+    <string name="settings_pairing_no_camera_title">Δεν υπάρχει διαθέσιμη κάμερα</string>
+    <string name="settings_pairing_no_camera_message">Αντιγράψτε τον σύνδεσμο που εμφανίζει η εντολή `opencode pair` στον υπολογιστή σας και επικολλήστε τον εδώ.</string>
+    <string name="settings_pairing_camera_off_title">Η πρόσβαση στην κάμερα είναι ανενεργή</string>
+    <string name="settings_pairing_camera_off_message">Επιτρέψτε την πρόσβαση στην κάμερα από τις Ρυθμίσεις για σάρωση του κωδικού QR ή επικολλήστε τον σύνδεσμο που εμφανίζει η εντολή `opencode pair`.</string>
+    <string name="settings_pairing_nothing_to_paste_title">Δεν υπάρχει κάτι για επικόλληση</string>
+    <string name="settings_pairing_nothing_to_paste_message">Το πρόχειρο δεν περιέχει σύνδεσμο ζευγοποίησης. Αντιγράψτε τον σύνδεσμο που εμφανίζει η εντολή opencode pair και δοκιμάστε ξανά.</string>
+    <string name="settings_pairing_point_camera">Στρέψτε την κάμερα στον κωδικό QR</string>
+    <string name="settings_pairing_paste_link">Επικόλληση συνδέσμου ζευγοποίησης</string>
+    <string name="settings_pairing_computer_hint">Στον υπολογιστή σας, ανοίξτε τις Ρυθμίσεις → Ζευγοποίηση του OpenCode ή εκτελέστε %1$s σε ένα τερματικό.</string>
+</resources>

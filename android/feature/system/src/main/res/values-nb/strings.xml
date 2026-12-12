@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="system_new_session">Ny sesjon</string>
+    <string name="system_start_call">Start samtale</string>
+    <string name="system_open_session">Åpne sesjon</string>
+
+    <!-- Shared across screens -->
+    <string name="system_selected_description">Valgt</string>
+    <string name="system_last_viewed_session">Sist viste sesjon</string>
+
+    <!-- Quick actions (launcher shortcuts) -->
+    <string name="system_quick_action_session_fallback">Sesjon</string>
+    <!-- Long label: the session's title, then its project. -->
+    <string name="system_quick_action_long_label">%1$s · %2$s</string>
+
+    <!-- Shortcuts and Ask OpenCode -->
+    <string name="system_session_type_name">Sesjon</string>
+    <string name="system_project_type_name">Prosjekt</string>
+    <string name="system_intent_open_session_description">Åpner en sesjon i OpenCode.</string>
+    <string name="system_intent_new_session_description">Starter en ny sesjon i OpenCode.</string>
+    <string name="system_intent_start_voice_call_title">Start talesamtale</string>
+    <string name="system_intent_start_voice_call_description">Starter en talesamtale med OpenCode i en sesjon. Hvis ingen sesjon er valgt, starter samtalen i den du så på sist.</string>
+    <string name="system_intent_background_call_title">Start talesamtale i bakgrunnen</string>
+    <string name="system_intent_background_call_description">Starter en talesamtale med OpenCode uten å åpne appen. Samtalen vises i statuslinjen og på låseskjermen.</string>
+    <string name="system_delivery_type_name">Levering</string>
+    <string name="system_delivery_steer">Styr</string>
+    <string name="system_delivery_queue">Legg i kø</string>
+    <string name="system_ask_title">Spør OpenCode</string>
+    <string name="system_ask_description">Sender en melding til en OpenCode-sesjon uten å åpne appen.</string>
+    <string name="system_ask_message_title">Melding</string>
+    <string name="system_ask_message_placeholder">Hva skal OpenCode gjøre?</string>
+    <string name="system_ask_session_title">Sesjon</string>
+    <string name="system_ask_started_new_session">Startet en ny sesjon i %1$s</string>
+    <string name="system_ask_queued_for">Lagt i kø for «%1$s»</string>
+    <string name="system_ask_sent_to">Sendt til «%1$s»</string>
+    <string name="system_ask_your_session">sesjonen din</string>
+    <string name="system_ask_no_server">Åpne OpenCode og koble til en server først.</string>
+    <string name="system_ask_no_project">Åpne OpenCode og start en sesjon først.</string>
+    <string name="system_ask_empty_message">Det er ingenting å sende.</string>
+    <!-- The server's error message follows. -->
+    <string name="system_ask_send_failed">Kunne ikke sende til OpenCode. %1$s</string>
+
+    <!-- Live Updates: voice call -->
+    <string name="system_call_muted">Dempet</string>
+    <string name="system_call_unmute">Opphev demping</string>
+    <string name="system_call_mute">Demp</string>
+    <string name="system_call_end">Avslutt samtale</string>
+    <string name="system_call_connecting">Kobler til…</string>
+    <string name="system_call_reconnecting">Kobler til på nytt…</string>
+    <string name="system_call_ended">Samtalen er avsluttet</string>
+    <string name="system_call_end_title">Avslutt samtale</string>
+    <string name="system_call_toggle_mute_title">Demp eller opphev demping av samtalen</string>
+
+    <!-- Live Updates: hands-free recording -->
+    <string name="system_recording_active">Tar opp</string>
+    <string name="system_recording_stopped">Opptaket er stoppet</string>
+    <string name="system_recording_stop">Stopp opptak</string>
+    <string name="system_recording_stop_title">Stopp opptak</string>
+    <string name="system_recording_new_session">Ny sesjon</string>
+
+    <!-- Live Updates: session run -->
+    <string name="system_session_working">Arbeider</string>
+    <string name="system_session_last_seen_working">Sist kjent: arbeider</string>
+    <!-- Where the run is (Working), then its current step (a tool name, Thinking or Replying). -->
+    <string name="system_session_status_with_step">%1$s · %2$s</string>
+    <string name="system_session_step_thinking">Tenker</string>
+    <string name="system_session_step_replying">Svarer</string>
+    <string name="system_session_needs_input">Trenger svar fra deg</string>
+    <string name="system_session_input">Inndata</string>
+    <string name="system_session_done">Ferdig</string>
+    <string name="system_session_failed">Mislyktes</string>
+
+    <!-- Session notifications -->
+    <string name="system_notification_placeholder_body">Ny aktivitet</string>
+
+    <!-- Notification channels -->
+    <string name="system_channel_voice_calls">Talesamtaler</string>
+    <string name="system_channel_recording">Opptak</string>
+    <string name="system_channel_session_runs">Sesjonskjøringer</string>
+    <string name="system_channel_session_updates">Sesjonsoppdateringer</string>
+    <string name="system_channel_shared_items">Delte elementer</string>
+    <string name="system_channel_push_attention">Trenger deg</string>
+    <string name="system_channel_push_finished">Fullført</string>
+    <string name="system_channel_push_failed">Mislyktes</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">Vil kjøre %1$d kommando</item>
+        <item quantity="other">Vil kjøre %1$d kommandoer</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">Vil redigere %1$d fil</item>
+        <item quantity="other">Vil redigere %1$d filer</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">Vil lese %1$d fil</item>
+        <item quantity="other">Vil lese %1$d filer</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">Vil hente en side</string>
+    <string name="system_push_permission_websearch">Vil søke på nettet</string>
+    <string name="system_push_permission_external_directory">Vil bruke en mappe utenfor prosjektet</string>
+    <string name="system_push_permission_other">Vil bruke %1$s</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">%1$d til</item>
+        <item quantity="other">%1$d til</item>
+    </plurals>
+    <string name="system_push_question_position">Spørsmål %1$d av %2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$d alternativ</item>
+        <item quantity="other">%1$d alternativer</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">%1$d alternativ til</item>
+        <item quantity="other">%1$d alternativer til</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">%1$d bakgrunnsjobb kjører fortsatt</item>
+        <item quantity="other">%1$d bakgrunnsjobber kjører fortsatt</item>
+    </plurals>
+    <string name="system_push_finished">Fullført</string>
+    <string name="system_push_failed">Mislyktes</string>
+    <string name="system_push_failed_rate_limit">For mange forespørsler</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">For mange forespørsler. Prøv igjen om %1$d sekund.</item>
+        <item quantity="other">For mange forespørsler. Prøv igjen om %1$d sekunder.</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">For mange forespørsler. Prøv igjen om %1$d minutt.</item>
+        <item quantity="other">For mange forespørsler. Prøv igjen om %1$d minutter.</item>
+    </plurals>
+    <string name="system_push_failed_auth">Leverandøren godtok ikke påloggingen</string>
+    <string name="system_push_public_permission">Trenger tillatelse</string>
+    <string name="system_push_public_question">Har et spørsmål</string>
+    <string name="system_push_action_allow">Tillat</string>
+    <string name="system_push_action_always_allow">Tillat alltid</string>
+    <string name="system_push_action_deny">Avslå</string>
+    <string name="system_push_action_reply">Svar</string>
+    <string name="system_push_action_open">Åpne</string>
+    <string name="system_push_hint_answer">Skriv ditt eget svar</string>
+    <string name="system_push_hint_reply">Svar til OpenCode</string>
+    <string name="system_push_send_failed">Kunne ikke sende. Trykk for å åpne sesjonen.</string>
+
+    <!-- Share sheet: notifications -->
+    <string name="system_share_continue_notification_body">Trykk for å fortsette i OpenCode</string>
+
+    <!-- Share sheet -->
+    <string name="system_share_your_server">serveren din</string>
+    <string name="system_share_new_session_in_project">Ny sesjon · %1$s</string>
+    <string name="system_share_save_failed_message">Prøv igjen. Hvis det fortsetter, frigjør litt lagringsplass på denne enheten.</string>
+    <!-- The session's title, then its project. -->
+    <string name="system_share_session_chip_description">%1$s, %2$s</string>
+    <string name="system_share_problem_unreachable">Kunne ikke nå %1$s</string>
+    <string name="system_share_problem_too_large">Kunne ikke sende så store filer herfra</string>
+    <string name="system_share_problem_uploads_unsupported">Kunne ikke laste opp filer til %1$s</string>
+    <string name="system_share_problem_sign_in">Kunne ikke logge inn på %1$s</string>
+    <string name="system_share_problem_send">Kunne ikke sende til %1$s</string>
+    <string name="system_share_problem_no_credentials">Åpne OpenCode én gang for å sende herfra</string>
+    <plurals name="system_share_image_count">
+        <item quantity="one">%d bilde</item>
+        <item quantity="other">%d bilder</item>
+    </plurals>
+    <plurals name="system_share_file_count">
+        <item quantity="one">%d fil</item>
+        <item quantity="other">%d filer</item>
+    </plurals>
+    <plurals name="system_share_images_skipped">
+        <item quantity="one">%d bilde kunne ikke legges til</item>
+        <item quantity="other">%d bilder kunne ikke legges til</item>
+    </plurals>
+    <plurals name="system_share_files_skipped">
+        <item quantity="one">%d fil kunne ikke legges til</item>
+        <item quantity="other">%d filer kunne ikke legges til</item>
+    </plurals>
+    <string name="system_share_save_failed_title">Kunne ikke lagre for OpenCode</string>
+    <string name="system_share_continue_description">Fortsett i OpenCode</string>
+    <string name="system_share_no_server_title">Koble til en server først</string>
+    <string name="system_share_no_server_message">Åpne OpenCode og koble til datamaskinen din, og del deretter på nytt.</string>
+    <string name="system_share_send_later">Send senere</string>
+    <string name="system_share_saved_continue">Lagret. Åpne OpenCode for å fortsette</string>
+    <string name="system_share_loading_description">Laster delte elementer</string>
+    <string name="system_share_image_description">Bilde</string>
+    <string name="system_share_image_position_description">Bilde %1$d av %2$d</string>
+    <string name="system_share_search_sessions_description">Søk etter sesjoner</string>
+    <string name="system_share_new_session_in_project_description">Ny sesjon i %1$s</string>
+    <string name="system_share_choose_project_description">Velg prosjekt for sesjonen</string>
+    <string name="system_share_message_placeholder">Melding</string>
+    <string name="system_share_sent_to">Sendt til %1$s</string>
+    <string name="system_share_sending_description">Sender</string>
+    <string name="system_share_sent_description">Sendt</string>
+    <string name="system_share_sessions_title">Sesjoner</string>
+    <string name="system_share_pinned_header">Festede</string>
+    <string name="system_share_recents_header">Nylige</string>
+
+    <!-- Widget configuration -->
+</resources>

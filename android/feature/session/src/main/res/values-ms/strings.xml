@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Agent activity glyph -->
+    <string name="session_activity_running_description">Berjalan</string>
+    <!-- Background work panel -->
+    <string name="session_background_work_show_label">Tunjukkan subagen, skrip dan shell yang berjalan</string>
+    <string name="session_background_work_collapsed_description">Diruntuhkan</string>
+    <string name="session_background_work_expanded_description">Dikembangkan</string>
+    <string name="session_background_work_open_subagent_label">Buka sesi subagen</string>
+    <string name="session_background_work_show_shell_label">Tunjukkan keluaran shell</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Tunjukkan matlamat</string>
+    <string name="session_goal_following">Mengikuti matlamat</string>
+    <string name="session_goal_paused">Matlamat dijeda</string>
+    <string name="session_goal_reached">Matlamat dicapai</string>
+    <string name="session_goal_pause">Jeda</string>
+    <string name="session_goal_resume">Sambung semula</string>
+    <string name="session_goal_clear">Kosongkan</string>
+    <string name="session_goal_command_failed">Tidak dapat mengemas kini matlamat</string>
+    <string name="session_btw_show_label">Tunjukkan soalan sampingan</string>
+    <string name="session_btw_summary">Soalan sampingan</string>
+    <string name="session_btw_summary_answering">Menjawab soalan sampingan</string>
+    <string name="session_btw_summary_unread">Jawapan baharu untuk soalan sampingan</string>
+    <string name="session_btw_summary_failed">Tidak dapat menjawab soalan sampingan</string>
+    <string name="session_btw_show_answer">Tunjukkan jawapan</string>
+    <string name="session_btw_answering">Menjawab</string>
+    <string name="session_btw_failed">Tidak dapat menjawab soalan itu</string>
+    <string name="session_btw_empty">Model membalas tanpa sebarang teks.</string>
+    <string name="session_btw_copy">Salin jawapan</string>
+    <string name="session_btw_forget">Lupakan soalan ini</string>
+    <!-- The session's images and videos, paged in the full-screen viewer -->
+    <string name="session_visual_attached_image">Imej dilampirkan</string>
+    <string name="session_visual_tool_image">Imej alat</string>
+    <string name="session_visual_image">Imej</string>
+    <!-- One image of several: the image's label, then its place, as “Attached image 2 of 3” -->
+    <string name="session_visual_image_page_label">%1$s %2$d daripada %3$d</string>
+    <!-- A diagram's label, read by TalkBack. %1$s is its kind, as “Diagram, Flowchart” -->
+    <string name="session_visual_diagram_label">Rajah, %1$s</string>
+    <!-- Jump to latest -->
+    <string name="session_scroll_to_latest_description">Tatal ke terkini</string>
+    <!-- Dictation bar -->
+    <string name="session_dictation_finishing_description">Menyelesaikan imlak</string>
+    <string name="session_dictation_stop_recording_description">Henti rakaman</string>
+    <string name="session_dictation_stop_recording_hint">Masukkan kata-kata ke dalam mesej anda</string>
+    <string name="session_sending_message_description">Menghantar mesej</string>
+    <string name="session_delivery_steer_label">Halakan pada langkah seterusnya</string>
+    <string name="session_delivery_queue_label">Masukkan dalam baris gilir selepas respons ini</string>
+    <string name="session_delivery_steer">Halakan</string>
+    <string name="session_delivery_queue">Baris gilir</string>
+    <!-- Draft project picker -->
+    <string name="session_draft_project_choose_label">Pilih tempat sesi bermula</string>
+    <string name="session_project_choose_folder">Pilih folder…</string>
+    <string name="session_project_all_projects">Semua projek</string>
+    <string name="session_project_selected_description">Dipilih</string>
+    <string name="session_project_picker_title">Projek</string>
+    <!-- Folder browser -->
+    <string name="session_folder_select_description">Pilih folder</string>
+    <string name="session_folder_path_description">Laluan</string>
+    <string name="session_folder_title">Folder</string>
+    <string name="session_folder_select">Pilih</string>
+    <string name="session_folder_open_failed_title">Tidak dapat membuka folder</string>
+    <string name="session_folder_empty_title">Tiada folder</string>
+    <string name="session_folder_search_empty_title">Tiada hasil untuk “%1$s”</string>
+    <string name="session_folder_search_empty_message">Semak ejaan atau cuba carian baharu.</string>
+    <!-- Server connection pill -->
+    <string name="session_server_edit">Edit pelayan…</string>
+    <!-- Starter prompts -->
+    <string name="session_starter_prompts_title">Cuba tanya</string>
+    <string name="session_starter_prompt_pick_label">Taipkannya ke dalam mesej</string>
+    <!-- Session sheet -->
+    <string name="session_sheet_rename_failed">Tidak dapat menukar nama</string>
+    <string name="session_sheet_status_description">Status</string>
+    <string name="session_rename_title">Tukar nama sesi</string>
+    <string name="session_untitled_title">Sesi</string>
+    <string name="session_pin">Semat</string>
+    <string name="session_pinned">Disematkan</string>
+    <string name="session_unread">Belum dibaca</string>
+    <string name="session_mute">Senyapkan</string>
+    <string name="session_muted">Disenyapkan</string>
+    <string name="session_compact">Padat</string>
+    <string name="session_fork">Cabang</string>
+    <string name="session_toggle_on_description">Dihidupkan</string>
+    <string name="session_toggle_off_description">Dimatikan</string>
+    <string name="session_export">Eksport</string>
+    <string name="session_export_markdown">Markdown</string>
+    <string name="session_export_json">JSON</string>
+    <string name="session_sheet_model">Model</string>
+    <string name="session_sheet_context">Konteks</string>
+    <string name="session_sheet_unknown_description">Tidak diketahui</string>
+    <string name="session_sheet_context_tokens">%1$s token</string>
+    <string name="session_sheet_cost">Kos</string>
+    <string name="session_sheet_media">Media</string>
+    <string name="session_sheet_media_value">Fail dan pautan</string>
+    <string name="session_delete_session">Padam sesi</string>
+    <string name="session_rename_placeholder">Tajuk</string>
+    <string name="session_auto_rename">Tukar nama automatik</string>
+    <string name="session_delete_confirm_title">Padam “%1$s”?</string>
+    <string name="session_delete_confirm_message">Sesi ini akan dialih keluar daripada pelayan untuk semua klien.</string>
+    <!-- Transcript -->
+    <string name="session_move_to_background">Alih ke latar belakang</string>
+    <string name="session_move_to_background_hint">Teruskan kerja di latar belakang supaya ejen membaca mesej anda yang seterusnya</string>
+    <!-- Attachments -->
+    <string name="session_attachment_add_image_failed_title">Tidak dapat menambah imej</string>
+    <string name="session_attachment_upload">Muat naik</string>
+    <string name="session_attachment_remove_image_description">Alih keluar lampiran imej %1$d</string>
+    <string name="session_attachment_remove_description">Alih keluar %1$s</string>
+    <string name="session_attachment_file_description">Lampiran fail %1$s</string>
+    <string name="session_attachment_cancel_upload_description">Batalkan muat naik %1$s</string>
+    <string name="session_attachment_open_photo_label">Buka foto dalam skrin penuh</string>
+    <string name="session_attachment_image_description">Lampiran imej %1$d</string>
+    <string name="session_attachment_video_description">Lampiran video %1$d</string>
+    <!-- Composer controls -->
+    <string name="session_answer_own_description">Jawapan sendiri</string>
+    <string name="session_answer_own_type_label">Taip atau imlakkan jawapan sendiri</string>
+    <string name="session_answer_own_clear_label">Ketepikan jawapan anda</string>
+    <string name="session_answer_own_choose_label">Jawab dengan kata-kata sendiri</string>
+    <string name="session_answer_decline_with_words_label">Beritahu ejen apa yang perlu dibuat sebaliknya</string>
+    <string name="session_answer_required_description">Pilih jawapan atau taip jawapan sendiri</string>
+    <string name="session_dictate_message_description">Imlakkan mesej</string>
+    <string name="session_dictate_message_hint">Imlakkan mesej anda, atau sentuh dan tahan untuk merakam dan menghantar</string>
+    <string name="session_send_waiting_for_uploads_description">Menghantar selepas muat naik selesai</string>
+    <string name="session_steer_message_description">Halakan mesej</string>
+    <string name="session_stopping_description">Menghentikan</string>
+    <string name="session_start_voice_call">Mulakan panggilan suara</string>
+    <string name="session_dictation_stop_description">Henti imlak</string>
+    <!-- Composer -->
+    <string name="session_requests_load_failed_title">Tidak dapat memuatkan permintaan</string>
+    <plurals name="session_queued_count">
+        <item quantity="other">%1$d dalam giliran</item>
+    </plurals>
+    <string name="session_queued_show_label">Tunjukkan mesej yang menunggu respons ini selesai</string>
+    <plurals name="session_queued_messages_description">
+        <item quantity="other">%1$d mesej dalam giliran</item>
+    </plurals>
+    <string name="session_dictation_preparing">Menyediakan imlak…</string>
+    <string name="session_message_placeholder">Mesej</string>
+    <!-- Session header -->
+    <string name="session_back_to_main_description">Kembali ke sesi utama</string>
+    <string name="session_header_open_from_catch_up_label">Buka sesi dan keluar daripada ikuti perkembangan</string>
+    <string name="session_header_show_details_label">Tunjukkan butiran sesi</string>
+    <string name="session_header_idle_description">Melahu</string>
+    <string name="session_header_syncing_description">Menyegerakkan</string>
+    <string name="session_header_last_known_description">Terakhir diketahui</string>
+    <string name="session_menu_more_description">Lagi</string>
+    <string name="session_unpin">Nyahsemat</string>
+    <string name="session_copy_session_id">Salin ID Sesi</string>
+    <string name="session_mark_as_read">Tandakan sebagai sudah dibaca</string>
+    <string name="session_mark_as_unread">Tandakan sebagai belum dibaca</string>
+    <string name="session_unmute">Nyahsenyap</string>
+    <string name="session_menu_export_expanded_description">Dikembangkan</string>
+    <string name="session_menu_export_collapsed_description">Diruntuhkan</string>
+    <string name="session_info">Maklumat sesi</string>
+    <!-- Session screen -->
+    <string name="session_load_failed_title">Tidak dapat memuatkan sesi</string>
+    <string name="session_location_share_failed_title">Tidak dapat berkongsi lokasi</string>
+    <!-- Shell output -->
+    <string name="session_shell_stop_confirm_title">Hentikan shell ini?</string>
+    <string name="session_shell_stop_confirm_message">Arahan akan tamat sekarang. Output di sini kekal sehingga anda menutupnya.</string>
+    <string name="session_shell_stop">Henti shell</string>
+    <string name="session_shell_copy_output">Salin output</string>
+    <string name="session_shell_share_output">Kongsi output</string>
+    <string name="session_shell_earlier_output_hidden">Output terdahulu disembunyikan</string>
+    <string name="session_shell_showing_last_output">Memaparkan 4 MB terakhir</string>
+    <string name="session_shell_load_earlier">Muatkan yang terdahulu</string>
+    <string name="session_shell_output_unavailable_title">Output tidak tersedia</string>
+    <string name="session_shell_output_unavailable_message">Pelayan tidak lagi menyimpan output shell ini.</string>
+    <string name="session_shell_no_output_yet_title">Belum ada output</string>
+    <string name="session_shell_no_output_title">Tiada output</string>
+    <string name="session_shell_no_output_yet_message">Output muncul di sini apabila arahan menghasilkannya.</string>
+    <string name="session_shell_status_stopping">Menghentikan…</string>
+    <string name="session_shell_status_unavailable">Tidak tersedia</string>
+    <string name="session_shell_status_interrupted">Terganggu</string>
+    <string name="session_shell_status_timed_out">Tamat masa</string>
+    <string name="session_shell_status_exited_with_code">Keluar dengan kod %1$d</string>
+    <string name="session_shell_status_exited">Telah keluar</string>
+    <plurals name="session_shell_elapsed_hours">
+        <item quantity="other">%1$d jam</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_minutes">
+        <item quantity="other">%1$d minit</item>
+    </plurals>
+    <plurals name="session_shell_elapsed_seconds">
+        <item quantity="other">%1$d saat</item>
+    </plurals>
+
+    <!-- Agent activity (glyph labels and titles) -->
+    <string name="session_activity_idle">Melahu</string>
+    <string name="session_activity_starting_up">Memulakan</string>
+    <string name="session_activity_thinking">Berfikir</string>
+    <string name="session_activity_long_work">Kerja berpanjangan</string>
+    <string name="session_activity_tool_burst">Penggunaan alat berturut-turut</string>
+    <string name="session_activity_streaming_output">Menstrim output</string>
+    <string name="session_activity_waiting_for_input">Menunggu input</string>
+    <string name="session_activity_handing_off">Menyerahkan tugas</string>
+    <string name="session_activity_done">Selesai</string>
+    <string name="session_activity_failed">Gagal</string>
+    <string name="session_working_stopping">Menghentikan…</string>
+    <string name="session_status_working">Sedang bekerja</string>
+    <string name="session_status_needs_input">Memerlukan input anda</string>
+    <string name="session_status_done">Selesai</string>
+
+    <!-- Lists: joins two or three phrases -->
+    <string name="session_list_two">%1$s, %2$s</string>
+    <string name="session_list_three">%1$s, %2$s, %3$s</string>
+
+    <!-- Background work panel -->
+    <plurals name="session_background_work_subagent_count">
+        <item quantity="other">%1$d subagen</item>
+    </plurals>
+    <plurals name="session_background_work_shell_count">
+        <item quantity="other">%1$d shell</item>
+    </plurals>
+    <plurals name="session_background_work_script_count">
+        <item quantity="other">%1$d skrip</item>
+    </plurals>
+    <string name="session_background_work_summary">%1$s · %2$s</string>
+    <string name="session_background_work_elapsed_seconds">%1$ds</string>
+    <string name="session_background_work_elapsed_minutes">%1$dm %2$ss</string>
+    <string name="session_background_work_elapsed_hours">%1$dj %2$sm</string>
+    <string name="session_background_work_stop_script_label">Henti skrip</string>
+    <string name="session_background_work_stop_subagent_label">Henti subagen</string>
+    <string name="session_background_work_stop_shell_label">Henti shell</string>
+    <string name="session_background_work_stop_script_failed">Tidak dapat menghentikan skrip</string>
+    <string name="session_background_work_stop_subagent_failed">Tidak dapat menghentikan subagen</string>
+
+    <!-- Composer buttons -->
+    <string name="session_send_message_description">Hantar mesej</string>
+    <string name="session_stop_description">Henti</string>
+    <string name="session_start_voice_call_description">Mulakan panggilan suara</string>
+    <string name="session_model_level_default">Lalai</string>
+
+    <!-- Server connection pill -->
+    <string name="session_server_reconnecting">Menyambung semula ke %1$s…</string>
+    <string name="session_server_connect_failed">Tidak dapat menyambung ke %1$s</string>
+    <string name="session_server_sign_in_failed">Tidak dapat log masuk ke %1$s</string>
+    <string name="session_server_pair_again">Gandingkan semula</string>
+    <string name="session_server_try_again_click_label">cuba lagi</string>
+    <string name="session_server_pair_again_click_label">gandingkan semula</string>
+
+    <!-- Export -->
+    <string name="session_export_folder_failed">Tidak dapat mencipta folder eksport</string>
+    <string name="session_export_save_failed">Tidak dapat menyimpan eksport</string>
+
+    <!-- Session errors -->
+    <string name="session_agent_fallback_name">Ejen</string>
+    <string name="session_something_went_wrong">Sesuatu telah berlaku</string>
+    <string name="session_something_went_wrong_sentence">Sesuatu telah berlaku.</string>
+    <string name="session_load_earlier_failed">Tidak dapat memuatkan mesej terdahulu</string>
+    <string name="session_move_to_background_failed">Tidak dapat beralih ke latar belakang: %1$s</string>
+    <string name="session_move_failed_reason">Tidak dapat memindahkan sesi</string>
+    <string name="session_delivery_waiting_to_send">Menunggu untuk dihantar</string>
+    <string name="session_create_failed">Tidak dapat mencipta sesi.</string>
+    <string name="session_switch_agent_failed">Tidak dapat menukar ejen: %1$s</string>
+    <string name="session_switch_model_failed">Tidak dapat menukar model: %1$s</string>
+    <string name="session_pending_send_now_failed_details">Tidak dapat menghantar mesej tertunda sekarang: %1$s</string>
+    <string name="session_pending_cancel_failed_details">Tidak dapat membatalkan mesej tertunda: %1$s</string>
+    <string name="session_pending_queue_failed_details">Tidak dapat memasukkan mesej tertunda ke baris gilir: %1$s</string>
+    <string name="session_stopped_before_sent">Terganggu sebelum dihantar</string>
+    <string name="session_stop_failed">Tidak dapat menghentikan sesi</string>
+    <string name="session_undo_message_failed">Tidak dapat mengundur mesej: %1$s</string>
+    <string name="session_revert_failed">Tidak dapat mengembalikan</string>
+    <string name="session_revert_failed_details">Tidak dapat mengembalikan: %1$s</string>
+
+    <!-- Session sheet errors -->
+    <string name="session_sheet_rename_failed_title">Tidak dapat menukar nama sesi</string>
+    <string name="session_sheet_compact_failed_title">Tidak dapat memadatkan sesi</string>
+    <string name="session_sheet_fork_failed_title">Tidak dapat mencabangkan sesi</string>
+    <string name="session_sheet_save_export_failed">Tidak dapat menyimpan eksport</string>
+    <string name="session_sheet_export_failed_title">Tidak dapat mengeksport sesi</string>
+
+    <!-- Attachments -->
+    <string name="session_attachment_files_unsupported">Pelayan tidak menyokong fail</string>
+    <string name="session_attachment_upload_failed">Tidak dapat memuat naik</string>
+    <string name="session_attachment_file_fallback_name">Fail</string>
+    <string name="session_attachment_image_too_large">Pilih imej yang lebih kecil daripada 20 MB.</string>
+    <string name="session_attachment_image_load_failed">Imej ini tidak dapat dimuatkan. Cuba foto lain.</string>
+    <string name="session_attachment_file_add_failed">Fail ini tidak dapat ditambah. Cuba fail lain.</string>
+    <plurals name="session_attachment_files_add_failed">
+        <item quantity="other">%1$d fail tidak dapat ditambah.</item>
+    </plurals>
+    <string name="session_large_upload_title">Muat naik %1$s?</string>
+    <string name="session_large_upload_message_one">“%1$s” ialah fail besar. Mesej akan dihantar selepas muat naik ke pelayan anda selesai.</string>
+    <plurals name="session_large_upload_message_many">
+        <item quantity="other">%1$d fail bersaiz besar. Mesej akan dihantar selepas muat naik ke pelayan anda selesai.</item>
+    </plurals>
+
+    <!-- Header and screens -->
+    <string name="session_new_session_title">Sesi baharu</string>
+    <string name="session_pasted_text_screen_title">Teks yang ditampal</string>
+    <string name="session_pasted_text_viewer_screen_title">Pemapar teks yang ditampal</string>
+    <string name="session_context_summary">%1$d%% daripada %2$s</string>
+    <string name="session_context_accessibility_value">%1$d%% daripada %2$s token digunakan</string>
+
+    <!-- Starter prompts (shown, then sent as the person’s message) -->
+    <string name="session_starter_project_purpose">Apa fungsi projek ini?</string>
+    <string name="session_starter_code_tour">Terangkan kod ini secara ringkas</string>
+    <string name="session_starter_recent_changes">Apa yang berubah di sini baru-baru ini?</string>
+
+    <!-- Shell output -->
+    <string name="session_shell_refresh_failed">Tidak dapat menyegarkan output</string>
+    <string name="session_shell_load_earlier_failed">Tidak dapat memuatkan output terdahulu</string>
+    <string name="session_shell_stop_failed">Tidak dapat menghentikan shell</string>
+    <string name="session_quote_remove_description">Alih keluar petikan</string>
+    <string name="session_quote_comment_placeholder">Tambah komen jika mahu…</string>
+    <string name="session_media_title">Media sesi</string>
+    <string name="session_media_filter_media">Media</string>
+    <string name="session_media_filter_files">Fail</string>
+    <string name="session_media_filter_links">Pautan</string>
+    <string name="session_media_layout_description">Susun atur media</string>
+    <string name="session_media_layout_tiles">Jubin</string>
+    <string name="session_media_layout_list">Senarai</string>
+    <string name="session_media_origin_user">Dihantar oleh anda</string>
+    <string name="session_media_origin_agent">Dikongsi oleh ejen</string>
+    <string name="session_media_open_click_label">Buka</string>
+    <string name="session_media_open_link_click_label">Buka pautan</string>
+    <string name="session_media_empty_media_title">Tiada media</string>
+    <string name="session_media_empty_media_message">Imej, video dan audio yang dikongsi dalam sesi ini akan muncul di sini.</string>
+    <string name="session_media_empty_files_title">Tiada fail</string>
+    <string name="session_media_empty_files_message">Dokumen dan teks yang ditampal daripada sesi ini akan muncul di sini.</string>
+    <string name="session_media_empty_links_title">Tiada pautan</string>
+    <string name="session_media_empty_links_message">Pautan web yang dikongsi dalam sesi ini akan muncul di sini.</string>
+    <string name="session_media_earlier_note">Mesej terdahulu belum dimuatkan.</string>
+    <string name="session_media_load_earlier">Muatkan mesej terdahulu</string>
+    <string name="session_media_loading_earlier">Memuatkan…</string>
+    <string name="session_media_earlier_failed">Tidak dapat memuatkan mesej terdahulu. Semak sambungan anda dan cuba lagi.</string>
+    <string name="session_media_earlier_nothing_new">Tiada yang baharu dalam mesej yang baru dimuatkan. Mesej terdahulu mungkin ada lebih banyak.</string>
+</resources>

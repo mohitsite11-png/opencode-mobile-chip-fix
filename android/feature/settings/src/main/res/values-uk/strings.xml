@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Appearance -->
+    <string name="settings_appearance_title">Зовнішній вигляд</string>
+    <string name="settings_appearance_mode_header">Режим</string>
+    <string name="settings_appearance_theme">Тема</string>
+
+    <!-- Appearance › Themes -->
+    <string name="settings_themes_title">Теми</string>
+    <string name="settings_themes_search_placeholder">Пошук тем</string>
+    <string name="settings_themes_no_matches">Відповідних тем немає</string>
+    <string name="settings_themes_preview_description">Попередній перегляд розшифровки</string>
+    <string name="settings_themes_preview_user_message">Допоможи покращити екран сесії. Покажи, що знайдеш, і поясни зміни.</string>
+    <string name="settings_themes_preview_reply">Знайшов проблему з компонуванням у %1$s. Розшифровка й редактор повідомлень ділять доступну висоту, тож клавіатура добре допомагає перевірити компонування.</string>
+
+    <!-- Language -->
+    <string name="settings_language_title">Мова</string>
+    <string name="settings_language_system_default">Системна за замовчуванням</string>
+    <string name="settings_language_search_placeholder">Пошук мов</string>
+    <string name="settings_language_suggested_header">Рекомендовані</string>
+    <string name="settings_language_all_header">Усі мови</string>
+    <string name="settings_language_no_matches">Відповідних мов немає</string>
+
+    <!-- Experimental -->
+    <string name="settings_experimental_title">Експериментальний</string>
+    <string name="settings_experimental_all_footer">Також вмикає нові функції, крім тих, що бачать ваш екран або слухають у фоні.</string>
+    <string name="settings_experimental_all">Усі експерименти</string>
+    <string name="settings_experimental_all_on">Усе ввімкнено</string>
+    <plurals name="settings_experimental_on_count">
+        <item quantity="one">%d увімкнено</item>
+        <item quantity="few">%d увімкнено</item>
+        <item quantity="many">%d увімкнено</item>
+        <item quantity="other">%d увімкнено</item>
+    </plurals>
+
+    <!-- Models -->
+    <string name="settings_models_title">Моделі</string>
+    <string name="settings_models_mode_hide">Приховати</string>
+    <string name="settings_models_mode_only_show">Показувати лише</string>
+    <string name="settings_models_mode_hide_footer">Вимкніть моделі, якими не користуєтеся.</string>
+    <string name="settings_models_mode_only_show_footer">Увімкніть лише ті моделі, якими користуєтеся.</string>
+    <string name="settings_models_providers_header">Провайдери</string>
+    <string name="settings_models_stale_header">Більше не доступні</string>
+    <string name="settings_models_forget_unavailable">Забути недоступні моделі</string>
+    <string name="settings_models_show_every_model">Показати всі моделі</string>
+    <string name="settings_models_load_failed_title">Не вдалося завантажити моделі</string>
+    <string name="settings_models_summary_hidden">Приховано</string>
+    <string name="settings_models_summary_all">Усі</string>
+    <string name="settings_models_summary_count">%1$d з %2$d</string>
+
+    <!-- Models › Provider -->
+    <string name="settings_models_search_placeholder">Пошук моделей</string>
+    <string name="settings_models_show_provider">Показати %1$s</string>
+
+    <!-- Notifications -->
+    <string name="settings_notifications_title">Сповіщення</string>
+    <string name="settings_notifications_notify_about">Сповіщати про</string>
+    <string name="settings_notifications_level_all">Усе</string>
+    <string name="settings_notifications_level_attention">Лише коли потрібна моя увага</string>
+    <string name="settings_notifications_off_footer">Отримуйте сповіщення, коли сесія завершується, ставить запитання або потребує дозволу.</string>
+    <string name="settings_notifications_blocked_footer">Сповіщення для OpenCode вимкнено в налаштуваннях Android.</string>
+    <string name="settings_notifications_unsupported_footer">Цей сервер не підтримує сповіщення. Оновіть OpenCode на комп’ютері.</string>
+    <string name="settings_notifications_open_android_settings">Відкрити налаштування Android</string>
+
+    <!-- Sessions -->
+    <string name="settings_sessions_title">Сесії</string>
+    <string name="settings_sessions_composer_header">Редактор повідомлень</string>
+    <string name="settings_sessions_return_key_sends">Надсилати клавішею Enter</string>
+    <string name="settings_sessions_dictation">Диктування</string>
+    <string name="settings_sessions_transcript_header">Розшифровка</string>
+    <string name="settings_sessions_verbosity">Детальність</string>
+    <string name="settings_sessions_verbosity_low">Низька</string>
+    <string name="settings_sessions_verbosity_medium">Середня</string>
+    <string name="settings_sessions_verbosity_high">Висока</string>
+    <string name="settings_sessions_verbosity_low_summary">Виклики інструментів згортаються в один рядок.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Кожен виклик інструмента займає окремий рядок.</string>
+    <string name="settings_sessions_verbosity_high_summary">Команди термінала, редагування й думки також показуються з деталями.</string>
+    <string name="settings_sessions_show_thinking">Показувати міркування</string>
+    <string name="settings_sessions_new_sessions_header">Нові сесії</string>
+    <string name="settings_sessions_server_default">За замовчуванням на сервері</string>
+    <string name="settings_sessions_default_agent">Агент за замовчуванням</string>
+    <string name="settings_sessions_list_header">Список сесій</string>
+    <string name="settings_sessions_group_by">Групувати за</string>
+    <string name="settings_sessions_open_sessions">Відкриті сесії</string>
+    <string name="settings_sessions_open_sessions_footer">Параметр «Відкриті сесії» залишає сесії, які ви відкриваєте, вгорі списку, доки ви їх не закриєте.</string>
+    <string name="settings_sessions_servers_header">Показувати сесії із серверів</string>
+    <string name="settings_sessions_servers_footer">Список сесій також показує сесії з інших ваших серверів. Якщо відкрити одну з них, ви перемкнетеся на її сервер.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Показувати всі %1$d сервер</item>
+        <item quantity="few">Показувати всі %1$d сервери</item>
+        <item quantity="many">Показувати всі %1$d серверів</item>
+        <item quantity="other">Показувати всі %1$d серверів</item>
+    </plurals>
+
+    <!-- Connections -->
+    <string name="settings_connections_title">Підключення</string>
+    <string name="settings_connections_connected_header">Підключено</string>
+    <string name="settings_connections_none">Ще немає підключених провайдерів</string>
+    <string name="settings_connections_add_provider">Додати провайдера</string>
+    <string name="settings_connections_saved_footer">Ключі та дані входу зберігаються на %1$s.</string>
+    <string name="settings_connections_load_failed_title">Не вдалося завантажити підключення</string>
+    <string name="settings_connections_search_placeholder">Пошук провайдерів</string>
+    <string name="settings_connections_popular_header">Популярні</string>
+    <string name="settings_connections_all_header">Усі провайдери</string>
+    <string name="settings_connections_no_providers">Немає провайдерів</string>
+    <string name="settings_connections_no_results">Немає результатів</string>
+    <plurals name="settings_connections_count">
+        <item quantity="one">%1$d обліковий запис</item>
+        <item quantity="few">%1$d облікові записи</item>
+        <item quantity="many">%1$d облікових записів</item>
+        <item quantity="other">%1$d облікових записів</item>
+    </plurals>
+    <string name="settings_connections_method_sign_in">Вхід</string>
+    <string name="settings_connections_api_key">Ключ API</string>
+    <string name="settings_connections_method_external">Зовнішнє</string>
+    <string name="settings_connections_method_environment">Середовище</string>
+    <string name="settings_connections_key_from">Ключ із %1$s</string>
+    <string name="settings_connections_status_connected">Підключено</string>
+    <string name="settings_connections_account_default">За замовчуванням</string>
+    <string name="settings_connections_key_footer">Ключ надсилається до %1$s і зберігається там, а не записується на цей %2$s.</string>
+    <string name="settings_connections_code_label">Код авторизації</string>
+    <string name="settings_connections_sign_in_expired">Час входу до %1$s минув. Спробуйте ще раз.</string>
+    <string name="settings_connections_connect_failed">Не вдалося підключити %1$s</string>
+    <string name="settings_connections_code_failed">Не вдалося завершити вхід до %1$s</string>
+    <string name="settings_connections_recommended">Рекомендовані</string>
+    <string name="settings_connections_connect_title">Підключити %1$s</string>
+    <string name="settings_connections_methods_description">Виберіть спосіб підключення %1$s.</string>
+    <string name="settings_connections_environment_only">%1$s налаштовано за допомогою змінних середовища на %2$s. Через цей %3$s нічого підключати не потрібно.</string>
+    <string name="settings_connections_key_description">Введіть ключ API %1$s, щоб використовувати моделі %1$s в OpenCode.</string>
+    <string name="settings_connections_key_label">Ключ API %1$s</string>
+    <string name="settings_connections_continue">Продовжити</string>
+    <string name="settings_connections_skip">Пропустити</string>
+    <string name="settings_connections_cancel">Скасувати</string>
+    <string name="settings_connections_copy">Копіювати</string>
+    <string name="settings_connections_form_yes">Так</string>
+    <string name="settings_connections_form_no">Ні</string>
+    <string name="settings_connections_form_other">Інше</string>
+    <string name="settings_connections_form_open_link">Відкрити посилання</string>
+    <string name="settings_connections_form_finished">Готово</string>
+    <string name="settings_connections_form_number">Введіть число</string>
+    <string name="settings_connections_connecting">Підключення…</string>
+    <string name="settings_connections_browser_description">Відкриється браузер, щоб ви могли увійти в %1$s. Поверніться сюди, коли завершите.</string>
+    <string name="settings_connections_code_description">Відкриється браузер, щоб ви могли увійти в %1$s. Вставте отриманий код авторизації нижче.</string>
+    <string name="settings_connections_waiting">Очікування авторизації</string>
+    <string name="settings_connections_open_browser">Відкрити браузер</string>
+    <string name="settings_connections_device_code">Код підтвердження</string>
+    <string name="settings_connections_paste_header">Сторінка не завантажилася після входу? Вставте адресу, на яку вона перейшла.</string>
+    <string name="settings_connections_paste_label">Адреса перенаправлення</string>
+    <string name="settings_connections_external_note">Використовується авторизація, яка вже є на %1$s.</string>
+    <string name="settings_connections_connect">Підключити</string>
+    <string name="settings_connections_run_on">Запустити на %1$s</string>
+    <string name="settings_connections_command_note">%1$s виконує цю команду для входу.</string>
+    <string name="settings_connections_run_command">Запустити команду</string>
+    <string name="settings_connections_command_waiting">Очікування завершення команди</string>
+    <string name="settings_connections_claude_description">Використовуйте свій тариф Claude або інший вхід Claude Code. Спочатку встановіть Claude Code на %1$s і увійдіть там.</string>
+    <string name="settings_connections_connected_title">%1$s підключено</string>
+    <string name="settings_connections_loading_models">Завантаження моделей…</string>
+    <string name="settings_connections_choose_model">Виберіть модель</string>
+    <string name="settings_connections_available_models">Доступні моделі</string>
+    <string name="settings_connections_models_note">Його моделі тепер у меню вибору моделей.</string>
+    <string name="settings_connections_show_all_models">Показати всі %1$d</string>
+    <string name="settings_connections_done">Готово</string>
+    <string name="settings_connections_accounts_header">Облікові записи</string>
+    <string name="settings_connections_add_account">Додати обліковий запис</string>
+    <string name="settings_connections_account_options">Параметри %1$s</string>
+    <string name="settings_connections_rename">Перейменувати</string>
+    <string name="settings_connections_rename_label">Назва облікового запису</string>
+    <string name="settings_connections_save">Зберегти</string>
+    <string name="settings_connections_remove">Видалити</string>
+    <string name="settings_connections_remove_title">Видалити %1$s?</string>
+    <string name="settings_connections_sign_out_title">Вийти з %1$s усюди?</string>
+    <string name="settings_connections_remove_description">%1$s припинить використовувати цей обліковий запис на %2$s.</string>
+    <string name="settings_connections_needs_sign_in">Потрібен вхід</string>
+    <!-- Shared values -->
+    <string name="settings_value_on">Увімкнено</string>
+    <string name="settings_value_off">Вимкнено</string>
+
+    <!-- Sound Effects -->
+    <string name="settings_sound_effects_volume">Гучність</string>
+    <string name="settings_sound_effects_volume_description">Гучність звукових ефектів</string>
+    <string name="settings_sound_effects_send_sound">Звук надсилання</string>
+
+    <!-- Voice › Delegator -->
+    <string name="settings_delegator_title">Делегатор</string>
+    <string name="settings_delegator_other_server_note">«%1$s» на іншому сервері. Виберіть сесію на цьому сервері або змініть сервер.</string>
+    <string name="settings_delegator_mode_footer">Вбудований режим працює через OpenAI без сесії. Режим сесії OpenCode працює в сесії на вашому сервері.</string>
+    <string name="settings_delegator_built_in">Вбудований</string>
+    <string name="settings_delegator_opencode_session">Сесія OpenCode</string>
+    <string name="settings_delegator_target_header">Цільова сесія</string>
+    <string name="settings_delegator_target_footer">Автоматичний вибір використовує сесію «Voice» на цьому сервері. Поточна сесія — ту, що на екрані.</string>
+    <string name="settings_delegator_automatic">Автоматично</string>
+    <string name="settings_delegator_viewed_session">Поточна сесія</string>
+    <string name="settings_delegator_search_placeholder">Пошук сесій</string>
+    <string name="settings_delegator_sessions_header">Виберіть сесію</string>
+    <string name="settings_delegator_sessions_footer">Вибрана сесія зберігає свою модель.</string>
+    <string name="settings_delegator_no_sessions">На цьому сервері немає сесій</string>
+    <string name="settings_delegator_no_matching_sessions">Відповідних сесій немає</string>
+    <string name="settings_delegator_new_session">Нова сесія</string>
+    <string name="settings_delegator_direct">Напряму</string>
+    <string name="settings_delegator_direct_session_unavailable">Напряму · Сесія недоступна</string>
+    <string name="settings_delegator_another_server">%1$s · Інший сервер</string>
+
+    <!-- Voice › Key Editor -->
+    <string name="settings_voice_key_hide_description">Приховати ключ</string>
+    <string name="settings_voice_key_show_description">Показати ключ</string>
+    <string name="settings_voice_key_verify">Перевірити</string>
+
+    <!-- Voice › Voice Provider -->
+    <string name="settings_voice_provider_title">Голосовий провайдер</string>
+    <string name="settings_voice_provider_place">На %1$s</string>
+    <string name="settings_voice_api_key_title">Ключ API</string>
+    <string name="settings_voice_provider_automatic_footer">Якщо %1$s не готовий, для дзвінків використовується інший доступний провайдер.</string>
+    <string name="settings_voice_provider_choose_automatically">Вибирати автоматично</string>
+    <string name="settings_voice_provider_others_header">Інші провайдери</string>
+    <string name="settings_voice_provider_use_description">Використовувати %1$s</string>
+    <string name="settings_voice_provider_use">Використовувати</string>
+    <string name="settings_voice_provider_set_up">Налаштувати</string>
+    <plurals name="settings_voice_provider_not_available_count">
+        <item quantity="one">%d недоступний</item>
+        <item quantity="few">%d недоступні</item>
+        <item quantity="many">%d недоступних</item>
+        <item quantity="other">%d недоступних</item>
+    </plurals>
+
+    <!-- Voice › API Key -->
+    <string name="settings_voice_account_title">Ваш обліковий запис OpenAI</string>
+    <string name="settings_voice_account_place">На цьому телефоні</string>
+    <string name="settings_voice_account_place_tablet">На цьому планшеті</string>
+    <string name="settings_voice_account_key_footer">Для дзвінків використовується ваш обліковий запис OpenAI замість сервера.</string>
+    <string name="settings_voice_account_use_for_calls">Використовувати для дзвінків</string>
+
+    <!-- Voice -->
+    <string name="settings_voice_title">Голос</string>
+    <string name="settings_voice_call_setup_header">Налаштування дзвінків</string>
+    <string name="settings_voice_calls_header">Дзвінки</string>
+    <string name="settings_voice_raise_to_talk_hint">Починати дзвінок через розмовний динамік, коли ви підносите телефон до вуха у відкритій сесії</string>
+    <string name="settings_voice_enable">Увімкнути голос</string>
+    <string name="settings_voice_model">Модель</string>
+    <string name="settings_voice_model_description">Голосова модель</string>
+    <string name="settings_voice_call_voice">Голос</string>
+    <string name="settings_voice_raise_to_talk">Піднести, щоб говорити</string>
+    <string name="settings_voice_call_sounds">Звуки дзвінків</string>
+    <string name="settings_voice_call_history">Історія дзвінків</string>
+    <string name="settings_voice_edit_key_label">Редагувати ваш ключ API %1$s</string>
+    <string name="settings_voice_key_verified">Перевірено</string>
+    <string name="settings_voice_key_checking">Перевірка…</string>
+    <string name="settings_voice_key_saved">Збережено</string>
+    <string name="settings_voice_key_missing">Відсутній</string>
+    <string name="settings_voice_preview_disabled_hint">Додайте ключ %1$s, щоб прослухати голоси</string>
+
+    <!-- Voice › Voice Picker -->
+    <string name="settings_voice_picker_add_key_footer">Додайте ключ %1$s, щоб прослухати голоси.</string>
+    <string name="settings_voice_picker_unavailable_footer">%1$s недоступний на %2$s, тому для дзвінків використовується %3$s.</string>
+    <string name="settings_voice_stop_preview_description">Зупинити прослуховування %1$s</string>
+    <string name="settings_voice_preview_description">Прослухати %1$s</string>
+    <string name="settings_voice_preview_playing">Відтворення</string>
+    <string name="settings_voice_call_voice_unavailable">%1$s · %2$s недоступний</string>
+
+    <!-- Settings root -->
+    <string name="settings_whats_new_title">Що нового</string>
+    <string name="settings_developer_title">Для розробників</string>
+    <string name="settings_app_version">Версія %1$s (%2$s)</string>
+    <string name="settings_app_version_commit">Версія %1$s (%2$s) · %3$s</string>
+
+    <!-- Connection card -->
+    <string name="settings_connection_show_server_label">Показати сервер</string>
+    <string name="settings_connection_milliseconds">%1$d мс</string>
+    <string name="settings_connection_card_value_description">%1$s, %2$s, %3$s</string>
+    <string name="settings_connection_status_connected">Підключено</string>
+    <string name="settings_connection_status_slow">Повільне</string>
+    <string name="settings_connection_status_unstable">Нестабільне</string>
+    <string name="settings_connection_status_reconnecting">Повторне підключення</string>
+    <string name="settings_connection_status_offline">Не в мережі</string>
+    <string name="settings_connection_status_sign_in_failed">Не вдалося ввійти</string>
+    <string name="settings_connection_status_switching">Перемикання</string>
+    <string name="settings_connection_status_switching_to">Перемикання на %1$s</string>
+    <string name="settings_connection_status_code">%1$s · %2$d</string>
+    <string name="settings_connection_status_http_description">%1$s, HTTP %2$d</string>
+    <plurals name="settings_connection_status_milliseconds_description">
+        <item quantity="one">%1$s, %2$d мілісекунда</item>
+        <item quantity="few">%1$s, %2$d мілісекунди</item>
+        <item quantity="many">%1$s, %2$d мілісекунд</item>
+        <item quantity="other">%1$s, %2$d мілісекунди</item>
+    </plurals>
+
+    <!-- Server page -->
+    <string name="settings_server_title">Сервер</string>
+    <string name="settings_server_address">Адреса</string>
+    <string name="settings_server_connection">Підключення</string>
+    <string name="settings_server_version">Версія</string>
+    <string name="settings_server_edit_server">Редагувати сервер…</string>
+    <string name="settings_server_rename_server_ellipsis">Перейменувати сервер…</string>
+    <string name="settings_server_rename_title">Перейменувати сервер</string>
+    <string name="settings_server_rename_message">Ця назва діє лише на цьому %1$s. Залиште поле порожнім для «%2$s».</string>
+    <string name="settings_server_status">Стан</string>
+    <string name="settings_server_status_milliseconds">%1$s · %2$d мс</string>
+
+    <!-- Servers section -->
+    <string name="settings_servers_header">Сервери</string>
+    <string name="settings_servers_edit_server">Редагувати %1$s…</string>
+    <string name="settings_servers_rename_message">Ця назва діє лише на цьому %1$s. Залиште поле порожнім, щоб використовувати назву комп’ютера.</string>
+    <string name="settings_servers_remove_title">Видалити %1$s?</string>
+    <string name="settings_servers_remove_message">Адресу й пароль буде видалено на цьому %1$s. Сесії на сервері залишаться без змін.</string>
+    <string name="settings_servers_remove_server">Видалити сервер</string>
+    <string name="settings_servers_current_server_state">Поточний сервер, %1$s</string>
+    <string name="settings_servers_switch_label">Перемкнутися на цей сервер</string>
+    <string name="settings_servers_options_description">Параметри %1$s</string>
+    <string name="settings_servers_rename_menu">Перейменувати…</string>
+    <string name="settings_servers_edit_menu">Редагувати…</string>
+    <string name="settings_servers_remove_menu">Видалити…</string>
+    <string name="settings_servers_add_server">Додати сервер</string>
+    <string name="settings_servers_scan_pairing_code">Сканувати код сполучення</string>
+    <string name="settings_servers_enter_address">Ввести адресу</string>
+
+    <!-- Pairing scanner -->
+    <string name="settings_pairing_paste">Вставити</string>
+    <string name="settings_pairing_no_camera_title">Камера недоступна</string>
+    <string name="settings_pairing_no_camera_message">Скопіюйте посилання, яке виводить `opencode pair` на комп’ютері, і вставте його сюди.</string>
+    <string name="settings_pairing_camera_off_title">Доступ до камери вимкнено</string>
+    <string name="settings_pairing_camera_off_message">Дозвольте доступ до камери в налаштуваннях, щоб сканувати QR-код, або вставте посилання, яке виводить `opencode pair`.</string>
+    <string name="settings_pairing_nothing_to_paste_title">Нічого вставляти</string>
+    <string name="settings_pairing_nothing_to_paste_message">У буфері обміну немає посилання для сполучення. Скопіюйте посилання, яке виводить opencode pair, і спробуйте ще раз.</string>
+    <string name="settings_pairing_point_camera">Наведіть камеру на QR-код</string>
+    <string name="settings_pairing_paste_link">Вставити посилання для сполучення</string>
+    <string name="settings_pairing_computer_hint">На комп’ютері відкрийте в OpenCode Налаштування → Сполучення або виконайте %1$s у терміналі.</string>
+</resources>

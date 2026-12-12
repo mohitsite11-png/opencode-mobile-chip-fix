@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Appearance -->
+    <string name="settings_appearance_title">Vzhľad</string>
+    <string name="settings_appearance_mode_header">Režim</string>
+    <string name="settings_appearance_theme">Téma</string>
+
+    <!-- Appearance › Themes -->
+    <string name="settings_themes_title">Témy</string>
+    <string name="settings_themes_search_placeholder">Hľadať témy</string>
+    <string name="settings_themes_no_matches">Žiadne zodpovedajúce témy</string>
+    <string name="settings_themes_preview_description">Náhľad prepisu</string>
+    <string name="settings_themes_preview_user_message">Pomôž mi vylepšiť obrazovku relácie. Ukáž mi, čo nájdeš, a vysvetli zmeny.</string>
+    <string name="settings_themes_preview_reply">Našiel som problém s rozložením v %1$s. Prepis a editor správ sa delia o dostupnú výšku, takže klávesnica je dobrým záťažovým testom.</string>
+
+    <!-- Language -->
+    <string name="settings_language_title">Jazyk</string>
+    <string name="settings_language_system_default">Predvolené zo systému</string>
+    <string name="settings_language_search_placeholder">Hľadať jazyky</string>
+    <string name="settings_language_suggested_header">Navrhované</string>
+    <string name="settings_language_all_header">Všetky jazyky</string>
+    <string name="settings_language_no_matches">Žiadne zodpovedajúce jazyky</string>
+
+    <!-- Experimental -->
+    <string name="settings_experimental_title">Experimentálne</string>
+    <string name="settings_experimental_all_footer">Zapne aj nové experimenty okrem tých, ktoré vidia vašu obrazovku alebo počúvajú na pozadí.</string>
+    <string name="settings_experimental_all">Všetky experimenty</string>
+    <string name="settings_experimental_all_on">Všetky zapnuté</string>
+    <plurals name="settings_experimental_on_count">
+        <item quantity="one">%d zapnutý</item>
+        <item quantity="few">%d zapnuté</item>
+        <item quantity="many">%d zapnutého</item>
+        <item quantity="other">%d zapnutých</item>
+    </plurals>
+
+    <!-- Models -->
+    <string name="settings_models_title">Modely</string>
+    <string name="settings_models_mode_hide">Skryť</string>
+    <string name="settings_models_mode_only_show">Zobraziť iba</string>
+    <string name="settings_models_mode_hide_footer">Vypnite modely, ktoré nepoužívate.</string>
+    <string name="settings_models_mode_only_show_footer">Zapnite iba modely, ktoré používate.</string>
+    <string name="settings_models_providers_header">Poskytovatelia</string>
+    <string name="settings_models_stale_header">Už nie sú v ponuke</string>
+    <string name="settings_models_forget_unavailable">Zabudnúť nedostupné modely</string>
+    <string name="settings_models_show_every_model">Zobraziť všetky modely</string>
+    <string name="settings_models_load_failed_title">Nepodarilo sa načítať modely</string>
+    <string name="settings_models_summary_hidden">Skryté</string>
+    <string name="settings_models_summary_all">Všetky</string>
+    <string name="settings_models_summary_count">%1$d z %2$d</string>
+
+    <!-- Models › Provider -->
+    <string name="settings_models_search_placeholder">Hľadať modely</string>
+    <string name="settings_models_show_provider">Zobraziť %1$s</string>
+
+    <!-- Notifications -->
+    <string name="settings_notifications_title">Upozornenia</string>
+    <string name="settings_notifications_notify_about">Upozorňovať na</string>
+    <string name="settings_notifications_level_all">Všetko</string>
+    <string name="settings_notifications_level_attention">Len keď ma potrebuje</string>
+    <string name="settings_notifications_off_footer">Dostávajte upozornenia, keď sa relácia dokončí, položí otázku alebo bude potrebovať povolenie.</string>
+    <string name="settings_notifications_blocked_footer">Upozornenia pre OpenCode sú v nastaveniach Androidu vypnuté.</string>
+    <string name="settings_notifications_unsupported_footer">Tento server nepodporuje upozornenia. Aktualizujte OpenCode na svojom počítači.</string>
+    <string name="settings_notifications_open_android_settings">Otvoriť nastavenia Androidu</string>
+
+    <!-- Sessions -->
+    <string name="settings_sessions_title">Relácie</string>
+    <string name="settings_sessions_composer_header">Editor správ</string>
+    <string name="settings_sessions_return_key_sends">Odosielať klávesom Enter</string>
+    <string name="settings_sessions_dictation">Diktovanie</string>
+    <string name="settings_sessions_transcript_header">Prepis</string>
+    <string name="settings_sessions_verbosity">Podrobnosť</string>
+    <string name="settings_sessions_verbosity_low">Nízka</string>
+    <string name="settings_sessions_verbosity_medium">Stredná</string>
+    <string name="settings_sessions_verbosity_high">Vysoká</string>
+    <string name="settings_sessions_verbosity_low_summary">Volania nástrojov sa zbalia do jedného riadka.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Každé volanie nástroja má vlastný riadok.</string>
+    <string name="settings_sessions_verbosity_high_summary">Príkazy shellu, úpravy a myšlienky zobrazujú aj podrobnosti.</string>
+    <string name="settings_sessions_show_thinking">Zobraziť premýšľanie</string>
+    <string name="settings_sessions_new_sessions_header">Nové relácie</string>
+    <string name="settings_sessions_server_default">Predvolené zo servera</string>
+    <string name="settings_sessions_default_agent">Predvolený agent</string>
+    <string name="settings_sessions_list_header">Zoznam relácií</string>
+    <string name="settings_sessions_group_by">Zoskupiť podľa</string>
+    <string name="settings_sessions_open_sessions">Otvorené relácie</string>
+    <string name="settings_sessions_open_sessions_footer">Možnosť Otvorené relácie udržiava relácie, ktoré otvoríte, na začiatku zoznamu, kým ich nezavriete.</string>
+    <string name="settings_sessions_servers_header">Zobraziť relácie z</string>
+    <string name="settings_sessions_servers_footer">Zoznam relácií zobrazuje aj relácie z vašich ostatných serverov. Keď niektorú otvoríte, prepnete sa na jej server.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Zobraziť %1$d server</item>
+        <item quantity="few">Zobraziť všetky %1$d servery</item>
+        <item quantity="many">Zobraziť všetkých %1$d serverov</item>
+        <item quantity="other">Zobraziť všetkých %1$d serverov</item>
+    </plurals>
+
+    <!-- Connections -->
+    <string name="settings_connections_title">Pripojenia</string>
+    <string name="settings_connections_connected_header">Pripojené</string>
+    <string name="settings_connections_none">Zatiaľ žiadni pripojení poskytovatelia</string>
+    <string name="settings_connections_add_provider">Pridať poskytovateľa</string>
+    <string name="settings_connections_saved_footer">Kľúče a prihlásenia sa ukladajú na %1$s.</string>
+    <string name="settings_connections_load_failed_title">Nepodarilo sa načítať pripojenia</string>
+    <string name="settings_connections_search_placeholder">Hľadať poskytovateľov</string>
+    <string name="settings_connections_popular_header">Populárne</string>
+    <string name="settings_connections_all_header">Všetci poskytovatelia</string>
+    <string name="settings_connections_no_providers">Žiadni poskytovatelia</string>
+    <string name="settings_connections_no_results">Žiadne výsledky</string>
+    <plurals name="settings_connections_count">
+        <item quantity="one">%1$d účet</item>
+        <item quantity="few">%1$d účty</item>
+        <item quantity="many">%1$d účtu</item>
+        <item quantity="other">%1$d účtov</item>
+    </plurals>
+    <string name="settings_connections_method_sign_in">Prihlásenie</string>
+    <string name="settings_connections_api_key">API kľúč</string>
+    <string name="settings_connections_method_external">Externé</string>
+    <string name="settings_connections_method_environment">Prostredie</string>
+    <string name="settings_connections_key_from">Kľúč z %1$s</string>
+    <string name="settings_connections_status_connected">Pripojené</string>
+    <string name="settings_connections_account_default">Predvolené</string>
+    <string name="settings_connections_key_footer">Kľúč sa odošle na %1$s a uloží sa tam, nie na tento %2$s.</string>
+    <string name="settings_connections_code_label">Autorizačný kód</string>
+    <string name="settings_connections_sign_in_expired">Platnosť prihlásenia do %1$s vypršala. Skúste to znova.</string>
+    <string name="settings_connections_connect_failed">Nepodarilo sa pripojiť %1$s</string>
+    <string name="settings_connections_code_failed">Nepodarilo sa dokončiť prihlásenie pre %1$s</string>
+    <string name="settings_connections_recommended">Odporúčané</string>
+    <string name="settings_connections_connect_title">Pripojiť %1$s</string>
+    <string name="settings_connections_methods_description">Vyberte, ako pripojiť %1$s.</string>
+    <string name="settings_connections_environment_only">%1$s používa premenné prostredia na %2$s. Tento %3$s nepotrebuje nič pripájať.</string>
+    <string name="settings_connections_key_description">Zadajte API kľúč %1$s na používanie modelov %1$s v OpenCode.</string>
+    <string name="settings_connections_key_label">API kľúč %1$s</string>
+    <string name="settings_connections_continue">Pokračovať</string>
+    <string name="settings_connections_skip">Preskočiť</string>
+    <string name="settings_connections_cancel">Zrušiť</string>
+    <string name="settings_connections_copy">Kopírovať</string>
+    <string name="settings_connections_form_yes">Áno</string>
+    <string name="settings_connections_form_no">Nie</string>
+    <string name="settings_connections_form_other">Iné</string>
+    <string name="settings_connections_form_open_link">Otvoriť odkaz</string>
+    <string name="settings_connections_form_finished">Hotovo</string>
+    <string name="settings_connections_form_number">Očakáva sa číslo</string>
+    <string name="settings_connections_connecting">Pripájanie…</string>
+    <string name="settings_connections_browser_description">Otvorí sa prehliadač, kde sa prihlásite do %1$s. Po dokončení sa vráťte sem.</string>
+    <string name="settings_connections_code_description">Otvorí sa prehliadač, kde sa prihlásite do %1$s. Získaný autorizačný kód prilepte nižšie.</string>
+    <string name="settings_connections_waiting">Čaká sa na autorizáciu</string>
+    <string name="settings_connections_open_browser">Otvoriť prehliadač</string>
+    <string name="settings_connections_device_code">Potvrdzovací kód</string>
+    <string name="settings_connections_paste_header">Stránka sa po prihlásení nenačítala? Prilepte adresu, na ktorú vás presmerovala.</string>
+    <string name="settings_connections_paste_label">Adresa presmerovania</string>
+    <string name="settings_connections_external_note">Používa sa prihlásenie, ktoré už je na %1$s.</string>
+    <string name="settings_connections_connect">Pripojiť</string>
+    <string name="settings_connections_run_on">Spustiť na %1$s</string>
+    <string name="settings_connections_command_note">%1$s spustí tento príkaz na prihlásenie.</string>
+    <string name="settings_connections_run_command">Spustiť príkaz</string>
+    <string name="settings_connections_command_waiting">Čaká sa na dokončenie príkazu</string>
+    <string name="settings_connections_claude_description">Použite svoj plán Claude alebo iné prihlásenie Claude Code. Najprv nainštalujte Claude Code na %1$s a prihláste sa tam.</string>
+    <string name="settings_connections_connected_title">%1$s pripojené</string>
+    <string name="settings_connections_loading_models">Načítavajú sa modely…</string>
+    <string name="settings_connections_choose_model">Vyberte model</string>
+    <string name="settings_connections_available_models">Dostupné modely</string>
+    <string name="settings_connections_models_note">Modely sú teraz vo výbere modelov.</string>
+    <string name="settings_connections_show_all_models">Zobraziť všetky (%1$d)</string>
+    <string name="settings_connections_done">Hotovo</string>
+    <string name="settings_connections_accounts_header">Účty</string>
+    <string name="settings_connections_add_account">Pridať účet</string>
+    <string name="settings_connections_account_options">Možnosti pre %1$s</string>
+    <string name="settings_connections_rename">Premenovať</string>
+    <string name="settings_connections_rename_label">Názov účtu</string>
+    <string name="settings_connections_save">Uložiť</string>
+    <string name="settings_connections_remove">Odstrániť</string>
+    <string name="settings_connections_remove_title">Odstrániť %1$s?</string>
+    <string name="settings_connections_sign_out_title">Odhlásiť sa z %1$s všade?</string>
+    <string name="settings_connections_remove_description">%1$s prestane používať tento účet na %2$s.</string>
+    <string name="settings_connections_needs_sign_in">Vyžaduje prihlásenie</string>
+    <!-- Shared values -->
+    <string name="settings_value_on">Zapnuté</string>
+    <string name="settings_value_off">Vypnuté</string>
+
+    <!-- Sound Effects -->
+    <string name="settings_sound_effects_volume">Hlasitosť</string>
+    <string name="settings_sound_effects_volume_description">Hlasitosť zvukových efektov</string>
+    <string name="settings_sound_effects_send_sound">Zvuk pri odoslaní</string>
+
+    <!-- Voice › Delegator -->
+    <string name="settings_delegator_title">Delegátor</string>
+    <string name="settings_delegator_other_server_note">„%1$s“ je na inom serveri. Vyberte reláciu na tomto serveri alebo prepnite server.</string>
+    <string name="settings_delegator_mode_footer">Vstavaný režim využíva OpenAI bez relácie. Režim Relácia OpenCode pracuje v relácii na vašom serveri.</string>
+    <string name="settings_delegator_built_in">Vstavaný</string>
+    <string name="settings_delegator_opencode_session">Relácia OpenCode</string>
+    <string name="settings_delegator_target_header">Cieľová relácia</string>
+    <string name="settings_delegator_target_footer">Režim Automaticky používa reláciu „Voice“ na tomto serveri. Zobrazená relácia používa tú na obrazovke.</string>
+    <string name="settings_delegator_automatic">Automaticky</string>
+    <string name="settings_delegator_viewed_session">Zobrazená relácia</string>
+    <string name="settings_delegator_search_placeholder">Hľadať relácie</string>
+    <string name="settings_delegator_sessions_header">Vyberte reláciu</string>
+    <string name="settings_delegator_sessions_footer">Vybraná relácia si ponechá svoj model.</string>
+    <string name="settings_delegator_no_sessions">Na tomto serveri nie sú žiadne relácie</string>
+    <string name="settings_delegator_no_matching_sessions">Žiadne zodpovedajúce relácie</string>
+    <string name="settings_delegator_new_session">Nová relácia</string>
+    <string name="settings_delegator_direct">Priamo</string>
+    <string name="settings_delegator_direct_session_unavailable">Priamo · Relácia nie je dostupná</string>
+    <string name="settings_delegator_another_server">%1$s · Iný server</string>
+
+    <!-- Voice › Key Editor -->
+    <string name="settings_voice_key_hide_description">Skryť kľúč</string>
+    <string name="settings_voice_key_show_description">Zobraziť kľúč</string>
+    <string name="settings_voice_key_verify">Overiť</string>
+
+    <!-- Voice › Voice Provider -->
+    <string name="settings_voice_provider_title">Poskytovateľ hlasu</string>
+    <string name="settings_voice_provider_place">Na zariadení %1$s</string>
+    <string name="settings_voice_api_key_title">API kľúč</string>
+    <string name="settings_voice_provider_automatic_footer">Keď %1$s nie je pripravený, hovory použijú dostupného poskytovateľa.</string>
+    <string name="settings_voice_provider_choose_automatically">Vybrať automaticky</string>
+    <string name="settings_voice_provider_others_header">Iní poskytovatelia</string>
+    <string name="settings_voice_provider_use_description">Použiť %1$s</string>
+    <string name="settings_voice_provider_use">Použiť</string>
+    <string name="settings_voice_provider_set_up">Nastaviť</string>
+    <plurals name="settings_voice_provider_not_available_count">
+        <item quantity="one">%d nedostupný</item>
+        <item quantity="few">%d nedostupní</item>
+        <item quantity="many">%d nedostupného</item>
+        <item quantity="other">%d nedostupných</item>
+    </plurals>
+
+    <!-- Voice › API Key -->
+    <string name="settings_voice_account_title">Váš účet OpenAI</string>
+    <string name="settings_voice_account_place">Na tomto telefóne</string>
+    <string name="settings_voice_account_place_tablet">Na tomto tablete</string>
+    <string name="settings_voice_account_key_footer">Hovory používajú váš účet OpenAI namiesto servera.</string>
+    <string name="settings_voice_account_use_for_calls">Použiť na hovory</string>
+
+    <!-- Voice -->
+    <string name="settings_voice_title">Hlas</string>
+    <string name="settings_voice_call_setup_header">Nastavenie hovorov</string>
+    <string name="settings_voice_calls_header">Hovory</string>
+    <string name="settings_voice_raise_to_talk_hint">Zapnúť alebo vypnúť spustenie hovoru cez slúchadlo priložením telefónu k uchu počas zobrazenia relácie</string>
+    <string name="settings_voice_enable">Povoliť hlas</string>
+    <string name="settings_voice_model">Model</string>
+    <string name="settings_voice_model_description">Hlasový model</string>
+    <string name="settings_voice_call_voice">Hlas</string>
+    <string name="settings_voice_raise_to_talk">Hovor priložením k uchu</string>
+    <string name="settings_voice_call_sounds">Zvuky hovorov</string>
+    <string name="settings_voice_call_history">História hovorov</string>
+    <string name="settings_voice_edit_key_label">Upraviť váš API kľúč pre %1$s</string>
+    <string name="settings_voice_key_verified">Overený</string>
+    <string name="settings_voice_key_checking">Kontroluje sa…</string>
+    <string name="settings_voice_key_saved">Uložený</string>
+    <string name="settings_voice_key_missing">Chýba</string>
+    <string name="settings_voice_preview_disabled_hint">Pridajte kľúč pre %1$s na vypočutie ukážok hlasov</string>
+
+    <!-- Voice › Voice Picker -->
+    <string name="settings_voice_picker_add_key_footer">Pridajte kľúč pre %1$s na vypočutie ukážok hlasov.</string>
+    <string name="settings_voice_picker_unavailable_footer">%1$s nie je k dispozícii na zariadení %2$s, preto hovory používajú %3$s.</string>
+    <string name="settings_voice_stop_preview_description">Zastaviť ukážku %1$s</string>
+    <string name="settings_voice_preview_description">Prehrať ukážku %1$s</string>
+    <string name="settings_voice_preview_playing">Prehráva sa</string>
+    <string name="settings_voice_call_voice_unavailable">%1$s · %2$s nie je k dispozícii</string>
+
+    <!-- Settings root -->
+    <string name="settings_whats_new_title">Čo je nové</string>
+    <string name="settings_developer_title">Vývojár</string>
+    <string name="settings_app_version">Verzia %1$s (%2$s)</string>
+    <string name="settings_app_version_commit">Verzia %1$s (%2$s) · %3$s</string>
+
+    <!-- Connection card -->
+    <string name="settings_connection_show_server_label">Zobraziť server</string>
+    <string name="settings_connection_milliseconds">%1$d ms</string>
+    <string name="settings_connection_card_value_description">%1$s, %2$s, %3$s</string>
+    <string name="settings_connection_status_connected">Pripojené</string>
+    <string name="settings_connection_status_slow">Pomalé</string>
+    <string name="settings_connection_status_unstable">Nestabilné</string>
+    <string name="settings_connection_status_reconnecting">Opätovné pripájanie</string>
+    <string name="settings_connection_status_offline">Offline</string>
+    <string name="settings_connection_status_sign_in_failed">Prihlásenie zlyhalo</string>
+    <string name="settings_connection_status_switching">Prepínanie</string>
+    <string name="settings_connection_status_switching_to">Prepínanie na %1$s</string>
+    <string name="settings_connection_status_code">%1$s · %2$d</string>
+    <string name="settings_connection_status_http_description">%1$s, HTTP %2$d</string>
+    <plurals name="settings_connection_status_milliseconds_description">
+        <item quantity="one">%1$s, %2$d milisekunda</item>
+        <item quantity="few">%1$s, %2$d milisekundy</item>
+        <item quantity="many">%1$s, %2$d milisekundy</item>
+        <item quantity="other">%1$s, %2$d milisekúnd</item>
+    </plurals>
+
+    <!-- Server page -->
+    <string name="settings_server_title">Server</string>
+    <string name="settings_server_address">Adresa</string>
+    <string name="settings_server_connection">Pripojenie</string>
+    <string name="settings_server_version">Verzia</string>
+    <string name="settings_server_edit_server">Upraviť server…</string>
+    <string name="settings_server_rename_server_ellipsis">Premenovať server…</string>
+    <string name="settings_server_rename_title">Premenovať server</string>
+    <string name="settings_server_rename_message">Názov sa používa iba na zariadení %1$s. Ak ho necháte prázdny, použije sa „%2$s“.</string>
+    <string name="settings_server_status">Stav</string>
+    <string name="settings_server_status_milliseconds">%1$s · %2$d ms</string>
+
+    <!-- Servers section -->
+    <string name="settings_servers_header">Servery</string>
+    <string name="settings_servers_edit_server">Upraviť %1$s…</string>
+    <string name="settings_servers_rename_message">Názov sa používa iba na zariadení %1$s. Ak ho necháte prázdny, použije sa názov počítača.</string>
+    <string name="settings_servers_remove_title">Odstrániť %1$s?</string>
+    <string name="settings_servers_remove_message">Zo zariadenia %1$s sa odstráni adresa a heslo. Relácie na serveri sa nezmenia.</string>
+    <string name="settings_servers_remove_server">Odstrániť server</string>
+    <string name="settings_servers_current_server_state">Aktuálny server, %1$s</string>
+    <string name="settings_servers_switch_label">Prepnúť na tento server</string>
+    <string name="settings_servers_options_description">Možnosti pre %1$s</string>
+    <string name="settings_servers_rename_menu">Premenovať…</string>
+    <string name="settings_servers_edit_menu">Upraviť…</string>
+    <string name="settings_servers_remove_menu">Odstrániť…</string>
+    <string name="settings_servers_add_server">Pridať server</string>
+    <string name="settings_servers_scan_pairing_code">Naskenovať párovací kód</string>
+    <string name="settings_servers_enter_address">Zadať adresu</string>
+
+    <!-- Pairing scanner -->
+    <string name="settings_pairing_paste">Prilepiť</string>
+    <string name="settings_pairing_no_camera_title">Fotoaparát nie je dostupný</string>
+    <string name="settings_pairing_no_camera_message">Skopírujte odkaz, ktorý na počítači vypíše `opencode pair`, a prilepte ho sem.</string>
+    <string name="settings_pairing_camera_off_title">Prístup k fotoaparátu je vypnutý</string>
+    <string name="settings_pairing_camera_off_message">V nastaveniach povoľte prístup k fotoaparátu na naskenovanie QR kódu alebo prilepte odkaz, ktorý vypíše `opencode pair`.</string>
+    <string name="settings_pairing_nothing_to_paste_title">Nie je čo prilepiť</string>
+    <string name="settings_pairing_nothing_to_paste_message">V schránke nie je odkaz na párovanie. Skopírujte odkaz, ktorý vypíše opencode pair, a skúste znova.</string>
+    <string name="settings_pairing_point_camera">Namierte fotoaparát na QR kód</string>
+    <string name="settings_pairing_paste_link">Prilepiť odkaz na párovanie</string>
+    <string name="settings_pairing_computer_hint">Na počítači otvorte v OpenCode Nastavenia → Párovanie alebo spustite %1$s v termináli.</string>
+</resources>

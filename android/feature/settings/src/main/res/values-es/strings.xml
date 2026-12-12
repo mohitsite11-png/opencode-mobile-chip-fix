@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Appearance -->
+    <string name="settings_appearance_title">Apariencia</string>
+    <string name="settings_appearance_mode_header">Modo</string>
+    <string name="settings_appearance_theme">Tema</string>
+
+    <!-- Appearance › Themes -->
+    <string name="settings_themes_title">Temas</string>
+    <string name="settings_themes_search_placeholder">Buscar temas</string>
+    <string name="settings_themes_no_matches">No hay temas coincidentes</string>
+    <string name="settings_themes_preview_description">Vista previa de la transcripción</string>
+    <string name="settings_themes_preview_user_message">Ayúdame a mejorar la pantalla de sesión. Muéstrame lo que encuentres y explica los cambios.</string>
+    <string name="settings_themes_preview_reply">Encontré el problema de diseño en %1$s. La transcripción y el redactor comparten la altura disponible, así que el teclado sirve para ponerlos a prueba.</string>
+
+    <!-- Language -->
+    <string name="settings_language_title">Idioma</string>
+    <string name="settings_language_system_default">Predeterminado del sistema</string>
+    <string name="settings_language_search_placeholder">Buscar idiomas</string>
+    <string name="settings_language_suggested_header">Sugerido</string>
+    <string name="settings_language_all_header">Todos los idiomas</string>
+    <string name="settings_language_no_matches">No hay idiomas coincidentes</string>
+
+    <!-- Experimental -->
+    <string name="settings_experimental_title">Experimental</string>
+    <string name="settings_experimental_all_footer">También activa los nuevos, salvo los que ven tu pantalla o escuchan en segundo plano.</string>
+    <string name="settings_experimental_all">Todos los experimentos</string>
+    <string name="settings_experimental_all_on">Todos activados</string>
+    <plurals name="settings_experimental_on_count">
+        <item quantity="one">%d activado</item>
+        <item quantity="many">%d activados</item>
+        <item quantity="other">%d activados</item>
+    </plurals>
+
+    <!-- Models -->
+    <string name="settings_models_title">Modelos</string>
+    <string name="settings_models_mode_hide">Ocultar</string>
+    <string name="settings_models_mode_only_show">Mostrar solo</string>
+    <string name="settings_models_mode_hide_footer">Desactiva los modelos que no uses.</string>
+    <string name="settings_models_mode_only_show_footer">Activa solo los modelos que uses.</string>
+    <string name="settings_models_providers_header">Proveedores</string>
+    <string name="settings_models_stale_header">Ya no disponibles</string>
+    <string name="settings_models_forget_unavailable">Olvidar modelos no disponibles</string>
+    <string name="settings_models_show_every_model">Mostrar todos los modelos</string>
+    <string name="settings_models_load_failed_title">No se pudieron cargar los modelos</string>
+    <string name="settings_models_summary_hidden">Ocultos</string>
+    <string name="settings_models_summary_all">Todos</string>
+    <string name="settings_models_summary_count">%1$d de %2$d</string>
+
+    <!-- Models › Provider -->
+    <string name="settings_models_search_placeholder">Buscar modelos</string>
+    <string name="settings_models_show_provider">Mostrar %1$s</string>
+
+    <!-- Notifications -->
+    <string name="settings_notifications_title">Notificaciones</string>
+    <string name="settings_notifications_notify_about">Notificar sobre</string>
+    <string name="settings_notifications_level_all">Todo</string>
+    <string name="settings_notifications_level_attention">Solo cuando me necesite</string>
+    <string name="settings_notifications_off_footer">Recibe una notificación cuando una sesión termine, haga una pregunta o necesite permiso.</string>
+    <string name="settings_notifications_blocked_footer">Las notificaciones de OpenCode están desactivadas en los ajustes de Android.</string>
+    <string name="settings_notifications_unsupported_footer">Este servidor no admite notificaciones. Actualiza OpenCode en tu equipo.</string>
+    <string name="settings_notifications_open_android_settings">Abrir ajustes de Android</string>
+
+    <!-- Sessions -->
+    <string name="settings_sessions_title">Sesiones</string>
+    <string name="settings_sessions_composer_header">Redactor</string>
+    <string name="settings_sessions_return_key_sends">Enviar con Intro</string>
+    <string name="settings_sessions_dictation">Dictado</string>
+    <string name="settings_sessions_transcript_header">Transcripción</string>
+    <string name="settings_sessions_verbosity">Nivel de detalle</string>
+    <string name="settings_sessions_verbosity_low">Bajo</string>
+    <string name="settings_sessions_verbosity_medium">Medio</string>
+    <string name="settings_sessions_verbosity_high">Alto</string>
+    <string name="settings_sessions_verbosity_low_summary">Las llamadas a herramientas se agrupan en una línea.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Cada llamada a herramienta tiene su propia línea.</string>
+    <string name="settings_sessions_verbosity_high_summary">Los comandos de shell, las ediciones y los pensamientos también muestran sus detalles.</string>
+    <string name="settings_sessions_show_thinking">Mostrar razonamiento</string>
+    <string name="settings_sessions_new_sessions_header">Nuevas sesiones</string>
+    <string name="settings_sessions_server_default">Predeterminado del servidor</string>
+    <string name="settings_sessions_default_agent">Agente predeterminado</string>
+    <string name="settings_sessions_list_header">Lista de sesiones</string>
+    <string name="settings_sessions_group_by">Agrupar por</string>
+    <string name="settings_sessions_open_sessions">Sesiones abiertas</string>
+    <string name="settings_sessions_open_sessions_footer">Sesiones abiertas mantiene las sesiones que abres al principio de la lista hasta que las cierras.</string>
+    <string name="settings_sessions_servers_header">Mostrar sesiones de</string>
+    <string name="settings_sessions_servers_footer">La lista de sesiones también muestra sesiones de tus otros servidores. Al abrir una, se cambia a su servidor.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Mostrar %1$d servidor</item>
+        <item quantity="many">Mostrar los %1$d servidores</item>
+        <item quantity="other">Mostrar los %1$d servidores</item>
+    </plurals>
+
+    <!-- Connections -->
+    <string name="settings_connections_title">Conexiones</string>
+    <string name="settings_connections_connected_header">Conectados</string>
+    <string name="settings_connections_none">Aún no hay proveedores conectados</string>
+    <string name="settings_connections_add_provider">Añadir proveedor</string>
+    <string name="settings_connections_saved_footer">Las claves y los inicios de sesión se guardan en %1$s.</string>
+    <string name="settings_connections_load_failed_title">No se pudieron cargar las conexiones</string>
+    <string name="settings_connections_search_placeholder">Buscar proveedores</string>
+    <string name="settings_connections_popular_header">Populares</string>
+    <string name="settings_connections_all_header">Todos los proveedores</string>
+    <string name="settings_connections_no_providers">No hay proveedores</string>
+    <string name="settings_connections_no_results">Sin resultados</string>
+    <plurals name="settings_connections_count">
+        <item quantity="one">%1$d cuenta</item>
+        <item quantity="many">%1$d cuentas</item>
+        <item quantity="other">%1$d cuentas</item>
+    </plurals>
+    <string name="settings_connections_method_sign_in">Inicio de sesión</string>
+    <string name="settings_connections_api_key">Clave API</string>
+    <string name="settings_connections_method_external">Externo</string>
+    <string name="settings_connections_method_environment">Entorno</string>
+    <string name="settings_connections_key_from">Clave de %1$s</string>
+    <string name="settings_connections_status_connected">Conectado</string>
+    <string name="settings_connections_account_default">Predeterminado</string>
+    <string name="settings_connections_key_footer">La clave se envía a %1$s y se guarda allí, no en tu %2$s.</string>
+    <string name="settings_connections_code_label">Código de autorización</string>
+    <string name="settings_connections_sign_in_expired">El inicio de sesión en %1$s caducó. Vuelve a intentarlo.</string>
+    <string name="settings_connections_connect_failed">No se pudo conectar %1$s</string>
+    <string name="settings_connections_code_failed">No se pudo completar el inicio de sesión con %1$s</string>
+    <string name="settings_connections_recommended">Recomendado</string>
+    <string name="settings_connections_connect_title">Conectar %1$s</string>
+    <string name="settings_connections_methods_description">Elige cómo conectar %1$s.</string>
+    <string name="settings_connections_environment_only">%1$s está configurado con variables de entorno en %2$s. No hay nada que conectar desde tu %3$s.</string>
+    <string name="settings_connections_key_description">Introduce tu clave API de %1$s para usar los modelos de %1$s en OpenCode.</string>
+    <string name="settings_connections_key_label">Clave API de %1$s</string>
+    <string name="settings_connections_continue">Continuar</string>
+    <string name="settings_connections_skip">Omitir</string>
+    <string name="settings_connections_cancel">Cancelar</string>
+    <string name="settings_connections_copy">Copiar</string>
+    <string name="settings_connections_form_yes">Sí</string>
+    <string name="settings_connections_form_no">No</string>
+    <string name="settings_connections_form_other">Otro</string>
+    <string name="settings_connections_form_open_link">Abrir enlace</string>
+    <string name="settings_connections_form_finished">He terminado</string>
+    <string name="settings_connections_form_number">Se esperaba un número</string>
+    <string name="settings_connections_connecting">Conectando…</string>
+    <string name="settings_connections_browser_description">Se abrirá tu navegador para que inicies sesión en %1$s. Vuelve aquí cuando termines.</string>
+    <string name="settings_connections_code_description">Se abrirá tu navegador para que inicies sesión en %1$s. Pega abajo el código de autorización que te muestre.</string>
+    <string name="settings_connections_waiting">Esperando autorización</string>
+    <string name="settings_connections_open_browser">Abrir navegador</string>
+    <string name="settings_connections_device_code">Código de confirmación</string>
+    <string name="settings_connections_paste_header">¿No cargó la página tras iniciar sesión? Pega la dirección a la que te llevó.</string>
+    <string name="settings_connections_paste_label">Dirección de redirección</string>
+    <string name="settings_connections_external_note">Esto usa el inicio de sesión que ya está en %1$s.</string>
+    <string name="settings_connections_connect">Conectar</string>
+    <string name="settings_connections_run_on">Ejecutar en %1$s</string>
+    <string name="settings_connections_command_note">%1$s ejecuta este comando para iniciar sesión.</string>
+    <string name="settings_connections_run_command">Ejecutar comando</string>
+    <string name="settings_connections_command_waiting">Esperando a que termine el comando</string>
+    <string name="settings_connections_claude_description">Usa tu plan de Claude u otro inicio de sesión de Claude Code. Instala Claude Code en %1$s e inicia sesión allí primero.</string>
+    <string name="settings_connections_connected_title">%1$s conectado</string>
+    <string name="settings_connections_loading_models">Cargando modelos…</string>
+    <string name="settings_connections_choose_model">Elige un modelo</string>
+    <string name="settings_connections_available_models">Modelos disponibles</string>
+    <string name="settings_connections_models_note">Sus modelos ya están en el selector de modelos.</string>
+    <string name="settings_connections_show_all_models">Mostrar todos (%1$d)</string>
+    <string name="settings_connections_done">Listo</string>
+    <string name="settings_connections_accounts_header">Cuentas</string>
+    <string name="settings_connections_add_account">Añadir cuenta</string>
+    <string name="settings_connections_account_options">Opciones de %1$s</string>
+    <string name="settings_connections_rename">Renombrar</string>
+    <string name="settings_connections_rename_label">Nombre de la cuenta</string>
+    <string name="settings_connections_save">Guardar</string>
+    <string name="settings_connections_remove">Quitar</string>
+    <string name="settings_connections_remove_title">¿Quitar %1$s?</string>
+    <string name="settings_connections_sign_out_title">¿Cerrar sesión de %1$s en todas partes?</string>
+    <string name="settings_connections_remove_description">%1$s dejará de usar esta cuenta en %2$s.</string>
+    <string name="settings_connections_needs_sign_in">Requiere iniciar sesión</string>
+    <!-- Shared values -->
+    <string name="settings_value_on">Activado</string>
+    <string name="settings_value_off">Desactivado</string>
+
+    <!-- Sound Effects -->
+    <string name="settings_sound_effects_volume">Volumen</string>
+    <string name="settings_sound_effects_volume_description">Volumen de los efectos de sonido</string>
+    <string name="settings_sound_effects_send_sound">Sonido al enviar</string>
+
+    <!-- Voice › Delegator -->
+    <string name="settings_delegator_title">Delegador</string>
+    <string name="settings_delegator_other_server_note">«%1$s» está en otro servidor. Elige uno de este servidor o cambia de servidor.</string>
+    <string name="settings_delegator_mode_footer">El modo integrado usa OpenAI, sin sesión. El modo Sesión de OpenCode usa una sesión en tu servidor.</string>
+    <string name="settings_delegator_built_in">Integrado</string>
+    <string name="settings_delegator_opencode_session">Sesión de OpenCode</string>
+    <string name="settings_delegator_target_header">Sesión de destino</string>
+    <string name="settings_delegator_target_footer">Automático usa una sesión “Voice” en este servidor. Sesión en pantalla usa la que estás viendo.</string>
+    <string name="settings_delegator_automatic">Automático</string>
+    <string name="settings_delegator_viewed_session">Sesión en pantalla</string>
+    <string name="settings_delegator_search_placeholder">Buscar sesiones</string>
+    <string name="settings_delegator_sessions_header">Elige una sesión</string>
+    <string name="settings_delegator_sessions_footer">La sesión elegida conserva su modelo.</string>
+    <string name="settings_delegator_no_sessions">No hay sesiones en este servidor</string>
+    <string name="settings_delegator_no_matching_sessions">No hay sesiones coincidentes</string>
+    <string name="settings_delegator_new_session">Nueva sesión</string>
+    <string name="settings_delegator_direct">Directo</string>
+    <string name="settings_delegator_direct_session_unavailable">Directo · Sesión no disponible</string>
+    <string name="settings_delegator_another_server">%1$s · Otro servidor</string>
+
+    <!-- Voice › Key Editor -->
+    <string name="settings_voice_key_hide_description">Ocultar clave</string>
+    <string name="settings_voice_key_show_description">Mostrar clave</string>
+    <string name="settings_voice_key_verify">Verificar</string>
+
+    <!-- Voice › Voice Provider -->
+    <string name="settings_voice_provider_title">Proveedor de voz</string>
+    <string name="settings_voice_provider_place">En %1$s</string>
+    <string name="settings_voice_api_key_title">Clave API</string>
+    <string name="settings_voice_provider_automatic_footer">Si %1$s no está listo, las llamadas usan un proveedor que sí lo esté.</string>
+    <string name="settings_voice_provider_choose_automatically">Elegir automáticamente</string>
+    <string name="settings_voice_provider_others_header">Otros proveedores</string>
+    <string name="settings_voice_provider_use_description">Usar %1$s</string>
+    <string name="settings_voice_provider_use">Usar</string>
+    <string name="settings_voice_provider_set_up">Configurar</string>
+    <plurals name="settings_voice_provider_not_available_count">
+        <item quantity="one">%d no disponible</item>
+        <item quantity="many">%d no disponibles</item>
+        <item quantity="other">%d no disponibles</item>
+    </plurals>
+
+    <!-- Voice › API Key -->
+    <string name="settings_voice_account_title">Tu cuenta de OpenAI</string>
+    <string name="settings_voice_account_place">En este teléfono</string>
+    <string name="settings_voice_account_place_tablet">En esta tableta</string>
+    <string name="settings_voice_account_key_footer">Las llamadas usan tu cuenta de OpenAI en lugar de un servidor.</string>
+    <string name="settings_voice_account_use_for_calls">Usar para llamadas</string>
+
+    <!-- Voice -->
+    <string name="settings_voice_title">Voz</string>
+    <string name="settings_voice_call_setup_header">Configuración de llamadas</string>
+    <string name="settings_voice_calls_header">Llamadas</string>
+    <string name="settings_voice_raise_to_talk_hint">Activa o desactiva el inicio de llamadas por el auricular al acercar el teléfono al oído en una sesión</string>
+    <string name="settings_voice_enable">Activar voz</string>
+    <string name="settings_voice_model">Modelo</string>
+    <string name="settings_voice_model_description">Modelo de voz</string>
+    <string name="settings_voice_call_voice">Voz</string>
+    <string name="settings_voice_raise_to_talk">Acercar para hablar</string>
+    <string name="settings_voice_call_sounds">Sonidos de llamada</string>
+    <string name="settings_voice_call_history">Historial de llamadas</string>
+    <string name="settings_voice_edit_key_label">Editar tu clave API de %1$s</string>
+    <string name="settings_voice_key_verified">Verificada</string>
+    <string name="settings_voice_key_checking">Comprobando…</string>
+    <string name="settings_voice_key_saved">Guardada</string>
+    <string name="settings_voice_key_missing">Falta</string>
+    <string name="settings_voice_preview_disabled_hint">Añade tu clave de %1$s para probar las voces</string>
+
+    <!-- Voice › Voice Picker -->
+    <string name="settings_voice_picker_add_key_footer">Añade tu clave de %1$s para probar las voces.</string>
+    <string name="settings_voice_picker_unavailable_footer">%1$s no está disponible en %2$s, así que las llamadas usan %3$s.</string>
+    <string name="settings_voice_stop_preview_description">Detener muestra de %1$s</string>
+    <string name="settings_voice_preview_description">Escuchar %1$s</string>
+    <string name="settings_voice_preview_playing">Reproduciendo</string>
+    <string name="settings_voice_call_voice_unavailable">%1$s · %2$s no disponible</string>
+
+    <!-- Settings root -->
+    <string name="settings_whats_new_title">Novedades</string>
+    <string name="settings_developer_title">Desarrollador</string>
+    <string name="settings_app_version">Versión %1$s (%2$s)</string>
+    <string name="settings_app_version_commit">Versión %1$s (%2$s) · %3$s</string>
+
+    <!-- Connection card -->
+    <string name="settings_connection_show_server_label">Mostrar el servidor</string>
+    <string name="settings_connection_milliseconds">%1$d ms</string>
+    <string name="settings_connection_card_value_description">%1$s, %2$s, %3$s</string>
+    <string name="settings_connection_status_connected">Conectado</string>
+    <string name="settings_connection_status_slow">Lento</string>
+    <string name="settings_connection_status_unstable">Inestable</string>
+    <string name="settings_connection_status_reconnecting">Reconectando</string>
+    <string name="settings_connection_status_offline">Sin conexión</string>
+    <string name="settings_connection_status_sign_in_failed">Error al iniciar sesión</string>
+    <string name="settings_connection_status_switching">Cambiando</string>
+    <string name="settings_connection_status_switching_to">Cambiando a %1$s</string>
+    <string name="settings_connection_status_code">%1$s · %2$d</string>
+    <string name="settings_connection_status_http_description">%1$s, HTTP %2$d</string>
+    <plurals name="settings_connection_status_milliseconds_description">
+        <item quantity="one">%1$s, %2$d milisegundo</item>
+        <item quantity="many">%1$s, %2$d milisegundos</item>
+        <item quantity="other">%1$s, %2$d milisegundos</item>
+    </plurals>
+
+    <!-- Server page -->
+    <string name="settings_server_title">Servidor</string>
+    <string name="settings_server_address">Dirección</string>
+    <string name="settings_server_connection">Conexión</string>
+    <string name="settings_server_version">Versión</string>
+    <string name="settings_server_edit_server">Editar servidor…</string>
+    <string name="settings_server_rename_server_ellipsis">Renombrar servidor…</string>
+    <string name="settings_server_rename_title">Renombrar servidor</string>
+    <string name="settings_server_rename_message">El nombre solo se usa en este %1$s. Déjalo en blanco para usar «%2$s».</string>
+    <string name="settings_server_status">Estado</string>
+    <string name="settings_server_status_milliseconds">%1$s · %2$d ms</string>
+
+    <!-- Servers section -->
+    <string name="settings_servers_header">Servidores</string>
+    <string name="settings_servers_edit_server">Editar %1$s…</string>
+    <string name="settings_servers_rename_message">El nombre solo se usa en este %1$s. Déjalo en blanco para usar el del ordenador.</string>
+    <string name="settings_servers_remove_title">¿Quitar %1$s?</string>
+    <string name="settings_servers_remove_message">Se olvidarán la dirección y la contraseña en este %1$s. Las sesiones del servidor no se verán afectadas.</string>
+    <string name="settings_servers_remove_server">Quitar servidor</string>
+    <string name="settings_servers_current_server_state">Servidor actual, %1$s</string>
+    <string name="settings_servers_switch_label">Cambiar a este servidor</string>
+    <string name="settings_servers_options_description">Opciones de %1$s</string>
+    <string name="settings_servers_rename_menu">Renombrar…</string>
+    <string name="settings_servers_edit_menu">Editar…</string>
+    <string name="settings_servers_remove_menu">Quitar…</string>
+    <string name="settings_servers_add_server">Añadir servidor</string>
+    <string name="settings_servers_scan_pairing_code">Escanear código de emparejamiento</string>
+    <string name="settings_servers_enter_address">Introducir dirección</string>
+
+    <!-- Pairing scanner -->
+    <string name="settings_pairing_paste">Pegar</string>
+    <string name="settings_pairing_no_camera_title">No hay cámara disponible</string>
+    <string name="settings_pairing_no_camera_message">Copia el enlace que muestra `opencode pair` en tu ordenador y pégalo aquí.</string>
+    <string name="settings_pairing_camera_off_title">Acceso a la cámara desactivado</string>
+    <string name="settings_pairing_camera_off_message">Permite el acceso a la cámara en Ajustes para escanear el código QR, o pega el enlace que muestra `opencode pair`.</string>
+    <string name="settings_pairing_nothing_to_paste_title">No hay nada que pegar</string>
+    <string name="settings_pairing_nothing_to_paste_message">El portapapeles no contiene un enlace de emparejamiento. Copia el enlace que muestra opencode pair y vuelve a intentarlo.</string>
+    <string name="settings_pairing_point_camera">Apunta la cámara al código QR</string>
+    <string name="settings_pairing_paste_link">Pegar enlace de emparejamiento</string>
+    <string name="settings_pairing_computer_hint">En tu ordenador, abre Ajustes → Emparejamiento en OpenCode o ejecuta %1$s en un terminal.</string>
+</resources>
