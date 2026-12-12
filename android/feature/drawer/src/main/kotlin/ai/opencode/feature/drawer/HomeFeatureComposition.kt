@@ -449,6 +449,9 @@ private fun Reducer<State, Action>.homeChildrenObservers(feature: HomeFeature): 
         // A run a send started follows its session's state here, from wherever it changes (stream,
         // snapshots, the open screen, the background wait).
         .onChange({ it.sessionActivityRun }) { _, _, state -> feature.syncSessionActivity(state) }
+        // The chats the server lists as running or waiting for input, sent from anywhere: the newest
+        // one is followed, so the activity is never left showing another chat's run.
+        .onChange({ it.busyTopIDs to it.attentionSessionIDs }) { _, _, state -> feature.adoptBusySessionActivity(state) }
         .onChange({ if (LabMarks.isEnabled) it.sessionIndicators else emptyMap() }) { old, _, state ->
             for ((sessionID, indicator) in state.sessionIndicators) {
                 if (old[sessionID] != indicator) LabMarks.mark("indicator:${indicator.labMarkName}", sessionID = sessionID)

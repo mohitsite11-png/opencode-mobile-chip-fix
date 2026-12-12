@@ -137,6 +137,36 @@ internal fun HomeFeature.startSessionActivity(state: State, sessionID: String): 
     )
 }
 
+/**
+ * A run this phone didn't send, or one that started before Home saw it: the newest busy chat, else
+ * one waiting for input, is followed so the activity shows whichever chat is actually working.
+ */
+internal fun HomeFeature.adoptBusySessionActivity(state: State): HomeReduced {
+    if (!sessionLiveActivityOn) return Reduced(state)
+    val tracked = state.sessionActivity
+    if (tracked != null && !tracked.content.phase.isSettled) {
+        val id = tracked.attributes.sessionID
+        if (id in state.busyTopIDs || id in state.attentionSessionIDs) return Reduced(state)
+    }
+    val sessionID = state.busyTopIDs.firstOrNull()
+        ?: state.attentionSessionIDs.firstOrNull { state.isAttributed(it) }
+        ?: return Reduced(state)
+    val content = SessionLiveActivity.Content(
+        title = state.sessionActivityTitle(sessionID, fallback = localized(R.string.drawer_session_activity_new_session)),
+        phase = Phase.working,
+        startedAt = dependency(DateClient).now(),
+    )
+    val attributes = SessionActivityAttributes(serverKey = SessionDirectory.serverKey(state.server.persistenceID), sessionID = sessionID)
+    val client = dependency(SessionLiveActivityClient)
+    return Reduced(
+        state.copy(sessionActivity = SessionLiveActivity.Tracked(attributes = attributes, content = content, sawServerRun = true)),
+        Effect.merge(
+            Effect.cancel(CancelID.SessionActivityWait),
+            Effect.run { client.update(content, attributes) },
+        ),
+    )
+}
+
 /** The run's steps come from its live events, wherever the session is. */
 internal fun State.notingSessionActivityStep(sessionID: String, events: List<OpenCodeLiveContentEvent>): State {
     val tracked = sessionActivity?.takeIf { it.attributes.sessionID == sessionID } ?: return this
